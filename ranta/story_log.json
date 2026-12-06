@@ -1,0 +1,777 @@
+[
+ {
+  "ep_no": 1,
+  "title": "ちいさな灯り",
+  "partner": "ホシ（屋上に落ちて光を失った星）",
+  "gift": "炎を分けてホシを再点灯",
+  "return": "仲間の星が灯り、星くずでランタの炎が1.35倍に",
+  "synopsis": "屋上に落ちて光を失った星ホシに、ランタが自分の炎を分ける。ホシは空へ帰り、仲間の星が夜空に灯り、降ってきた星くずでランタの炎は前より大きくなる。"
+ },
+ {
+  "ep_no": 2,
+  "title": "よるのつぼみ",
+  "partner": "しおれて咲けない鉢植えのつぼみ",
+  "gift": "炎を分けてつぼみを灯し、光る花を咲かせる",
+  "return": "光の花粉が舞い上がってランタの炎に集まり、炎が1.35倍に",
+  "synopsis": "冷たい風の屋上で、しおれて咲けずにいた鉢植えのつぼみ。ランタが自分の灯りを分けると、つぼみは光る花をひらき、光の花粉がランタの炎をもっと大きくする。"
+ },
+ {
+  "ep_no": 3,
+  "title": "まいごのほたる",
+  "partner": "光が消えて仲間とはぐれた迷子のホタル",
+  "gift": "炎を分けてホタルのおしりを再び光らせる",
+  "return": "光を見つけて迎えに来た仲間のホタルたちが炎に光を落とし、炎が1.35倍に",
+  "synopsis": "光が消えて、仲間とはぐれてしまった小さなホタル。ランタが自分の灯りを分けると、ホタルはふたたび光り、その光を見つけて迎えに来た仲間たちが、ランタの炎をもっと大きくする。"
+ },
+ {
+  "ep_no": 4,
+  "title": "かみひこうき",
+  "partner": "雨の水たまりに落ちて濡れ、飛べなくなった紙飛行機",
+  "gift": "炎を分けて紙を乾かし、紙飛行機を光らせて再び飛ばす",
+  "return": "宙返りのあとホシの星の光をつれて帰り、炎のまわりを回って星くずを落とし、炎が1.35倍に",
+  "synopsis": "雨あがりの屋上で、水たまりに落ちて飛べなくなった紙飛行機。ランタが自分の灯りを分けると、紙は乾いて光りながら夜空を舞い、星の光をつれて帰ってきて、ランタの炎をもっと大きくする。"
+ },
+ {
+  "ep_no": 5,
+  "title": "The Little Balloon",
+  "partner": "A little balloon on the roof, cold and flat, that could not fly",
+  "gift": "Ranta shares his fire; warm light fills the balloon and it glows and flies",
+  "return": "The balloon lights new stars high in the sky, then comes back and drops warm light bubbles into Ranta's fire (fire 1.35)",
+  "synopsis": "A little balloon is cold and flat, and it cannot fly. Ranta shares his fire, and warm light fills the balloon. It flies up, lights new stars, and comes back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 6,
+  "title": "The Little Heart Sign",
+  "partner": "A little heart sign on the roof whose light is almost out; it tries to light up but cannot",
+  "gift": "Ranta shares his fire; the heart shines pink again",
+  "return": "Its light runs down the cord and lights the city windows; the city light comes back to the heart, and it sends little hearts of light into Ranta's fire (fire 1.35)",
+  "synopsis": "A little heart sign on the roof loses its light. Ranta shares his fire, and the heart shines again. It lights up the city and sends a bigger light back to Ranta."
+ },
+ {
+  "ep_no": 7,
+  "title": "The Little Music Box",
+  "partner": "An old music box on the roof, cold and quiet; it tries to play but only a dull note comes out",
+  "gift": "Ranta shares his fire; the box shines and sings its song again",
+  "return": "Its notes of light fly up and dance by the stars, then come back bigger and brighter into Ranta's fire (fire 1.35)",
+  "synopsis": "An old music box on the roof is cold and cannot play. Ranta shares his fire, and the box sings again. Its notes of light fly up to the stars and come back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 8,
+  "title": "The Cold Little Kitten",
+  "partner": "A little kitten curled up in the snow on the roof, cold and grey; it sneezes, shivers, and its breath is cold",
+  "gift": "Ranta shares his fire; the kitten glows warm orange and sits up",
+  "return": "The kitten purrs by Ranta; its warm light rises to the sky and turns the falling snow into gold light, which falls back bigger into Ranta's fire (fire 1.35)",
+  "synopsis": "On a snowy night, a little kitten is cold and alone on the roof. Ranta shares his fire, and the kitten glows warm. Its warm light turns the snow into gold light, and it comes back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 9,
+  "title": "The Little Robot",
+  "partner": "A little toy robot on the roof whose lights are out; it jerks up once (bzzt), tries to stand, and falls back down",
+  "gift": "Ranta shares his fire; the robot's chest light and antenna light up and it stands and waves",
+  "return": "The robot sends rings of light up to the moon; the moon shines bright and sends the light back down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little robot sits on the roof, and its lights are out. Ranta shares his fire, and the robot lights up and stands. It sends its light to the moon, and the moon sends it back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 10,
+  "title": "The Little Rain Cloud",
+  "partner": "A little gray rain cloud sitting low on the roof, cold and crying rain; it tries to float up but is too heavy with rain and sinks back down",
+  "gift": "Ranta shares his fire; the cloud glows warm, stops crying, and smiles",
+  "return": "The cloud floats up and makes a rainbow of light down to Ranta; light slides down the rainbow into Ranta's fire (fire 1.35)",
+  "synopsis": "A little gray cloud sits on the roof, cold and crying rain. Ranta shares his fire, and the cloud glows warm and stops crying. It makes a rainbow of light, and the light comes back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 11,
+  "title": "The Little Snail",
+  "partner": "A little snail on the roof whose shell light is out; afraid of the dark, it pops out once, looks at the dark roof, shivers, and hides in its shell again",
+  "gift": "Ranta shares his fire; the shell glows warm orange and the snail comes out and smiles",
+  "return": "The snail crawls away and leaves a path of light on the roof; the light runs back along the path, bigger, and up into Ranta's fire (fire 1.35)",
+  "synopsis": "A little snail on the roof has lost the light in its shell, and it is afraid of the dark. Ranta shares his fire, and the shell glows warm. The snail makes a path of light, and the light comes back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 12,
+  "title": "The Little Teapot",
+  "partner": "An old little teapot on the roof, cold and gray; its lid jumps (clink!), it tries to sing, but only a tiny cold puff comes out and it droops",
+  "gift": "Ranta shares his fire; the teapot glows warm orange, opens its eyes, and sings",
+  "return": "The teapot sends up warm puffs of light; they join into one big warm light, which floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "An old little teapot on the roof is cold, and it cannot sing. Ranta shares his fire, and the teapot glows warm and sings. It sends up warm puffs of light, and they come back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 13,
+  "title": "The Little Bird",
+  "partner": "A little round bird on the roof, cold and gray; it wakes with a start (flap!), tries to fly, goes up a little, and falls back down and droops",
+  "gift": "Ranta shares his fire; the bird glows warm orange, opens its eyes, sings, and can fly",
+  "return": "The bird flies up to Hoshi; Hoshi shines and makes a big warm light, which the bird brings down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little bird on the roof is cold, and it cannot fly. Ranta shares his fire, and the bird glows warm and flies. It flies up to Hoshi and comes back with a big light to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 14,
+  "title": "The Little Jellyfish",
+  "partner": "A little sky jellyfish that falls down to the roof as its light goes out; it tries to float up, but sinks back down and droops",
+  "gift": "Ranta shares his fire; the jellyfish glows pink, opens its eyes, and smiles",
+  "return": "The jellyfish floats high into the sky, pulses, and makes one big warm light, which floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little jellyfish falls from the sky, and its light goes out. Ranta shares his fire, and the jellyfish glows and floats up. It sends a big light down to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 15,
+  "title": "The Little Pumpkin",
+  "partner": "A little pumpkin on the roof whose warm light flickers and goes out (puff of smoke); it tries to light up again, but only tiny flickers come, and it droops",
+  "gift": "Ranta shares his fire; the pumpkin glows orange, opens its eyes, and smiles",
+  "return": "The pumpkin sends little lights up to the sky; they light new stars and join into one big warm light, which floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little pumpkin on the roof loses its warm light. Ranta shares his fire, and the pumpkin glows again. It sends little lights to the sky, and a big light comes back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 16,
+  "title": "The Little Ghost",
+  "partner": "A little ghost on the roof whose glow flickers out; it fades, see-through, and sinks down; it tries to float up three times but sinks back, shivers, and droops",
+  "gift": "Ranta shares his fire; the ghost glows warm white, opens its eyes, and smiles",
+  "return": "The ghost flies up and draws a big heart of light in the sky; the heart turns into one big warm light, which floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little ghost on the roof loses its glow and starts to fade. Ranta shares his fire, and the ghost shines again. It draws a heart of light in the sky, and the light comes back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 17,
+  "title": "The Little Egg",
+  "partner": "A little egg in a nest on the roof, too cold to hatch; it shakes in the frost, jumps (pop!), tries to hatch three times with only a tiny crack, then stops and goes gray",
+  "gift": "Ranta shares his fire; the egg glows warm, cracks open, and a little chick comes out with the top shell on its head",
+  "return": "The chick peeps up at the sky; rings of light reach a star, which shines big and falls like a shooting star, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little egg on the roof is too cold to hatch. Ranta shares his fire, and the egg glows warm. A little chick comes out, and a big star light comes back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 18,
+  "title": "The Little Frog",
+  "partner": "A little frog on a lily pad in a puddle on the roof, cold and gray; it shivers, flops on a tiny hop, sneezes (achoo!), tries to jump three times, lower each time, then droops and closes its eyes",
+  "gift": "Ranta shares his fire; the frog glows warm green, opens its eyes, and smiles",
+  "return": "The frog makes one big jump up to the sky; its ribbit makes rings of light that wake the stars; their light gathers into one big warm light, which the frog brings down and which hops, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little frog on the roof is too cold to jump. Ranta shares his fire, and the frog glows warm. It jumps up to the stars and brings a big light back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 19,
+  "title": "The Little Mushroom",
+  "partner": "A little mushroom on the roof whose glowing cap spots flicker and go out (puff of gray smoke); it pops up and coughs gray dust, tries to glow three times, weaker each time, then droops and closes its eyes",
+  "gift": "Ranta shares his fire; the mushroom glows warm red and gold, opens its eyes, and smiles",
+  "return": "The mushroom puffs, and little lights fly up from its cap and become new stars; the new stars send their light into one big warm light, which floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little mushroom on the roof loses its glow. Ranta shares his fire, and the mushroom shines again. It sends little lights up to make new stars, and a big light comes back to make Ranta's fire bigger."
+ },
+ {
+  "ep_no": 20,
+  "title": "The Little Leaf",
+  "partner": "A little autumn leaf that falls from the sky onto the roof; its red glow fades as it falls and it lands gray with a crunch; it tries to fly up with the wind three times, lower each time, then droops and closes its eyes",
+  "gift": "Ranta shares his fire; the leaf glows red and gold, opens its eyes, and smiles",
+  "return": "The leaf dances up high on the wind; little gold leaves of light swirl around it and join into one big warm light, which floats down, bigger, into Ranta's fire (fire 1.35); the leaf floats down beside him",
+  "synopsis": "A little autumn leaf falls on the roof and loses its warm color. Ranta shares his fire, and the leaf glows red and gold. It dances up on the wind, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "nature",
+   "season_tie": "autumn",
+   "hook_at_0s": "A leaf with a fading red glow is falling from the sky right next to Ranta, who looks up worried",
+   "hook_title": "This little leaf lost its color",
+   "peak": "Gold leaves of light swirl around the leaf high in the sky and join into one big warm light",
+   "story_sec": 25.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the falling leaf",
+   "colors": "red, orange and gold on a dark blue night",
+   "publish_jst": "09:47",
+   "uses_hoshi": false
+  },
+  "experiments": {
+   "H1": "treated"
+  }
+ },
+ {
+  "ep_no": 21,
+  "title": "The Little Bulb",
+  "partner": "A little light bulb sitting on the roof, its cord going up to a dark string of lights; it flickers and sparks, then goes out with a pop and a puff of smoke; it tries to hop back up its cord three times, lower each time, then droops and closes its eyes",
+  "gift": "Ranta shares his fire; the bulb glows warm yellow, opens its eyes, and smiles",
+  "return": "The bulb climbs its cord back to its place on the string (click!); its light runs along the string and every bulb lights up in many colors; little lights fly up from the bulbs and join into one big warm light, which floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little light bulb on the roof loses its light, and it cannot get back to its string of lights. Ranta shares his fire, and the bulb glows warm again. It climbs back home, lights up the whole string, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "object",
+   "season_tie": "none",
+   "hook_at_0s": "A little light bulb right next to Ranta is flickering and throwing sparks, and Ranta looks at it worried",
+   "hook_title": "This tiny bulb lost its light",
+   "peak": "The bulb clicks back into its string and every bulb lights up in many colors, one by one",
+   "story_sec": 25.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking at the sparking bulb",
+   "colors": "warm yellow, plus red, green, blue and pink string lights on a dark blue night",
+   "publish_jst": "17:49",
+   "uses_hoshi": false
+  },
+  "experiments": {
+   "H1": "control"
+  }
+ },
+ {
+  "ep_no": 22,
+  "title": "The Little Bat",
+  "partner": "A little bat hanging upside down from a pole on the roof, cold and gray with frost; it shakes, its warm glow flickers out, and it lets go and drops onto the roof (plop!); it tries to flap up three times, lower each time, then droops and closes its eyes",
+  "gift": "Ranta shares his fire; the bat glows warm purple and orange, opens its eyes, and smiles",
+  "return": "The bat flies up high and makes a big loop; its trail becomes a ring of warm light that pulls in to one big warm light and wakes new stars; the light floats down, bigger, into Ranta's fire (fire 1.35); the bat flies back and hangs on its pole again",
+  "synopsis": "A little bat is too cold to hold on, and it falls on the roof. Ranta shares his fire, and the bat glows warm. It flies a big loop in the sky, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "animal",
+   "season_tie": "halloween",
+   "hook_at_0s": "A frosty little bat hangs upside down from a pole right above-right of Ranta, shaking, its glow flickering; Ranta looks up worried",
+   "hook_title": "This cold little bat can't hold on",
+   "peak": "The warm bat flies a big loop in the sky and its trail becomes a ring of light that pulls in to one big light",
+   "story_sec": 25.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the hanging bat",
+   "colors": "purple and orange on a dark blue night",
+   "publish_jst": "09:47",
+   "uses_hoshi": false
+  },
+  "experiments": {
+   "H1": "treated"
+  }
+ },
+ {
+  "ep_no": 23,
+  "title": "The Little Fish",
+  "partner": "A little goldfish in a round glass bowl on the roof; the water is cold and frosty, its orange glow flickers out and it sinks; it jumps out of the water once (splash!) and falls back; it tries to swim up three times, lower each time, then lies on the bottom, gray, and closes its eyes",
+  "gift": "Ranta shares his fire; the water glows warm, the fish glows orange, opens its eyes, and smiles",
+  "return": "The fish makes one big jump high out of the bowl and blows bubbles of light; they rise to the sky, make a ring, and pull in to one big warm light that wakes new stars; it floats down, bigger, into Ranta's fire (fire 1.35); the fish falls back into its bowl with a splash",
+  "synopsis": "A little fish is cold in its bowl, and its light goes out. Ranta shares his fire, and the fish glows warm. It jumps up and blows bubbles of light, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "animal",
+   "season_tie": "none",
+   "hook_at_0s": "A gray little fish in a frosty bowl right next to Ranta, its orange glow flickering out as it sinks, while Ranta looks at it worried",
+   "hook_title": "This cold little fish lost its light",
+   "peak": "The warm fish jumps high out of its bowl and blows bubbles of light that make a ring in the sky and pull in to one big light",
+   "story_sec": 25.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking at the fish bowl",
+   "colors": "orange fish and warm aqua water with gold bubbles on a dark blue night",
+   "publish_jst": "17:48",
+   "uses_hoshi": false
+  },
+  "experiments": {
+   "H1": "control"
+  }
+ },
+ {
+  "ep_no": 24,
+  "title": "The Little Witch Hat",
+  "partner": "A little witch hat that drifts down from the sky onto the roof; the star on its band flickers and goes out as it falls, and it lands gray with a flop; it tries to fly up three times, lower each time, then its tip bends down, it droops and closes its eyes",
+  "gift": "Ranta shares his fire; the hat glows warm purple, its star shines gold, it opens its eyes and smiles",
+  "return": "The hat flies up high and spins; little stars of magic pour out of its tip and fill the sky, then pull in to one big warm light that wakes new stars; it floats down, bigger, into Ranta's fire (fire 1.35); the hat floats back down beside him",
+  "synopsis": "A little witch hat falls on the roof, and its star goes out. Ranta shares his fire, and the hat glows warm. It flies up and fills the sky with little stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "object",
+   "season_tie": "halloween",
+   "hook_at_0s": "A gray little witch hat drifts down from the sky right above-right of Ranta, its star flickering out, while Ranta looks up worried",
+   "hook_title": "This little witch hat lost its star",
+   "peak": "The warm hat spins high in the sky and little stars pour out of it, then pull in to one big light",
+   "story_sec": 25.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the falling hat",
+   "colors": "purple hat with an orange band and gold star, gold little stars on a dark blue night",
+   "publish_jst": "17:47",
+   "uses_hoshi": false,
+   "end_note": "Follow Ranta for Episode 25",
+   "follow_line": "Follow for Episode 25!",
+   "posts_per_day": 0.5
+  },
+  "experiments": {
+   "H1": "treated",
+   "H2": "treated"
+  }
+ },
+ {
+  "ep_no": 25,
+  "title": "The Little Bunny",
+  "partner": "A little gray bunny on the roof, cold with frost and white breath puffs; it tries a weak hop and flops down flat, its ears falling; it tries to hop three times, lower each time, then its ears hang down, it droops and closes its eyes",
+  "gift": "Ranta shares his fire; the bunny glows warm cream and peach, its ears pop up, it opens its eyes and smiles",
+  "return": "The bunny hops higher and higher, three big hops, each leaving a ring of light on the roof; at the top of the last hop, high in the stars, little lights fly out of it and fill the sky, then pull in to one big warm light that wakes new stars; it floats down, bigger, into Ranta's fire (fire 1.35); the bunny lands beside him",
+  "synopsis": "A little bunny on the roof is too cold to hop. Ranta shares his fire, and the bunny glows warm. It hops up high into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "animal",
+   "season_tie": "none",
+   "hook_at_0s": "A gray, frosty little bunny is in the air on a weak hop right next to Ranta and flops down flat at 0.9s, while Ranta watches with his mouth open",
+   "hook_title": "This cold little bunny cannot hop",
+   "peak": "The warm bunny hops higher and higher, and at the top of the last hop little lights burst out of it and fill the sky",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking at the bunny",
+   "colors": "gray-blue frosty bunny that turns warm cream with pink ears, gold lights on a dark blue night",
+   "publish_jst": "17:46",
+   "uses_hoshi": false,
+   "end_note": "Follow Ranta for Episode 26",
+   "follow_line": "Follow for Episode 26!",
+   "posts_per_day": 0.5
+  },
+  "experiments": {
+   "H1": "control",
+   "H2": "treated"
+  }
+ },
+ {
+  "ep_no": 26,
+  "title": "The Little Candy",
+  "partner": "A little Halloween candy in an orange and purple wrapper that falls from the sky onto the roof; its colors fall off it as it falls, and it lands gray with a clink and a small bounce; it tries to bounce up three times, lower each time, then its wrapper ends hang down, it droops and closes its eyes",
+  "gift": "Ranta shares his fire; the candy glows orange and purple, its wrapper ends pop up, it opens its eyes and smiles",
+  "return": "The candy bounces higher and higher, three big bounces, each leaving a ring of light on the roof; on the last one it spins high into the stars, and little colored lights pop out of it and fill the sky, then pull in to one big warm light that wakes new stars; it floats down, bigger, into Ranta's fire (fire 1.35); the candy lands beside him",
+  "synopsis": "A little candy falls on the roof and loses its colors. Ranta shares his fire, and the candy glows orange and purple. It spins up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "food",
+   "season_tie": "halloween",
+   "hook_at_0s": "A little orange and purple candy is falling from the sky right next to Ranta, its colors dropping off it as little dots, while Ranta looks up with his mouth open; it lands gray with a clink at 0.9s",
+   "hook_title": "This little candy lost its colors",
+   "peak": "The warm candy spins high into the stars on its last bounce, and little colored lights pop out of it and fill the sky",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the falling candy",
+   "colors": "orange and cream swirl candy with a purple wrapper that turns gray, then glows orange and purple; gold lights on a dark blue night",
+   "publish_jst": "17:47",
+   "uses_hoshi": false,
+   "end_note": null,
+   "follow_line": null,
+   "posts_per_day": 0.5
+  },
+  "experiments": {
+   "H1": "treated",
+   "H2": "control"
+  }
+ },
+ {
+  "ep_no": 27,
+  "title": "The Little Ladybug",
+  "partner": "A little ladybug on the roof, cold and gray with frost, its red shell and spots gone dull; it is in the air on weak little wings at frame 0 and falls flat on the roof (flop!) at 0.9s; it tries to fly three times, lower each time, then its feelers hang down, it droops and closes its eyes",
+  "gift": "Ranta shares his fire; the ladybug glows red again, its spots shine, its feelers pop up, it opens its eyes and smiles",
+  "return": "The ladybug flies higher and higher, three big flights, each leaving a ring of light on the roof; on the last one it flies high into the stars, and little lights fly out of it and fill the sky, then pull in to one big warm light that wakes new stars; it floats down, bigger, into Ranta's fire (fire 1.35); the ladybug lands beside him",
+  "synopsis": "A little ladybug on the roof is too cold to fly. Ranta shares his fire, and the ladybug glows red again. It flies up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "animal",
+   "season_tie": "none",
+   "hook_at_0s": "A little gray ladybug is in the air right next to Ranta, flapping weak wings with frost around it, while Ranta watches with his mouth open; it falls flat on the roof at 0.9s",
+   "hook_title": "This cold little ladybug cannot fly",
+   "peak": "The warm red ladybug flies high into the stars on its last flight, and little lights fly out of it and fill the sky",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking at the falling ladybug",
+   "colors": "gray ladybug that turns bright red with dark spots and a cream face, gold feeler tips; gold lights on a dark blue night",
+   "publish_jst": "17:46",
+   "uses_hoshi": false,
+   "end_note": null,
+   "follow_line": null,
+   "posts_per_day": 0.5
+  },
+  "experiments": {
+   "H1": "control",
+   "H2": "control"
+  }
+ },
+ {
+  "ep_no": 28,
+  "title": "The Little Acorn",
+  "partner": "A little autumn acorn that falls from the sky onto the roof; its warm brown fades to gray as it falls and it lands with a tok and a small bounce; it tries to hop up three times, lower each time, then its cap slips down, its stem flops over, it droops and closes its eyes",
+  "gift": "Ranta shares his fire; the acorn glows warm gold, its stem stands up, a tiny green leaf pops out, it opens its eyes and smiles",
+  "return": "The acorn hops higher and higher, three big hops, each leaving a ring of light on the roof; on the last one it goes high into the stars, and little autumn-colored lights pop out of it and fill the sky, then pull in to one big warm light that wakes new stars; it floats down, bigger, into Ranta's fire (fire 1.35); the acorn lands beside him",
+  "synopsis": "A little acorn falls on the roof and loses its warm color. Ranta shares his fire, and the acorn glows gold again. It hops up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "nature",
+   "season_tie": "autumn",
+   "hook_at_0s": "A little acorn is falling from the sky right next to Ranta, its warm brown fading to gray with little orange bits falling off it, while Ranta watches with his mouth open; it lands on the roof at 0.9s",
+   "hook_title": "This cold little acorn lost its glow",
+   "peak": "The warm gold acorn hops high into the stars on its last hop, and little autumn-colored lights pop out of it and fill the sky",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the falling acorn",
+   "colors": "gray acorn that turns warm orange-gold with a brown cap and a small green leaf; gold, orange, red and green lights on a dark blue night",
+   "publish_jst": "17:45",
+   "uses_hoshi": false,
+   "end_note": "Follow Ranta for Episode 29",
+   "follow_line": "Follow for Episode 29!",
+   "posts_per_day": 0.5
+  },
+  "experiments": {
+   "H1": "treated",
+   "H2": "treated"
+  }
+ },
+ {
+  "ep_no": 29,
+  "title": "The Little Kite",
+  "partner": "A little kite (blue and gold, with three bows on its tail) that tumbles down from the sky onto the roof; its bright colors fade to gray as it falls and it lands with a flop; it tries to fly up three times, lower each time, then its top bends over, its tail lies flat, it droops and closes its eyes",
+  "gift": "Ranta shares his fire; the kite glows blue and gold, the bows on its tail light up red, green and pink, its top stands up straight, it opens its eyes and smiles",
+  "return": "The kite flies higher and higher, three big flights, each leaving a ring of light on the roof; on the last one it loops high into the stars, and little colored lights fly out of it and fill the sky, then pull in to one big warm light that wakes new stars; it floats down, bigger, into Ranta's fire (fire 1.35); the kite lands beside him",
+  "synopsis": "A little kite falls on the roof and loses its colors. Ranta shares his fire, and the kite glows bright again. It flies up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "object",
+   "season_tie": "none",
+   "hook_at_0s": "A little kite is tumbling down from the sky right next to Ranta, its blue and gold fading to gray with little colored bits falling off it, while Ranta watches with his mouth open; it lands on the roof at 0.9s",
+   "hook_title": "This little kite fell and cannot fly",
+   "peak": "The glowing blue and gold kite loops high into the stars on its last flight, and little colored lights fly out of it and fill the sky",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the falling kite",
+   "colors": "gray kite that turns sky blue and gold with red, green and pink bows; blue, gold, red and green lights on a dark blue night",
+   "publish_jst": "17:45",
+   "uses_hoshi": false,
+   "end_note": "Follow Ranta for Episode 30",
+   "follow_line": "Follow for Episode 30!",
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 0.5
+  },
+  "experiments": {
+   "H1": "control",
+   "H2": "treated"
+  }
+ },
+ {
+  "ep_no": 30,
+  "title": "The Little Spider",
+  "date": "2026-10-17",
+  "slot": "pm",
+  "partner": "A little purple spider whose thread snaps; it falls from the sky right by Ranta, its purple and orange glow fading as it falls, and lands gray with a flop; the broken end of its thread hangs high above; it tries to jump up to the thread three times, lower each time, then its legs curl in, it droops and closes its eyes",
+  "gift": "Ranta shares his fire; the spider glows purple with orange spots, its legs stretch out, it opens its eyes and smiles",
+  "return": "The spider makes one big jump and catches its thread, which lights up gold; it climbs high into the stars and spins a big web of light (spokes, then purple and orange rings, with little lights on the tips); the web pulls in to one big warm light that wakes new stars; the spider slides back down its thread, and the big light floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little spider falls on the roof and loses its glow. Ranta shares his fire, and the spider glows purple and orange. It climbs up to the stars, makes a web of light, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "animal",
+   "season_tie": "halloween",
+   "hook_at_0s": "A little spider is falling from its snapped thread right next to Ranta, its purple glow fading and little purple and orange bits falling off it, while Ranta watches with his mouth open; it lands on the roof at 0.9s",
+   "hook_title": "This little spider fell and lost its glow",
+   "peak": "The glowing spider climbs its gold thread high into the stars and spins a big web of purple and orange light",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the falling spider",
+   "colors": "gray spider that turns purple with orange spots; gold thread; purple and orange web of light on a dark blue night",
+   "publish_jst": "17:46",
+   "uses_hoshi": false,
+   "end_note": null,
+   "follow_line": null,
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ]
+  },
+  "experiments": {
+   "H1": "treated",
+   "H2": "control"
+  }
+ },
+ {
+  "ep_no": 31,
+  "title": "The Little Sheep",
+  "date": "2026-10-18",
+  "slot": "am",
+  "partner": "A little cream sheep that falls out of the stars right by Ranta; its warm gold glow fades as it falls and little gold and cream bits fall off it; it lands gray with a flop; it tries to jump back up to the stars three times, lower each time, then its ears hang down, it sits low, droops and closes its eyes",
+  "gift": "Ranta shares his fire; the sheep glows warm cream and gold, its ears pop up, it opens its eyes and smiles",
+  "return": "The sheep makes one big jump high into the stars and spins; little lights fly out of its wool and make a ring of new stars; the ring pulls in to one big warm light that wakes new stars; the sheep floats back down, soft like a cloud, and the big light floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little sheep falls from the stars and loses its glow. Ranta shares his fire, and the sheep glows warm and gold. It jumps high into the stars, makes new stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "animal",
+   "season_tie": "none",
+   "hook_at_0s": "A little sheep is falling out of the stars right next to Ranta, its gold glow fading and little gold bits falling off it, while Ranta watches with his mouth open; it lands on the roof at 0.9s",
+   "hook_title": "This little sheep fell out of the stars",
+   "peak": "The glowing sheep jumps high into the stars, spins, and little lights fly out of its wool to make a ring of new stars",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the falling sheep",
+   "colors": "gray sheep that turns warm cream and gold with a peach face; gold and cream ring of stars on a dark blue night",
+   "publish_jst": "06:46",
+   "uses_hoshi": false,
+   "end_note": null,
+   "follow_line": null,
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ]
+  },
+  "experiments": {
+   "H1": "control",
+   "H2": "control"
+  }
+ },
+ {
+  "ep_no": 32,
+  "title": "The Little Mummy",
+  "date": "2026-10-18",
+  "slot": "pm",
+  "partner": "A little Halloween mummy (a round bean shape in white wraps, with a gap for its eyes) that is blown off a high roof by the cold wind and falls right by Ranta; its warm orange glow fades as it falls, orange and purple bits fall off it, and one end of its wrap comes loose; it lands gray with a flop; it tries to jump back up three times, lower each time, then its loose wrap hangs down, it sits low, droops and closes its eyes",
+  "gift": "Ranta shares his fire; the mummy glows warm cream and orange, orange light shines through its eye gap, its loose wrap flies up, it opens its eyes and smiles",
+  "return": "The mummy makes one big jump high into the stars and spins; its glowing wrap draws a big ring of orange light with new stars on it; the ring pulls in to one big warm light that wakes new stars; the mummy floats back down, and the big light floats down, bigger, into Ranta's fire (fire 1.35)",
+  "synopsis": "A little mummy falls on the roof, and its warm glow goes out. Ranta shares his fire, and the mummy glows orange and gold. It jumps up into the stars, makes a ring of light, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "seasonal",
+   "season_tie": "halloween",
+   "hook_at_0s": "A little mummy is falling from above right next to Ranta, its orange glow fading and orange and purple bits falling off it, its loose wrap flying, while Ranta watches with his mouth open; it lands on the roof at 0.9s",
+   "hook_title": "A tiny mummy falls and loses its glow",
+   "peak": "The glowing mummy jumps high into the stars, spins, and its glowing wrap draws a big ring of orange light with new stars",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center-left from frame 0, mouth open, looking up at the falling mummy",
+   "colors": "gray mummy that turns warm cream with orange light in its eye gap; orange, cream and purple ring of light on a dark blue night",
+   "publish_jst": "18:45",
+   "uses_hoshi": false,
+   "end_note": "Follow Ranta for Episode 33",
+   "follow_line": "Follow for Episode 33!",
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "bluesky"
+   ],
+   "pin_t": null
+  },
+  "experiments": {
+   "H1": "treated",
+   "H2": "treated"
+  }
+ },
+ {
+  "ep_no": 33,
+  "title": "The Little Penguin",
+  "date": "2026-10-19",
+  "slot": "am",
+  "partner": "A little penguin flapping hard high above the roof, trying to fly to the stars; at frame 0 it is in the air, its warm glow fading, and it falls right by Ranta and lands gray with a flop at 0.9s; it tries to fly up three times, lower each time, then its flippers hang down, it sits low, droops and closes its eyes",
+  "gift": "Ranta shares his fire; the light travels into the penguin, it glows warm blue and gold, its flippers lift, and it opens its eyes and smiles",
+  "return": "The penguin really flies, high into the stars, spins and makes a ring of new stars; the ring pulls in to one big light that floats down into Ranta's fire (flame 1.35)",
+  "synopsis": "A little penguin wants to fly to the stars, but it falls on the roof, cold and gray. Ranta shares his fire, and the penguin glows warm. It flies up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "animal",
+   "season_tie": "none",
+   "hook_at_0s": "A little penguin is flapping hard high in the air above the roof, its glow fading, starting to fall next to Ranta",
+   "hook_title": "This little penguin wants to fly",
+   "peak": "The penguin that could not fly flies high into the stars and spins, and a ring of new stars comes out",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof left of center at frame 0, mouth o, looking up at the falling penguin",
+   "colors": "navy blue and cream penguin with orange beak and feet; warm gold glow; blue and gold ring of stars",
+   "publish_jst": "06:46",
+   "uses_hoshi": false,
+   "end_note": "Follow Ranta for Episode 34",
+   "follow_line": "Follow for Episode 34!",
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "bluesky",
+    "pinterest"
+   ],
+   "pin_t": 22.8
+  },
+  "experiments": {
+   "H1": "control",
+   "H2": "treated"
+  }
+ },
+ {
+  "ep_no": 34,
+  "title": "The Little Scarecrow",
+  "date": "2026-10-22",
+  "slot": "am",
+  "partner": "A little autumn scarecrow (a round cream cloth body in a purple shirt with an orange patch, a little brown straw hat, straw at its sleeves and feet) that the cold wind blows off a high roof; at frame 0 it is in the air with wind lines around it, its warm glow fading and gold straw bits falling off it, and it falls right by Ranta and lands gray with a flop at 0.9s; it tries to jump back up three times, lower each time, then its sleeves hang down, its hat tip bends over, it sits low, droops and closes its eyes",
+  "gift": "Ranta shares his fire; the light travels into the scarecrow, it glows warm cream, purple and orange, its sleeves lift, its hat stands up, it opens its eyes and smiles",
+  "return": "The scarecrow makes one big jump high into the stars and spins; a ring of purple, cream and orange lights comes out and makes new stars; the ring pulls in to one big warm light; the scarecrow floats back down, and the big light floats down, bigger, into Ranta's fire (fire 1.35); they hop together",
+  "synopsis": "The cold wind blows a little scarecrow off a roof, and its warm glow goes out. Ranta shares his fire, and the scarecrow glows gold and orange. It jumps up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "seasonal",
+   "season_tie": "autumn",
+   "hook_at_0s": "A little scarecrow is in the air, blown by the cold wind (wind lines), its glow fading, falling toward the roof right by Ranta",
+   "hook_title": "A little scarecrow blows away in the wind",
+   "peak": "The scarecrow jumps high into the stars, spins, and a ring of new stars pulls in to one big light that comes back into Ranta's fire",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center (x=1280) from frame 0, mouth o, looking up at the falling scarecrow",
+   "colors": "purple, orange, cream gold, brown hat on a dark blue night",
+   "publish_jst": "06:44",
+   "uses_hoshi": false,
+   "end_note": null,
+   "follow_line": null,
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "bluesky",
+    "pinterest"
+   ],
+   "pin_t": 23.0
+  },
+  "experiments": {
+   "H1": "treated",
+   "H2": "control"
+  }
+ },
+ {
+  "ep_no": 35,
+  "title": "The Little Puppy",
+  "date": "2026-10-22",
+  "slot": "pm",
+  "partner": "A little cream puppy (round body, brown floppy ears, a red collar with a gold star tag, a little tail and paws) that slips off a high roof; at frame 0 it is in the air, its warm glow fading and gold bits falling off it, and it falls right by Ranta and lands gray with a flop at 0.9s; it tries to jump back up three times, lower each time, then its ears hang down, its tail drops, it sits low, droops and closes its eyes",
+  "gift": "Ranta shares his fire; the light travels into the puppy, it glows warm cream and gold, its collar tag shines, its ears lift, its tail wags, it opens its eyes and smiles",
+  "return": "The puppy makes one big jump high into the stars and spins after its tail; a ring of warm gold, cream and pink-red lights comes out and makes new stars; the ring pulls in to one big warm light; the puppy floats back down, and the big light floats down, bigger, into Ranta's fire (fire 1.35); they hop together",
+  "synopsis": "A cold little puppy slips off a roof, and its warm glow goes out. Ranta shares his fire, and the puppy glows warm and gold. It jumps up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "animal",
+   "season_tie": "none",
+   "hook_at_0s": "A little puppy is in the air, its glow fading and gold bits falling off it, falling toward the roof right by Ranta",
+   "hook_title": "A cold little puppy slips and falls",
+   "peak": "The puppy jumps high into the stars, spins after its tail, and a ring of new stars pulls in to one big light that comes back into Ranta's fire",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center (x=1280) from frame 0, mouth o, looking up at the falling puppy",
+   "colors": "cream gold, brown ears, red collar, gold tag on a dark blue night",
+   "publish_jst": "18:45",
+   "uses_hoshi": false,
+   "end_note": null,
+   "follow_line": null,
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "bluesky",
+    "pinterest"
+   ],
+   "pin_t": 23.0
+  },
+  "experiments": {
+   "H1": "control",
+   "H2": "control"
+  }
+ },
+ {
+  "ep_no": 36,
+  "title": "The Little Apple",
+  "date": "2026-10-23",
+  "slot": "am",
+  "partner": "A little red autumn apple (round apple body, a brown stem, one green leaf, a gold blush) that falls from high above; at frame 0 it is in the air, its warm red glow fading and red and gold bits falling off it, and it falls right by Ranta and lands gray with a flop at 0.9s; it tries to jump back up three times, lower each time, then its leaf hangs down, its stem bends over, it sits low, droops and closes its eyes",
+  "gift": "Ranta shares his fire; the light travels into the apple, it glows warm red and gold, its leaf lifts, its stem stands up, it opens its eyes and smiles",
+  "return": "The apple makes one big jump high into the stars and spins; a ring of red, gold and orange lights comes out and makes new stars; the ring pulls in to one big warm light; the apple floats back down, and the big light floats down, bigger, into Ranta's fire (fire 1.35); they hop together",
+  "synopsis": "A little autumn apple falls on the roof, and its warm red glow goes out. Ranta shares his fire, and the apple glows red and gold. It jumps up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "food",
+   "season_tie": "autumn",
+   "hook_at_0s": "A little red apple is in the air, its glow fading and red and gold bits falling off it, falling toward the roof right by Ranta",
+   "hook_title": "A little apple falls and loses its glow",
+   "peak": "The apple jumps high into the stars, spins, and a ring of new stars pulls in to one big light that comes back into Ranta's fire",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center (x=1280) from frame 0, mouth o, looking up at the falling apple",
+   "colors": "warm red apple, green leaf, gold blush on a dark blue night",
+   "publish_jst": "06:45",
+   "uses_hoshi": false,
+   "end_note": "Follow Ranta for Episode 37",
+   "follow_line": "Follow for Episode 37!",
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "bluesky",
+    "pinterest"
+   ],
+   "pin_t": 23.0
+  },
+  "experiments": {
+   "H1": "treated",
+   "H2": "treated"
+  }
+ },
+ {
+  "ep_no": 37,
+  "title": "The Little Teddy Bear",
+  "date": "2026-10-23",
+  "slot": "pm",
+  "partner": "A little teddy bear (honey brown, cream muzzle and tummy, round ears, a pink heart patch on its tummy) that falls from a high window above; at frame 0 it is in the air, its warm glow fading and pink and gold bits falling off it, and it falls right by Ranta and lands gray with a flop at 0.9s; it tries to jump back up three times, lower each time, then its arms hang down, its head drops, it sits low, droops and closes its eyes",
+  "gift": "Ranta shares his fire; the light travels into the bear, it glows warm honey and gold, its heart patch lights up, it lifts its arms, opens its eyes and smiles",
+  "return": "The bear makes one big jump high into the stars and spins; a ring of gold, pink and honey lights comes out and makes new stars; the ring pulls in to one big warm light; the bear floats back down, and the big light floats down, bigger, into Ranta's fire (fire 1.35); they hop together",
+  "synopsis": "A little teddy bear falls on the roof, and its warm glow goes out. Ranta shares his fire, and the bear glows warm and gold. It jumps up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "object",
+   "season_tie": "none",
+   "hook_at_0s": "A little teddy bear is in the air, its glow fading and pink and gold bits falling off it, falling toward the roof right by Ranta",
+   "hook_title": "A teddy bear falls and loses its glow",
+   "peak": "The bear jumps high into the stars, spins, and a ring of new stars pulls in to one big light that comes back into Ranta's fire",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center (x=1280) from frame 0, mouth o, looking up at the falling bear",
+   "colors": "honey brown bear, cream, pink heart patch on a dark blue night",
+   "publish_jst": "18:43",
+   "uses_hoshi": false,
+   "end_note": "Follow Ranta for Episode 38",
+   "follow_line": "Follow for Episode 38!",
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "bluesky",
+    "pinterest"
+   ],
+   "pin_t": 23.0
+  },
+  "experiments": {
+   "H1": "control",
+   "H2": "treated"
+  }
+ },
+ {
+  "ep_no": 38,
+  "title": "The Little Broom",
+  "date": "2026-10-24",
+  "slot": "am",
+  "partner": "A little Halloween witch broom (gold straw bundle with a face, a purple band, a brown handle) that falls out of the night sky; at frame 0 it is in the air, its warm glow fading and purple and gold bits falling off it, and it falls right by Ranta and lands gray with a flop at 0.9s; it tries to fly back up three times, lower each time, then its handle bends over, its straw hangs down, it droops and closes its eyes",
+  "gift": "Ranta leans in and shares his fire; the light flies into the broom",
+  "return": "The broom glows gold, flies up into the stars, spins and makes a ring of gold, purple and orange lights; the ring pulls into one big light that floats down into Ranta's fire and makes it bigger",
+  "synopsis": "A little witch broom falls on the roof, and its warm glow goes out. Ranta shares his fire, and the broom glows gold again. It flies up into the stars, and a big light comes back to make Ranta's fire bigger.",
+  "features": {
+   "partner_category": "seasonal",
+   "season_tie": "halloween",
+   "hook_at_0s": "A little witch broom is falling from the sky right next to Ranta, its glow fading, and it lands with a flop at 0.9s",
+   "hook_title": "A little broom falls and loses its glow",
+   "peak": "The glowing broom flies high into the stars and spins, making a ring of new lights",
+   "story_sec": 26.0,
+   "caption": false,
+   "ranta_entrance": "Standing on the roof at center from frame 0, looking up at the falling broom with an o mouth",
+   "colors": "gold straw, purple band, brown handle, orange and purple lights",
+   "publish_jst": "06:44",
+   "uses_hoshi": false,
+   "end_note": null,
+   "follow_line": null,
+   "question_line": "Who would you share your light with?",
+   "posts_per_day": 2,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "bluesky",
+    "pinterest"
+   ],
+   "pin_t": 24.0
+  },
+  "experiments": {
+   "H1": "treated",
+   "H2": "control"
+  }
+ }
+]

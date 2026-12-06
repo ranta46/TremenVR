@@ -1,0 +1,16 @@
+# Ranta reference library (owner 2026-12-04: analysing excellent works is the most important step)
+Copy ideas / structure / technique / pacing only. Never characters, designs, names, music, lines, or shot-for-shot scenes.
+
+## USE NEXT (re-ranked by the daily run with our own results)
+1. SCARY OR SAD THING MADE LOVABLE + ONE TINY JOKE (Lucas the Spider) - one small funny beat per episode (Ranta's flame does a surprised hop, the partner copies Ranta's bounce).
+2. SILENT, UNIVERSAL STORY READ IN ONE SECOND (wordless animation hits like Pixar shorts, Alan Becker's "Animation vs" series) - frame 0 shows the problem; no text needed.
+3. SERIES THREAD (Skibidi Toilet escalation, mild version) - one tiny ongoing mystery across episodes: Hoshi (the star friend) leaves a small clue each night; viewers follow to see where it leads.
+4. LOOP ENDING - the last frame of the story leads back into the first image, so the short replays.
+5. SEASON + EVENT, not alone (our H1 failed alone) - December snow / gifts / New Year lights mixed with technique 1-4.
+
+## Entries
+- Lucas the Spider (2017-): 20 s first episode ~17M views; a feared animal made cute; one tiny joke; child voice (Ranta stays silent by canon - use body language and flame instead).
+- Alan Becker "Animation vs ..." (wordless stick-figure shorts, billions of views): no dialogue, instantly readable goal, escalating playful chaos, works in every language.
+
+## Research log
+- 2026-12-06: started (restart of Ranta).

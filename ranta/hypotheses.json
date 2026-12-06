@@ -1,0 +1,161 @@
+{
+ "rules": {
+  "statement_format": "IF <concrete, reproducible production choice> THEN <metric> rises vs control (same platform, same week). Must be something the production task can do on purpose.",
+  "primary_metric": "engagement rate = (likes+shares+saves)/views at 48h after publish; secondary: views at 48h, watch ratio (avg watch / length)",
+  "test_design": "treated vs control episodes in the same week, assigned by the rule in kit/experiments.json (not by choice). Max 2 tests at once, with independent assignment rules.",
+  "round": "One round = the next 6 matured posts (>= 3 treated and >= 3 control, each >= 48h old), counted across weeks. (Changed 2026-10-05: posting is now every 2 days, so one week has only 3-4 posts. Old rule: one week = one round.)",
+  "confirmed": ">= 3 valid rounds, treated beats control on the primary metric in every round, and median lift >= 1.3x",
+  "rejected": "2 valid rounds with lift < 1.1x or control better",
+  "inconclusive": "mixed results after 4 rounds -> stop test, keep as 'chance / unclear'",
+  "on_confirm": "write the rule into kit/CANON.md 'proven patterns' section so every episode uses it (never against Mori's fixed rules)",
+  "permanence": "Mori's rule (2026-10-02): analysis records accumulate forever and are used forever. Never delete or rewrite past hypotheses, rounds, or analytics_log entries. Rejected / inconclusive hypotheses stay here (status changes only) so the same idea is not re-tested blindly; re-testing one needs a new id that names the old one and says what is different.",
+  "retest_confirmed": "Every 3 months, re-check confirmed patterns against the latest weeks (they can fade). If one stops working for 2 valid rounds, mark it 'faded' (keep the record) and remove it from CANON.",
+  "metric_per_hypothesis": "A hypothesis may name its own primary metric in experiments.json ('metric'). If it does, use that metric for its rounds.",
+  "rare_events": "For follow-based metrics (counts are small), also compare totals: treated follows / treated views vs control follows / control views over all rounds so far, and say how many follows the result rests on. With fewer than 10 follows in total, the status stays 'testing'."
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "status": "testing",
+   "statement": "IF the partner character is tied to the current season or event (October: Halloween - pumpkin, ghost, bat, candy, witch hat, black cat) THEN engagement rate rises.",
+   "found_from": {
+    "winners": [
+     "ep16 Little Ghost: 902 views, 46 likes (5.1%)",
+     "ep15 Little Pumpkin: 872 views, 34 likes, 11 shares (5.2%); Instagram avg watch 10.4s"
+    ],
+    "comparison": [
+     "ep14 Little Jellyfish: 879 views, 19 likes (2.2%)"
+    ]
+   },
+   "confounds": "only 3 new-format videos; ep17 too new; season effect may be novelty of the new format",
+   "rounds": [
+    {
+     "week_of": "2026-10-12",
+     "treated_eps": [
+      20,
+      22,
+      24
+     ],
+     "control_eps": [
+      21,
+      23,
+      25
+     ],
+     "metric": "engagement rate (likes+shares)/views, per-post median; views from the latest snapshot (2026-10-11/12, every post >= 96h old; ep20-23 have no 48h snapshot, and Metricool numbers keep rising for 2-4 days)",
+     "treated": 0.0119,
+     "control": 0.0308,
+     "lift": 0.39,
+     "valid": true,
+     "detail": {
+      "treated_pct": {
+       "20": 1.11,
+       "22": 1.19,
+       "24": 2.91
+      },
+      "control_pct": {
+       "21": 3.08,
+       "23": 2.37,
+       "25": 5.7
+      },
+      "pooled_treated": 0.0148,
+      "pooled_control": 0.0355,
+      "pooled_lift": 0.42,
+      "views_median_treated": 168,
+      "views_median_control": 169
+     }
+    }
+   ],
+   "started": "2026-10-02",
+   "evidence_log": [
+    {
+     "date": "2026-10-05",
+     "note": "Rule-assigned (EP_NO%2==0) matured posts so far: ep20 autumn leaf (treated) 263 views, 1.14% vs ep21 bulb (control) 292 views, 3.08%. ep22 bat (treated) 152 views, 1.3% at 35h; ep23 fish (control) 80 views, 2.5% at 27h. Not a valid round yet (needs >=3 + >=3 matured). Interim leans against H1; the original winners ep15/16 were also the first new-format posts (novelty confound)."
+    },
+    {
+     "date": "2026-10-12",
+     "note": "Round 1 valid: control better (lift 0.39, pooled 0.42; views equal 168 vs 169). Status stays 'testing' (rejected needs 2 valid rounds). Round 2 = next matured posts ep26 (T), ep27 (C), ep28 (T), ep29 (C), ep30 (T), ep31 (C). Not matured until ~2026-10-23; H1 ends with the season on 2026-10-31."
+    }
+   ]
+  },
+  {
+   "id": "H0",
+   "status": "supported (confounded)",
+   "statement": "The 2026-09-29 format change (vertical full frame, hook at 0s, 18-35s, hook titles) plus 2 posts/day raised views per post.",
+   "evidence": "TikTok median views: old format ep7-13 = 1-3; new format ep14-16 = 872-902. Instagram avg watch: old 1.1-2.9s; new ep15 10.4s.",
+   "confounds": "format and frequency changed on the same day, so we cannot say which one did it. Not tested further: both stay.",
+   "rounds": []
+  },
+  {
+   "id": "H2",
+   "status": "testing",
+   "started": "2026-10-05",
+   "statement": "IF the end card says 'Follow Ranta for Episode N+1' and the post text has the line 'Follow for Episode N+1!' THEN follows per 1,000 views rise vs posts without a follow invite.",
+   "found_from": {
+    "facts": [
+     "TikTok followers: 5 in total. After 2026-09-28, 0 new followers from about 4,700 views (ep14-23).",
+     "Every episode is a complete story and nothing asks viewers to follow, so there is no reason to follow."
+    ]
+   },
+   "confounds": "Follows are rare, so a few follows can swing the result; profile changes (photo, bio) made by Mori on TikTok affect both arms equally, so log their date.",
+   "rounds": [],
+   "evidence_log": [
+    {
+     "date": "2026-10-05",
+     "note": "ep24 (treated) published 2026-10-05 17:47 JST with 'Follow for Episode 25!'; not matured. Baseline: 0 follows in 3,918 views since 2026-09-30."
+    },
+    {
+     "date": "2026-10-12",
+     "note": "Matured: treated ep24 (59 views at 48h, 103 latest) and ep25 (84 at 48h, 158 latest); control ep26 (175 at 48h). New followers on publish day + next day: 0 for all (10-06 and 10-08 rows missing in Metricool, but followers were 5 on both sides). Totals: treated 0 follows / 143 views, control 0 / 175 -> rests on 0 follows; no round yet (needs 3+3). Note: at every-2-days, the 48h snapshot undercounts views (ep25 84 -> 158 by 96h)."
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "status": "candidate",
+   "found": "2026-10-05",
+   "statement": "IF the partner is something people already know as a light (star, jack-o'-lantern, light bulb, candle, firefly, lighthouse, lantern, neon sign) THEN engagement rate rises vs partners that are not lights (animals, plants, eggs, everyday objects).",
+   "found_from": {
+    "winners": [
+     "ep15 jack-o'-lantern pumpkin 5.15% (only post with shares: 11)",
+     "ep21 light bulb 3.08% (best of ep17-21, a non-seasonal control)",
+     "ep1 star 7.0% (old format, 18 likes / 257 views)"
+    ],
+    "comparison": [
+     "new-format non-light partners: ep14 jellyfish 2.15, ep17 egg 1.84, ep18 frog 1.90, ep19 mushroom 0.67, ep20 leaf 1.14 (median 1.84%)"
+    ],
+    "counter": [
+     "ep16 ghost 5.08% is not a light object",
+     "ep6 heart sign 1.2% (old format, 82 views)",
+     "ep3 firefly 2.1% (old format)"
+    ]
+   },
+   "confounds": "Tiny n; ep15 is also Halloween (H1) and an early new-format post (novelty); ep1 was the first post. 'Light kin' may overlap with H1 in October (pumpkin), so if tested, assign independently of H1 and keep H1's seasonal rule.",
+   "rounds": [],
+   "evidence_log": [
+    {
+     "date": "2026-10-12",
+     "note": "New matured posts: ep24 witch hat (has a star, half-light) 2.91%, ep25 bunny (not a light) 5.70%, ep26 candy (not a light) 2.86%. ep25 is a strong counter-example. Light partners so far in new format: ep15 5.13, ep21 3.08; non-light median (ep14,16-20,22,23,25,26) 2.15. Still a candidate; evidence weaker than on 10-05."
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "status": "candidate",
+   "found": "2026-10-12",
+   "statement": "IF the partner's 'tries' are one action repeated three times getting higher each time (hop / bounce / flight), each leaving a ring of light on the roof, and the payoff is the partner going higher than ever and bursting into many little lights at the top THEN engagement rate rises vs the older payoff (one move up and lights gathering into one big light).",
+   "found_from": {
+    "winners": [
+     "ep25 bunny 5.70% (5 likes, 4 shares / 158 views)",
+     "ep27 ladybug 4.23% at 27h (not matured)"
+    ],
+    "comparison": [
+     "ep26 candy 2.86% uses the same shape (weaker)",
+     "older payoff ep17-24: median 1.87% (ep17 1.84, ep18 1.90, ep19 0.67, ep20 1.11, ep21 3.08, ep22 1.19, ep23 2.37, ep24 2.91)"
+    ]
+   },
+   "confounds": "n=2 matured (ep25, ep26) + 1 immature; all three posts are also every-2-days (ep24, every-2-days with the old payoff, got 2.91%, so frequency alone does not explain ep25); the hook also changed at ep25 (partner in mid-air at 0s, falls flat at 0.9s), so payoff and hook are mixed; ep25 was also H2 treated (follow line). Views did not rise (158, 175), only engagement.",
+   "test_note": "Cannot start now (H1 and H2 hold both slots until 2026-10-30). If tested later, assign by EP_NO rule and keep the 0.9s hook the same in both arms so only the payoff differs.",
+   "rounds": []
+  }
+ ]
+}
