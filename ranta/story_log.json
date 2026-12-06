@@ -773,5 +773,42 @@
    "H1": "treated",
    "H2": "control"
   }
+ },
+ {
+  "ep_no": 39,
+  "title": "Can a Snowman Glow?",
+  "date": "2026-12-06",
+  "slot": "pm",
+  "partner": "A little snowman (two snowballs, red scarf, carrot nose, stick arms) whose three button lights (gold, pink, blue) go out pop-pop-pop at frame 0",
+  "gift": "Ranta leans in close but his warm fire makes the snowman's head drip and its nose slide down; he hops back, then sends three small sparks from far away, one into each button",
+  "return": "A wave of light from the snowman lights every falling snowflake in the sky; the glowing snow swirls in to one big light that floats down into Ranta's fire (1.35); the snowman takes one small step away from the big fire; they hop together",
+  "synopsis": "A little snowman loses the lights on its buttons. Ranta wants to help, but his fire is too warm, and the snowman starts to melt! So he sends three small sparks, and the whole sky of snow lights up.",
+  "features": {
+   "partner_category": "season/nature (winter snowman)",
+   "season_tie": "winter",
+   "hook_at_0s": "Ranta and a little snowman already stand together; the snowman's three button lights go out one by one (pop, pop, pop)",
+   "hook_title": "Too warm to help a snowman?",
+   "peak": "Sky of glowing snow: a wave of light lights every snowflake, then they swirl into one big light",
+   "joke": "Ranta's warm fire makes the snowman melt (drips, nose slides down, steam); Ranta hops back fast. Callback: after Ranta's fire grows big, the snowman steps away",
+   "refs": [
+    "USE NEXT 1: one tiny joke",
+    "USE NEXT 2: frame 0 shows the problem"
+   ],
+   "story_sec": 27.0,
+   "caption": false,
+   "publish_jst": "18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with?",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "bluesky",
+    "pinterest"
+   ],
+   "title_form": "question"
+  }
  }
 ]

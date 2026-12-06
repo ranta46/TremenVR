@@ -644,5 +644,27 @@
    "bluesky": "scheduled",
    "pinterest": "scheduled"
   }
+ },
+ {
+  "ep_no": 39,
+  "title": "Can a Snowman Glow?",
+  "synopsis": "A little snowman loses the lights on its buttons. Ranta wants to help, but his fire is too warm, and the snowman starts to melt! So he sends three small sparks, and the whole sky of snow lights up.",
+  "duration": 30.5,
+  "video": "ranta_ep39_16x9.mp4",
+  "poster": "ranta_ep39_poster.jpg",
+  "size_mb": 8.7,
+  "date": "2026-12-06",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "bluesky": "scheduled",
+   "pinterest": "scheduled",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/187d785a6ee69443a1e48129cb23c35d5c0c946c/ranta/ranta_ep39_9x16.mp4"
  }
 ]

@@ -9,3 +9,13 @@
 - Revenue 0.
 
 ## Log (newest first; the daily run appends one line, Sundays a weekly table)
+- 2026-12-06 (Sun): followers YT 8 / TikTok 5 / IG 2 = 15 (YT +1 vs 12-05's 7; others flat). Views 7d: 0 (no Ranta posts since 10-24; restart today). Revenue 0 yen. Love: n/a (no new posts). Ep39 "Can a Snowman Glow?" scheduled 18:43 on 7 networks.
+
+### Week 2026-11-30..12-06
+| pillar | value | note |
+|---|---|---|
+| followers | 15 (YT 8, TT 5, IG 2) | flat all week; YT 7-8 |
+| views 7d | 0 | no posts (paused 10-25..12-05) |
+| revenue | 0 yen | far from YPP |
+| love | n/a | first new episode ep39 today |
+
