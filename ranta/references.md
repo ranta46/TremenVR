@@ -13,5 +13,6 @@ Copy ideas / structure / technique / pacing only. Never characters, designs, nam
 - Alan Becker "Animation vs ..." (wordless stick-figure shorts, billions of views): no dialogue, instantly readable goal, escalating playful chaos, works in every language.
 
 ## Research log
+- 2026-12-07 ep40: used 1 (toasted-marshmallow joke on Ranta's flame) and 4 (loop ending: a new steam curl rises like frame 0). No search today. Bluesky is no longer connected on the ranta brand (ep39 failed there) - skipped.
 - 2026-12-06 ep39: used 1 (melting joke + callback) and 2 (lights go out at frame 0). No search today. Pinterest needs pinLink; board 'Ranta' resolves to 1149192098607212553.
 - 2026-12-06: started (restart of Ranta).

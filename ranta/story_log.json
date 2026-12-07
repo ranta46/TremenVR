@@ -810,5 +810,42 @@
    ],
    "title_form": "question"
   }
+ },
+ {
+  "ep_no": 40,
+  "title": "Warm Up, Little Mug!",
+  "date": "2026-12-07",
+  "slot": "pm",
+  "partner": "A little rosy cocoa mug (polka-dot band, handle, a marshmallow floating in the cocoa) whose last curl of steam floats up and pops at frame 0; it goes cold-blue and frost creeps over the rim",
+  "gift": "Ranta sends one big spark into the cocoa (plop, a ripple of light); the frost melts and the steam comes back",
+  "return": "The steam rises in a tall glowing spiral and draws a big heart in the sky; the heart pulls into one light that floats into Ranta's fire (1.35); they hop together; a new steam curl rises (loop)",
+  "synopsis": "A little cup of cocoa goes cold on a winter night. Ranta shares a spark, the steam comes back, and a marshmallow jumps right onto his flame! Then the warm steam draws a big heart in the sky.",
+  "features": {
+   "partner_category": "food/drink (winter cocoa mug)",
+   "season_tie": "winter",
+   "hook_at_0s": "Ranta and a cocoa mug already together; the mug's last curl of steam floats up and pops, frost creeps over the rim",
+   "hook_title": "A marshmallow landed right on his flame!",
+   "peak": "Steam spiral rises up the sky and draws a big glowing heart, then pulls into one light",
+   "joke": "Bloop: the marshmallow jumps out of the cup and lands on Ranta's little flame; he looks up at it, it toasts golden and puffs up (and smiles), the mug laughs; Ranta hops and it flies back into the cup",
+   "refs": [
+    "USE NEXT 1: one tiny joke",
+    "USE NEXT 4: loop ending"
+   ],
+   "story_sec": 26.5,
+   "caption": false,
+   "publish_jst": "18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with?",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "call/exclamation (Warm Up, ...!)",
+   "hook_form": "statement/exclamation"
+  }
  }
 ]

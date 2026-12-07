@@ -666,5 +666,27 @@
    "twitter": "not_connected"
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/187d785a6ee69443a1e48129cb23c35d5c0c946c/ranta/ranta_ep39_9x16.mp4"
+ },
+ {
+  "ep_no": 40,
+  "title": "Warm Up, Little Mug!",
+  "synopsis": "A little cup of cocoa goes cold on a winter night. Ranta shares a spark, the steam comes back, and a marshmallow jumps right onto his flame! Then the warm steam draws a big heart in the sky.",
+  "duration": 30.0,
+  "video": "ranta_ep40_16x9.mp4",
+  "poster": "ranta_ep40_poster.jpg",
+  "size_mb": 9.8,
+  "date": "2026-12-07",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/7471d19412d6aa71bbf89fe78d0130ff175ae028/ranta/ranta_ep40_9x16.mp4"
  }
 ]
