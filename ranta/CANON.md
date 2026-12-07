@@ -68,3 +68,6 @@
 - 冒頭〜中盤で THEME か THEME_B を1回鳴らす。最後は snd.title_music()（引数なし）で固定。
 - 0秒目から音を鳴らす（無音で始めない）。
 - 足音は歩いている間だけ steps() で。跳ねたら boing。
+
+- 2026-12-07: Ranta is a LANTERNFOLD STUDIO original. A tiny folded-paper lantern is hidden in every episode (studio easter egg).
+  In-world it is a little paper lantern Ranta never notices.

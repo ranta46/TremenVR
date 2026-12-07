@@ -75,9 +75,10 @@ def main():
     for src, dst in ((ph, h), (pv, v)):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-i", wav, "-c:v", "copy",
                         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", dst], check=True)
+        import lanternfold; lanternfold.safe_brand(dst)   # LANTERNFOLD STUDIO watermark + 1 s ident (2026-12-07)
     poster = os.path.join(out, f"{tag}_poster.jpg")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(getattr(ep, "POSTER_T", ep.DUR - E.TITLE_LEN - 2)), "-i", h, "-frames:v", "1", "-q:v", "3", poster], check=True)
-    meta = dict(ep_no=ep.EP_NO, title=ep.EP_TITLE, synopsis=ep.SYNOPSIS, duration=ep.DUR,
+    meta = dict(ep_no=ep.EP_NO, title=ep.EP_TITLE, synopsis=ep.SYNOPSIS, duration=ep.DUR + 1.0,
                 files=dict(h=os.path.basename(h), v=os.path.basename(v), poster=os.path.basename(poster)),
                 size_mb=dict(h=round(os.path.getsize(h) / 1e6, 1), v=round(os.path.getsize(v) / 1e6, 1)))
     json.dump(meta, open(os.path.join(out, f"{tag}_meta.json"), "w"), ensure_ascii=False, indent=1)

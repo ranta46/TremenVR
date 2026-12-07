@@ -129,6 +129,23 @@ def build_background(seed=3):
         d.line((306 - 70 + k * 10, yv, 306 + 70 - k * 10, yv), fill=(34, 30, 50), width=8)
     return bg
 
+def draw_egg(bg, ep):
+    """LANTERNFOLD hidden easter egg (2026-12-07): one tiny folded-paper lantern hidden in EVERY episode of EVERY IP.
+    Position changes per episode (seeded by EP_NO) so fans hunt for it; episode may set EGG_POS=(x, y_bottom)."""
+    r = random.Random(1000 + int(getattr(ep, "EP_NO", 0)))
+    x, yb = getattr(ep, "EGG_POS", (r.randint(820, 1740), r.choice([GROUND - 2, GROUND - 146, GROUND - 72])))
+    s = 1.6; d = ImageDraw.Draw(bg)
+    add_glow(bg, x, int(yb - 16 * s), int(22 * s), (255, 190, 100), 0.35)
+    q = lambda pts: [(x + a * s, yb - b * s) for a, b in pts]
+    lit, shade, cap = (255, 190, 90), (205, 120, 45), (60, 48, 70)
+    d.rectangle((x - 6 * s, yb - 3 * s, x + 6 * s, yb), fill=cap)
+    for i, c in enumerate((shade, lit, shade, lit)):
+        a0, a1 = -6 + i * 3, -6 + (i + 1) * 3; m0, m1 = -9 + i * 4.5, -9 + (i + 1) * 4.5
+        d.polygon(q([(a0, 3), (a1, 3), (m1, 15), (m0, 15)]), fill=c)
+        d.polygon(q([(m0, 15), (m1, 15), (a1, 27), (a0, 27)]), fill=(lit if c == shade else shade))
+    d.rectangle((x - 6 * s, yb - 30 * s, x + 6 * s, yb - 27 * s), fill=cap)
+    d.arc((x - 5 * s, yb - 37 * s, x + 5 * s, yb - 27 * s), 180, 360, fill=(240, 228, 200), width=2)
+
 def build_vignette(ow=OW, oh=OH):
     yy, xx = np.mgrid[0:oh, 0:ow]
     d = np.sqrt(((xx - ow / 2) / (ow / 2)) ** 2 + ((yy - oh / 2) / (oh / 2)) ** 2)
@@ -335,7 +352,7 @@ class Renderer:
     def __init__(self, ep, orient="h"):
         self.ep = ep; self.orient = orient
         self.ow, self.oh = SIZES[orient]
-        self.bg = build_background(getattr(ep, "BG_SEED", 3))
+        self.bg = build_background(getattr(ep, "BG_SEED", 3)); draw_egg(self.bg, ep)
         self.vig = build_vignette(self.ow, self.oh)
         self.stars = ep.stars()
         self.story_end = ep.DUR - TITLE_LEN
