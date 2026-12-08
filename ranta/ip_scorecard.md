@@ -9,6 +9,7 @@
 - Revenue 0.
 
 ## Log (newest first; the daily run appends one line, Sundays a weekly table)
+- 2026-12-08 (Tue): followers YT 7 / TikTok 6 / IG 2 = 15 (+1 vs 14 on 12-07; TikTok +1). Views 7d: TikTok 310 (ep39 183, ep40 127) + IG 295 (ep39 112, ep40 183) = 605 (+505; YouTube per-video not in Metricool). Revenue 0 yen. Love ~24 (4.0 likes/100 views; 0 shares/saves/comments/follows). Ep41 "A Song for the Stars" scheduled 18:43 on 6 networks.
 - 2026-12-07 (Mon): followers YT 7 / TikTok 5 / IG 2 = 14 (-1 vs the 15 logged 12-06; YT 7 per Metricool 12-05..06). Views 7d (ep39, <24 h): TikTok 36 + IG 64 = 100 (YouTube per-video data not in Metricool yet). Revenue 0 yen. Love ~24 (4 likes/100 views on TikTok+IG; 0 follows, 0 shares/saves). Ep40 "Warm Up, Little Mug!" scheduled.
 - 2026-12-06 (Sun): followers YT 8 / TikTok 5 / IG 2 = 15 (YT +1 vs 12-05's 7; others flat). Views 7d: 0 (no Ranta posts since 10-24; restart today). Revenue 0 yen. Love: n/a (no new posts). Ep39 "Can a Snowman Glow?" scheduled 18:43 on 7 networks.
 

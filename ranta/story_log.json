@@ -847,5 +847,43 @@
    "title_form": "call/exclamation (Warm Up, ...!)",
    "hook_form": "statement/exclamation"
   }
+ },
+ {
+  "ep_no": 41,
+  "title": "A Song for the Stars",
+  "date": "2026-12-08",
+  "slot": "pm",
+  "partner": "A tiny round winter bird (brown back, cream belly, orange beak and legs, three-feather head tuft, small tail), gray-blue and frosty at frame 0; a snowflake lands on its beak and its sneeze rolls it over backwards",
+  "gift": "Ranta sends one spark into the bird's chest; it glows warm and fluffs up big and round (poof)",
+  "return": "The bird sings; glowing notes rise one by one and each lights a new star; the new stars send their light to one point, which floats down into Ranta's fire (1.35); they hop together; callback: a tiny second sneeze, and it stays up",
+  "synopsis": "A tiny bird is so cold that it cannot sing, and one sneeze rolls it right over! Ranta shares a spark, the bird fluffs up warm, and its song lights new stars in the sky.",
+  "egg": "left of Ranta on the roof floor (x 1105), visible the whole episode",
+  "features": {
+   "partner_category": "animal (winter bird)",
+   "season_tie": "winter",
+   "hook_at_0s": "Ranta and a frosty shivering bird already together; a snowflake lands on its beak and ACHOO rolls it over backwards at 0.85s",
+   "hook_title": "Wait for the tiniest sneeze ever",
+   "peak": "Song notes rise and each lights a new star; the stars send their light to one point",
+   "joke": "Sneeze roll at 0s; copy-hop: the bird copies Ranta's hop but is so round it rolls into him (bump); callback tiny sneeze at the end",
+   "refs": [
+    "USE NEXT 1: one tiny joke",
+    "USE NEXT 2: frame 0 shows the problem"
+   ],
+   "story_sec": 26.0,
+   "caption": false,
+   "publish_jst": "18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with?",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "phrase (A ... for the ...)",
+   "hook_form": "imperative (Wait for ...)"
+  }
  }
 ]

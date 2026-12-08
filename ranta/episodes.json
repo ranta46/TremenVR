@@ -688,5 +688,27 @@
    "twitter": "not_connected"
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/7471d19412d6aa71bbf89fe78d0130ff175ae028/ranta/ranta_ep40_9x16.mp4"
+ },
+ {
+  "ep_no": 41,
+  "title": "A Song for the Stars",
+  "synopsis": "A tiny bird is so cold that it cannot sing, and one sneeze rolls it right over! Ranta shares a spark, the bird fluffs up warm, and its song lights new stars in the sky.",
+  "duration": 30.5,
+  "video": "ranta_ep41_16x9.mp4",
+  "poster": "ranta_ep41_poster.jpg",
+  "size_mb": 10.6,
+  "date": "2026-12-08",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/33aa0c2352e682bded726fcc8e66ed1c1bcc5d4e/ranta/ranta_ep41_9x16.mp4"
  }
 ]
