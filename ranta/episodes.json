@@ -710,5 +710,27 @@
    "twitter": "not_connected"
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/33aa0c2352e682bded726fcc8e66ed1c1bcc5d4e/ranta/ranta_ep41_9x16.mp4"
+ },
+ {
+  "ep_no": 42,
+  "title": "Two Mittens, One Light",
+  "synopsis": "A little mitten pops out of the snow, all alone and cold. Ranta shares a spark, and a line of light flies across the sky to find the other mitten!",
+  "duration": 30.5,
+  "video": "ranta_ep42_16x9.mp4",
+  "poster": "ranta_ep42_poster.jpg",
+  "size_mb": 11.3,
+  "date": "2026-12-09",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/14714772a40a2f5640fe5d4675dec19305afa211/ranta/ranta_ep42_9x16.mp4"
  }
 ]

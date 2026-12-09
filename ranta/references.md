@@ -3,9 +3,9 @@ Copy ideas / structure / technique / pacing only. Never characters, designs, nam
 
 ## USE NEXT (re-ranked by the daily run with our own results)
 1. SCARY OR SAD THING MADE LOVABLE + ONE TINY JOKE (Lucas the Spider) - one small funny beat per episode (Ranta's flame does a surprised hop, the partner copies Ranta's bounce).
-2. SILENT, UNIVERSAL STORY READ IN ONE SECOND (wordless animation hits like Pixar shorts, Alan Becker's "Animation vs" series) - frame 0 shows the problem; no text needed.
-3. SERIES THREAD (Skibidi Toilet escalation, mild version) - one tiny ongoing mystery across episodes: Hoshi (the star friend) leaves a small clue each night; viewers follow to see where it leads.
-4. LOOP ENDING - the last frame of the story leads back into the first image, so the short replays.
+2. LOOP ENDING - the last frame of the story leads back into the first image, so the short replays. (raised 2026-12-09: ep40 IG 1,218 views, skip 30% vs 51-91%)
+3. SILENT, UNIVERSAL STORY READ IN ONE SECOND (wordless animation hits like Pixar shorts, Alan Becker's "Animation vs" series) - frame 0 shows the problem; no text needed.
+4. SERIES THREAD (Skibidi Toilet escalation, mild version) - one tiny ongoing mystery across episodes: Hoshi (the star friend) leaves a small clue each night; viewers follow to see where it leads.
 5. SEASON + EVENT, not alone (our H1 failed alone) - December snow / gifts / New Year lights mixed with technique 1-4.
 
 ## Entries
@@ -13,6 +13,7 @@ Copy ideas / structure / technique / pacing only. Never characters, designs, nam
 - Alan Becker "Animation vs ..." (wordless stick-figure shorts, billions of views): no dialogue, instantly readable goal, escalating playful chaos, works in every language.
 
 ## Research log
+- 2026-12-09 ep42: used 1 (thumb boop + soft callback) and old-2 (frame 0: snow pile pops, lone mitten). No search. 48 h check ep40 (refs 1+4 loop): IG 1,218 views, 22 likes, 2 shares, skip 30.4% (best ever on IG; ep39 112, skip 51%); TikTok 136 (4.4 likes/100). -> LOOP raised to 2; frame-0 problem moves to 3 (still used every episode).
 - 2026-12-08 ep41: used 1 (sneeze roll at 0 s + copy-hop roll into Ranta) and 2 (problem readable at frame 0). No search. 48 h check ep39 (refs 1+2): TikTok 183 views, 8.7 likes/100 (best since restart; ep40 at 24 h 4.7) -> keep 1 and 2 on top. IG ep39 112 vs ep40 183 (24 h) - mixed; 4 (loop) judged after ep40 reaches 48 h.
 - 2026-12-07 ep40: used 1 (toasted-marshmallow joke on Ranta's flame) and 4 (loop ending: a new steam curl rises like frame 0). No search today. Bluesky is no longer connected on the ranta brand (ep39 failed there) - skipped.
 - 2026-12-06 ep39: used 1 (melting joke + callback) and 2 (lights go out at frame 0). No search today. Pinterest needs pinLink; board 'Ranta' resolves to 1149192098607212553.

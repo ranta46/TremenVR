@@ -885,5 +885,43 @@
    "title_form": "phrase (A ... for the ...)",
    "hook_form": "imperative (Wait for ...)"
   }
+ },
+ {
+  "ep_no": 42,
+  "title": "Two Mittens, One Light",
+  "date": "2026-12-09",
+  "slot": "pm",
+  "partner": "A little red knitted mitten (thumb, striped cream cuff, a heart on its palm, knit stitches), hiding in a snow pile by Ranta at frame 0; it pops out gray-blue and frosty and looks left and right: alone, no pair. Its pair waits, tiny and dark, on a far roof from frame 0",
+  "gift": "Ranta sends one spark into the mitten; it glows warm red and the heart lights up",
+  "return": "Its loose yarn end glows and draws a line of light across the sky to the far roof; the other mitten lights up and slides down the glowing yarn to its pair; they hug; the yarn's light gathers into one light that floats into Ranta's fire (1.35); all three hop; both thumbs wave; a soft second boop",
+  "synopsis": "A little mitten pops out of the snow, all alone and cold. Ranta shares a spark, and a line of light flies across the sky to find the other mitten!",
+  "egg": "left of Ranta on the roof floor (x 1128), visible the whole episode",
+  "features": {
+   "partner_category": "object (winter knitted mitten)",
+   "season_tie": "winter",
+   "hook_at_0s": "A snow pile right by Ranta wobbles and POPs: a little gray mitten bursts out (hiding -> pop), Ranta surprise-hops",
+   "hook_title": "Every mitten needs its other half",
+   "peak": "A glowing yarn line drawn across the sky finds the lost pair on a far roof; it slides down the line to its pair (zipline) and they hug",
+   "joke": "Ranta leans in close and the mitten's thumb springs up and BOOPs his glass; he hops back; it covers its mouth (oops). Callback: a soft second boop at the end",
+   "refs": [
+    "USE NEXT 1: one tiny joke",
+    "USE NEXT 2: frame 0 shows the problem"
+   ],
+   "story_sec": 26.0,
+   "caption": false,
+   "publish_jst": "18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with?",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "pair (Two X, One Y)",
+   "hook_form": "general statement (Every X needs ...)"
+  }
  }
 ]
