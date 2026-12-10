@@ -13,3 +13,16 @@ Ranta is a Lanternfold Studio original (shared studio of all our IPs; channels s
   Make sure it is inside the vertical frame for >= 1.5 s; log its place in story_log. Reply when a fan finds it; never reveal it first.
 - Captions end with "A Lanternfold Studio original." (+ #lanternfold), after the episode's own hook.
 - Review: compare completion / loop rate with the weeks before 2026-12-07; if the ident clearly hurts, shorten it (keep the chime).
+
+## SPREAD ENGINE (from 2026-12-10, owner's order: one scene / one word spreads - build systems for it)
+S1 SIGNATURE (fixed forever): "THE SHARE" - at the peak Ranta touches its flame to the partner's and a small spark jumps across,
+   with the same 2-note "ting-ting" every episode (ranta_sound Score.share_ting(t)), and the end card says "Glow on." Ranta never speaks; this gesture + sound is
+   its line. Hashtag #glowon on every post. Comment ritual: "Type GLOW to pass it on."
+S2 THE MOMENT: every episode sets MOMENT = (t0, t1, "1-4 easy words") on its 3-6 s zero-context beat (usually THE SHARE or the
+   funniest beat). build.py then also makes out/ranta_epNN_moment.mp4 (clean, same sound, the word big, loops).
+S3 POST THE MOMENT 2 days later on X, Threads, Bluesky, Pinterest, FB/IG Stories (+ TikTok/YT/IG only within the +-2 h /
+   max-4-a-day rule). Text: the word + "Full episode on our page." + #glowon.
+S4 Captions end with the ritual comment; first comment too where Metricool allows it.
+S5 Weekly 6-10 s "sound" post of THE SHARE ting + music: "Use this sound when you help a friend."
+S6 Trend jack: at least one episode a week uses a live short-format trend (format only, never copied material).
+S7 Spread score in ip_scorecard.md: (shares + saves) / views and comments / views per post; repeat and escalate the week's best.

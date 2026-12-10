@@ -22,3 +22,6 @@
 | revenue | 0 yen | far from YPP |
 | love | n/a | first new episode ep39 today |
 
+
+## Spread (from 2026-12-10)
+Per post: spread = (shares + saves) / views; talk = comments / views. Weekly: best moment / word -> follow-up episode.

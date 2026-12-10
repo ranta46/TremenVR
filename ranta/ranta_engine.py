@@ -338,7 +338,7 @@ def title_card(t, t0, ep_no, ep_title, orient="h", note=None):
     fade = ease(seg(k, 2.4, 3.0) if note else seg(k, 3.6, 4.4)) * (1 - ease(seg(k, 6.3, 6.9)))
     if note: f_sm = f_en
     lay = Image.new("RGBA", (ow, oh), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
-    tbc = note or "To be continued"; tw = ld.textlength(tbc, font=f_sm)
+    tbc = note or "Glow on."; tw = ld.textlength(tbc, font=f_sm)
     if v: ld.text(((ow - tw) / 2, (y0 + 450) if note else (oh - 260)), tbc, font=f_sm, fill=(255, 206, 120, int(255 * fade)))
     else: ld.text((ow - 40 - tw, oh - 60), tbc, font=f_sm, fill=(255, 206, 120, int(255 * fade)))
     img.alpha_composite(lay)

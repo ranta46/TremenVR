@@ -81,6 +81,15 @@ def main():
     meta = dict(ep_no=ep.EP_NO, title=ep.EP_TITLE, synopsis=ep.SYNOPSIS, duration=ep.DUR + 1.0,
                 files=dict(h=os.path.basename(h), v=os.path.basename(v), poster=os.path.basename(poster)),
                 size_mb=dict(h=round(os.path.getsize(h) / 1e6, 1), v=round(os.path.getsize(v) / 1e6, 1)))
+    mo = getattr(ep, "MOMENT", None)   # SPREAD ENGINE (2026-12-10): (t0, t1, "WORD") -> out/<tag>_moment.mp4
+    if mo:
+        try:
+            import microclip; E.check_english(mo[2])
+            clean = os.path.join(tmp, "clean_v.mp4")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", pv, "-i", wav, "-c:v", "copy", "-c:a", "aac", "-shortest", clean], check=True)
+            mp = os.path.join(out, f"{tag}_moment.mp4"); microclip.make(clean, mo[0], mo[1], mo[2], mp); meta["files"]["moment"] = os.path.basename(mp)
+        except Exception as e:
+            print("MOMENT CLIP FAILED (main video unaffected):", e)
     json.dump(meta, open(os.path.join(out, f"{tag}_meta.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(meta, ensure_ascii=False))
 

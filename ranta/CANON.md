@@ -71,3 +71,6 @@
 
 - 2026-12-07: Ranta is a LANTERNFOLD STUDIO original. A tiny folded-paper lantern is hidden in every episode (studio easter egg).
   In-world it is a little paper lantern Ranta never notices.
+- 2026-12-10: SIGNATURE fixed (spread engine; reason: Ranta is silent, so its "word" must be a gesture + sound people can
+  name and repeat): "THE SHARE" - flame touches flame, a spark jumps, the same 2-note ting; end card line "Glow on." Every
+  episode, never changed. (This is the week's one character improvement.)

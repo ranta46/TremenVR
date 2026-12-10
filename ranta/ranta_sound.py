@@ -97,6 +97,12 @@ class Score:
         for i, m in enumerate([60, 64, 67, 72, 76, 79, 84]):
             self.add(self.musicbox(m, 3.0, 1.4), t0 + 1.5 + i * 0.04, 0.07, -0.4 + i * 0.13)
 
+    def share_ting(self, t, gain=0.5):
+        """SIGNATURE (CANON 2026-12-10): THE SHARE - flame touches flame, a spark jumps. Same 2 notes in EVERY episode
+        (B6 then E7, bright music-box ting). Call it exactly when the spark jumps: snd.share_ting(t)."""
+        self.add(self.musicbox(95, dur=1.2, decay=3.5), t, gain, -0.15)
+        self.add(self.musicbox(100, dur=1.6, decay=3.0), t + 0.16, gain * 0.9, 0.15)
+
     def write(self, path):
         def reverb(x):
             y = x.copy()
