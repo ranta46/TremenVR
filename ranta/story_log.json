@@ -923,5 +923,49 @@
    "title_form": "pair (Two X, One Y)",
    "hook_form": "general statement (Every X needs ...)"
   }
+ },
+ {
+  "ep_no": 43,
+  "title": "The Little Cloud Who Fell",
+  "date": "2026-12-10",
+  "slot": "pm",
+  "partner": "A little gray cloud with a face (puffy circles, dot eyes, pink cheeks) that falls from the sky at frame 0, lands flat as a pancake, and is too cold/gray to float home",
+  "gift": "THE SHARE (signature): Ranta leans in, flame touches the cloud, a spark jumps (share_ting); the cloud glows warm peach and puffs up",
+  "return": "It rises home in three hops (rings of light), puffs big and rains light over the city (little lights stay on the roofs); one big slow drop falls onto Ranta's flame -> 1.35; hops; the cloud zooms up and falls down again beside him (loop)",
+  "synopsis": "A little gray cloud falls from the sky and cannot go home. It even rains on Ranta's flame, two times! Ranta shares a spark, and the warm cloud rains light over the whole city.",
+  "egg": "right of the cloud on the roof floor (x 1810), visible the whole episode",
+  "moment": [
+   10.9,
+   14.9,
+   "Pass the glow"
+  ],
+  "features": {
+   "partner_category": "nature/weather (cloud)",
+   "season_tie": "winter-neutral",
+   "hook_at_0s": "Ranta already there; a gray cloud is falling from the sky beside him and lands THUD flat as a pancake at 0.6s",
+   "hook_title": "Why is it raining on his flame?",
+   "peak": "Three rising hops with rings of light, then a rain of light over the whole city",
+   "joke": "The sad cloud floats over Ranta and rains on his flame (tss, steam); he steps aside, it follows, tss again; oops, it zips back. Callback: the big drop of light lands on his flame while he squeezes his eyes shut -> his flame grows big",
+   "refs": [
+    "USE NEXT 1: one tiny joke",
+    "USE NEXT 2: loop ending"
+   ],
+   "story_sec": 26.0,
+   "caption": false,
+   "publish_jst": "18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "The X Who Y",
+   "hook_form": "question",
+   "signature_share": true
+  }
  }
 ]

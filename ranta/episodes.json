@@ -732,5 +732,28 @@
    "twitter": "not_connected"
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/14714772a40a2f5640fe5d4675dec19305afa211/ranta/ranta_ep42_9x16.mp4"
+ },
+ {
+  "ep_no": 43,
+  "title": "The Little Cloud Who Fell",
+  "synopsis": "A little gray cloud falls from the sky and cannot go home. It even rains on Ranta's flame, two times! Ranta shares a spark, and the warm cloud rains light over the whole city.",
+  "duration": 30.5,
+  "video": "ranta_ep43_16x9.mp4",
+  "poster": "ranta_ep43_poster.jpg",
+  "size_mb": 3.5,
+  "date": "2026-12-10",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/0c26ffc2ca5e924674d58536fe3d0787b3a8b93d/ranta/ranta_ep43_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/0c26ffc2ca5e924674d58536fe3d0787b3a8b93d/ranta/ranta_ep43_moment.mp4"
  }
 ]
