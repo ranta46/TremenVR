@@ -967,5 +967,49 @@
    "hook_form": "question",
    "signature_share": true
   }
+ },
+ {
+  "ep_no": 44,
+  "title": "Too Cold to Bend",
+  "date": "2026-12-11",
+  "slot": "pm",
+  "partner": "A little gingerbread cookie (round head, stubby arms and legs, icing squiggles, three gumdrop buttons red/green/yellow), frosty gray-blue and stiff from the cold; runs toward Ranta's light at frame 0 and trips",
+  "gift": "THE SHARE: Ranta leans in, flame toward the cookie lying on the roof, a spark jumps (share_ting); it turns warm gingerbread brown and springs up, soft enough to bend",
+  "return": "It picks up its red button (pop, back on its tummy); three jumps shoot three sprinkle fireworks from its buttons, bigger each time; the last one gathers into one light that floats into Ranta's flame (1.35); hops together; the happy jump pops the button off again and it bonks Ranta (callback/loop of frame 0)",
+  "synopsis": "A little cookie is so cold that it cannot bend, and it falls over like a board! Ranta shares a spark, the cookie gets warm and soft, and its candy buttons fill the sky with fireworks.",
+  "egg": "right of the cookie on the roof floor (x 1760), visible the whole episode",
+  "moment": [
+   4.8,
+   8.6,
+   "Too cold to bend"
+  ],
+  "features": {
+   "partner_category": "food (winter gingerbread cookie)",
+   "season_tie": "winter/Christmas",
+   "hook_at_0s": "Ranta already there; a frosty cookie runs in toward his light, trips flat at 0.78s, its candy button flies off and bonks Ranta's head at 1.05s",
+   "hook_title": "Frozen cookie vs. one tiny button",
+   "peak": "Three jumps -> three sprinkle fireworks from its candy buttons, bigger each time; the last gathers into one light",
+   "joke": "Button bonk at 1s; the frozen cookie tries to bend for its button but is too stiff and tips over slowly like a board (creak... THUNK), legs kicking; callback: the happy jump pops the button off and bonks Ranta again",
+   "refs": [
+    "USE NEXT 1: one tiny joke",
+    "USE NEXT 2: loop ending (bonk again like frame 0)"
+   ],
+   "story_sec": 24.5,
+   "caption": false,
+   "publish_jst": "18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "Too X to Y",
+   "hook_form": "X vs. Y",
+   "signature_share": true
+  }
  }
 ]
