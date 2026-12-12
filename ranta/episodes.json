@@ -778,5 +778,28 @@
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/90eb7e0523166731b62389dc62cfaeb7f85f41f8/ranta/ranta_ep44_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/90eb7e0523166731b62389dc62cfaeb7f85f41f8/ranta/ranta_ep44_moment.mp4"
+ },
+ {
+  "ep_no": 45,
+  "title": "Who Turned Off the Moon?",
+  "synopsis": "The moon is dark, and a tiny owl cannot find its way home. It even turns its head all the way around! Ranta shares a spark, and the warm owl draws a ring of light that turns the moon back on.",
+  "duration": 28.1,
+  "video": "ranta_ep45_16x9.mp4",
+  "poster": "ranta_ep45_poster.jpg",
+  "size_mb": 3.4,
+  "date": "2026-12-12",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/33dba2725e797973a5787854ea3a566e3e8c8cd0/ranta/ranta_ep45_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/33dba2725e797973a5787854ea3a566e3e8c8cd0/ranta/ranta_ep45_moment.mp4"
  }
 ]

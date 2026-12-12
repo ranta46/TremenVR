@@ -1011,5 +1011,35 @@
    "hook_form": "X vs. Y",
    "signature_share": true
   }
+ },
+ {
+  "ep_no": 45,
+  "title": "Who Turned Off the Moon?",
+  "date": "2026-12-12",
+  "slot": "pm",
+  "partner": "A tiny round owl (egg-shaped body, ear tufts, big cream eye discs with gold irises, orange beak and feet, feather chevrons on a pale belly), frosty gray-blue and almost invisible in the dark at frame 0; the moon above is OUT (a dark gray circle), so it cannot fly home",
+  "gift": "THE SHARE: Ranta leans in, flame toward the owl, a spark jumps (share_ting); it turns warm brown, its eyes shine gold, and it fluffs up (poof)",
+  "return": "The owl flies up and draws one big ring of light around the dark moon; the ring closes in and the moon turns ON (moonlight on every roof, stars brighter); one drop of moonlight floats down into Ranta's flame (1.35); hops together; callback: head spin again, Ranta copies, the owl blinks its big eyes (loop of frame 0)",
+  "synopsis": "The moon is dark, and a tiny owl cannot find its way home. It even turns its head all the way around! Ranta shares a spark, and the warm owl draws a ring of light that turns the moon back on.",
+  "egg": "right of the owl on the roof floor (x 1880), visible the whole episode",
+  "moment": [
+   5.0,
+   8.6,
+   "Do the owl spin"
+  ],
+  "features": {
+   "partner_category": "animal (owl)",
+   "season_tie": "winter-neutral (night/moon)",
+   "hook_at_0s": "Dark night, the moon is out; beside Ranta two big round eyes POP open in the dark at 0.35s and he surprise-hops back at 0.55s",
+   "hook_title": "Two big eyes blink in the dark",
+   "peak": "The owl draws one ring of light around the dark moon; the ring closes in and the moon turns back on",
+   "joke": "The owl turns its head all the way around looking for the moon; Ranta tries to copy, spins his whole body and wobbles dizzy (stars); callback quick copy-spin at the end",
+   "refs": [
+    "USE NEXT 1: one tiny joke (head spin + copy)",
+    "USE NEXT 2: loop ending (eyes blink again like frame 0)"
+   ],
+   "story_sec": 23.6,
+   "publish_jst": "2026-12-12 18:43"
+  }
  }
 ]
