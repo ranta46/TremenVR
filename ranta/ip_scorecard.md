@@ -9,6 +9,7 @@
 - Revenue 0.
 
 ## Log (newest first; the daily run appends one line, Sundays a weekly table)
+- 2026-12-13 (Sun): followers YT 7 / TikTok 6 / IG 2 = 15 (flat). Views 7d: TikTok 802 (ep40 137, ep41 166, ep42 147, ep43 151, ep44 150, ep45 51) + IG 3,771 (ep40 1,225, ep41 40, ep42 1,153, ep43 112, ep44 1,113, ep45 128) + YouTube ~5 = 4,578 (+595). Revenue 0 yen. Love ~25 (2.4 likes/100, 0.9 shares+saves/1,000, 0 follows; -2). Ep44 = 3rd IG breakout (1,113, skip 30%); TikTok ep44 11.3 likes/100 best. Ep46 "One Light at a Time" scheduled 18:43 on 6 networks.
 - 2026-12-12 (Sat): followers YT 7 / TikTok 6 / IG 2 = 15 (-1; TikTok 7 -> 6 per Metricool 12-11). Views 7d: TikTok 906 (ep39 183, ep40 137, ep41 165, ep42 147, ep43 150, ep44 124) + IG 3,071 (ep39 112, ep40 1,225, ep41 40, ep42 1,150, ep43 112, ep44 432) + YouTube 6 = 3,983 (+747). Revenue 0 yen. Love ~27 (2.8 likes/100, 0.8 shares+saves/1,000, 0 follows; flat). Ep44 IG skip 23.2% (best ever, 432 in 24 h). Ep45 "Who Turned Off the Moon?" scheduled 18:43 on 6 networks.
 - 2026-12-11 (Fri): followers YT 7 / TikTok 7 / IG 2 = 16 (+1, TikTok first follow since the restart). Views 7d: TikTok 679 (ep39 183, ep40 137, ep41 165, ep42 147, ep43 47) + IG 2,557 (ep39 112, ep40 1,224, ep41 40, ep42 1,141, ep43 40) = 3,236 (+1,105; YouTube per-video 1-2 only). Revenue 0 yen. Love ~28 (2.8 likes/100, 0.9 shares+saves/1,000, 0.3 follows/1,000; flat). Ep42 = 2nd IG breakout (153 -> 1,141, skip 34%). Ep44 "Too Cold to Bend" scheduled 18:43 on 6 networks.
 - 2026-12-10 (Thu): followers YT 7 / TikTok 6 / IG 2 = 15 (flat). Views 7d: TikTok 603 (ep39 183, ep40 136, ep41 164, ep42 120) + IG 1,528 (ep39 112, ep40 1,223, ep41 40, ep42 153) = 2,131 (+422; YouTube per-video not in Metricool). Revenue 0 yen. Love ~28 (3.4 likes/100, 0.9 shares+saves/1,000, 0 follows; +2). Spread: ep40 IG 2 shares/1,223; others 0. Ep43 "The Little Cloud Who Fell" (first with THE SHARE + moment clip) scheduled 18:43 on 6 networks.
@@ -16,6 +17,16 @@
 - 2026-12-08 (Tue): followers YT 7 / TikTok 6 / IG 2 = 15 (+1 vs 14 on 12-07; TikTok +1). Views 7d: TikTok 310 (ep39 183, ep40 127) + IG 295 (ep39 112, ep40 183) = 605 (+505; YouTube per-video not in Metricool). Revenue 0 yen. Love ~24 (4.0 likes/100 views; 0 shares/saves/comments/follows). Ep41 "A Song for the Stars" scheduled 18:43 on 6 networks.
 - 2026-12-07 (Mon): followers YT 7 / TikTok 5 / IG 2 = 14 (-1 vs the 15 logged 12-06; YT 7 per Metricool 12-05..06). Views 7d (ep39, <24 h): TikTok 36 + IG 64 = 100 (YouTube per-video data not in Metricool yet). Revenue 0 yen. Love ~24 (4 likes/100 views on TikTok+IG; 0 follows, 0 shares/saves). Ep40 "Warm Up, Little Mug!" scheduled.
 - 2026-12-06 (Sun): followers YT 8 / TikTok 5 / IG 2 = 15 (YT +1 vs 12-05's 7; others flat). Views 7d: 0 (no Ranta posts since 10-24; restart today). Revenue 0 yen. Love: n/a (no new posts). Ep39 "Can a Snowman Glow?" scheduled 18:43 on 7 networks.
+
+### Week 2026-12-07..12-13
+| pillar | value | note |
+|---|---|---|
+| followers | 15 (YT 7, TT 6, IG 2) | flat; TikTok +1 then -1 |
+| views 7d | 4,578 (TT 802, IG 3,771, YT ~5) | from 0; IG = 82% |
+| revenue | 0 yen | far from YPP |
+| love | ~25 (2.4 likes/100, 0 follows) | follows are the gap |
+| best | IG: mug 1,225 / mitten 1,153 / cookie 1,113 | cozy winter objects 3/3; bird/cloud/owl 0/3 |
+| spread | IG shares 2 + saves 2 in 4,578 views | GLOW ritual: 0 comments so far |
 
 ### Week 2026-11-30..12-06
 | pillar | value | note |

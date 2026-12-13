@@ -1041,5 +1041,50 @@
    "story_sec": 23.6,
    "publish_jst": "2026-12-12 18:43"
   }
+ },
+ {
+  "ep_no": 46,
+  "title": "One Light at a Time",
+  "date": "2026-12-13",
+  "slot": "pm",
+  "partner": "A string of Christmas lights (green wire, small bulbs in red/yellow/green/blue/pink) led by one big bulb with a face (dot eyes, cheeks, green socket); all dark and frosty at frame 0, wrapped around Ranta",
+  "gift": "THE SHARE: flame to the lead bulb, a spark jumps (share_ting); it lights warm gold, then the light runs down the string one bulb at a time (rising tings)",
+  "return": "The string flies up and winds into a big glowing Christmas tree, the lead bulb is the star on top; one light drops from the star into Ranta's flame (1.35); hops; loop: the lit string slides down and wraps him again like frame 0",
+  "synopsis": "Ranta is all wrapped up in a string of dark lights. When he tries to help, it jumps right back on him! Ranta shares a spark, the lights come on one at a time, and they make a big glowing tree.",
+  "egg": "left of Ranta on the roof floor (x 1150), visible most of the episode",
+  "features": {
+   "partner_category": "object (Christmas light string)",
+   "season_tie": "winter/Christmas",
+   "hook_at_0s": "Ranta is already wrapped up in a dark string of lights and wiggling; the sad lead bulb hangs by his side; at 0.55s he spin-hops and the string falls off (clink)",
+   "hook_title": "POV: you get stuck in the lights",
+   "peak": "The lights come on one at a time down the string, then the string flies up and builds a glowing Christmas tree with the lead bulb as the star",
+   "joke": "Ranta leans in to look and the string zips right back around him (sproing) - stuck again; the bulb smiles at the hug; he wiggles, spin-hops it off, dizzy. Callback: the lit string wraps him again at the end",
+   "refs": [
+    "USE NEXT 1: one tiny joke (stuck again)",
+    "USE NEXT 2: loop ending (wrapped again like frame 0)",
+    "S6 trend jack: POV hook format"
+   ],
+   "story_sec": 22.4,
+   "caption": false,
+   "publish_jst": "2026-12-13 18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "One X at a Time",
+   "hook_form": "POV:",
+   "signature_share": true,
+   "moment": [
+    3.8,
+    7.0,
+    "Stuck again!"
+   ]
+  }
  }
 ]

@@ -801,5 +801,28 @@
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/33dba2725e797973a5787854ea3a566e3e8c8cd0/ranta/ranta_ep45_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/33dba2725e797973a5787854ea3a566e3e8c8cd0/ranta/ranta_ep45_moment.mp4"
+ },
+ {
+  "ep_no": 46,
+  "title": "One Light at a Time",
+  "synopsis": "Ranta is all wrapped up in a string of dark lights. When he tries to help, it jumps right back on him! Ranta shares a spark, the lights come on one at a time, and they make a big glowing tree.",
+  "duration": 26.9,
+  "video": "ranta_ep46_16x9.mp4",
+  "poster": "ranta_ep46_poster.jpg",
+  "size_mb": 3.4,
+  "date": "2026-12-13",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/fc528c367060563bac2cdcc144d9474d5ada7bfa/ranta/ranta_ep46_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/fc528c367060563bac2cdcc144d9474d5ada7bfa/ranta/ranta_ep46_moment.mp4"
  }
 ]
