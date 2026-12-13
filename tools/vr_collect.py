@@ -25,6 +25,10 @@ W={
  "ride": ["page/open","ride/again"]+["ride/01-board-"+d for d in ("pc","phone","vr")]
         +["ride/"+c for c in ("02-town-edge","03-fast-run","04-needle","05-bridge-warning","06-the-gap","07-tunnel-in","08-tunnel-out","09-rail-end","10-whale-landing","11-first-morning")]
         +["quit/"+k+"-at-"+c for k in ("closed","exit") for c in ['00-menu', '01-board-pc', '01-board-phone', '01-board-vr', '02-town-edge', '03-fast-run', '04-needle', '05-bridge-warning', '06-the-gap', '07-tunnel-in', '08-tunnel-out', '09-rail-end', '10-whale-landing', '11-first-morning']],
+ # Paint Parade game (ranta46.github.io/paintparade/), counter since 2026-12-13 (not a VR work; read by the Paint Parade daily run)
+ "pp": ["new","day","instant","ret-d1","ret-d7","ret-d30","ret-w1","run-normal","run-daily","run-challenge","end","share","share-card","chal-open",
+        "revive-shown","revive-short","revive-use","reroll-short","reroll-use","install-tip","install-click"]
+        +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv")],
  "w05": ["echo","face","follow","look-down","rise","storm","touch","whoa"]+["bell-"+i for i in R(0,12)]
         +["quit-at-"+p for p in ("menu","","edge","face","glow","rise","spiral","storm")]+["quit-at-echo-"+i for i in R(0,12)],
 }
@@ -48,7 +52,7 @@ def get(k):
 def collect():
     os.makedirs(OUT,exist_ok=True); res={}; bad=[]
     for w,evs in W.items():
-        for ev in (evs if w=="ride" else COMMON+evs):
+        for ev in (evs if w in ("ride","pp") else COMMON+evs):
             v=get(key(w,ev))
             if v is None: bad.append(f"{w}.{ev}")
             elif v: res.setdefault(w,{})[ev]=v
