@@ -74,3 +74,7 @@
 - 2026-12-10: SIGNATURE fixed (spread engine; reason: Ranta is silent, so its "word" must be a gesture + sound people can
   name and repeat): "THE SHARE" - flame touches flame, a spark jumps, the same 2-note ting; end card line "Glow on." Every
   episode, never changed. (This is the week's one character improvement.)
+- 2026-12-14: PARTNER RULE (reason: Instagram, 82-89% of our views, broke out 3/3 times with cozy winter objects/food - mug 1,225,
+  mitten 1,153, cookie 1,115 - and 0/4 with living things/weather - bird 40, cloud 112, owl 143, plus snowman 112; skip rate 30-34% vs 41-82%):
+  Ranta's partners are by default small cozy THINGS that come alive (with a face: food, toys, decorations, winter clothes).
+  Animals, weather or nature at most 1 episode in 4. Ranta himself does not change. (This is the week's one improvement.)

@@ -1086,5 +1086,49 @@
     "Stuck again!"
    ]
   }
+ },
+ {
+  "ep_no": 47,
+  "title": "The Snow That Would Not Dance",
+  "date": "2026-12-14",
+  "slot": "pm",
+  "partner": "A little snow globe (glass ball with a tiny house with one window, a tiny pine and a snow mound inside; red wooden base with a gold band, and the face on the base); dark and frosty at frame 0, its snow lying flat, sliding across the icy roof into Ranta's feet",
+  "gift": "THE SHARE: Ranta leans in, flame to the top of the glass, a spark jumps (share_ting); the tiny window lights and the snow inside glows gold and dances",
+  "return": "A fountain of glowing snow pours up out of the globe, bursts high in the sky, and glowing snow falls over the whole city (little lights stay on the roof); one big flake floats into Ranta's flame (1.35); hops together; loop: the globe's happy hop slides it away on the ice and it slides right back into his feet (clink) like frame 0",
+  "synopsis": "A little snow globe slides up to Ranta on the ice. Its snow will not dance, and when it tries to shake, it falls over! Ranta shares a spark, and the snow inside lights up and snows light on the whole city.",
+  "egg": "left of Ranta on the roof floor (x 1110), visible most of the episode",
+  "moment": [
+   3.7,
+   7.2,
+   "Shake, shake!"
+  ],
+  "features": {
+   "partner_category": "toy (winter snow globe)",
+   "season_tie": "winter/Christmas",
+   "hook_at_0s": "Ranta already there; a dark frosty snow globe is sliding across the icy roof toward him (ice streak) and clinks into his feet at 0.5s; he surprise-hops back",
+   "hook_title": "Wait for the snow inside to dance",
+   "peak": "A fountain of glowing snow pours up out of the globe, bursts in the sky, and glowing snow falls on the whole city",
+   "joke": "Ranta shows it how to shake with a big full-body jiggle; the globe copies, rocks too hard and tips over onto him (bonk); he pushes it back up. Callback: it slides away on the ice and right back into his feet",
+   "refs": [
+    "USE NEXT 1: one tiny joke (copy-jiggle tips it over onto him)",
+    "USE NEXT 2: loop ending (slides into his feet again like frame 0)"
+   ],
+   "story_sec": 21.8,
+   "caption": false,
+   "publish_jst": "2026-12-14 18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "The X That Would Not Y",
+   "hook_form": "Wait for ...",
+   "signature_share": true
+  }
  }
 ]

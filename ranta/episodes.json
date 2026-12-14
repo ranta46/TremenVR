@@ -824,5 +824,28 @@
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/fc528c367060563bac2cdcc144d9474d5ada7bfa/ranta/ranta_ep46_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/fc528c367060563bac2cdcc144d9474d5ada7bfa/ranta/ranta_ep46_moment.mp4"
+ },
+ {
+  "ep_no": 47,
+  "title": "The Snow That Would Not Dance",
+  "synopsis": "A little snow globe slides up to Ranta on the ice. Its snow will not dance, and when it tries to shake, it falls over! Ranta shares a spark, and the snow inside lights up and snows light on the whole city.",
+  "duration": 26.3,
+  "video": "ranta_ep47_16x9.mp4",
+  "poster": "ranta_ep47_poster.jpg",
+  "size_mb": 3.7,
+  "date": "2026-12-14",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/5a1931f9b687632836984b94a2eb350c5072b1c1/ranta/ranta_ep47_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/5a1931f9b687632836984b94a2eb350c5072b1c1/ranta/ranta_ep47_moment.mp4"
  }
 ]
