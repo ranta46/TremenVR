@@ -28,7 +28,7 @@ W={
  # Paint Parade game (ranta46.github.io/paintparade/), counter since 2026-12-13 (not a VR work; read by the Paint Parade daily run)
  "pp": ["new","day","instant","ret-d1","ret-d7","ret-d30","ret-w1","run-normal","run-daily","run-challenge","end","share","share-card","chal-open",
         "revive-shown","revive-short","revive-use","reroll-short","reroll-use","install-tip","install-click"]
-        +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv")],
+        +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv","itch","crazy","reddit")],
  "w05": ["echo","face","follow","look-down","rise","storm","touch","whoa"]+["bell-"+i for i in R(0,12)]
         +["quit-at-"+p for p in ("menu","","edge","face","glow","rise","spiral","storm")]+["quit-at-echo-"+i for i in R(0,12)],
 }
