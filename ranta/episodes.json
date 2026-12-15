@@ -847,5 +847,28 @@
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/5a1931f9b687632836984b94a2eb350c5072b1c1/ranta/ranta_ep47_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/5a1931f9b687632836984b94a2eb350c5072b1c1/ranta/ranta_ep47_moment.mp4"
+ },
+ {
+  "ep_no": 48,
+  "title": "Little Bun, Big Puff",
+  "synopsis": "Something is shaking under a lid on the roof. It is a little bun, too cold to puff up, and when it tries, it goes flat! Ranta shares a spark, and its warm steam makes a big heart over the city.",
+  "duration": 26.3,
+  "video": "ranta_ep48_16x9.mp4",
+  "poster": "ranta_ep48_poster.jpg",
+  "size_mb": 3.2,
+  "date": "2026-12-15",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/f18c1307cb7dbd1598aadde649056fde03f61799/ranta/ranta_ep48_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/f18c1307cb7dbd1598aadde649056fde03f61799/ranta/ranta_ep48_moment.mp4"
  }
 ]

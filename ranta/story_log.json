@@ -1130,5 +1130,49 @@
    "hook_form": "Wait for ...",
    "signature_share": true
   }
+ },
+ {
+  "ep_no": 48,
+  "title": "Little Bun, Big Puff",
+  "date": "2026-12-15",
+  "slot": "pm",
+  "partner": "A little steamed bun (white dome, pleated swirl on top, dot eyes, cheeks), gray-blue, frosty and flat from the cold, hiding under a frosty bamboo steamer lid that rattles at frame 0",
+  "gift": "THE SHARE: Ranta leans in, flame to the bun's top swirl, a spark jumps (share_ting); it turns warm white and puffs up big and soft, steam curls rise",
+  "return": "Three big puffs of warm steam rise and join into one big glowing heart over the city (city glows warm); one little heart puff floats down into Ranta's flame (1.35); hops together; loop: the happy hop flips the lid up and it lands back over the bun, two happy eyes peek out like frame 0",
+  "synopsis": "Something is shaking under a lid on the roof. It is a little bun, too cold to puff up, and when it tries, it goes flat! Ranta shares a spark, and its warm steam makes a big heart over the city.",
+  "egg": "left of Ranta on the roof floor (x 1110)",
+  "moment": [
+   3.7,
+   7.2,
+   "Puff... pfff!"
+  ],
+  "features": {
+   "partner_category": "food (winter steamed bun)",
+   "season_tie": "winter",
+   "hook_at_0s": "Ranta already there; a frosty steamer lid next to him rattles (something hiding inside); at 0.5s it pops up and cold eyes peek out; he surprise-hops back",
+   "hook_title": "This little bun is too cold to puff",
+   "peak": "Three warm steam puffs rise and join into one big glowing heart over the city (note: ep40 mug also ended in a steam heart - echo, not in the last 3)",
+   "joke": "Ranta takes a big deep breath to show it how to puff; the bun copies, puffs up round and goes PFFFT like a balloon, flat as a pancake; he nudges it back (boing). Callback: the lid lands back over it and it peeks out",
+   "refs": [
+    "USE NEXT 1: one tiny joke (copy-puff goes pfffft, flat as a pancake)",
+    "USE NEXT 2: loop ending (lid lands back, peeks out like frame 0)"
+   ],
+   "story_sec": 21.8,
+   "caption": false,
+   "publish_jst": "2026-12-15 18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "Little X, Big Y",
+   "hook_form": "This X is too Y to Z",
+   "signature_share": true
+  }
  }
 ]
