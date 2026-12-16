@@ -1174,5 +1174,50 @@
    "hook_form": "This X is too Y to Z",
    "signature_share": true
   }
+ },
+ {
+  "ep_no": 49,
+  "title": "A Gift Fell from the Sky",
+  "date": "2026-12-16",
+  "slot": "pm",
+  "partner": "A little Christmas gift box (box body, wider lid band, gold ribbon down the middle, a bow with two loops and tails, a little cream tag with a heart, face on the front); gray-blue, frosty and dented, its bow flat; it FALLS out of the night sky at frame 0 after a jingle and a sparkle trail far above (something flew by and dropped it)",
+  "gift": "THE SHARE: Ranta leans in, flame toward the bow, a spark jumps (share_ting); the box turns warm red, the ribbon gold, the bow pops up proud",
+  "return": "The lid pops open and little lights fountain high into the sky and rain down, one into every dark window of the city, until the whole city glows; one last star floats out of the gift into Ranta's flame (1.35); hops together; loop: jingle again, a tiny gold thank-you gift falls from the sky, Ranta hop-dodges like frame 0, it lands with a heart tag and he grins",
+  "synopsis": "A little gift falls from the sky, cold and lost. It tries to jump like Ranta and lands upside down! Ranta shares a spark, and the gift sends its light to every dark window in the city.",
+  "egg": "right of the gift on the roof floor (x 1795)",
+  "moment": [
+   3.7,
+   7.3,
+   "Upside down!"
+  ],
+  "features": {
+   "partner_category": "Christmas object (gift box)",
+   "season_tie": "winter/Christmas",
+   "hook_at_0s": "A cold gift box is already falling out of the sky above Ranta (sparkle trail + jingle); he looks up and hop-dodges; THUD at 0.45s, it bounces, flips and lands upright, dizzy",
+   "hook_title": "What do you do with a lost gift?",
+   "peak": "The lid pops open, a fountain of little lights flies up into the sky and rains down into every dark window; window after window lights until the whole city glows",
+   "joke": "Ranta shows it one big hop; the gift copies with a HUGE hop, flips and lands upside down on its bow, spinning like a top (tick-tick-tick); Ranta's eyes spin along; he nudges it and it flips back (boing). Callback: a second tiny gift falls on them at the end",
+   "refs": [
+    "USE NEXT 1: one tiny joke (copy-hop lands upside down and spins like a top)",
+    "USE NEXT 2: loop ending (another gift falls like frame 0)",
+    "USE NEXT 5: season (Christmas gift) mixed with 1+2"
+   ],
+   "story_sec": 21.8,
+   "caption": false,
+   "publish_jst": "2026-12-16 18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "A X Fell from the Y",
+   "hook_form": "What do you do with ...?",
+   "signature_share": true
+  }
  }
 ]

@@ -870,5 +870,28 @@
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/f18c1307cb7dbd1598aadde649056fde03f61799/ranta/ranta_ep48_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/f18c1307cb7dbd1598aadde649056fde03f61799/ranta/ranta_ep48_moment.mp4"
+ },
+ {
+  "ep_no": 49,
+  "title": "A Gift Fell from the Sky",
+  "synopsis": "A little gift falls from the sky, cold and lost. It tries to jump like Ranta and lands upside down! Ranta shares a spark, and the gift sends its light to every dark window in the city.",
+  "duration": 26.3,
+  "video": "ranta_ep49_16x9.mp4",
+  "poster": "ranta_ep49_poster.jpg",
+  "size_mb": 3.6,
+  "date": "2026-12-16",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/384b319a0e3156ab66a2bff252f13207b11789d2/ranta/ranta_ep49_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/384b319a0e3156ab66a2bff252f13207b11789d2/ranta/ranta_ep49_moment.mp4"
  }
 ]
