@@ -893,5 +893,29 @@
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/384b319a0e3156ab66a2bff252f13207b11789d2/ranta/ranta_ep49_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/384b319a0e3156ab66a2bff252f13207b11789d2/ranta/ranta_ep49_moment.mp4"
+ },
+ {
+  "ep_no": 50,
+  "title": "The Scarf in the Wind",
+  "synopsis": "A little scarf is stuck in the cold wind. It tries to wrap itself up and ties itself in a knot! Ranta shares a spark, and the scarf paints a ribbon of light across the sky.",
+  "duration": 26.3,
+  "video": "ranta_ep50_16x9.mp4",
+  "poster": "ranta_ep50_poster.jpg",
+  "size_mb": 7.5,
+  "date": "2026-12-17",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/c2b156b818b6d2909175e3cfde80af307e6da29a/ranta/ranta_ep50_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/c2b156b818b6d2909175e3cfde80af307e6da29a/ranta/ranta_ep50_moment.mp4",
+  "poster_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/c2b156b818b6d2909175e3cfde80af307e6da29a/ranta/ranta_ep50_poster.jpg"
  }
 ]

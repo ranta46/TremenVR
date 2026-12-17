@@ -1219,5 +1219,36 @@
    "hook_form": "What do you do with ...?",
    "signature_share": true
   }
+ },
+ {
+  "ep_no": 50,
+  "title": "The Scarf in the Wind",
+  "date": "2026-12-17",
+  "slot": "pm",
+  "partner": "A little knitted striped scarf (stripes in 3 colors, fringe at the tail, a big fluffy pompom at one end with dot eyes, cheeks and mouth); gray-blue and frosty at frame 0, stuck on a roof antenna pole flapping in the icy wind",
+  "gift": "THE SHARE: Ranta leans in, flame to the pompom, a spark jumps (share_ting); warm red/cream/gold color runs down the stripes one by one, the fringe fluffs up",
+  "return": "The scarf flies up in big waves and leaves a wide glowing ribbon of its colors across the night sky; one little curl of light floats down into Ranta's flame (1.35); hops together; loop: a gust blows the scarf back up onto the pole like frame 0, now warm and smiling",
+  "synopsis": "A little scarf is stuck in the cold wind. It tries to wrap itself up and ties itself in a knot! Ranta shares a spark, and the scarf paints a ribbon of light across the sky.",
+  "egg": "far left on the roof edge (1095, GROUND-2)",
+  "moment": [
+   3.9,
+   7.3,
+   "Oops, a knot!"
+  ],
+  "features": {
+   "partner_category": "winter clothing (scarf)",
+   "season_tie": "winter",
+   "hook_at_0s": "Ranta already there looking up; a cold frosty scarf is stuck on a roof pole right next to him, flapping in icy wind with sideways snow; at 0.9s it pops off, flutters down and lands at his feet (1.5s); he hops back",
+   "hook_title": "It tied itself in a knot!",
+   "peak": "The warm scarf flies up and paints a wide glowing ribbon of its stripe colors across the whole sky (aurora-like), the city glows under it",
+   "joke": "The scarf tries to wrap itself up to get warm, spins and ties itself in a tight knot with only its squished face peeking out; Ranta tilts his head, leans in and nudges it; it unspools in a whirl and flops flat",
+   "refs": [
+    "USE NEXT 1: one tiny joke (self-knot)",
+    "USE NEXT 2: loop ending (blown back onto the pole like frame 0)",
+    "USE NEXT 3: frame 0 readable in one second (stuck in the wind)"
+   ],
+   "story_sec": 21.8,
+   "publish_jst": "2026-12-17 18:43"
+  }
  }
 ]
