@@ -10,6 +10,7 @@
 | w05 | 0 | 0 | – | –（start-pc 1・quit-at-edge 1 のまま） |
 | w06 | 0 | 0 | – | –（open-yt 3 のまま） |
 | ride | 3（pc 3） | 2（11-first-morning） | 67% | 01-board→02-town-edge（1人）。乗る前の画面: page/open +4 → 29、乗った 3／4（乗らなかった 25%）。ride/again +3、quit/exit-at-04-needle +1 |
+| pp（Paint Parade・累計） | new 2・instant 2・run-normal 2 | end 0 | – | share 0・ret-d1 0・ret-d7 0・day 2／src: sv 1（ほかの src 0）。ゲーム本体の改良は毎朝の Paint Parade タスクが担当 |
 
 メモ: ride に新しく3人が乗り、2人が最後まで、3回のリプレイ。ほかの作品は前と同じ数。新しいキー pp（new 2・day 2・instant 2・run-normal 2・src-sv 1）が出てきたが、このタスクの対象外なので記録のみ。12-14〜12-16 の実行は行われなかったが、数は累計なのでまとめて回収できた。収集は約25分で完了、Blender 経由で中身を読んで写した。改良：ride の乗車が累計10になったので、乗る前の画面の「Board the train」ボタンを横幅いっぱい・大きく・▶付きにした（changes.md 参照）。
 
