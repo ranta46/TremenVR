@@ -6,6 +6,16 @@ Build: python3 build.py episodes/epNN.py --check / --preview 0,1,2,... / full bu
 Videos: ranta-videos repo, path ranta/ranta_epNN_9x16.mp4 (crf 27, 128k aac). Use the commit-sha raw URL.
 Never change ranta_engine.py drawing of Ranta or the canon rules except through CANON.md's "Claude evolves" section.
 
+## YOUTUBE ZERO-VIEW RULE (added 2026-12-18, owner: "obsess over results")
+Fact on 12-18: Ranta YouTube Shorts 12-06..12-15 got 0-6 views each, 7 subscribers flat, while Hush on the same settings gets 800-1,100 per short.
+This is distribution, not story quality alone: YouTube is barely showing the shorts. Never call it "data lag" after 48 h.
+Every run, read YTVP06 for the last 7 Ranta shorts. While the median stays under 20 views, change ONE thing per day on the YouTube post only (own createScheduledPost), in this order, and log it in ip_scorecard.md:
+ 1. Title = curiosity hook only + " #shorts" (no "Ranta Ep.N", no other hashtags); description 1 plain sentence, no URL.
+ 2. Hook in the first 0.5 s: open on the most surprising frame (cold open from the peak), not the calm meeting.
+ 3. Time 17:xx JST instead of 09:43, category ENTERTAINMENT.
+ 4. Length test: 12-15 s micro cut (microclip.py) instead of the full episode.
+Keep any change that lifts the median above 20. If all 4 fail, report to the owner in Japanese (conclusion first) that the channel looks limited and ask them to check YouTube Studio (Content > Restrictions, Settings > Channel > Feature eligibility).
+
 ## LANTERNFOLD STUDIO (from 2026-12-07, owner approved)
 Ranta is a Lanternfold Studio original (shared studio of all our IPs; channels stay separate).
 - build.py brands every output with lanternfold.py: small lantern watermark + 1.0 s ident at the end. Never change it.
