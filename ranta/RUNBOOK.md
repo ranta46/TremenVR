@@ -12,7 +12,7 @@ This is distribution, not story quality alone: YouTube is barely showing the sho
 Every run, read YTVP06 for the last 7 Ranta shorts. While the median stays under 20 views, change ONE thing per day on the YouTube post only (own createScheduledPost), in this order, and log it in ip_scorecard.md:
  1. Title = curiosity hook only + " #shorts" (no "Ranta Ep.N", no other hashtags); description 1 plain sentence, no URL.
  2. Hook in the first 0.5 s: open on the most surprising frame (cold open from the peak), not the calm meeting.
- 3. Time 17:xx JST instead of 09:43, category ENTERTAINMENT.
+ 3. Time 12:xx JST instead of 18:43, category ENTERTAINMENT.
  4. Length test: 12-15 s micro cut (microclip.py) instead of the full episode.
 Keep any change that lifts the median above 20. If all 4 fail, report to the owner in Japanese (conclusion first) that the channel looks limited and ask them to check YouTube Studio (Content > Restrictions, Settings > Channel > Feature eligibility).
 
