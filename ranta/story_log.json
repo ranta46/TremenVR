@@ -1250,5 +1250,50 @@
    "story_sec": 21.8,
    "publish_jst": "2026-12-17 18:43"
   }
+ },
+ {
+  "ep_no": 51,
+  "title": "Who Is in the Ice?",
+  "date": "2026-12-18",
+  "slot": "pm",
+  "partner": "A little plush teddy bear (round head, round ears, light muzzle, stitched heart patch on its tummy, little stitch on the head), gray-blue and frosty, FROZEN inside a clear ice cube next to Ranta at frame 0; it knocks on the ice from inside",
+  "gift": "THE SHARE: Ranta leans in (carefully, not touching), flame to the top of the ice, a spark jumps (share_ting) into the teddy's heart patch; it glows warm honey brown, cracks run through the ice and it breaks into sparkles",
+  "return": "The teddy runs and hugs Ranta (SQUEAK); a big warm ring rolls out from the hug over the city and every snowflake it touches turns gold; one gold snowflake floats down into Ranta's flame (1.35); hops together; loop: a snow clump falls - FLUMP - burying them both like frame 0, eyes peek out, the teddy knocks tok tok",
+  "synopsis": "A little teddy bear is frozen in a block of ice. Ranta looks too close and gets stuck to the ice! Ranta shares a spark, the ice breaks, and a warm hug turns all the snow to gold.",
+  "egg": "left of Ranta on the roof floor (1130, GROUND-2)",
+  "moment": [
+   2.5,
+   5.4,
+   "Stuck!"
+  ],
+  "features": {
+   "partner_category": "toy (plush teddy bear)",
+   "season_tie": "winter",
+   "hook_at_0s": "Ranta already there; right beside him a teddy bear is frozen in a clear ice cube and knocks on the ice from inside (tok tok); at 0.5s the cube hops CLONK and Ranta hops back",
+   "hook_title": "Wait for the hug. Squeak!",
+   "peak": "From the hug a big warm ring rolls out over the whole city and every falling snowflake it touches turns into a twinkling gold star",
+   "joke": "Ranta leans in to stare and his face sticks to the ice (tink); three tugs, stretching (squeak squeak), POP - he flies back and wobbles; the teddy giggles inside the ice. Second small beat: the freed teddy's hug squishes him - SQUEAK",
+   "refs": [
+    "USE NEXT 1: one tiny joke (face stuck to the ice + squeak hug)",
+    "USE NEXT 2: loop ending (buried in a snow block like frame 0, tok tok)",
+    "USE NEXT 3: frame 0 readable in one second (teddy frozen in ice)"
+   ],
+   "story_sec": 20.5,
+   "caption": false,
+   "publish_jst": "2026-12-18 18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "Who Is in the X? (question)",
+   "hook_form": "Wait for the X. Sound!",
+   "signature_share": true
+  }
  }
 ]

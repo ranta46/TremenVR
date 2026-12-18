@@ -917,5 +917,28 @@
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/c2b156b818b6d2909175e3cfde80af307e6da29a/ranta/ranta_ep50_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/c2b156b818b6d2909175e3cfde80af307e6da29a/ranta/ranta_ep50_moment.mp4",
   "poster_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/c2b156b818b6d2909175e3cfde80af307e6da29a/ranta/ranta_ep50_poster.jpg"
+ },
+ {
+  "ep_no": 51,
+  "title": "Who Is in the Ice?",
+  "synopsis": "A little teddy bear is frozen in a block of ice. Ranta looks too close and gets stuck to the ice! Ranta shares a spark, the ice breaks, and a warm hug turns all the snow to gold.",
+  "duration": 25.0,
+  "video": "ranta_ep51_16x9.mp4",
+  "poster": "ranta_ep51_poster.jpg",
+  "size_mb": 3.6,
+  "date": "2026-12-18",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/a4877b3eb1dad0ee82a101a0007828688ff0ccab/ranta/ranta_ep51_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/a4877b3eb1dad0ee82a101a0007828688ff0ccab/ranta/ranta_ep51_moment.mp4"
  }
 ]
