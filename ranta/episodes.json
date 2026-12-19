@@ -940,5 +940,28 @@
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/a4877b3eb1dad0ee82a101a0007828688ff0ccab/ranta/ranta_ep51_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/a4877b3eb1dad0ee82a101a0007828688ff0ccab/ranta/ranta_ep51_moment.mp4"
+ },
+ {
+  "ep_no": 52,
+  "title": "Ring, Little Bell!",
+  "synopsis": "A little bell is too cold to ring. It only goes clunk, and it even lands on Ranta's head! Ranta shares a spark, and every ding lights up more stars in the sky.",
+  "duration": 24.3,
+  "video": "ranta_ep52_16x9.mp4",
+  "poster": "ranta_ep52_poster.jpg",
+  "size_mb": 3.5,
+  "date": "2026-12-19",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/389519b4d20654725f6cd98a229a94f426f03dcb/ranta/ranta_ep52_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/389519b4d20654725f6cd98a229a94f426f03dcb/ranta/ranta_ep52_moment.mp4"
  }
 ]

@@ -1295,5 +1295,51 @@
    "hook_form": "Wait for the X. Sound!",
    "signature_share": true
   }
+ },
+ {
+  "ep_no": 52,
+  "title": "Ring, Little Bell!",
+  "date": "2026-12-19",
+  "slot": "pm",
+  "partner": "A little Christmas bell (bell body, lip band, top loop, red bow at the neck, clapper, face on the front); gray-blue and frosty with a snow cap and tiny icicles on the bow; LYING ON ITS SIDE, rocking, next to Ranta at frame 0; it can only go clunk",
+  "gift": "THE SHARE: Ranta leans in, flame to the bell's top loop, a spark jumps (share_ting); it turns warm gold, the bow red, the icicles drip away; first clear DING",
+  "return": "Three dings, each bigger; each sends a ring of light up and lights one more row of stars, low to high, until the sky twinkles gold and the city glows; one gold star floats down into Ranta's flame (1.35); hops together (ding ding); loop: the bell hops onto his head again - DING - then slides off and lands on its side rocking like frame 0",
+  "synopsis": "A little bell is too cold to ring. It only goes clunk, and it even lands on Ranta's head! Ranta shares a spark, and every ding lights up more stars in the sky.",
+  "egg": "left of Ranta on the roof floor (1110, GROUND-2)",
+  "moment": [
+   2.6,
+   5.6,
+   "Bell hat!"
+  ],
+  "features": {
+   "partner_category": "Christmas decoration (bell)",
+   "season_tie": "winter/Christmas",
+   "hook_at_0s": "Ranta already there; right beside him a frosty bell lies on its side rocking; it rolls itself upright and lands with a dull CLUNK at 0.62s (no ding); Ranta hops back",
+   "hook_title": "A bell that forgot how to ring",
+   "peak": "Three dings, each bigger: each sends a ring of light up and lights one more row of stars, low to high like stairs, until the whole sky twinkles gold",
+   "joke": "Ranta shows it a little hop; the bell copies with a huge spinning hop and lands on his head like a hat (CLONK), only his flame poking out of the top loop, eyes looking up; he wiggles, it rocks clunk clunk, he hops and it flips off. Callback in the loop: it lands on his head again and this time goes DING",
+   "refs": [
+    "USE NEXT 1: one tiny joke (bell hat + DING callback)",
+    "USE NEXT 3: frame 0 readable in one second (frosty bell on its side, clunk)",
+    "USE NEXT 2: loop ending (lands on its side rocking like frame 0)"
+   ],
+   "story_sec": 19.8,
+   "caption": false,
+   "publish_jst": "2026-12-19 18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "Ring, Little X! (command)",
+   "hook_form": "A X that forgot how to Y (noun phrase)",
+   "signature_share": true,
+   "youtube_rule_step": "1: YouTube description = 1 plain sentence, no hashtags/URL; title = hook + #shorts"
+  }
  }
 ]
