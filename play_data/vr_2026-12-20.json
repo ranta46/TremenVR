@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-20",
+ "source": "abacus tremenvr-play (cumulative since 2026-10-30)",
+ "works": {
+  "w06": {
+   "open-yt": 3
+  },
+  "ride": {
+   "page/open": 29,
+   "ride/again": 5,
+   "ride/01-board-pc": 7,
+   "ride/01-board-phone": 3,
+   "ride/02-town-edge": 6,
+   "ride/03-fast-run": 6,
+   "ride/04-needle": 5,
+   "ride/05-bridge-warning": 5,
+   "ride/06-the-gap": 5,
+   "ride/07-tunnel-in": 5,
+   "ride/08-tunnel-out": 5,
+   "ride/09-rail-end": 5,
+   "ride/10-whale-landing": 5,
+   "ride/11-first-morning": 5,
+   "quit/closed-at-03-fast-run": 1,
+   "quit/exit-at-04-needle": 1
+  },
+  "pp": {
+   "new": 5,
+   "day": 6,
+   "instant": 5,
+   "ret-d1": 1,
+   "ret-w1": 1,
+   "run-normal": 6,
+   "src-sv": 2,
+   "src-itch": 1
+  },
+  "w05": {
+   "start-pc": 1,
+   "open-direct": 1,
+   "open-profile": 1,
+   "from-direct": 1,
+   "quit-at-edge": 1
+  }
+ },
+ "failed_keys": [
+  "w03.from-threads",
+  "w05.from-ad",
+  "w05.quit-at-echo-8",
+  "w05.quit-at-echo-9"
+ ],
+ "note": "copied 2026-12-20 from PC vr_play/2026-12-20.json via Blender; collection took ~40 min"
+}
