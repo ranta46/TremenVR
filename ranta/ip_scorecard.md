@@ -9,6 +9,7 @@
 - Revenue 0.
 
 ## Log (newest first; the daily run appends one line, Sundays a weekly table)
+- 2026-12-20 (Sun): followers YT 7 / TikTok 6 / IG 3 = 16 (+1; IG 3 since 12-17). Views 7d (ep46-52): TikTok 1,023 (ep46 132, ep47 141, ep48 135, ep49 165, ep50 155, ep51 153, ep52 142) + IG 3,305 (ep46 668, ep47 8, ep48 108, ep49 113, ep50 1,196, ep51 1,089, ep52 123) + YouTube ~3 = 4,331 (+145). Revenue 0 yen. Love ~26 (2.8 interactions/100, 7 comments, 0 shares+saves, ~0.2 follows/1,000; flat). Ep51 holds at 48 h (IG 1,089 / skip 36%); ep52 bell weak at 24 h (IG 123, skip 43%). YouTube zero-view rule: last 7 shorts median 1 -> step 2 today (cold-open cut from the peak, YT post only). Ep53 "Puff, Puff, Moon!" scheduled 18:43 on 6 networks.
 - 2026-12-19 (Sat): followers YT 7 / TikTok 6 / IG 2 = 15 (flat; IG showed 3 on 12-17). Views 7d (ep45-51): TikTok 1,042 (ep45 161, ep46 132, ep47 141, ep48 135, ep49 165, ep50 155, ep51 153) + IG 3,142 (ep45 144, ep46 668, ep47 8, ep48 108, ep49 113, ep50 1,196, ep51 905) + YouTube ~2 = 4,186 (+329). Revenue 0 yen. Love ~26 (2.8 interactions/100, 5 comments, 0 shares+saves, 0 follows; flat). Ep50 holds at 48 h (IG 1,196 / skip 24.9%); ep51 IG 905 / skip 36.5% in 24 h = two IG breakouts in a row with bright trapped-object frame 0. YouTube zero-view rule: last 7 shorts median 1 -> step 1 finished today (YT description 1 plain sentence, no hashtags). Ep52 "Ring, Little Bell!" scheduled 18:43 on 6 networks.
 - 2026-12-18 (Fri): followers YT 7 / TikTok 6 / IG 2 = 15 (flat). Views 7d (ep44-50): TikTok 1,038 (ep44 150, ep45 161, ep46 132, ep47 141, ep48 135, ep49 165, ep50 154) + IG 2,811 (ep44 1,115, ep45 144, ep46 668, ep47 8, ep48 108, ep49 113, ep50 655) + YouTube ~8 = 3,857 (+604). Revenue 0 yen. Love ~26 (2.9 likes/100, 5 comments, 0.3 shares+saves/1,000, 0 follows; flat). Ep50 scarf IG 655 / skip 23.2% in 24 h (4th IG breakout, after 3 misses); TikTok 9.1 likes/100. Ep49 at 48 h: IG 113 / skip 36%, TikTok 165. Ep51 "Who Is in the Ice?" scheduled 18:43 on 6 networks.
 - 2026-12-17 (Thu): followers YT 7 / TikTok 6 / IG 2 = 15 (flat). Views 7d (ep43-49): TikTok 974 (ep43 152, ep44 150, ep45 161, ep46 132, ep47 141, ep48 135, ep49 103) + IG 2,268 (ep43 112, ep44 1,115, ep45 144, ep46 668, ep47 8, ep48 108, ep49 113) + YouTube 11 = 3,253 (-1,083; ep42's 1,153 left the window). Revenue 0 yen. Love ~26 (3.2 likes/100, 1 comment, 0.3 shares+saves/1,000, 0 follows; flat). Ep48 at 48 h: IG 108 / skip 43%, TikTok 135 / 5.9 likes/100; ep49 at 24 h: IG 113 / skip 36% (better), TikTok 103. IG has not broken out for 3 posts (ep47-49) even with objects/food. Ep50 "The Scarf in the Wind" scheduled 18:43 on 6 networks.
@@ -23,6 +24,16 @@
 - 2026-12-08 (Tue): followers YT 7 / TikTok 6 / IG 2 = 15 (+1 vs 14 on 12-07; TikTok +1). Views 7d: TikTok 310 (ep39 183, ep40 127) + IG 295 (ep39 112, ep40 183) = 605 (+505; YouTube per-video not in Metricool). Revenue 0 yen. Love ~24 (4.0 likes/100 views; 0 shares/saves/comments/follows). Ep41 "A Song for the Stars" scheduled 18:43 on 6 networks.
 - 2026-12-07 (Mon): followers YT 7 / TikTok 5 / IG 2 = 14 (-1 vs the 15 logged 12-06; YT 7 per Metricool 12-05..06). Views 7d (ep39, <24 h): TikTok 36 + IG 64 = 100 (YouTube per-video data not in Metricool yet). Revenue 0 yen. Love ~24 (4 likes/100 views on TikTok+IG; 0 follows, 0 shares/saves). Ep40 "Warm Up, Little Mug!" scheduled.
 - 2026-12-06 (Sun): followers YT 8 / TikTok 5 / IG 2 = 15 (YT +1 vs 12-05's 7; others flat). Views 7d: 0 (no Ranta posts since 10-24; restart today). Revenue 0 yen. Love: n/a (no new posts). Ep39 "Can a Snowman Glow?" scheduled 18:43 on 7 networks.
+
+### Week 2026-12-14..12-20
+| pillar | value | note |
+|---|---|---|
+| followers | 16 (YT 7, TT 6, IG 3) | +1 (IG) |
+| views 7d | 4,331 (TT 1,023, IG 3,305, YT ~3) | -5% vs 4,578; IG = 76% |
+| revenue | 0 yen | far from YPP |
+| love | ~26 (2.8 interactions/100, 7 comments) | comments started (GLOW ritual), shares/saves 0 |
+| best | IG: scarf 1,196 / teddy in ice 1,089 | bright trapped/stuck object at frame 0 |
+| worst | IG: snow globe 8 (dark slide-in frame 0) | YouTube still ~0 per short (rule steps 1-2) |
 
 ### Week 2026-12-07..12-13
 | pillar | value | note |

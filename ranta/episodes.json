@@ -963,5 +963,29 @@
   },
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/389519b4d20654725f6cd98a229a94f426f03dcb/ranta/ranta_ep52_9x16.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/389519b4d20654725f6cd98a229a94f426f03dcb/ranta/ranta_ep52_moment.mp4"
+ },
+ {
+  "ep_no": 53,
+  "title": "Puff, Puff, Moon!",
+  "synopsis": "A little rice cake is so cold, it is hard as a rock. Ranta bounces right off it! Then Ranta shares a spark, and the rice cake puffs up, up, up, all the way to the sky.",
+  "duration": 23.9,
+  "video": "ranta_ep53_16x9.mp4",
+  "poster": "ranta_ep53_poster.jpg",
+  "size_mb": 3.1,
+  "date": "2026-12-20",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled (cold-open cut)",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/e1c6d3115fa67e48d9b34c95600eff93c2e7bdf1/ranta/ranta_ep53_9x16.mp4",
+  "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/e1c6d3115fa67e48d9b34c95600eff93c2e7bdf1/ranta/ranta_ep53_9x16_yt.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/e1c6d3115fa67e48d9b34c95600eff93c2e7bdf1/ranta/ranta_ep53_moment.mp4"
  }
 ]

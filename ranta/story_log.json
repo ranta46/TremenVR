@@ -1341,5 +1341,47 @@
    "signature_share": true,
    "youtube_rule_step": "1: YouTube description = 1 plain sentence, no hashtags/URL; title = hook + #shorts"
   }
+ },
+ {
+  "ep_no": 53,
+  "title": "Puff, Puff, Moon!",
+  "date": "2026-12-20",
+  "slot": "pm",
+  "partner": "A little round rice cake (mochi): soft white blob with a flat bottom, dot eyes, cheeks; gray-blue, frosty and CRACKED, hard as a stone; it BOUNCES IN like a rock at frame 0 (TONK TONK TONK) and stops by Ranta",
+  "gift": "THE SHARE: flame to the top of the rice cake, a spark jumps (share_ting); it turns soft warm cream with toasty spots, the cracks heal, a little bubble pops up on top (POF)",
+  "return": "Puff, puff, PUFF - three puffs, each bigger and rounder (the last bumps Ranta back a step); it floats up into the sky and becomes the full moon, stars twinkle out around it and a soft moonbeam falls on the roof; the moon winks and drops one gold star into Ranta's flame (1.35); hops; loop: the moon drops back down as the little rice cake - POF POF - bouncing in beside him like frame 0",
+  "synopsis": "A little rice cake is so cold, it is hard as a rock. Ranta bounces right off it! Then Ranta shares a spark, and the rice cake puffs up, up, up, all the way to the sky.",
+  "egg": "folded-paper lantern at x1770 on the roof edge, right of the rice cake (EGG_POS)",
+  "features": {
+   "partner_category": "food (rice cake / mochi)",
+   "season_tie": "winter / New Year (mochi)",
+   "hook_at_0s": "Ranta already there; a frosty, cracked rice cake is in the air bouncing in like a stone: TONK 0.24s, TONK 0.56s (Ranta hops back), lands 0.8s beside him",
+   "hook_title": "Can a rice cake become the moon?",
+   "peak": "Three puffs, each bigger and rounder, then the rice cake floats up and BECOMES the full moon (stars twinkle out around it, moonbeam on the roof, moon winks)",
+   "joke": "Ranta leans in to nudge it - TONK - hard as a rock, he bounces back and wobbles; tries harder - TONK! - flies back, lands squashed with dizzy stars, the rice cake giggles. Second small beat: the big third PUFF bumps him back a step",
+   "refs": [
+    "USE NEXT 1: one tiny joke (hard as a rock, twice + puff bump)",
+    "USE NEXT 2: frame 0 readable in one second (cold cracked rice cake bouncing like a stone)",
+    "USE NEXT 3: loop ending (drops back and bounces in again, POF, like frame 0)"
+   ],
+   "story_sec": 19.4,
+   "caption": false,
+   "publish_jst": "2026-12-20 18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "Sound, Sound, Noun! (sound words)",
+   "hook_form": "Can a X become the Y? (question)",
+   "signature_share": true,
+   "youtube_rule_step": "2: YouTube gets a cold-open cut (1.2 s of the third PUFF / rise first, then the full episode); title hook + #shorts, 1-sentence description kept",
+   "moment": "2.3-5.0 Hard as a rock!"
+  }
  }
 ]
