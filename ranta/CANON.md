@@ -78,3 +78,5 @@
   mitten 1,153, cookie 1,115 - and 0/4 with living things/weather - bird 40, cloud 112, owl 143, plus snowman 112; skip rate 30-34% vs 41-82%):
   Ranta's partners are by default small cozy THINGS that come alive (with a face: food, toys, decorations, winter clothes).
   Animals, weather or nature at most 1 episode in 4. Ranta himself does not change. (This is the week's one improvement.)
+- 2026-12-21: FRAME-0 RULE (reason: Instagram, ~80% of our views - frame 0 with the partner already physically stuck/trapped or crashing hard beside Ranta broke out 4/4 (scarf on a pole 1,196, teddy in ice 1,091, rice cake crashing in 1,146 at 24 h, light string 668), while slide-in / hidden under a lid / still falling / lying on its side stayed at 8-143 (ep47, 48, 49, 52); skip 25-36% vs 36-75%):
+  frame 0 always shows the partner ALREADY in physical trouble right next to Ranta (stuck, trapped, tangled, crashing) with a sound in the first 0.6 s. Never open on a partner that is only falling, sliding in, hiding or lying still. Ranta himself does not change. (This is the week's one improvement.)

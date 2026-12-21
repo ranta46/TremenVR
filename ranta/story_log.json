@@ -1383,5 +1383,51 @@
    "youtube_rule_step": "2: YouTube gets a cold-open cut (1.2 s of the third PUFF / rise first, then the full episode); title hook + #shorts, 1-sentence description kept",
    "moment": "2.3-5.0 Hard as a rock!"
   }
+ },
+ {
+  "ep_no": 54,
+  "title": "Upside Down in the Snow",
+  "date": "2026-12-21",
+  "slot": "pm",
+  "partner": "A little wooden sled (plank with a face, two runners with front curls, back runner for depth); gray-blue and frosty with icicles under the runner; STUCK NOSE-FIRST in a snow pile next to Ranta at frame 0, tail up, wiggling and kicking snow",
+  "gift": "THE SHARE: Ranta leans in, flame to the sled's front curl, a spark jumps (share_ting); the wood turns warm red, the runners gold, the icicles drip away",
+  "return": "The sled zooms across the roof (Ranta hops as it passes under him), uses the snow pile as a ramp and flies up, drawing one big glowing heart in the sky with its trail; a little heart floats down into Ranta's flame (1.35); sled lands beside him; both hop; loop: it zooms again (hop!) and dives nose-first into the pile - FWUMP - tail wiggling like frame 0, now warm and giggling",
+  "synopsis": "A little sled is stuck upside down in the snow. Ranta tries to help, and gets a surprise ride! Then Ranta shares a spark, and the sled flies up and draws a big heart in the sky.",
+  "egg": "folded-paper lantern at x1830 on the roof edge, right of the snow pile (EGG_POS)",
+  "moment": [
+   3.3,
+   6.2,
+   "Surprise ride!"
+  ],
+  "features": {
+   "partner_category": "winter toy / vehicle (sled)",
+   "season_tie": "winter",
+   "hook_at_0s": "Ranta already there; right beside him a frosty sled is stuck nose-first in a snow pile, tail up, wiggling and kicking snow; FWUMP big wiggle at 0.5s, Ranta hops back",
+   "hook_title": "This sled drew a heart in the sky",
+   "peak": "The warm sled zooms, ramps off the snow pile and draws one big glowing heart in the sky with its trail (heart closes with a ring, stars twinkle on it)",
+   "joke": "Ranta nudges - rattle, nothing; nudges harder - POP! the sled flips out backwards and lands right under Ranta in mid-hop, so he is suddenly SITTING on it and gets a short surprise ride (sshhh, creak), then both shiver and he jiggles on top. Callback: the sled zooms under him twice later, he hops each time",
+   "refs": [
+    "USE NEXT 1: one tiny joke (surprise sled ride)",
+    "USE NEXT 2: frame 0 readable in one second (stuck nose-first in snow, kicking)",
+    "USE NEXT 3: loop ending (dives back into the pile like frame 0)"
+   ],
+   "story_sec": 19.6,
+   "caption": false,
+   "publish_jst": "2026-12-21 18:43",
+   "uses_hoshi": false,
+   "question_line": "Who would you share your light with? Type GLOW to pass it on.",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "threads",
+    "facebook",
+    "pinterest"
+   ],
+   "title_form": "Place phrase (Upside Down in the X)",
+   "hook_form": "This X did Y (statement)",
+   "signature_share": true,
+   "youtube_rule_step": "2 kept: YouTube gets a cold-open cut (1.3 s of the heart closing first, then the full episode); title hook + #shorts, 1-sentence description"
+  }
  }
 ]

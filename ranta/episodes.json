@@ -987,5 +987,29 @@
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/e1c6d3115fa67e48d9b34c95600eff93c2e7bdf1/ranta/ranta_ep53_9x16.mp4",
   "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/e1c6d3115fa67e48d9b34c95600eff93c2e7bdf1/ranta/ranta_ep53_9x16_yt.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/e1c6d3115fa67e48d9b34c95600eff93c2e7bdf1/ranta/ranta_ep53_moment.mp4"
+ },
+ {
+  "ep_no": 54,
+  "title": "Upside Down in the Snow",
+  "synopsis": "A little sled is stuck upside down in the snow. Ranta tries to help, and gets a surprise ride! Then Ranta shares a spark, and the sled flies up and draws a big heart in the sky.",
+  "duration": 24.1,
+  "video": "ranta_ep54_16x9.mp4",
+  "poster": "ranta_ep54_poster.jpg",
+  "size_mb": 3.2,
+  "date": "2026-12-21",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled (cold-open cut)",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/beee967f60edec011bb2358be834c866ea8c8267/ranta/ranta_ep54_9x16.mp4",
+  "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/15462f1017749d4bf43b5481d3729d821491e5ad/ranta/ranta_ep54_9x16_yt.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/beee967f60edec011bb2358be834c866ea8c8267/ranta/ranta_ep54_moment.mp4"
  }
 ]
