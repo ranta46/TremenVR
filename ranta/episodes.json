@@ -1011,5 +1011,29 @@
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/beee967f60edec011bb2358be834c866ea8c8267/ranta/ranta_ep54_9x16.mp4",
   "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/15462f1017749d4bf43b5481d3729d821491e5ad/ranta/ranta_ep54_9x16_yt.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/beee967f60edec011bb2358be834c866ea8c8267/ranta/ranta_ep54_moment.mp4"
+ },
+ {
+  "ep_no": 55,
+  "title": "Who Plugged the Teapot?",
+  "synopsis": "A little teapot has a snowball stuck in its spout. It pops out, and falls right back in! Then Ranta shares a spark, and the teapot's warm steam blooms into a big flower in the sky.",
+  "duration": 23.5,
+  "video": "ranta_ep55_16x9.mp4",
+  "poster": "ranta_ep55_poster.jpg",
+  "size_mb": 2.6,
+  "date": "2026-12-22",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled (cold-open cut)",
+   "threads": "scheduled",
+   "facebook": "scheduled",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/d9394c11933b6ea6d2cf1838c30fbf6619e287de/ranta/ranta_ep55_9x16.mp4",
+  "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/d9394c11933b6ea6d2cf1838c30fbf6619e287de/ranta/ranta_ep55_9x16_yt.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/d9394c11933b6ea6d2cf1838c30fbf6619e287de/ranta/ranta_ep55_moment.mp4"
  }
 ]

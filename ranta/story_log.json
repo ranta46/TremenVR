@@ -1429,5 +1429,32 @@
    "signature_share": true,
    "youtube_rule_step": "2 kept: YouTube gets a cold-open cut (1.3 s of the heart closing first, then the full episode); title hook + #shorts, 1-sentence description"
   }
+ },
+ {
+  "ep_no": 55,
+  "title": "Who Plugged the Teapot?",
+  "date": "2026-12-22",
+  "slot": "pm",
+  "partner": "A little teapot (round body, dome lid with knob, curved spout pointing at Ranta, handle, face on the body); gray-blue and frosty with an icicle under the spout; a SNOWBALL STUCK IN ITS SPOUT at frame 0, puffing its cheeks, lid rattling (pff pff, POK)",
+  "gift": "THE SHARE: Ranta leans in, flame to the lid knob, a spark jumps (share_ting); it turns warm red with little white flowers; the lid rattles, cheeks fill, the plug melts",
+  "return": "The teapot whistles a little song; its steam rises and blooms into one big glowing flower in the sky, petal by petal (a note per petal); one petal floats down into Ranta's flame (1.35); both hop; loop: a snowball drops from the sky - PLOP - into the spout and it puffs like frame 0, now warm and giggling",
+  "synopsis": "A little teapot has a snowball stuck in its spout. It pops out, and falls right back in! Then Ranta shares a spark, and the teapot's warm steam blooms into a big flower in the sky.",
+  "egg": "folded-paper lantern at (1190, GROUND-2), left of Ranta's feet, in frame all story",
+  "features": {
+   "hook_at_0s": "snowball plug in the spout, puffing cheeks, lid rattling + POK at 0.45 s",
+   "hook_title": "It popped out, then fell right back in",
+   "partner_category": "kitchen thing (teapot)",
+   "peak": "steam blooms into one big flower, petal by petal",
+   "joke": "POP - the snowball shoots straight up and falls right back into the spout (PLOP), deadpan blink",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "story_sec": 19.0,
+   "publish_jst": "2026-12-22 18:43",
+   "moment": "Right back in! (2.3-5.0 s)",
+   "youtube": "cold-open cut (flower bloom 10.0-12.4 s first)"
+  }
  }
 ]
