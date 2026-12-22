@@ -1,0 +1,35 @@
+# Character-first game strategy (owner decision 2026-12-22)
+
+Owner's order: flip the strategy. The CHARACTER is the product; the game is where people spend time with the character.
+Revenue comes from the character's story progressing (chapters, events) through in-app purchases and ads.
+- Gloamrun (Rook & the Hush): keep the existing ride game, add paid elements later.
+- Ranta: build a NEW game centred on Ranta (ranta46.github.io/paintparade/ranta/ until the owner makes a ranta-game repo).
+- Paint Parade: rebuild around Plink (same repo, same URL).
+Goal unchanged: money for the VR business. Judge every IP by 3 pillars: numbers, monthly revenue, likeability.
+The owner allows changing a character's look and personality if data says it makes the IP more loved and paid for (max 1 change/week, logged, then consistent everywhere).
+
+## What the cases teach (sources in each line)
+SUCCESS
+1. **Character makes the mechanic matter** - Cut the Rope: the team made a cute monster (Om Nom) to feed because casual players enjoy animated characters more than blocks, and "cute like a baby or pet" taps feeding instincts (VentureBeat). Om Nom became plush/apparel lines (License Global).
+   -> Our puzzles always have a character who needs something; solving it = helping them.
+2. **Let players live with the character, earn mostly from ads** - Talking Tom: talk-back toy -> My Talking Tom virtual pet (daily care, progression); ads are the majority of earnings, IAP for fast progress (Outfit7 / Grokipedia). Franchise 18B+ downloads, web series on YouTube (Wikipedia). Outfit7 built many apps fast and discarded the weakest (Intel case study).
+   -> Each game has a "home" with the character (care, dress-up, reactions) + rewarded ads; prototype fast, kill weak ideas.
+3. **Long-term IP + episodic story + friendly gacha** - Cookie Run: 10+ years on one IP; Kingdom put players in a physical world where the story unfolds, episodic lore; friendlier drop rates and shards (20 shards unlock any character) make spending feel fair; ~$498M lifetime (Deconstructor of Fun, GameRefinery, Naavik, Udonis).
+   -> Characters are collected with shards (never pure luck walls); story chapters drop on a schedule.
+4. **Mystery / lore makes fans talk** - FNAF: ambiguous backstory -> fan theories -> viral snowball; merch 30-40% of revenue; fans buy merch without playing (FADEL, Networth articles - estimates, treat as rough).
+   -> Every IP gets one open mystery that the shorts tease and the game slowly answers.
+5. **Simple universal premise + collection + word of mouth** - Neko Atsume: provide items, cats visit while the app is closed; went viral for simple loop and art; small banner ads; merch, LINE stickers, a movie (Wikipedia, TV Tropes, Medium).
+   -> "Visitors while you are away" loop drives daily return; collection pages are the share moment.
+FAILURE
+6. **Angry Birds** - 14+ games by 2013, spin-offs, merch and movies diluted the brand; aggressive microtransactions/pay-to-win; little innovation (YourStory, Medium, Philox).
+   -> ONE game per IP, deepen it; never pay-to-win; fair monetization; protect the character's charm.
+
+## Common blueprint for every character game
+- Core loop (2-3 min): character has a problem -> short puzzle/action -> character reacts (voice/animation) -> reward.
+- Home: the character lives there; tap = reaction; care/dress-up; friends you helped move in (collection).
+- Away loop: visitors/events happen while closed (Neko Atsume) -> push to come back tomorrow.
+- Story: chapters with one open mystery; a new chapter every week; the daily short = today's chapter beat.
+- Monetization (switched on only when the owner has the accounts; build the hooks now, show nothing that takes money before that):
+  rewarded ads (extra try, double reward, speed up), cosmetics (outfits, colours), chapter pass / season pass, character shards (fair, deterministic), no pay-to-win.
+- Data: track funnel (open -> first action -> chapter 1 done -> D1 -> D7) and every monetization touchpoint as demand events (e.g. "wanted-revive") before real money.
+- Shorts -> game: every short shows the character IN the game situation, ends with the game name; the game has a "watch the story" link back to the shorts.
