@@ -29,6 +29,11 @@ W={
  "pp": ["new","day","instant","ret-d1","ret-d7","ret-d30","ret-w1","run-normal","run-daily","run-challenge","end","share","share-card","chal-open",
         "revive-shown","revive-short","revive-use","reroll-short","reroll-use","install-tip","install-click"]
         +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv","itch","crazy","reddit")],
+ # Gloamrun character game (ranta46.github.io/TheHush/, 2D nights), counter since 2026-12-22; old ride = "ride" (classic.html)
+ "gl": ["open","first-tap","ret-d1","ret-w1","home-open","retry-want","clue-want","pass-want","shop-open"]
+        +["night-"+i+"-"+x for i in R(1,14) for x in ("start","done")]
+        +["fail-"+b for b in ("count","hide","hide-air","lights","hush","signal")]
+        +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x")],
  "w05": ["echo","face","follow","look-down","rise","storm","touch","whoa"]+["bell-"+i for i in R(0,12)]
         +["quit-at-"+p for p in ("menu","","edge","face","glow","rise","spiral","storm")]+["quit-at-echo-"+i for i in R(0,12)],
 }
@@ -52,7 +57,7 @@ def get(k):
 def collect():
     os.makedirs(OUT,exist_ok=True); res={}; bad=[]
     for w,evs in W.items():
-        for ev in (evs if w in ("ride","pp") else COMMON+evs):
+        for ev in (evs if w in ("ride","pp","gl") else COMMON+evs):
             v=get(key(w,ev))
             if v is None: bad.append(f"{w}.{ev}")
             elif v: res.setdefault(w,{})[ev]=v
