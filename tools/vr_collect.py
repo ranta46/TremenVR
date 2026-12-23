@@ -27,7 +27,7 @@ W={
         +["quit/"+k+"-at-"+c for k in ("closed","exit") for c in ['00-menu', '01-board-pc', '01-board-phone', '01-board-vr', '02-town-edge', '03-fast-run', '04-needle', '05-bridge-warning', '06-the-gap', '07-tunnel-in', '08-tunnel-out', '09-rail-end', '10-whale-landing', '11-first-morning']],
  # Paint Parade game (ranta46.github.io/paintparade/), counter since 2026-12-13 (not a VR work; read by the Paint Parade daily run)
  "pp": ["new","day","instant","ret-d1","ret-d7","ret-d30","ret-w1","run-normal","run-daily","run-challenge","end","share","share-card","chal-open",
-        "revive-shown","revive-short","revive-use","reroll-short","reroll-use","install-tip","install-click"]
+        "tap1","revive-shown","revive-short","revive-use","reroll-short","reroll-use","install-tip","install-click"]
         +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv","itch","crazy","reddit")],
  # Gloamrun character game (ranta46.github.io/TheHush/, 2D nights), counter since 2026-12-22; old ride = "ride" (classic.html)
  "gl": ["open","first-tap","ret-d1","ret-w1","home-open","retry-want","clue-want","pass-want","shop-open"]
