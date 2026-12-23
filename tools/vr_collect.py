@@ -34,6 +34,11 @@ W={
         +["night-"+i+"-"+x for i in R(1,14) for x in ("start","done")]
         +["fail-"+b for b in ("count","hide","hide-air","lights","hush","signal")]
         +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x")],
+ # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
+ "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open"]
+        +["puzzle-"+i+"-"+x for i in R(1,10) for x in ("start","done")]
+        +[p+"-"+o for p in ("offer-view","offer-tap","buy-intent") for o in ("starter","pass","support")]+["price-"+t+"-tap" for t in ("1","3","5")]
+        +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x")],
  "w05": ["echo","face","follow","look-down","rise","storm","touch","whoa"]+["bell-"+i for i in R(0,12)]
         +["quit-at-"+p for p in ("menu","","edge","face","glow","rise","spiral","storm")]+["quit-at-echo-"+i for i in R(0,12)],
 }
@@ -57,7 +62,7 @@ def get(k):
 def collect():
     os.makedirs(OUT,exist_ok=True); res={}; bad=[]
     for w,evs in W.items():
-        for ev in (evs if w in ("ride","pp","gl") else COMMON+evs):
+        for ev in (evs if w in ("ride","pp","gl","rl") else COMMON+evs):
             v=get(key(w,ev))
             if v is None: bad.append(f"{w}.{ev}")
             elif v: res.setdefault(w,{})[ev]=v
