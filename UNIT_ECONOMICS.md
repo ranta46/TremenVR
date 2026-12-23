@@ -19,6 +19,8 @@ Until the owner has payment/ad accounts: offers are shown honestly as "Coming so
 A tap records buy-intent with the price shown. Never take money, never pretend a purchase happened, never mislead.
 This gives intent-to-pay rates per offer and price BEFORE launch.
 
+## Prices: follow PRICING.md (intent tests with rotated price tiers before real money).
+
 ## 3. The offer ladder (every game; fair, no pay-to-win; works for a young/cute audience)
 1. Rewarded ads first (opt-in only, placed where the player WANTS more): extra try, double reward, skip wait, reveal a clue.
 2. First-purchase "Starter pack" (very low price, huge value: exclusive cosmetic for the character + soft currency), offered after chapter 1, valid 48 h.

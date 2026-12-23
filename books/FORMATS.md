@@ -17,6 +17,8 @@ Characters: Ranta (TremenVR/ranta/CANON.md), Plink (paintparade/ip/PLINK.md), Ro
 | H | Choose-your-path gamebook (nights, choices, endings) | 40-60 sections, 3-5 endings | Gloamrun | EPUB with internal links + PDF |
 Art: always from our own character pipelines (consistent characters): Ranta 2D (TremenVR/ranta build tools), Plink canvas/cairo (paintparade), Gloamrun = stills from the rendered films and posters in ranta-videos (no PC load), new Blender stills only via the PC rule below.
 
+## Pricing: follow TremenVR/PRICING.md (stages 0-2, decision rules).
+
 ## Test plan (cheap, honest)
 - Each IP x format pilot ships as: 2-4 free sample pages posted on the IP's socials + a store page.
 - Store (owner-only accounts): itch.io first (owner has it; pay-what-you-want with a suggested price measures both downloads and payers), later BOOTH / Gumroad / Kindle KDP (KDP needs the AI-content declaration). Until the owner uploads, the book waits in books/<id>/dist with its store text ready.
