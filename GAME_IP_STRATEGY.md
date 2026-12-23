@@ -29,6 +29,8 @@ SUCCESS
    -> TAKE: daily "warm a friend" gift in the Lantern House that raises each friend's bond and opens a tiny new scene; never punish missed days (no decay, no lost streaks).
 10. **Monument Valley (ustwo) - premium works once, then shrinks** - $3.99, profitable in a week, ~3M downloads year 1, 100M+ by 2024; a $1.99 DLC got 1-star reviews; premium mobile became "endangered" (microtransactions ~98% of mobile revenue, Newzoo) (The Ringer 2024-04-03).
    -> TAKE: free core + paid chapters, but a paid chapter must feel generous (players punished a small paid add-on); keep Ranta F2P with honest offers.
+11. **Royal Match (Dream Games) - character in danger = the ad, fast retries** - "King's Nightmare" levels where you "save King Robert" mirror the acquisition ads and are skippable with a fixed reward; meta = decorate rooms with stars; level objective screen removed on retries (more attempts per session); win streak power-up after 10 wins raised revenue 1.5x; ~60 A/B tests a year; >$600m lifetime (ironSource LevelUp Medium deep dive; Naavik 2025-02-23).
+   -> TAKE: a "save Plink" mini-board that matches the clip hook; retry goes straight back into the board (Plink story already does this); a fair win-streak reward; test constantly. DO NOT TAKE: ad bait that differs from the real game.
 FAILURE
 6. **Angry Birds** - 14+ games by 2013, spin-offs, merch and movies diluted the brand; aggressive microtransactions/pay-to-win; little innovation (YourStory, Medium, Philox).
    -> ONE game per IP, deepen it; never pay-to-win; fair monetization; protect the character's charm.
