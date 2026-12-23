@@ -1456,5 +1456,44 @@
    "moment": "Right back in! (2.3-5.0 s)",
    "youtube": "cold-open cut (flower bloom 10.0-12.4 s first)"
   }
+ },
+ {
+  "ep_no": 56,
+  "title": "The Sock That Got Stuck",
+  "date": "2026-12-23",
+  "slot": "pm",
+  "partner": "A little Christmas sock (L-shaped, fluffy white cuff, toe/heel patches, face on the leg under the cuff); gray-blue and frosty; STUCK IN A CHIMNEY at frame 0, cuff and face poking out, wiggling (FWUMP snow puff)",
+  "gift": "THE SHARE: flame to the cuff, a spark jumps (share_ting); red with white stripes and little gold stars, it fluffs up",
+  "return": "It hops back into the chimney on purpose and pours a fountain of gold stars that draw one big snowflake in the sky, arm by arm; one star floats into Ranta's flame (1.35); both hop. No loop: a next-episode teaser instead",
+  "egg": "folded-paper lantern at (1900, GROUND-2), right of the chimney",
+  "next_teaser": "Ep57 MUST be the little Christmas tree: a tiny shivering tree shadow with two eyes on the dark ledge left of Ranta, '?' (shown 15.9-18.6 s). End card: 'Who is next? Follow to find out'",
+  "features": {
+   "hook_at_0s": "sock stuck in a chimney beside Ranta, face visible, wiggling; FWUMP snow puff 0.35 s, Ranta hops back",
+   "hook_title": "Stuck in the chimney two nights before Christmas",
+   "title_form": "The X That Got Y",
+   "hook_form": "situation + time (Stuck in X two nights before Christmas)",
+   "partner_category": "Christmas decoration / clothing (sock)",
+   "peak": "fountain of gold stars draws one big snowflake, arm by arm",
+   "joke": "POP - the sock shoots out and an orange flies out of it and lands BONK on Ranta's head (squash, dizzy stars, deadpan blink, orange rolls away)",
+   "refs": [
+    "USE NEXT 1: tiny joke (orange BONK)",
+    "USE NEXT 2: frame 0 readable (stuck in a chimney, face up)",
+    "USE NEXT 4: series thread (tomorrow's partner teased)"
+   ],
+   "story_sec": 18.6,
+   "publish_jst": "2026-12-23 18:43 (YouTube 2026-12-24 12:43)",
+   "big_change": "Follow engine: loop ending replaced by a next-episode teaser (tomorrow's partner as a shadow + '?') + END_NOTE 'Who is next? Follow to find out' + caption 'Follow to see who Ranta helps next.' Judge by follows (IG/TT) vs flat 16 baseline",
+   "moment": "Bonk! (2.2-5.0 s)",
+   "youtube_rule_step": "3: YouTube at 12:43 JST next day, category ENTERTAINMENT (cold-open cut 10.6-12.0 snowflake kept)",
+   "signature_share": true,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "threads",
+    "facebook",
+    "pinterest",
+    "youtube"
+   ]
+  }
  }
 ]
