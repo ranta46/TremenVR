@@ -1,0 +1,265 @@
+{
+ "id": "line-anim-stickers-plink-X20",
+ "kind": "LINE animated sticker set (24 APNG 320x270 + main 240x240 APNG + tab 96x74)",
+ "ip": "Plink",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "spec": {
+  "source": "LINE Creators Market animated-sticker guideline (creator.line.me/en/guideline/animationsticker/) - could NOT be re-read on 2026-12-25 (fetch not permitted from build machine); built to the known spec, VERIFY on launch day",
+  "size": "APNG max 320x270 (ours: exactly 320x270), transparent",
+  "count": "8/16/24 (this set: 24)",
+  "frames": "5-20",
+  "playback": "1-4 s, loops 1-4, total <= 4 s",
+  "file_kb": 300,
+  "main": "240x240 APNG",
+  "tab": "96x74 PNG",
+  "margin": "~10 px"
+ },
+ "source": [
+  "build.py (Plink word table in PLINK.md voice + 1/2-line word-placement search + fixed 320:270 crop; props 0.8x about Plink's centre; indexed-APNG saver)",
+  "goods/line_emoji_anim/plink/build.py (X17 motion specs SPECS / layers - the single source of Plink motion)",
+  "goods/line/plink/make_stickers.py (canonical cairo plink() = paintparade plinkDraw, prop library, outline, Fredoka Bold)",
+  "goods/line_emoji/plink/build.py (layer / clean_alpha / tab helpers)"
+ ],
+ "build": "python3 build.py --preset standard && python3 qa.py && for m in stills frames dark chat; do python3 sheet.py $m; done && python3 preview.py",
+ "presets": {
+  "draft": "stickers/*.png only",
+  "standard": "+ main.png + tab.png + masters/standard/NNN.png (640x540 APNG, 2x, lossless)",
+  "max": "masters/max/NNN/ffff.png native frames (not committed; deterministic)"
+ },
+ "outputs": [
+  "stickers/001-024.png (APNG 320x270)",
+  "main.png 240x240 APNG (Pop it!)",
+  "tab.png 96x74",
+  "masters/standard/NNN.png",
+  "preview.gif (SNS/store preview, not an upload file)",
+  "contact_sheet_{stills,frames,dark,chat}.png"
+ ],
+ "qa": {
+  "script": "qa.py (APNG, 5-20 frames, whole 1-4 s, total <= 4 s, no duplicate consecutive frames, <= 300 KB, margin >= 8 px every frame, specks/halo every frame, 8/16/24 file list, main 240 APNG <= 300 KB, tab)",
+  "fails": 0,
+  "max_kb": 161
+ },
+ "store": "STORE.md (EN/JA) -> launch_kit/line/plink_anim_STORE.md",
+ "price": "250 JPY (animated-sticker tier, verify)",
+ "next": "v1.1 candidates: Plink smallest in 019 pop_it / 007 shock / 004 love (wide splats/hearts/burst) - try PULL 0.7 for those; then the same builder for Gloamrun (X18 loops)",
+ "stickers": {
+  "001": {
+   "name": "hi",
+   "frames": 8,
+   "secs": 1,
+   "loops": 3,
+   "word": "Hi!",
+   "scale": 0.2686,
+   "body_share": 0.642
+  },
+  "002": {
+   "name": "yay",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "YES!",
+   "scale": 0.2317,
+   "body_share": 0.553
+  },
+  "003": {
+   "name": "haha",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Haha!",
+   "scale": 0.2387,
+   "body_share": 0.57
+  },
+  "004": {
+   "name": "love",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Love it!",
+   "scale": 0.2276,
+   "body_share": 0.544
+  },
+  "005": {
+   "name": "cry",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Sorry...",
+   "scale": 0.2636,
+   "body_share": 0.63
+  },
+  "006": {
+   "name": "wow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Wow!",
+   "scale": 0.2364,
+   "body_share": 0.565
+  },
+  "007": {
+   "name": "shock",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "NO NO NO!",
+   "scale": 0.2144,
+   "body_share": 0.512
+  },
+  "008": {
+   "name": "question",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Huh?",
+   "scale": 0.2488,
+   "body_share": 0.594
+  },
+  "009": {
+   "name": "hm",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "...hm.",
+   "scale": 0.2784,
+   "body_share": 0.665
+  },
+  "010": {
+   "name": "sleepy",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "word": "So tired",
+   "scale": 0.2376,
+   "body_share": 0.568
+  },
+  "011": {
+   "name": "smug",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Told / you.",
+   "scale": 0.2781,
+   "body_share": 0.664
+  },
+  "012": {
+   "name": "wink",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Hehe",
+   "scale": 0.276,
+   "body_share": 0.659
+  },
+  "013": {
+   "name": "on_fire",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "word": "On fire!",
+   "scale": 0.2639,
+   "body_share": 0.63
+  },
+  "014": {
+   "name": "thanks",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Thank / you!",
+   "scale": 0.2432,
+   "body_share": 0.581
+  },
+  "015": {
+   "name": "ok",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "OK!",
+   "scale": 0.2778,
+   "body_share": 0.664
+  },
+  "016": {
+   "name": "no",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "Nope.",
+   "scale": 0.2362,
+   "body_share": 0.564
+  },
+  "017": {
+   "name": "nervous",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Uh-oh...",
+   "scale": 0.2551,
+   "body_share": 0.609
+  },
+  "018": {
+   "name": "cold",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "So cold!",
+   "scale": 0.2504,
+   "body_share": 0.598
+  },
+  "019": {
+   "name": "pop_it",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "word": "Pop it!",
+   "scale": 0.2211,
+   "body_share": 0.528
+  },
+  "020": {
+   "name": "party",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Congrats!",
+   "scale": 0.2135,
+   "body_share": 0.51
+  },
+  "021": {
+   "name": "dizzy",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Whoa...",
+   "scale": 0.2301,
+   "body_share": 0.55
+  },
+  "022": {
+   "name": "hurry",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "word": "Hurry!",
+   "scale": 0.2383,
+   "body_share": 0.569
+  },
+  "023": {
+   "name": "parade",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Let's / parade!",
+   "scale": 0.2383,
+   "body_share": 0.569
+  },
+  "024": {
+   "name": "good_night",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "word": "Good night",
+   "scale": 0.2306,
+   "body_share": 0.551
+  }
+ }
+}

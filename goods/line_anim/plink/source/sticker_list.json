@@ -1,0 +1,221 @@
+{
+ "preset": "standard",
+ "stickers": {
+  "001": {
+   "name": "hi",
+   "frames": 8,
+   "secs": 1,
+   "loops": 3,
+   "word": "Hi!",
+   "scale": 0.2686,
+   "body_share": 0.642
+  },
+  "002": {
+   "name": "yay",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "YES!",
+   "scale": 0.2317,
+   "body_share": 0.553
+  },
+  "003": {
+   "name": "haha",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Haha!",
+   "scale": 0.2387,
+   "body_share": 0.57
+  },
+  "004": {
+   "name": "love",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Love it!",
+   "scale": 0.2276,
+   "body_share": 0.544
+  },
+  "005": {
+   "name": "cry",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Sorry...",
+   "scale": 0.2636,
+   "body_share": 0.63
+  },
+  "006": {
+   "name": "wow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Wow!",
+   "scale": 0.2364,
+   "body_share": 0.565
+  },
+  "007": {
+   "name": "shock",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "NO NO NO!",
+   "scale": 0.2144,
+   "body_share": 0.512
+  },
+  "008": {
+   "name": "question",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Huh?",
+   "scale": 0.2488,
+   "body_share": 0.594
+  },
+  "009": {
+   "name": "hm",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "...hm.",
+   "scale": 0.2784,
+   "body_share": 0.665
+  },
+  "010": {
+   "name": "sleepy",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "word": "So tired",
+   "scale": 0.2376,
+   "body_share": 0.568
+  },
+  "011": {
+   "name": "smug",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Told / you.",
+   "scale": 0.2781,
+   "body_share": 0.664
+  },
+  "012": {
+   "name": "wink",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Hehe",
+   "scale": 0.276,
+   "body_share": 0.659
+  },
+  "013": {
+   "name": "on_fire",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "word": "On fire!",
+   "scale": 0.2639,
+   "body_share": 0.63
+  },
+  "014": {
+   "name": "thanks",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Thank / you!",
+   "scale": 0.2432,
+   "body_share": 0.581
+  },
+  "015": {
+   "name": "ok",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "OK!",
+   "scale": 0.2778,
+   "body_share": 0.664
+  },
+  "016": {
+   "name": "no",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "Nope.",
+   "scale": 0.2362,
+   "body_share": 0.564
+  },
+  "017": {
+   "name": "nervous",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Uh-oh...",
+   "scale": 0.2551,
+   "body_share": 0.609
+  },
+  "018": {
+   "name": "cold",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "So cold!",
+   "scale": 0.2504,
+   "body_share": 0.598
+  },
+  "019": {
+   "name": "pop_it",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "word": "Pop it!",
+   "scale": 0.2211,
+   "body_share": 0.528
+  },
+  "020": {
+   "name": "party",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Congrats!",
+   "scale": 0.2135,
+   "body_share": 0.51
+  },
+  "021": {
+   "name": "dizzy",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Whoa...",
+   "scale": 0.2301,
+   "body_share": 0.55
+  },
+  "022": {
+   "name": "hurry",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "word": "Hurry!",
+   "scale": 0.2383,
+   "body_share": 0.569
+  },
+  "023": {
+   "name": "parade",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Let's / parade!",
+   "scale": 0.2383,
+   "body_share": 0.569
+  },
+  "024": {
+   "name": "good_night",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "word": "Good night",
+   "scale": 0.2306,
+   "body_share": 0.551
+  }
+ }
+}
