@@ -1,0 +1,144 @@
+{
+ "id": "gloam-F1",
+ "kind": "picture",
+ "title": "The Last Train Field Guide",
+ "subtitle": "Rook, the Hush, and how to get home",
+ "author": "Lanternfold Studio",
+ "lang": "en",
+ "version": "1.0.0",
+ "description": "A field guide to Gloamrun, the land where the night never ends: Rook the brass conductor, the Hush, its one rule, the last train, and the clues nobody has solved yet.",
+ "page": {
+  "w": 1400,
+  "h": 2000
+ },
+ "spreads": false,
+ "cover": {
+  "image": "art/cover.jpg",
+  "prebaked": true,
+  "itch_image": "art/itch.jpg",
+  "title_color": "#ffe2aa",
+  "title_pos": "top"
+ },
+ "back": {
+  "title": "Thank you for riding!",
+  "paras": [
+   "Rook and the Hush star in Gloamrun, a free game and a film series by Lanternfold Studio.",
+   "Count its steps. Then come and play."
+  ],
+  "links": [
+   "Play: ranta46.github.io/TheHush/?s=book-gloam-F1"
+  ]
+ },
+ "pages": [
+  {
+   "image": "art/p/p01.png",
+   "box": "none",
+   "alt": "Read This First Hello, passenger. I am Rook. I am the conductor of the last train. This is my field guide. It holds all I know about Gloamrun, about my train, and about the Hush. Read it in the light. Keep it close. No time to lose. Hold the bar. Here we go!"
+  },
+  {
+   "image": "art/p/p02.png",
+   "box": "none",
+   "alt": "In This Guide Part 1: The Land, page 3: Gloamrun, the train, Kesmoor, the Long Back. Part 2: Rook, page 9: The conductor, his key, his words. Part 3: The Hush, page 14: The face of the night and its one rule. Part 4: Survive, page 19: Seven steps, and notes on Night One. Part 5: Clues, page 21: What nobody knows yet, and your ticket."
+  },
+  {
+   "image": "art/p/p03.png",
+   "box": "none",
+   "alt": "Gloamrun Gloamrun is a land where the night never ends. There is no sun here. There are only lights: lamps, windows and a few warm towns. The night here has a face. We call it the Hush. When the Hush comes, every light goes out and every sound stops. So we keep our light moving. A moving light does not go out."
+  },
+  {
+   "image": "art/p/p04.png",
+   "box": "none",
+   "alt": "The Last Train One train still runs. It goes from light to light, and it takes people home. You are on it right now. Name: The Last Train. Conductor: Rook. Runs: From one light to the next. Never: Stops on a bridge. Best seat: Not by the window. Tickets, please! You have yours? Good."
+  },
+  {
+   "image": "art/p/p05.png",
+   "box": "none",
+   "alt": "How a Night Goes The bell rings. We leave the light. Something is wrong. A lamp goes out. A hill opens its eyes. It comes. Far, then near, then far, then right above us. Rook has an idea. He always has one. Dark. Quiet. \"...Don't move.\" We get out. Full steam! Rook says one last thing. And we ride on."
+  },
+  {
+   "image": "art/p/p06.png",
+   "box": "none",
+   "alt": "Towns of Light Some towns still have their lights on. The train stops there, and people get on and off. Kesmoor was a town of steep roofs, with a station and a bell tower. On the first night, the Hush came to Kesmoor. Its lights went out, and the town was gone. Every town is lit tonight. Let's keep it that way."
+  },
+  {
+   "image": "art/p/p07.png",
+   "box": "none",
+   "alt": "The Long Back A sketch: a great whale swims across the night sky. Blue spots glow on its back. Far below, the last train runs. Look up on a clear night. Sometimes a great whale swims across the sky. Blue spots glow on its back. This is the Long Back. It is Rook's old friend. Old friend! Down here!"
+  },
+  {
+   "image": "art/p/p08.png",
+   "box": "none",
+   "alt": "The First Morning A sketch: the sun comes up over the hills. The last train runs in the warm light. Once, the night broke. For the first time in nine years, the sun came up over Gloamrun. In the sun, the Hush sank down and was gone. And in that light, Rook flew for the first time. He can only fly in the light. At night, he walks. Now it is night again."
+  },
+  {
+   "image": "art/p/p09.png",
+   "box": "none",
+   "alt": "Rook Job: Conductor of the last train. Made of: Brass and clockwork. He is a crow.. He is: Fast, brave and funny. Right eye: A red signal lamp. Left eye: White, with a black dot. On his back: A key that never stops. Can fly: Only in the light. Wants: To find the other trains still out in the dark."
+  },
+  {
+   "image": "art/p/p10.png",
+   "box": "none",
+   "alt": "Look Closely Front: coat, tie, buttons. Back: the key. A blue cap with a red band and a gold badge. A blue coat, a white shirt and a red tie. Six gold buttons. A dark steel beak. A gold key on his back. It is always turning."
+  },
+  {
+   "image": "art/p/p11.png",
+   "box": "none",
+   "alt": "The Honest Key The key on Rook's back is always turning. When he is scared, it turns faster, and it ticks faster. Rook may say he is not scared. The key tells the truth. \"Hmph. Too slow.\"   TIK. TIK. TIK.\n(A wing on the key.)   \"...Not a word.\""
+  },
+  {
+   "image": "art/p/p12.png",
+   "box": "none",
+   "alt": "What Rook Believes Passengers first. Never leave anyone in the dark. A moving light does not go out. To stop is the most dangerous thing. When you are scared, make a joke. A laugh is a kind of brave. But never laugh at someone who is afraid. Do not hate the Hush. Fear it, respect it, and run. Never try to beat it."
+  },
+  {
+   "image": "art/p/p13.png",
+   "box": "none",
+   "alt": "Rook's Words \"Hold the bar.\" Hold on. Stay safe. He says it the most. \"Full steam!\" Go fast. Now! \"...Don't move.\" A whisper. It is very close. Be still. \"It will be back.\" Rook never lies, even when the truth is hard. \"Hmph. Too slow.\" He is brave. (His key says he is scared, too.) When I whisper \"...Don't move.\" you answer with one word: STILL."
+  },
+  {
+   "image": "art/p/p14.png",
+   "box": "none",
+   "alt": "The Hush What: The face of the night. Size: As big as a hill. Or bigger.. Talks: Never. Sound: None. Only its step.. Its finger: Always at its mouth. Shh.. Can fly: No."
+  },
+  {
+   "image": "art/p/p15.png",
+   "box": "none",
+   "alt": "Look Closely The face. The smoke. A white mask, like bone. Two slanted eye holes, with pale green eyes. And a small third eye up top. One long finger, always at its mouth. A body of black smoke with a green edge. Many small eyes look out of it."
+  },
+  {
+   "image": "art/p/p16.png",
+   "box": "none",
+   "alt": "The One Rule \"It only moves when I blink.\" The Hush does not move in the light while you watch it. It moves only when the lamp blinks. One blink, one step. Lamp on: it stays still, but it sees you. Lamp off: you can hide, but it takes a step."
+  },
+  {
+   "image": "art/p/p17.png",
+   "box": "none",
+   "alt": "When It Comes First, the lamps at the edge of town go out. Then the next ones. Then the music stops. The Hush eats sound. Then it is so quiet that you can hear only one thing. Its step. THUMP. Lights out? Not one sound."
+  },
+  {
+   "image": "art/p/p18.png",
+   "box": "none",
+   "alt": "True or Not True? Too big for our tunnel. It can't fly. It can't be beaten. You can only run, or be smart. It never gives up. It always comes back. It does not get angry when you get away. It remembers faces. In the morning sun, it sinks down. \"It is just a hill.\" ...Look again."
+  },
+  {
+   "image": "art/p/p19.png",
+   "box": "none",
+   "alt": "Get Home in 7 Steps Keep your lamp on, and keep your eyes on it. Count its steps. Hold the bar. Never stop on a bridge. Find a small tunnel. It is too big to follow. When it is close, don't move. Not one sound. Never leave anyone in the dark. Seven steps. Did you get seven?"
+  },
+  {
+   "image": "art/p/p20.png",
+   "box": "none",
+   "alt": "Night One: Notes On Night One, the Hush looked in at our window. Rook found the rule. His eye kept blinking, so you watched it for him. We ran into a small tunnel, and its face hit the stone. THUMP. We got away. But at the last door, one pale eye looked in. ...Tomorrow. It knows our door. Read the full night in Gloamrun: Night One (webtoon)."
+  },
+  {
+   "image": "art/p/p21.png",
+   "box": "none",
+   "alt": "Nobody Knows Yet Where did the Hush come from? Why does it eat light and sound? Who made Rook? What if his key stops? Are there other trains, with other conductors? Is there something the Hush can't cross? Who are you? And why does the Hush know your face? I don't know yet. I won't make it up. But I will find out."
+  },
+  {
+   "image": "art/p/p22.png",
+   "box": "none",
+   "alt": "Your Ticket A ticket for the last train, to fill in: passenger, from, to the next light, steps I counted. Hold the bar. R. Fill in your ticket. Write your name, and where you got on. Count its steps on your next ride. Keep the ticket in this book. Rook checks tickets every night. Thank you for riding. Hold the bar."
+  }
+ ]
+}

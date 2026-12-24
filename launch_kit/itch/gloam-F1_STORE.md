@@ -1,0 +1,47 @@
+# gloam-F1 "The Last Train Field Guide" - store kit (format F: lore / guide book, pilot)
+Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
+Files: dist/gloam-F1.pdf (24 pages: cover, 22 guide pages, back), dist/gloam-F1.epub (fixed layout, epubcheck VALID),
+dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample pages). Rebuild: see product.json.
+
+## Title / subtitle
+- Title: The Last Train Field Guide
+- Subtitle: Rook, the Hush, and how to get home
+- JA (later): ラスト・トレイン フィールドガイド - ルークとハッシュ、そして家に帰る方法
+
+## Short description (itch, <= 100 chars)
+Rook's own guide to Gloamrun: the Hush, its one rule, the last train, and the clues nobody has solved.
+
+## Description
+In Gloamrun, the night never ends. One last train runs from light to light - and its conductor, Rook, wrote you a guide.
+
+Inside:
+- The land: Gloamrun, the last train, Kesmoor, the Long Back, the first morning
+- Rook: his fact file, his honest key, what he believes, and what his words really mean
+- The Hush: its face up close, what it can and can't do, and THE ONE RULE (it only moves when the lamp blinks)
+- Get Home in 7 Steps, and field notes on Night One
+- Nobody Knows Yet: the big open questions of Gloamrun
+- Your Ticket: a page to fill in for your next ride
+
+22 full-color pages with stills from the Gloamrun films (Lanternfold Studio). Simple English. PDF + EPUB.
+"I don't know yet. I won't make it up. But I will find out." - Rook
+
+## Tags (itch allows 10)
+lore, guide, art-book, horror, creepy-cute, monster, train, gloamrun, english-learning, kids-friendly-spooky
+
+## Price (PRICING.md: F lore/guide $4.99-6.99; pilots alternate - C1 was free + suggested, so F1 tests a minimum price)
+- itch.io: minimum $4.99 (paid; tests whether Gloamrun fans pay for lore). Pair it on the itch page with the free gloam-C1
+  webtoon (free door -> paid guide) and list both in one itch collection "Gloamrun books".
+- If < 1 payer per 300 page views after 14 days: drop to $2.99 minimum once (PRICING.md rule), then judge.
+- Later: BOOTH 600 JPY; KDP fixed-layout ebook $4.99 (AI-content declaration needed).
+
+## Free sample pages (post on Gloamrun TikTok / Instagram / YouTube community, 1 per day)
+1. dist/samples/sample1_gloamrun.jpg - p3 "Gloamrun" (the world in one page)
+2. dist/samples/sample2_the_one_rule.jpg - p16 "The One Rule" + lamp diagram (the hook; works as a carousel)
+3. dist/samples/sample3_nobody_knows_yet.jpg - p21 "Nobody Knows Yet" (comment bait: likeability test)
+Post text: "Rook wrote a field guide. 22 pages of Gloamrun lore: <itch link>?s=book-gloam-F1 #gloamrun #lore"
+Post question (likeability test): "Which question do you want answered first?" (reply with a number 1-6)
+
+## Links (carry ?s=book-gloam-F1 so readers are counted as src-book-gloam-F1)
+- In the book (back page): ranta46.github.io/TheHush/?s=book-gloam-F1 (Gloamrun game)
+- itch page link to the game: https://ranta46.github.io/TheHush/?s=book-gloam-F1
+- itch page link to the webtoon: gloam-C1 itch page (owner adds the URL after upload)

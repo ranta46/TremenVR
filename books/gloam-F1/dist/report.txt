@@ -1,0 +1,2 @@
+fixed layout: 24 pages at 1400x2000 (cover + 22 + back)
+text: 1245 words, 225 sentences, 5.5 words/sentence, long words: Passengers, conductors

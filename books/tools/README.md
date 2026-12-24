@@ -46,3 +46,9 @@ subtitle bar at y ~1385-1555 of 1080x1920; crop panels to y 370(420)-1375, or 37
 Reader PDF/EPUB now use one page per panel (title card joined to panel 1, end card to the last), so bubbles are never cut;
 Webtoon Canvas slices (800x1280 JPG) go to dist/canvas/. Bubbles drawn in the art: put their text in panel "speech" so the
 readability report counts it. Balance bubble lines (narrowest box with the same line count) or 1-word last lines appear.
+
+gloam-F1 (2026-12-24, lore book as designed "picture" pages): compose each page yourself (art/make_art.py Page class) and pass it as
+box "none" + "alt" (all text on the page) so EPUB alt + readability still work. Lessons: 2-pass layout - build once, measure free height,
+rebuild with the first photo taller (cap ~380 px) so no page has an empty bottom; a prebaked 1600x2560 cover is cropped to the page ratio
+in the PDF (0.7 vs 0.625 = ~137 px off top and bottom) - keep frame and text inside; word marks ("NOT TRUE") need a wider marker column;
+the 2D-era films (1-28) look different from the 3D films (29+) - use 3D frames only for character consistency.

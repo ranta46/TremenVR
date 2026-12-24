@@ -8,6 +8,7 @@ Usage:
 
 Input: books/<id>/book.json (paths relative to books/<id>/). Kinds:
   "picture"  fixed-layout EPUB3 (+ landscape spreads) + PDF. pages[]: {image, text, box, fit, bg, color}
+             "alt": text drawn in the art (designed pages, e.g. a lore guide) -> EPUB alt + readability report.
              box: bottom | top | overlay-bottom | overlay-top | none | text (text-only page)
   "comic"    fixed-layout EPUB3 + PDF. pages[] as picture, or {"strip": {title, panels:[{image, caption}]}}
              (4-panel strip composed on one page). Panel "alt": dialogue drawn in the art
@@ -149,6 +150,7 @@ class Ctx:
 def compose_page(ctx, pg, W, H, n):
     box = pg.get("box", "bottom" if pg.get("text") else "none")
     text = check_text(pg.get("text", ""), f"page {n}")
+    check_text(pg.get("alt", ""), f"page {n} alt")
     bg = hexc(pg.get("bg"), (24, 22, 40)); color = hexc(pg.get("color"), (250, 246, 236))
     size = pg.get("size", H * 0.048); mins = pg.get("min", H * 0.028); key = pg.get("font", "body")
     if box == "text":
@@ -348,7 +350,7 @@ def build_fixed(ctx):
     ims = [im.convert("RGB") for _, im in pages]
     ims[0].save(pdf, "PDF", resolution=300, save_all=True, append_images=ims[1:], title=b["title"], author=b.get("author", "Lanternfold Studio"))
     # EPUB fixed layout
-    ctx._imgs = []; items = []; texts = [""] + [pg.get("text", "") or " ".join(p.get("caption", "") or p.get("alt", "") for p in pg.get("strip", {}).get("panels", [])) for pg in b["pages"]] + [""]
+    ctx._imgs = []; items = []; texts = [""] + [pg.get("text", "") or pg.get("alt", "") or " ".join(p.get("caption", "") or p.get("alt", "") for p in pg.get("strip", {}).get("panels", [])) for pg in b["pages"]] + [""]
     spreads = b.get("spreads", b["kind"] == "picture")
     for k, (name, im) in enumerate(pages):
         fn = "cover.jpg" if name == "cover" else f"{name}.jpg"
@@ -584,7 +586,7 @@ def build(root):
     else: raise BookError(f"unknown kind {kind}")
     compose_cover(ctx, 1600, 2560).save(os.path.join(ctx.dist, "cover_1600x2560.png"))
     compose_cover(ctx, 630, 500, itch=True).save(os.path.join(ctx.dist, "itch_630x500.png"))
-    texts = [p.get("text", "") for p in book.get("pages", [])] + [p for c in book.get("chapters", []) for p in c.get("paras", [])] + \
+    texts = [p.get("text", "") or p.get("alt", "") for p in book.get("pages", [])] + [p for c in book.get("chapters", []) for p in c.get("paras", [])] + \
             [x.get("caption", "") + " " + x.get("say", "") + " " + x.get("speech", "") for e in book.get("episodes", []) for x in e["panels"]] + \
             [x.get("caption", "") or x.get("alt", "") for p in book.get("pages", []) for x in p.get("strip", {}).get("panels", [])]
     ctx.report.append("text: " + readability(texts))
