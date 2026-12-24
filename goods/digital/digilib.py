@@ -18,10 +18,21 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 PRESETS = {
     "draft":    {"phone": [(585, 1266)], "desktop": [(960, 540)], "story": [(540, 960)], "icon": 256},
-    "standard": {"phone": [(1170, 2532)], "desktop": [(1920, 1080)], "story": [(1080, 1920)], "icon": 1024},
-    "max":      {"phone": [(1170, 2532), (1290, 2796)], "desktop": [(1920, 1080), (2560, 1440), (3840, 2160)],
-                 "story": [(1080, 1920)], "icon": 1024},
+    "standard": {"phone": [(1170, 2532), (1080, 2400)], "desktop": [(1920, 1080)], "story": [(1080, 1920)], "icon": 1024},
+    "max":      {"phone": [(1290, 2796), (1440, 3200)], "desktop": [(2560, 1440), (3840, 2160)],
+                 "story": [(1440, 2560)], "icon": 1024},
 }
+# v1.1.0: standard adds the common Android size 1080x2400 (Pixel / Galaxy class, 20:9).
+# draft + max write to masters/<preset>/<ip>/ (draft is git-ignored); standard writes the store files in <ip>/.
+VERSION = "1.1.0"
+
+def outdir(ip, preset):
+    base = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(base, ip) if preset == "standard" else os.path.join(base, "masters", preset, ip)
+
+def stable_seed(name, mod=97):
+    """deterministic per-name seed (Python's hash() is randomised per process -> v1.0 icons changed on every build)"""
+    return sum((i + 1) * ord(ch) for i, ch in enumerate(name)) % mod
 FONT_BLACK = "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
 
 def preset_from_argv(argv):

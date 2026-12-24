@@ -1,2 +1,3 @@
 # Changelog - Lanternfold wallpaper + icon packs
+- 1.1.0 (2026-12-24) Updated edition: app-icon symbols ~19 % bigger (easy to read at real home-screen size); NEW Android wallpapers 1080x2400 for every phone design (3 per IP); fixed a 1-px light line at the bottom edge of 4 Gloamrun wallpapers; reproducible builds (build.py presets, qa.py, masters/max up to 4K). / アップデート版：アプリアイコンの記号を約19％大きく（実際のホーム画面サイズで見やすく）、全スマホ壁紙に Android 1080x2400 版を追加（各IP 3枚）、Gloamrun 壁紙4枚の下端1pxの線を修正、再現可能なビルド（プリセット・QA・4Kまでのマスター）。
 - 1.0.0 (2026-12-24) First edition: per IP 3 phone + 1 story + 2 desktop wallpapers, 13 app icons + 1 avatar. / 初版：各IP スマホ壁紙3・ストーリー1・PC壁紙2、アプリアイコン13＋アバター1。

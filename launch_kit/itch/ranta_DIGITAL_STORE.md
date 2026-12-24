@@ -1,7 +1,7 @@
 # Ranta Wallpaper + Icon Pack (X4) - store kit
-Files: wallpapers/ (phone 1170x2532 x3, story 1080x1920 x1, desktop 1920x1080 x2), icons/ (13 app icons 1024x1024 + avatar).
-Download zip: TremenVR/goods/digital/dist/ranta_wallpaper_icon_pack_v1.0.0.zip (has README_how_to_use.txt EN/JA: iPhone Shortcuts / Android launcher steps + personal-use licence).
-Bundle (all 3 IPs): TremenVR/goods/digital/dist/lanternfold_3_pack_bundle_v1.0.0.zip. Check: TremenVR/goods/digital/ranta/check_ranta.jpg (safe zones, icons at 60 px, home-screen mock). Rebuild: `python3 make_digital.py --preset standard` (max preset adds 1290x2796 + 2560x1440 + 3840x2160).
+Version 1.1.0 (updated edition, see ../CHANGELOG.md). Files: wallpapers/ (iPhone 1170x2532 x3, Android 1080x2400 x3, story 1080x1920 x1, desktop 1920x1080 x2), icons/ (13 app icons 1024x1024 + avatar).
+Download zip: TremenVR/goods/digital/dist/ranta_wallpaper_icon_pack_v1.1.0.zip (has README_how_to_use.txt EN/JA: iPhone Shortcuts / Android launcher steps + personal-use licence).
+Bundle (all 3 IPs): TremenVR/goods/digital/dist/lanternfold_3_pack_bundle_v1.1.0.zip. Check: TremenVR/goods/digital/ranta/check_ranta.jpg (safe zones, icons at 60 px, home-screen mock). Rebuild: `cd goods/digital && python3 build.py --all` (store files + masters/max up to 4K + qa.py + zips).
 Status: READY (assets only). Nothing is uploaded, no account was made: the OWNER uploads on launch day (launch_kit/README.md B1 itch, B3 BOOTH).
 Cover/screens for the store page: use TremenVR/goods/digital/ranta/check_ranta.jpg crops or the phone wallpapers; itch cover 630x500 can be cut from the desktop wallpaper.
 Canon: Ranta/Hoshi drawn only by ranta_engine.draw_ranta / draw_hoshi (geometry unchanged), world = canon night rooftop at scale. Silent: no words on the art. Paper lantern easter egg hidden in every wallpaper.
@@ -11,8 +11,8 @@ Canon: Ranta/Hoshi drawn only by ranta_engine.draw_ranta / draw_hoshi (geometry 
 - JA: ランタ 壁紙＋アイコンパック
 
 ## Description
-- EN: Bring Ranta, the tiny shy lantern, to your phone and desktop. 6 cozy night-rooftop wallpapers (phone, story, desktop) with Hoshi the star, and 13 warm app icons + 1 avatar. A little light for every screen. Original character by Lanternfold Studio.
-- JA: 灯りを分けてくれる、ちょっと臆病なちいさなランタン「ランタ」をスマホとPCに。相棒の星ホシと過ごす夜の屋上の壁紙6枚（スマホ・ストーリー・PC）と、あたたかいアプリアイコン13種＋アバター1種。どの画面にも小さな灯りを。Lanternfold Studio のオリジナルキャラクターです。
+- EN: Bring Ranta, the tiny shy lantern, to your phone and desktop. 6 cozy night-rooftop wallpapers (phone, story, desktop) with Hoshi the star, and 13 warm app icons + 1 avatar. A little light for every screen. Original character by Lanternfold Studio. Android 1080x2400 versions of every phone wallpaper included. Updated edition v1.1.0: bigger, easier-to-read icon symbols.
+- JA: 灯りを分けてくれる、ちょっと臆病なちいさなランタン「ランタ」をスマホとPCに。相棒の星ホシと過ごす夜の屋上の壁紙6枚（スマホ・ストーリー・PC）と、あたたかいアプリアイコン13種＋アバター1種。どの画面にも小さな灯りを。Lanternfold Studio のオリジナルキャラクターです。 スマホ壁紙はすべて Android（1080x2400）版も同梱。v1.1.0 アップデート版：アイコンの記号が大きく見やすくなりました。
 
 ## Tags
 wallpaper, phone wallpaper, iPhone wallpaper, app icons, icon pack, aesthetic, cozy, night, lantern, cute, kawaii, Ranta, Hoshi, original character, Lanternfold Studio, 壁紙, スマホ壁紙, ロック画面, アイコン, ホーム画面, かわいい, ゆるい, ランタン, 夜空

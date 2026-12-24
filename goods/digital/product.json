@@ -1,5 +1,19 @@
-{"id": "digital-packs-X4", "kind": "wallpaper + phone icon packs (Ranta, Plink, Gloamrun)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
- "source": ["digilib.py", "ranta/make_digital.py", "plink/make_digital.py", "gloamrun/make_digital.py", "../../ranta/ranta_engine.py", "../line/ranta/make_stickers.py", "../line/plink/make_stickers.py", "TheHush/film_kit/gloamrun_engine.py (repo next to TremenVR)"],
- "build": "for ip in ranta plink gloamrun; do python3 goods/digital/$ip/make_digital.py --preset standard; python3 goods/digital/check.py $ip; done; python3 goods/digital/package.py",
- "presets": {"draft": "half size (layout checks)", "standard": "phone 1170x2532, story 1080x1920, desktop 1920x1080, icons 1024", "max": "adds phone 1290x2796, desktop 2560x1440 + 3840x2160"},
- "stores": {"itch": "not uploaded", "booth": "not uploaded"}}
+{
+ "id": "digital-packs-X4",
+ "kind": "wallpaper + phone icon packs (Ranta, Plink, Gloamrun) + 3-IP bundle",
+ "version": "1.1.0",
+ "preset": "standard (store files) + max (masters/max)",
+ "date": "2026-12-24",
+ "source": ["digilib.py (presets, glyphs, helpers)", "ranta/make_digital.py (TremenVR/ranta/ranta_engine.py)", "plink/make_digital.py (goods/line/plink/make_stickers.py drawing)", "gloamrun/make_digital.py (TheHush/film_kit/gloamrun_engine.py, repo next to TremenVR)"],
+ "build": "cd goods/digital && python3 build.py --all   (or: python3 build.py --preset draft|standard|max [ip ...])",
+ "presets": {
+  "draft": "half size layout check -> masters/draft (git-ignored)",
+  "standard": "store files in <ip>/: iPhone 1170x2532 + Android 1080x2400 (x3 each), story 1080x1920, desktop 1920x1080 (x2), 13 icons + avatar 1024",
+  "max": "masters/max/<ip>/: phone 1290x2796 + 1440x3200, story 1440x2560, desktop 2560x1440 + 3840x2160, icons 1024"
+ },
+ "outputs": ["<ip>/wallpapers/*.png", "<ip>/icons/*.png", "<ip>/check_<ip>.jpg", "contact_sheet_digital.jpg", "dist/<ip>_wallpaper_icon_pack_v1.1.0.zip", "dist/lanternfold_3_pack_bundle_v1.1.0.zip", "masters/max/"],
+ "qa": {"tool": "qa.py (size/RGB/flat/border seam/icon corners/clock zone/taskbar)", "standard": "source/qa_standard.json", "max": "source/qa_masters_max.json"},
+ "compare": "compare_v10_v11.jpg (compare.py)",
+ "why_this_update": "icons were hard to read at real home-screen size (glyph 36-40 % of the icon); Android buyers had to crop iPhone wallpapers; Gloamrun had a 1-px light line at the bottom edge of 4 wallpapers; icon star seeds were random per build (not reproducible)",
+ "stores": {"itch": "not uploaded", "booth": "not uploaded"}
+}

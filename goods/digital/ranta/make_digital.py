@@ -142,10 +142,10 @@ ICON_MOOD = {"phone": "grin", "messages": "smile", "camera": "o", "photos": "smi
 
 def icon(name, N):
     img = D.vgrad(N, N, [(0, (20, 24, 66)), (0.75, (44, 40, 92)), (1, (86, 60, 110))])
-    D.stars(img, 14, N * .06, N * .5, seed=hash(name) % 97, smin=N / 600, smax=N / 260)
-    g = D.glyph(name, int(N * .36), (1, .86, .58), outline=(.23, .14, .16), ow=.035)
-    D.add_glow(img, N * .5, N * .26, N * .28, (255, 190, 100), 0.3)
-    img.alpha_composite(g, (int(N * .32), int(N * .08)))
+    D.stars(img, 14, N * .06, N * .5, seed=D.stable_seed(name), smin=N / 600, smax=N / 260)
+    g = D.glyph(name, int(N * .43), (1, .86, .58), outline=(.23, .14, .16), ow=.035)   # v1.1: .36 -> .43 (legible at 60 px)
+    D.add_glow(img, N * .5, N * .26, N * .30, (255, 190, 100), 0.32)
+    img.alpha_composite(g, (int(N * .285), int(N * .045)))
     # little Ranta stands under the glyph (bottom centre stays inside the squircle mask)
     lay = Image.new("RGBA", (N, int(N * 1.6)), (0, 0, 0, 0))
     sc = N / 1024 * 0.86
@@ -162,7 +162,7 @@ def avatar(N):
     return img
 
 if __name__ == "__main__":
-    P = D.PRESETS[D.preset_from_argv(sys.argv)]; out = lambda *p: os.path.join(HERE, *p)
+    PRE = D.preset_from_argv(sys.argv); P = D.PRESETS[PRE]; OUT = D.outdir("ranta", PRE); out = lambda *p: os.path.join(OUT, *p)
     made = {"phone": [], "desktop": [], "story": [], "icons": []}
     for (w, h) in P["phone"]:
         for v in ("glow", "wish", "pattern"):

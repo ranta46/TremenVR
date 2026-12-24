@@ -75,7 +75,7 @@ def trestle(img, rail, k, kind):
     wood = (40, 30, 34, 255) if kind == "night" else (80, 56, 52, 255)
     # the gorge under the line (mist fading to dark), so the trestle stands over depth
     top, bot = ((34, 26, 50), (8, 7, 14)) if kind == "night" else ((150, 104, 120), (60, 42, 64))
-    gz = D.vgrad(W, max(1, int(H - rail)), [(0, top), (1, bot)]); img.alpha_composite(gz, (0, int(rail)))
+    gz = D.vgrad(W, max(1, H - int(rail)), [(0, top), (1, bot)]); img.alpha_composite(gz, (0, int(rail)))   # v1.1: was int(H - rail) -> 1-px sky line at the bottom edge
     d = ImageDraw.Draw(img)
     x = 0
     while x < W + 320 * k:
@@ -178,9 +178,9 @@ def icon(name, N):
     D.stars(img, 12, N * .04, N * .45, seed=len(name) * 7, smin=N / 650, smax=N / 280)
     hz = name in HUSH_ICONS
     gcol = tuple(v / 255 for v in (G.PALE if hz else G.BRASS))
-    g = D.glyph(name, int(N * .38), gcol, outline=tuple(v / 255 for v in G.INK), ow=.035)
-    D.add_glow(img, N * .5, N * .27, N * .27, G.RIM if hz else (255, 196, 110), 0.28)
-    img.alpha_composite(g, (int(N * .31), int(N * .08)))
+    g = D.glyph(name, int(N * .43), gcol, outline=tuple(v / 255 for v in G.INK), ow=.035)   # v1.1: .38 -> .43
+    D.add_glow(img, N * .5, N * .26, N * .29, G.RIM if hz else (255, 196, 110), 0.30)
+    img.alpha_composite(g, (int(N * .285), int(N * .045)))
     if hz:
         hush(img, sc=N / 1024 * .95, x=N * .5, y=N * .81, hand="shh", eye=1.0)
     else:
@@ -196,7 +196,7 @@ def avatar(N):
     return img
 
 if __name__ == "__main__":
-    P = D.PRESETS[D.preset_from_argv(sys.argv)]; out = lambda *p: os.path.join(HERE, *p)
+    PRE = D.preset_from_argv(sys.argv); P = D.PRESETS[PRE]; OUT = D.outdir("gloamrun", PRE); out = lambda *p: os.path.join(OUT, *p)
     made = []
     for (w, h) in P["phone"]:
         for v in ("hush", "dawn", "longback"):

@@ -126,8 +126,8 @@ def icon(name, N, k):
     s, c = surface(N, N)
     bg(c, N, N, light, col, cy=.0, r=1.1)
     img = M.to_pil(s)
-    g = D.glyph(name, int(N * .4), (1, 1, 1), outline=M.INK, ow=.05)
-    img.alpha_composite(g, (int(N * .3), int(N * .08)))
+    g = D.glyph(name, int(N * .46), (1, 1, 1), outline=M.INK, ow=.05)   # v1.1: .40 -> .46
+    img.alpha_composite(g, (int(N * .27), int(N * .055)))
     s2, c2 = surface(N, N)
     c2.arc(N * .5, N * .8, N * .2, 0, 7); c2.set_source_rgba(1, 1, 1, .55); c2.fill()
     plink_at(c2, N * .5, N * .78, N * .15, cheeks=.4, **{"baton": "side", "left": "down", **ICON_POSE[name]})
@@ -141,7 +141,7 @@ def avatar(N):
     return M.to_pil(s)
 
 if __name__ == "__main__":
-    P = D.PRESETS[D.preset_from_argv(sys.argv)]; out = lambda *p: os.path.join(HERE, *p)
+    PRE = D.preset_from_argv(sys.argv); P = D.PRESETS[PRE]; OUT = D.outdir("plink", PRE); out = lambda *p: os.path.join(OUT, *p)
     made = []
     for (w, h) in P["phone"]:
         for v in ("pop", "parade", "pattern"):
