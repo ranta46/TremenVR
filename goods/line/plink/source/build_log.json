@@ -1,0 +1,166 @@
+{
+ "preset": "standard",
+ "layout": "compact",
+ "stickers": {
+  "01": {
+   "name": "hi",
+   "body_share": 0.607
+  },
+  "02": {
+   "name": "pop_it",
+   "body_share": 0.575
+  },
+  "03": {
+   "name": "good_morning",
+   "body_share": 0.585
+  },
+  "04": {
+   "name": "good_night",
+   "body_share": 0.582
+  },
+  "05": {
+   "name": "thank_you",
+   "body_share": 0.581
+  },
+  "06": {
+   "name": "ok",
+   "body_share": 0.58
+  },
+  "07": {
+   "name": "yes",
+   "body_share": 0.567
+  },
+  "08": {
+   "name": "love_it",
+   "body_share": 0.587
+  },
+  "09": {
+   "name": "sorry",
+   "body_share": 0.584
+  },
+  "10": {
+   "name": "no_no_no",
+   "body_share": 0.49
+  },
+  "11": {
+   "name": "wow",
+   "body_share": 0.58
+  },
+  "12": {
+   "name": "question",
+   "body_share": 0.691
+  },
+  "13": {
+   "name": "hm",
+   "body_share": 0.59
+  },
+  "14": {
+   "name": "told_you",
+   "body_share": 0.579
+  },
+  "15": {
+   "name": "one_more_parade",
+   "body_share": 0.524
+  },
+  "16": {
+   "name": "on_fire",
+   "body_share": 0.583
+  },
+  "17": {
+   "name": "so_close",
+   "body_share": 0.579
+  },
+  "18": {
+   "name": "lets_parade",
+   "body_share": 0.576
+  },
+  "19": {
+   "name": "see_you",
+   "body_share": 0.581
+  },
+  "20": {
+   "name": "oops",
+   "body_share": 0.565
+  },
+  "21": {
+   "name": "hurry",
+   "body_share": 0.548
+  },
+  "22": {
+   "name": "so_tired",
+   "body_share": 0.558
+  },
+  "23": {
+   "name": "snack_time",
+   "body_share": 0.58
+  },
+  "24": {
+   "name": "tea_time",
+   "body_share": 0.536
+  },
+  "25": {
+   "name": "so_cold",
+   "body_share": 0.576
+  },
+  "26": {
+   "name": "merry_christmas",
+   "body_share": 0.53
+  },
+  "27": {
+   "name": "happy_new_year",
+   "body_share": 0.503
+  },
+  "28": {
+   "name": "happy_birthday",
+   "body_share": 0.522
+  },
+  "29": {
+   "name": "congrats",
+   "body_share": 0.534
+  },
+  "30": {
+   "name": "you_can_do_it",
+   "body_share": 0.473
+  },
+  "31": {
+   "name": "hugs",
+   "body_share": 0.574
+  },
+  "32": {
+   "name": "peek",
+   "body_share": 0.705
+  },
+  "33": {
+   "name": "whoa",
+   "body_share": 0.524
+  },
+  "34": {
+   "name": "got_it",
+   "body_share": 0.583
+  },
+  "35": {
+   "name": "haha",
+   "body_share": 0.578
+  },
+  "36": {
+   "name": "miss_you",
+   "body_share": 0.579
+  },
+  "37": {
+   "name": "unstoppable",
+   "body_share": 0.517
+  },
+  "38": {
+   "name": "team",
+   "body_share": 0.423
+  },
+  "39": {
+   "name": "so_clean",
+   "body_share": 0.587
+  },
+  "40": {
+   "name": "bye",
+   "body_share": 0.563
+  }
+ }
+}

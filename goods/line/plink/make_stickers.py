@@ -5,7 +5,8 @@ paintbrush baton with red tip in the right hand. Only the FACE / ARM states are 
 flat, glance, smile + sticker moods happy, closed, wink, heart, star, teary, determined). Residents use the game's drawMember look.
 Words: simple English only (canon), Fredoka Bold (the game's font, OFL).
 Output: stickers/01.png .. 40.png (370x320, transparent, 10 px margin), main.png 240x240, tab.png 96x74.
-Usage: python3 make_stickers.py [ids...]
+Usage: python3 make_stickers.py [ids...] [--preset draft|standard|max] [--v10 --out DIR]
+v1.1.0: compact word layout (words tuck over the drips), 20 Easy -> Oops!, 33 Waiting -> Whoa... (spiral eyes), presets + masters + body-share QA.
 """
 import os, sys, math, random
 import numpy as np
@@ -370,8 +371,8 @@ SPECS = [
  S("lets_parade", P(eyes="happy", mouth="grin", baton="up", left="down", rot=.12), back=lambda c: (hlines(c, 120, 330, [560, 680, 800]), note(c, 1250, 330, 60), note(c, 1150, 230, 42, PINK)),
    w=[("Let's parade!", 750, BOTW, 170, GREEN, 0)]),
  S("see_you", P(eyes="wink", mouth="grin", left="wave", rot=.07), w=[("See you!", 750, BOTW, 190, BLUE, 0)]),
- S("easy", P(eyes="flat", mouth="smirk", baton="side", left="front", lx=.08), front=lambda c: (sparkle(c, 1240, 300, 36), sparkle(c, 1300, 430, 22)),
-   w=[("Easy.", 750, BOTW, 210, VIOLET, 0)]),
+ S("oops", P(eyes="wink", mouth="tongue", baton="down", left="up", rot=-.1, ly=.04, cheeks=.7), back=lambda c: (splat(c, 1180, 980, 90, BLUE, 7), splat(c, 330, 420, 45, PINK, 8)), front=lambda c: drop(c, 1040, 330, 42),
+   w=[("Oops!", 750, BOTW, 210, BLUE, -4)]),
  S("hurry", P(eyes="shock", mouth="wavy", baton="up", left="up", rot=.2, x=X + 60), back=lambda c: hlines(c, 120, 360, [520, 650, 780]), front=lambda c: (drop(c, 1230, 620, 40), drop(c, 440, 360, 34)),
    w=[("Hurry!", 750, BOTW, 210, ORANGE, -4)]),
  S("so_tired", P(eyes="flat", mouth="wavy", baton="down", left="down", sq=.82, rot=-.05, cheeks=.2), front=lambda c: drop(c, 1060, 420, 40),
@@ -395,8 +396,8 @@ SPECS = [
  S("hugs", P(eyes="closed", mouth="smile", left="open", baton="open", sq=1.02, cheeks=.7), front=lambda c: (heart(c, 300, 300, 60, rot=-.3), heart(c, 1200, 280, 80, rot=.3)),
    w=[("Hugs!", 750, BOTW, 210, PINK, 0)]),
  S("peek", P(eyes="open", mouth="smile", lx=.09, ly=.03, rot=.12, left="none", baton="front"), crop=890),
- S("waiting", P(eyes="glance", mouth="flat", baton="down", left="down", cheeks=.2), front=lambda c: (sparkle(c, 1200, 330, 28, (.85, .85, .9))),
-   w=[("Waiting...", 750, BOTW, 180, BLUE, 0)]),
+ S("whoa", P(eyes="spiral", mouth="wavy", baton="down", left="up", rot=.1, hat="fly", cheeks=.3), front=lambda c: (sparkle(c, 330, 330, 46), sparkle(c, 1180, 250, 40, PINK), sparkle(c, 1280, 470, 30, BLUE), sparkle(c, 290, 560, 26, GREEN)),
+   w=[("Whoa...", 750, BOTW, 200, VIOLET, 0)]),
  S("got_it", P(eyes="open", mouth="grin", baton="up", left="front"), front=lambda c: check(c, 1260, 470, 110), w=[("Got it!", 750, BOTW, 200, GREEN, 0)]),
  S("haha", P(eyes="happy", mouth="laugh", baton="side", left="front", rot=-.08, sq=.96), front=lambda c: (drop(c, 470, 560, 34), drop(c, 1030, 560, 34), burst(c, 750, 620, 460, 540, 5, 210, 330, 14)),
    w=[("Haha!", 1240, 860, 200, ORANGE, -8)]),
@@ -433,6 +434,8 @@ def fit(img, w, h, margin):
     out = Image.new("RGBA", (w, h), (0, 0, 0, 0)); out.alpha_composite(im, ((w - im.width) // 2, (h - im.height) // 2))
     return out
 
+LAYOUTS = {"v10": {}, "compact": {1180: 1060, 1120: 1035, 1275: 1180, 1290: 1200}}   # v1.1: words tuck over the drips
+LAYOUT = "compact"
 def render(sp):
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, CW, CH + 200); c = cairo.Context(s)
     c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
@@ -440,21 +443,49 @@ def render(sp):
     plink(c, **sp["pl"])
     if sp["front"]: c.set_line_cap(cairo.LINE_CAP_ROUND); sp["front"](c)
     img = to_pil(s)
-    for w in sp["w"]: words(img, *w)
+    lay = LAYOUTS[LAYOUT]
+    for w in sp["w"]:
+        w = list(w)
+        if w[1] == 750: w[2] = lay.get(w[2], w[2])          # only bottom word rows move; side words stay
+        words(img, *w)
     if sp["crop"]:
         img = img.crop((0, 0, CW, sp["crop"])); d = ImageDraw.Draw(img); bb = img.getbbox(); ext = sp.get("bar", 120)
         d.rounded_rectangle((bb[0] - ext, img.height - 40, bb[2] + ext, img.height - 2), radius=16, fill=(255, 210, 63, 255), outline=INK8 + (255,), width=10)
     return outline(img)
 
+def body_share(sp, img, w=370, h=320, margin=10):
+    """QA metric: Plink body height (drip body + hat excluded, R * 2.15 * sq) in final sticker px / sticker height"""
+    bb = img.getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox()
+    k = min((w - 2 * margin) / (bb[2] - bb[0]), (h - 2 * margin) / (bb[3] - bb[1]))
+    pl = sp["pl"]; return pl["R"] * 2.15 * pl.get("sq", 1.0) * k / h
+
+PRESETS = {"draft": dict(masters=None), "standard": dict(masters=2), "max": dict(masters="native")}
+
 if __name__ == "__main__":
-    os.makedirs(OUT, exist_ok=True)
-    ids = [int(a) for a in sys.argv[1:]] or list(range(1, len(SPECS) + 1))
+    import argparse, json
+    ap = argparse.ArgumentParser(); ap.add_argument("ids", nargs="*", type=int); ap.add_argument("--preset", default="standard", choices=PRESETS)
+    ap.add_argument("--v10", action="store_true", help="v1.0 word layout (for side-by-side / QA only)"); ap.add_argument("--out", default=OUT)
+    a = ap.parse_args(); pr = PRESETS[a.preset]
+    if a.v10: LAYOUT = "v10"
+    os.makedirs(a.out, exist_ok=True)
+    ids = a.ids or list(range(1, len(SPECS) + 1))
     assert len(SPECS) == 40, len(SPECS)
+    log = {}
     for i in ids:
-        sp = SPECS[i - 1]
-        fit(render(sp), 370, 320, 10).save(os.path.join(OUT, f"{i:02d}.png"), optimize=True)
-        print(i, sp["name"])
-    if not sys.argv[1:]:
+        sp = SPECS[i - 1]; big = render(sp)
+        fit(big, 370, 320, 10).save(os.path.join(a.out, f"{i:02d}.png"), optimize=True)
+        log[f"{i:02d}"] = {"name": sp["name"], "body_share": round(body_share(sp, big), 3)}
+        if pr["masters"] and not a.v10:
+            md = os.path.join(HERE, "masters", a.preset); os.makedirs(md, exist_ok=True)
+            if pr["masters"] == 2: fit(big, 740, 640, 20).save(os.path.join(md, f"{i:02d}.png"), optimize=True)
+            else: big.crop(big.getchannel("A").getbbox()).save(os.path.join(md, f"{i:02d}.png"), optimize=True)
+        print(i, sp["name"], log[f"{i:02d}"]["body_share"])
+    if not a.v10:
+        os.makedirs(os.path.join(HERE, "source"), exist_ok=True)
+        json.dump({"preset": a.preset, "layout": LAYOUT, "stickers": log}, open(os.path.join(HERE, "source", "build_log.json"), "w"), indent=1)
+    else:
+        json.dump(log, open(os.path.join(a.out, "build_log.json"), "w"), indent=1)
+    if not a.ids and not a.v10:
         main = S("main", P(eyes="happy", mouth="grin", baton="up", left="up"), back=lambda c: (splat(c, 330, 380, 70, PINK, 1), splat(c, 1180, 400, 60, BLUE, 2)))
         fit(render(main), 240, 240, 8).save(os.path.join(HERE, "main.png"), optimize=True)
         tab = S("tab", P(eyes="open", mouth="grin", left="none", baton="front"), crop=880); tab["bar"] = 10

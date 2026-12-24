@@ -1,0 +1,8 @@
+{"id": "line-plink-X2", "kind": "LINE sticker set (40 static + main + tab)", "ip": "Plink", "version": "1.1.0", "preset": "standard", "date": "2026-12-24",
+ "source": ["make_stickers.py (canonical Plink cairo geometry = paintparade plinkDraw; sticker specs = face/arm states + props + words; v1.1 compact word layout)", "Fredoka-Bold.ttf (game font, SIL OFL)", "source/build_log.json (layout + body share per sticker)"],
+ "build": "python3 make_stickers.py --preset standard && python3 make_stickers.py --preset max && python3 sheet.py check && python3 sheet.py dark && python3 qa.py",
+ "presets": {"draft": "store PNGs only (layout checks)", "standard": "370x320 store PNGs + masters/standard 740x640 (2x)", "max": "masters/max = native vector-render crop (~1400 px, lossless) for print, a larger future LINE spec or an animated set"},
+ "outputs": ["stickers/01-40.png 370x320", "main.png 240x240", "tab.png 96x74", "masters/<preset>/NN.png"],
+ "qa": {"metric": "qa.py / build_log: Plink body height (R*2.15*squash) / sticker height", "v1.0.0": 0.520, "v1.1.0": 0.564, "spec_failures": 0},
+ "changelog": "CHANGELOG.md",
+ "stores": {"line": "not uploaded (owner, launch day)"}}

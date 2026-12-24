@@ -1,9 +1,9 @@
-# LINE sticker set "Plink" (X2) - store kit
+# LINE sticker set "Plink" (X2, v1.1.0 = X9) - store kit
 Status: READY (assets only; the OWNER uploads on launch day, see launch_kit/README.md B2). Nothing is uploaded, no account was made.
 Files: stickers/01.png-40.png (370x320, transparent PNG, 10 px margin, < 1 MB each), main.png 240x240, tab.png 96x74.
-Check: contact_sheet_check.jpg (transparency grid) + contact_sheet_dark.jpg (dark chat theme). Rebuild: `pip install cairocffi && python3 make_stickers.py && python3 sheet.py check && python3 sheet.py dark`.
+Check: contact_sheet_check.jpg (transparency grid) + contact_sheet_dark.jpg (dark chat theme). Rebuild (updatable product v1.1.0, see product.json / CHANGELOG.md): `pip install cairocffi scipy && python3 make_stickers.py --preset standard && python3 make_stickers.py --preset max && python3 sheet.py check && python3 sheet.py dark && python3 qa.py`. Masters: masters/standard (740x640), masters/max (native).
 Upload zip on launch day: `mkdir up && cp stickers/*.png main.png tab.png up/ && cd up && zip ../plink_line.zip *.png`.
-Canon: Plink drawn with the canonical cairo geometry (paintparade marketing/plink.py sprite / index.html plinkDraw: drip body, rainbow gradient, tilted hat with pixel plume, paintbrush baton). Only face/arm states are extended for stickers. Canon lines used: "Pop it!" (#02), "One more parade!" (#15), "...hm." (#13), "Told you." (#14), "Easy." (#20), "On fire!", "So close!", "Unstoppable!", "So clean!", "Hurry!". Residents Bun, Petal, Scoop (game drawMember look) in #38 "Teamwork!" (belief: every colour gets its turn). Font: Fredoka Bold (the game's font, SIL OFL - allowed in commercial images).
+Canon: Plink drawn with the canonical cairo geometry (paintparade marketing/plink.py sprite / index.html plinkDraw: drip body, rainbow gradient, tilted hat with pixel plume, paintbrush baton). Only face/arm states are extended for stickers. Canon lines used: "Pop it!" (#02), "One more parade!" (#15), "...hm." (#13), "Told you." (#14), "On fire!", "So close!", "Unstoppable!", "So clean!", "Hurry!". Residents Bun, Petal, Scoop (game drawMember look) in #38 "Teamwork!" (belief: every colour gets its turn). Font: Fredoka Bold (the game's font, SIL OFL - allowed in commercial images).
 Re-check the LINE Creators Market guidelines on launch day (sizes, banned content, price list).
 
 ## Title (max 40 chars)
@@ -45,7 +45,7 @@ paint, rainbow, colorful, blob, parade, game, reaction, funny, cute, loud, yes, 
 - 17 so_close: So close!
 - 18 lets_parade: Let's parade!
 - 19 see_you: See you!
-- 20 easy: Easy.
+- 20 oops: Oops!
 - 21 hurry: Hurry!
 - 22 so_tired: So tired
 - 23 snack_time: Snack time!
@@ -58,7 +58,7 @@ paint, rainbow, colorful, blob, parade, game, reaction, funny, cute, loud, yes, 
 - 30 you_can_do_it: You can / do it!
 - 31 hugs: Hugs!
 - 32 peek: (no text)
-- 33 waiting: Waiting...
+- 33 whoa: Whoa...
 - 34 got_it: Got it!
 - 35 haha: Haha!
 - 36 miss_you: Miss you
