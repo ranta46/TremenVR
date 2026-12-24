@@ -67,7 +67,8 @@ W={
         +["puzzle-"+i+"-"+x for i in R(36,40) for x in ("start","done")]+["ch7-start","chapter-7-done","wind-catch","ch8-offer-view","ch8-pass-tap","ranta-tap","ranta-tap-pz","ranta-share"]
         +["puzzle-"+i+"-"+x for i in R(41,45) for x in ("start","done")]+["ch8-start","chapter-8-done","swap-tap","ch9-offer-view","ch9-pass-tap"]
         +["puzzle-"+i+"-"+x for i in R(46,50) for x in ("start","done")]+["ch9-start","chapter-9-done","bell-ring","frost-tap","ch10-offer-view","ch10-pass-tap"]
-        +["puzzle-"+i+"-"+x for i in R(51,55) for x in ("start","done")]+["ch10-start","chapter-10-done","shut-tap","lamp-lit","ch11-offer-view","ch11-pass-tap"],
+        +["puzzle-"+i+"-"+x for i in R(51,55) for x in ("start","done")]+["ch10-start","chapter-10-done","shut-tap","lamp-lit","ch11-offer-view","ch11-pass-tap"]
+        +["vote-open","vote-from-end"]+["vote-"+v for v in ("donut","icecream","candle","kettle","pie","toast","duck","pudding","popsicle","lunchbox","egg","bowl")],
  "w05": ["echo","face","follow","look-down","rise","storm","touch","whoa"]+["bell-"+i for i in R(0,12)]
         +["quit-at-"+p for p in ("menu","","edge","face","glow","rise","spiral","storm")]+["quit-at-echo-"+i for i in R(0,12)],
 }
