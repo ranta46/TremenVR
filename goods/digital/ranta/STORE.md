@@ -23,3 +23,8 @@ wallpaper, phone wallpaper, iPhone wallpaper, app icons, icon pack, aesthetic, c
 | itch.io | free + suggested $2 (door: Ranta pilot alternates with the paid packs) | min $4.99 (3 packs for ~2.5x one) | pay-what-you-want above the minimum; read average payment |
 | BOOTH | 300 JPY | 700 JPY | digital download item |
 Later: monthly new wallpaper = membership reward (REVENUE_STREAMS #8); free sample wallpaper on the game/book pages as a door (src-digital).
+
+## 日本語ストアテキスト（X7 仕上げ）
+- キャッチ: スマホとPCに、ランタのちいさなあかりを。夜の屋上の壁紙6枚＋アイコン13種＋アバター。
+- 価格: BOOTH 300円 ／ 3作品セット 700円（ダウンロード商品）。itch.io は無料＋おすすめ $2。個人利用のみ（README にJA/ENの使い方つき）。
+- SNS 投稿文（日本語）: ランタの壁紙＆アイコンパック。ホーム画面を夜の屋上に。#ランタ #スマホ壁紙 #アイコン

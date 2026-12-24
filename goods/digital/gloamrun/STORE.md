@@ -8,14 +8,14 @@ Canon: Rook / the Hush / the Long Back / the train only from gloamrun_engine (dr
 
 ## Title
 - EN: Gloamrun Wallpaper + Icon Pack - Rook and the Hush
-- JA: ゴーラムラン 壁紙＋アイコンパック ― Rookとthe Hush
+- JA: ゴーラムラン 壁紙＋アイコンパック ― ルークとハッシュ
 
 ## Description
 - EN: Shh. The night has a face. 6 wallpapers from Gloamrun (phone, story, desktop): the Hush rising behind Kesmoor, the last train, Rook the clockwork crow conductor, the Long Back sky whale and the first dawn. Plus 13 brass-and-night app icons + 1 avatar. By Lanternfold Studio.
-- JA: Shh. 夜には顔がある。ゴーラムランの壁紙6枚（スマホ・ストーリー・PC）：ケスムーアの向こうに立ち上がる the Hush、最後の列車、ぜんまい仕掛けのカラスの車掌 Rook、空クジラ the Long Back、そして9年ぶりの朝。真鍮と夜色のアプリアイコン13種＋アバター1種つき。Lanternfold Studio。
+- JA: Shh. 夜には顔がある。ゴーラムランの壁紙6枚（スマホ・ストーリー・PC）：ケスムーアの向こうに立ち上がるハッシュ、最後の列車、ぜんまい仕掛けのカラスの車掌ルーク、空クジラのロングバック、そして9年ぶりの朝。真鍮と夜色のアプリアイコン13種＋アバター1種つき。Lanternfold Studio。
 
 ## Tags
-wallpaper, phone wallpaper, dark wallpaper, app icons, icon pack, dark aesthetic, spooky, night train, crow, mask, whale, Gloamrun, Rook, the Hush, Lanternfold Studio, 壁紙, スマホ壁紙, ダーク, アイコン, ホーム画面, 夜, 列車, カラス
+wallpaper, phone wallpaper, dark wallpaper, app icons, icon pack, dark aesthetic, spooky, night train, crow, mask, whale, Gloamrun, Rook, the Hush, Lanternfold Studio, 壁紙, スマホ壁紙, ダーク, アイコン, ホーム画面, 夜, 列車, ルーク, ハッシュ, カラス
 
 ## Price (PRICING.md logic: itch = price-discovery lab, door items low, bundles ~2x a single, no permanent cuts)
 | store | single pack | 3-IP bundle | note |
@@ -23,3 +23,8 @@ wallpaper, phone wallpaper, dark wallpaper, app icons, icon pack, dark aesthetic
 | itch.io | min $1.99 | min $4.99 (3 packs for ~2.5x one) | pay-what-you-want above the minimum; read average payment |
 | BOOTH | 300 JPY | 700 JPY | digital download item |
 Later: monthly new wallpaper = membership reward (REVENUE_STREAMS #8); free sample wallpaper on the game/book pages as a door (src-digital).
+
+## 日本語ストアテキスト（X7 仕上げ）
+- キャッチ: 夜には顔がある。ハッシュ、最後の列車、9年ぶりの朝。ゴーラムランの壁紙6枚＋真鍮色のアイコン13種＋アバター。
+- 価格: BOOTH 300円 ／ 3作品セット 700円（ダウンロード商品）。itch.io は最低 $1.99。個人利用のみ。
+- SNS 投稿文（日本語）: ゴーラムランの壁紙＆アイコンパック。ロック画面のハッシュと、目を合わせないで。#ゴーラムラン #スマホ壁紙

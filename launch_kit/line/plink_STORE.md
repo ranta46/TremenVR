@@ -66,3 +66,8 @@ paint, rainbow, colorful, blob, parade, game, reaction, funny, cute, loud, yes, 
 - 38 team: Teamwork!
 - 39 so_clean: So clean!
 - 40 bye: Bye!
+
+## 日本語ストアテキスト（X7 仕上げ）
+- キャッチ: リアクションが全部大きい、虹色のペンキのかたまりプリンク。トークがにぎやかになる40種。
+- 価格: 120円（入口の商品）。続編は 250円。恒常的な値下げはせず、LINE のセールで。
+- SNS 投稿文（日本語）: プリンクのLINEスタンプ、リアクション大きめの40種です。YES! も NO NO NO! も全力。#プリンク #LINEスタンプ

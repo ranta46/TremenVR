@@ -34,6 +34,36 @@ lore, guide, art-book, horror, creepy-cute, monster, train, gloamrun, english-le
 - If < 1 payer per 300 page views after 14 days: drop to $2.99 minimum once (PRICING.md rule), then judge.
 - Later: BOOTH 600 JPY; KDP fixed-layout ebook $4.99 (AI-content declaration needed).
 
+
+
+## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
+- タイトル: ラスト・トレイン フィールドガイド
+- サブタイトル: ルークとハッシュ、そして家に帰る方法
+- キャッチ（短い説明・100字以内）: 車掌ルークが書いた、ゴーラムランの手引き。ハッシュのたったひとつのルール、最後の列車、そしてまだ誰も解いていない手がかり。
+
+### 説明文
+ゴーラムランでは、夜が終わりません。明かりから明かりへ走る最後の列車。その車掌ルークが、あなたのためにガイドを書きました。
+
+中身：
+・世界：ゴーラムラン、最後の列車、ケスムーア、ロングバック、はじめての朝
+・ルーク：プロフィール、「正直な」ぜんまい鍵、信じていること、口ぐせの本当の意味
+・ハッシュ：仮面のアップ、できること・できないこと、そして「たったひとつのルール」（明かりがまたたいた時だけ動く）
+・7ステップで家に帰る方法、ナイト・ワンのフィールドノート
+・まだ誰も知らない：ゴーラムランの大きななぞ
+・あなたの切符：次の乗車のために書きこめるページ
+
+短編アニメ『Gloamrun』（Lanternfold Studio）の場面を使った、フルカラー22ページ。やさしい英語。PDF＋EPUB。
+「まだ分からない。でも、作り話はしない。必ず見つけ出す。」 ― ルーク
+
+### タグ
+設定資料集, ガイドブック, アートブック, ホラー, ちょっとこわい, 怪物, 電車, 英語の本, 英語学習, ゴーラムラン
+
+### 価格（PRICING.md）
+BOOTH 600円（PDF＋EPUB）／ Kindle 日本: 750円前後（公開日に価格帯を確認）／ itch.io は最低 $4.99（無料のウェブトゥーンからの入口）
+
+### SNS 投稿文（日本語アカウント用、リンクは ?s=book-<id> つき）
+車掌ルークが書いたゴーラムランの手引き『ラスト・トレイン フィールドガイド』。ハッシュのたったひとつのルールも、ここに。#ゴーラムラン #設定資料集
+
 ## Free sample pages (post on Gloamrun TikTok / Instagram / YouTube community, 1 per day)
 1. dist/samples/sample1_gloamrun.jpg - p3 "Gloamrun" (the world in one page)
 2. dist/samples/sample2_the_one_rule.jpg - p16 "The One Rule" + lamp diagram (the hook; works as a carousel)

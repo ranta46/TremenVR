@@ -40,6 +40,42 @@ short-stories, bedtime-story, children, cozy, kindness, winter, christmas, cute,
   readers pay when they must vs when they may.
 - Later stores (stage 2): Kindle $2.99 (70% band; EPUB 1.5 MB), BOOTH 400 JPY. Bundle with ranta-A1 at ~2x a single later (PRICING ladder).
 
+
+
+## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
+- タイトル: ちいさな あかり
+- サブタイトル: ランタの あったか おはなし 6つ
+- キャッチ（短い説明・100字以内）: しゃべれない、手もない、はずかしがりや。それでもランタは、こまっている誰かに灯りを分けます。寝る前に読みたい、あたたかい6つのおはなし。
+
+### 説明文
+ランタは、大きな街の屋根の上にすむ、ちいさなランタン。
+しゃべれません。手もありません。ちょっぴり、はずかしがりや。
+でも、こごえている誰か、まいごの誰か、ひとりぼっちの誰かを見つけると、いつも同じことをします。自分の灯りを、分けてあげるのです。
+
+屋根の上の、6つの夜：
+1. ひとりぼっちのてぶくろ ― 片方をなくした、てぶくろのおはなし
+2. かたまったクッキー ― 凍えて起きあがれない、ジンジャーブレッドクッキー（ゴツン！）
+3. 風のなかのマフラー ― 結び目になったマフラーと、風のなかでがんばるランタ
+4. 氷のなかのくま ― 氷のなかから、トントンとノックするテディベア
+5. ぷう、ぷう、おつきさま ― 石みたいにかたいおもちは、空で光りたい
+6. ランタの灯りが消えた夜 ― 灯りをほとんど分けてしまったランタ。そのとき、友だちは……
+
+・6つのおはなし＋「ランタってどんな子？」、約3,900語、カラーイラスト16点
+・やさしい短文の英語。読み聞かせ、はじめての英語の本、英語学習に
+・PDF（どこでも読める・印刷できる）＋ EPUB（電子書籍リーダー・スマホ・タブレット）
+・登場する友だちは、みんなランタの短編アニメから
+
+分けた灯りは、大きくなって帰ってくる。Glow on.
+
+### タグ
+短編集, 英語の本, 読み聞かせ, 寝る前のおはなし, 冬, クリスマス, やさしさ, かわいい, 英語学習, ランタ
+
+### 価格（PRICING.md）
+BOOTH 400円（PDF＋EPUB）／ Kindle 日本: 450円前後（公開日に価格帯を確認）／ itch.io は最低 $2.99。のちに『ランタと つめたい マグカップ』とのセットを約2倍の価格で
+
+### SNS 投稿文（日本語アカウント用、リンクは ?s=book-<id> つき）
+ランタの短編集『Little Lights（ちいさな あかり）』。てぶくろ、クッキー、おもち……屋根の上の6つの夜のおはなしです。#ランタ #英語の本 #読み聞かせ
+
 ## Free sample pages (post on Ranta's Instagram / TikTok / YouTube community, 1 per day)
 1. dist/samples/sample1_p02_meet_ranta.jpg - "Meet Ranta" (who he is; the hook for new readers)
 2. dist/samples/sample2_p09_cookie_fireworks.jpg - story 2, the cookie's sprinkle fireworks (the fun)

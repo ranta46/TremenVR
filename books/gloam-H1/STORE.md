@@ -35,6 +35,37 @@ gamebook, choose-your-own-adventure, interactive-fiction, horror, creepy-cute, m
 - Later: KDP $3.99 reflowable ebook (inside the 70% band; AI-content declaration needed), BOOTH 500 JPY.
 - Judge after 14 days live AND >= 300 page views (FORMATS.md). Extra gamebook signal: endings found (ask in comments "Which ending did you get?").
 
+
+
+## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
+- タイトル: サバイブ・ザ・ナイト
+- サブタイトル: ゴーラムランのゲームブック。選ぶのはあなた、運転はルーク。
+- キャッチ（短い説明・100字以内）: 目がさめると、最後の列車の中。外にはハッシュ。42パート、エンディング5つ。あなたは朝までたどりつける？
+
+### 説明文
+目をあけると、列車の中。夜です。終わらない種類の夜。
+車掌帽をかぶった真ちゅうの小鳥が、通路を歩いてきます。「切符は？ ……なし。いいさ。暗闇に置いていかれる乗客はいない。」
+
+窓の外では、背の高いなにかが、町の明かりをひとつずつ消しています。暗い時だけ動くもの。そして、ルークの信号灯の目がまたたく。
+
+このゲームブックでは、あなたが選びます：
+・小さなランプを持っていく？ 置いていく？
+・雪だるまを作る？ 鏡をかかげる？ ルークの灯りを追う？ 暗闇にかくれる？
+・短くて暗いトンネル？ 凍った湖をぐるっと回る長い道？
+
+42パート、エンディング5つ（朝がくるのはひとつだけ）、短編アニメ『Gloamrun』のフルカラー場面17点。
+本当に遊べるミニゲームも2つ：足音を数える、まばたきせずに点を見つめる。
+やさしい英語（8歳から大人まで、英語学習にも）。ちょっとこわくて、かわいい。グロテスクな表現はありません。PDF＋EPUB、タップでページ移動。
+
+### タグ
+ゲームブック, 選択肢, インタラクティブ, ホラー, ちょっとこわい, 怪物, 電車, 英語の本, 英語学習, ゴーラムラン
+
+### 価格（PRICING.md）
+BOOTH 500円（PDF＋EPUB）／ Kindle 日本: 600円前後（公開日に価格帯を確認）／ itch.io は無料＋おすすめ $3.99
+
+### SNS 投稿文（日本語アカウント用、リンクは ?s=book-<id> つき）
+ゴーラムランのゲームブック『サバイブ・ザ・ナイト』。エンディングは5つ、朝がくるのはひとつだけ。あなたはどれだった？ #ゴーラムラン #ゲームブック
+
 ## Free sample pages (post on Gloamrun TikTok / Instagram / YouTube community, 1 per day)
 1. dist/samples/sample1_wake_up_on_the_last_train.jpg - part 1 (Rook: "Ticket?") - the door in.
 2. dist/samples/sample2_how_many_steps.jpg - part 15 + the step question (carousel: 2 pages). Post question: "How many steps did it take? 2, 3 or 4?"

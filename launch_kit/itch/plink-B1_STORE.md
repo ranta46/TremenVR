@@ -37,6 +37,38 @@ comic, webcomic, 4-koma, funny, cute, kids, family, english-learning, colorful, 
   people can try before paying. If 0 payers after 14 days AND >= 300 views, re-test as "free + suggested $2.99" (log it in RESULTS.md).
 - Later stores (stage 2): Kindle $2.99 (keep 70% band; EPUB is ~5.5 MB - check the delivery cost on upload day), BOOTH 400 JPY.
 
+
+
+## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
+- タイトル: プリンク！ポップ・コミックス
+- サブタイトル: ヒュータウンの 4コマ まんが 16本
+- キャッチ（短い説明・100字以内）: ペイントパレードの隊長プリンクは、ぜったいに負けない。（よく負ける。）ゆかいでちょっぴりやさしい、英語の4コマまんが16本。
+
+### 説明文
+にぎやかで、いばりんぼうな虹色のペンキのかたまり、プリンク。ペイントパレードの隊長です。
+本人は「ぜったい負けない」と思っています。でも、最後の1マスはそう思っていません。
+
+ヒュータウンのプリンクとペンキの仲間たちの4コマまんが16本：
+いつも席をとっておいてくれるバン、花がドカンとはじけるペタル、どの色もひとつずつほしいスクープ、
+ちょっと大きく泳ぎすぎるフィン、なんでも描けるドット……そして「チクタク」と言うのが好きなだけのトック。
+ゆかいで、やさしくて、すぐ読めて、ちょっぴりほろり。
+
+・フルカラーの4コマまんが16本＋登場人物紹介。英語はやさしい短文（子ども・親子・英語学習に）
+・PDF（画面でも印刷でも）＋ EPUB（固定レイアウト）
+・どのまんがにも、グレイの足あとがかくれています
+・無料ゲーム『Plink! Paint Parade』のプリンクが主人公
+
+Pop it!
+
+### タグ
+4コマ, 4コマまんが, ギャグ, かわいい, 子ども, 親子, 英語学習, 英語まんが, カラフル, プリンク
+
+### 価格（PRICING.md）
+BOOTH 400円（PDF＋EPUB）／ Kindle 日本: 450円前後（公開日に価格帯を確認）／ itch.io は最低 $2.99。第2巻からは 600円（$3.99）
+
+### SNS 投稿文（日本語アカウント用、リンクは ?s=book-<id> つき）
+プリンクの4コマまんが集ができました。ぜったい負けない隊長が、だいたい負ける16本。#プリンク #4コマ #英語まんが
+
 ## Free sample pages (post on Plink's TikTok / Instagram / YouTube community, 1 per day; strips are also good as single posts)
 1. dist/samples/sample1_strip02.jpg - strip 2 "The Last Pixel" (the game's own pain point = the hook for players)
 2. dist/samples/sample2_strip07.jpg - strip 7 "A Seat for You" (the warm one; tests likeability)

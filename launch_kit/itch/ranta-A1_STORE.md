@@ -34,6 +34,36 @@ picture-book, children, bedtime-story, winter, christmas, cozy, kindness, cute, 
 - Later stores (stage 2): Kindle $2.99 (inside the 70% band; EPUB is 2.9 MB - check the delivery cost on upload day),
   BOOTH 400 JPY. Never below $2.99 on Kindle.
 
+
+
+## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
+- タイトル: ランタと つめたい マグカップ
+- サブタイトル: ふゆの あったか えほん
+- キャッチ（短い説明・100字以内）: 雪にうもれた、ひとりぼっちのマグカップ。ちいさなランタンのランタは、自分の灯りを分けてあげることにしました。冬にぴったりの、あたたかい絵本です。
+
+### 説明文
+雪のつもった屋根の上。ちいさなランタン「ランタ」の前に、なにかが落ちてきました。ドスン！
+それは、つめたく凍えた、ひとりぼっちのマグカップ。
+ランタには手も、ことばもありません。ちょっぴり、はずかしがりや。
+でも、ランタには灯りがあります。灯りは、分けることができるのです。
+
+やさしさをテーマにした、ちいさな読者にも大人にも届く絵本です。
+・フルカラー16ページ＋表紙。英語はやさしい短文なので、はじめての英語絵本にも
+・PDF（画面でも印刷でも）＋ EPUB（固定レイアウト、タブレット・電子書籍リーダー向け）
+・ランタの短編アニメでおなじみの、ランタとマグカップが主人公
+・屋根のどこかにかくれている、ちいさな紙ちょうちんをさがしてね
+
+Glow on.（灯りを、ともしつづけよう）
+
+### タグ
+絵本, 英語絵本, 読み聞かせ, 冬, クリスマス, やさしさ, かわいい, 子ども, 英語学習, ランタ
+
+### 価格（PRICING.md）
+BOOTH 400円（PDF＋EPUB のダウンロード）／ Kindle 日本: 450円前後（70%ロイヤリティの価格帯を公開日に確認）／ itch.io は無料＋おすすめ $2.99
+
+### SNS 投稿文（日本語アカウント用、リンクは ?s=book-<id> つき）
+ランタのはじめての絵本ができました。雪の屋根でひとりぼっちのマグカップと出会うお話です。#ランタ #絵本 #英語絵本 #冬の絵本
+
 ## Free sample pages (post on Ranta's Instagram / TikTok / YouTube community, 1 per day)
 1. dist/samples/sample1_p03.jpg - page 3, "FWUMP! Something fell into the snow" (the hook, same as our best frame-0 shorts)
 2. dist/samples/sample2_p07.jpg - page 7, the icy tear and Ranta's blue fire (the emotional beat)

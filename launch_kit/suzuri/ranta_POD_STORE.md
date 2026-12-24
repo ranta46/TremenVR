@@ -21,3 +21,15 @@ Measure: revenue per 1,000 shop views per product (REVENUE.md). Raise the T-shir
 
 ## Tags
 lantern, cute, kawaii, Ranta, Hoshi, star, cozy, warm, light, original character, Lanternfold Studio, ランタン, ランタ, かわいい, ゆるい, オリジナルキャラクター, ステッカー, アクスタ, Tシャツ
+
+## 日本語ストアテキスト（X7 仕上げ）
+- キャッチ: ちいさなランタンのランタを、着て・貼って・飾って。Tシャツのどこかに紙ちょうちんがかくれています。
+
+| 商品 | 日本語の商品名 | ショップ | 価格（クリエイター利益） |
+|---|---|---|---|
+| Tシャツ（淡色 / 濃色） | ランタ Tシャツ「Glow on.」 | SUZURI | ベース価格＋700円 |
+| ステッカー（12種・単品） | ランタ ダイカットステッカー | SUZURI | ベース価格＋100円（入口の商品） |
+| ステッカーシート A5 | ランタ ステッカーシート | BOOTH（pixivFACTORY） | ベース価格＋300円 |
+| アクリルスタンド | ランタとホシ アクリルスタンド | BOOTH（pixivFACTORY）/ SUZURI | ベース価格＋500円 |
+- 説明文・タグは上の「JA」を共通で使う。商品名の後ろに「｜Lanternfold Studio」を付けてもよい。
+- SNS 投稿文（日本語）: ランタのグッズができました。Tシャツ、ステッカー、アクスタ。今日も Glow on. #ランタ #オリジナルキャラクター #SUZURI

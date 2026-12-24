@@ -17,7 +17,19 @@ Link every product page to the free game Plink! Paint Parade (and the game to th
 
 ## Description
 - EN: Plink is the loud, happy rainbow paint blob who leads the Paint Parade. Every colour gets its turn - pop it! From the free web game Plink! Paint Parade by Lanternfold Studio.
-- JA: ペイントパレードを率いる、にぎやかな虹色のペンキのしずく「プリンク」。どの色にも出番がある。Pop it! 無料Webゲーム「Plink! Paint Parade」（Lanternfold Studio）のキャラクターです。
+- JA: ペイントパレードを率いる、にぎやかな虹色のペンキのかたまり「プリンク」。どの色にも出番がある。Pop it! 無料Webゲーム「Plink! Paint Parade」（Lanternfold Studio）のキャラクターです。
 
 ## Tags
 Plink, rainbow, paint, parade, colorful, cute, game character, puzzle game, Pop it, Lanternfold Studio, プリンク, レインボー, ペンキ, かわいい, ゲームキャラ, ステッカー, アクスタ, Tシャツ
+
+## 日本語ストアテキスト（X7 仕上げ）
+- キャッチ: ペイントパレードの隊長プリンクが、にぎやかにあなたの毎日へ。どの色にも出番がある。Pop it!
+
+| 商品 | 日本語の商品名 | ショップ | 価格（クリエイター利益） |
+|---|---|---|---|
+| Tシャツ（淡色 / 濃色） | プリンク Tシャツ「Pop it!」 | SUZURI | ベース価格＋700円 |
+| ステッカー（12種・単品） | プリンク ダイカットステッカー | SUZURI | ベース価格＋100円（入口の商品） |
+| ステッカーシート A5 | プリンク ステッカーシート | BOOTH（pixivFACTORY） | ベース価格＋300円 |
+| アクリルスタンド | プリンク アクリルスタンド | BOOTH（pixivFACTORY）/ SUZURI | ベース価格＋500円 |
+- 説明文・タグは上の「JA」を共通で使う。商品名の後ろに「｜Lanternfold Studio」を付けてもよい。
+- SNS 投稿文（日本語）: プリンクのグッズができました。Tシャツ・ステッカー・アクスタで Pop it! #プリンク #ゲームキャラ #SUZURI

@@ -38,6 +38,42 @@ picture-book, childrens-book, bedtime-story, kids, family, cute, english-learnin
   If 0 payers after 14 days AND >= 300 views, re-test as "free + suggested $2.99" (log it in RESULTS.md).
 - Later stores (stage 2): Kindle $2.99 (EPUB 2.3 MB), BOOTH 400 JPY.
 
+
+
+## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
+- タイトル: プリンクと しずかな たいこ
+- サブタイトル: ペイントパレードの えほん
+- キャッチ（短い説明・100字以内）: にぎやかで、いばりんぼうのプリンク。色をとりもどすために必要だったのは、大きな音ではなく「耳をすますこと」でした。
+
+### 説明文
+プリンクは、にぎやか。プリンクは、いばりんぼう。
+ヒュータウンのペイントパレードの隊長で、いつだって先頭です。
+
+ある日、グレイが街じゅうの色をうばってしまいました。
+プリンクは、いちばん大きな音でパレードをします。ドン！ドン！ドン！
+……でも、色はひとつも戻りません。
+
+そしてある夜、遠くから、ちいさくて、ゆっくりした太鼓の音が聞こえてきました。
+そこには、プリンクにそっくりな、灰色のちいさな足あとが……。
+
+にぎやかなこと、しずかなこと、そしてひとりぼっちの誰かのために場所をあけること。あたたかいおやすみ前の絵本です。
+
+・フルカラー16ページ、やさしい英語で約290語（3〜7歳、親子で、英語学習に）
+・PDF（画面でも印刷でも）＋ EPUB（固定レイアウト）
+・どのページにも、グレイの足あとがかくれています
+・無料ゲーム『Plink! Paint Parade』の、グレイのなぞにつながる新しい手がかり
+
+Pop it…… そっとね。
+
+### タグ
+絵本, 英語絵本, 読み聞かせ, おやすみ前, 親子, 友だち, カラフル, かわいい, 英語学習, プリンク
+
+### 価格（PRICING.md）
+BOOTH 400円（PDF＋EPUB）／ Kindle 日本: 450円前後（公開日に価格帯を確認）／ itch.io は最低 $2.99
+
+### SNS 投稿文（日本語アカウント用、リンクは ?s=book-<id> つき）
+プリンクの絵本『プリンクと しずかな たいこ』。いちばん大きな音でも戻らなかった色を、とりもどしたのは……？ #プリンク #絵本 #英語絵本
+
 ## Free sample pages (post on Plink's TikTok / Instagram / YouTube community, 1 per day)
 1. dist/samples/sample1_p02_go-first.jpg - p2 "But I go first." (Plink's funny, proud side)
 2. dist/samples/sample2_p08_someone-grey.jpg - p8 the Grey alone on the stage (the mystery hook; ask "Who IS the Grey?")

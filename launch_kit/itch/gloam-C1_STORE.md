@@ -38,6 +38,38 @@ webtoon, comic, horror, thriller, creepy-cute, monster, train, kids-friendly-spo
   (>= 30% = keep, FORMATS.md). Subscribers there are the IP-lift number.
 - Later (stage 2): volume 1 (episodes 1-10) on Kindle/BOOTH $3.99 once Night Two-Four exist.
 
+
+
+## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
+- タイトル: ゴーラムラン ナイト・ワン
+- サブタイトル: まばたき厳禁のウェブトゥーン 全3話
+- キャッチ（短い説明・100字以内）: 明かりがまたたいた時だけ動く巨人。真ちゅうの車掌。最後の列車。まばたきしないで。
+
+### 説明文
+ゴーラムランでは、夜が終わりません。明かりから明かりへ、最後の列車だけがまだ走っています。あなたも、その乗客です。
+
+窓がゆれる。風じゃない。
+ハッシュは、白い顔の巨人。決して話さない。明かりがまたたいた時だけ、動く。
+最後の列車の車掌、ぜんまい仕掛けのカラス「ルーク」には悩みがあります。信号灯の目のまたたきが、止まらないのです。
+だから今夜、ルークにはあなたが必要です。
+
+・全3話、フルカラー40コマ。Lanternfold Studio の短編アニメ『Gloamrun』より
+・やさしい英語ですぐ読める（英語学習にも）
+・PDF＋EPUB、縦スクロール版つき
+・第1話のクリフハンガーから第3話のラストへ。ナイト・ツーにつづく
+・無料ゲーム『Gloamrun』のルークとハッシュが主人公
+
+足音を、数えて。
+
+### タグ
+ウェブトゥーン, 縦読みまんが, ホラー, ちょっとこわい, かわいい, 怪物, 電車, 英語まんが, 英語学習, ゴーラムラン
+
+### 価格（PRICING.md）
+BOOTH: 第1〜3話は無料配布（0円・入口）。第1〜10話の第1巻ができたら 600円（$3.99）／ itch.io は無料＋おすすめ $1.99
+
+### SNS 投稿文（日本語アカウント用、リンクは ?s=book-<id> つき）
+まばたき厳禁のウェブトゥーン『Gloamrun: Night One』全3話。明かりがまたたいた時だけ、ハッシュは動く。#ゴーラムラン #ウェブトゥーン #ちょっとこわい
+
 ## Free sample pages (post on Gloamrun TikTok / Instagram / YouTube community, 1 per day)
 1. dist/samples/sample1_ep1_window.jpg - "Then the window shakes. It is not the wind." (the hook)
 2. dist/samples/sample2_ep2_you_watch_it.jpg - "So YOU watch it. Don't look away." (the warm one; tests likeability)

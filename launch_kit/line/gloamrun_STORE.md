@@ -23,7 +23,7 @@ Re-check the LINE Creators Market guidelines on launch day (sizes, banned conten
 - Later sets (animated Rook, "Night 2" set with the Hush moving one step when the lamp blinks) at 250 JPY; never a permanent cut on this set - use LINE sales events. Log results in REVENUE.md.
 
 ## Tags / search keywords (LINE picks tags from its own list per sticker; use these as the choice)
-crow, train, conductor, night, spooky, cute, brave, adventure, greeting, thanks, good night, shh, Christmas, New Year, birthday, Rook, Gloamrun, カラス, 電車, 車掌, 夜, ちょっとこわい, かわいい, あいさつ, おやすみ
+crow, train, conductor, night, spooky, cute, brave, adventure, greeting, thanks, good night, shh, Christmas, New Year, birthday, Rook, Gloamrun, ルーク, ハッシュ, カラス, 電車, 車掌, 夜, ちょっとこわい, かわいい, あいさつ, おやすみ
 
 ## Sticker list (no. / id / word on the sticker)
 - 01 all_aboard: All aboard!
@@ -66,3 +66,8 @@ crow, train, conductor, night, spooky, cute, brave, adventure, greeting, thanks,
 - 38 long_back: Hi!
 - 39 run: Run!
 - 40 bye: Bye!
+
+## 日本語ストアテキスト（X7 仕上げ）
+- キャッチ: 最後の列車の車掌ルークと、決して話さない夜の巨人ハッシュ。ちょっとこわくて、かわいい40種。ダークモードでも見やすい白フチつき。
+- 価格: 120円（入口の商品）。続編（動くルーク、ナイト2）は 250円。恒常的な値下げはせず、LINE のセールで。
+- SNS 投稿文（日本語）: ゴーラムランのLINEスタンプ。車掌ルークの All aboard! から、ハッシュの「しーっ」まで40種。#ゴーラムラン #LINEスタンプ

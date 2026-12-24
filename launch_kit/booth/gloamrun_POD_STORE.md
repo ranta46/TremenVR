@@ -14,11 +14,24 @@ Link to the films (YouTube/TikTok) and the web game Gloamrun: Rook and the Hush.
 
 ## Title
 - EN: Gloamrun - Rook and the Hush: Shh.
-- JA: Gloamrun（ゴーラムラン）ルックとハッシュ「Shh.」
+- JA: ゴーラムラン ルークとハッシュ「Shh.」
 
 ## Description
 - EN: In Gloamrun the night never ends. Rook, the brave clockwork conductor, runs the last train from light to light - and the Hush follows. Shh. From the Gloamrun films and web game by Lanternfold Studio.
-- JA: 夜が終わらない土地 Gloamrun。勇敢なぜんまい仕掛けの車掌ルックは、明かりから明かりへ最後の列車を走らせる。そして Hush がついてくる。Shh. Lanternfold Studio の短編アニメとWebゲームのキャラクターです。
+- JA: 夜が終わらない土地、ゴーラムラン。勇敢なぜんまい仕掛けのカラスの車掌ルークは、明かりから明かりへ最後の列車を走らせる。そのあとを、夜の巨人ハッシュがついてくる。Shh. Lanternfold Studio の短編アニメとWebゲームのキャラクターです。
 
 ## Tags
-Gloamrun, Rook, the Hush, last train, conductor, night, spooky cute, creepy cute, clockwork, Lanternfold Studio, ゴーラムラン, 車掌, 夜, 列車, ちょっとこわい, かわいい, ステッカー, アクスタ, Tシャツ
+Gloamrun, Rook, the Hush, last train, conductor, night, spooky cute, creepy cute, clockwork, Lanternfold Studio, ルーク, ハッシュ, ゴーラムラン, 車掌, 夜, 列車, ちょっとこわい, かわいい, ステッカー, アクスタ, Tシャツ
+
+## 日本語ストアテキスト（X7 仕上げ）
+- キャッチ: 明かりがまたたいた時だけ動く巨人ハッシュと、車掌ルーク。濃色Tシャツは短編アニメのポスターそのままの構図です。
+
+| 商品 | 日本語の商品名 | ショップ | 価格（クリエイター利益） |
+|---|---|---|---|
+| Tシャツ 濃色（ハッシュ＋ルーク） | ゴーラムラン Tシャツ「Shh.」（ブラック） | SUZURI | ベース価格＋800円 |
+| Tシャツ 淡色（ルーク） | ゴーラムラン 車掌ルーク Tシャツ「Shh.」 | SUZURI | ベース価格＋700円 |
+| ステッカー（12種・単品） | ゴーラムラン ダイカットステッカー | SUZURI | ベース価格＋100円（入口の商品） |
+| ステッカーシート A5 | ゴーラムラン ステッカーシート | BOOTH（pixivFACTORY） | ベース価格＋300円 |
+| アクリルスタンド | 車掌ルーク アクリルスタンド | BOOTH（pixivFACTORY）/ SUZURI | ベース価格＋500円 |
+- 説明文・タグは上の「JA」を共通で使う。商品名の後ろに「｜Lanternfold Studio」を付けてもよい。
+- SNS 投稿文（日本語）: ゴーラムランのグッズ。濃色Tシャツはハッシュがルークの後ろに立つ、あの構図です。Shh. #ゴーラムラン #SUZURI

@@ -39,6 +39,40 @@ colouring-book, coloring-book, printable, activity-book, kids, family, mazes, pu
   Format G entry hypothesis is $2.99-4.99; the average payment here is our first real willingness-to-pay number for printables.
 - Later (stage 2): BOOTH 400 JPY (digital PDF); Etsy-style printable stores only if the owner opens one. No KDP (printable PDF).
 
+
+
+## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
+- タイトル: プリンクのカラーパレード
+- サブタイトル: ヒュータウンの ぬりえ＆あそびブック
+- キャッチ（短い説明・100字以内）: ヒュータウンが灰色に！プリンクといっしょに色をぬって、街をとりもどそう。ぬりえ・めいろ・パズルなど、印刷して何度でも遊べる23ページ。
+
+### 説明文
+たいへん、ヒュータウンが灰色になっちゃった！
+ペイントパレードの隊長プリンクが、色をぬりもどすお手伝いをさがしています。
+
+ページを印刷して、ペンを持って、色をおうちに連れてかえろう：
+・プリンクと6人の仲間（バン、ペタル、スクープ、フィン、ドット、トック）のぬりえ（各ページに小さな色見本つき）
+・めいろ2つ（かんたん・むずかしい）、点つなぎ、数字でぬるドット絵2枚（ゲームの盤面みたい！）
+・まちがいさがし、かずかぞえ、ことばさがし、グレイの足あと8つをさがそう
+・新しい仲間をかいてみよう、プリンクのぼうしをデザインしよう
+・大きなパレードの絵、ひとりぼっちの誰かについての静かなページ……そしてペイントパレード隊員の認定証
+・こたえは最後のページに
+
+やさしい英語、太い線。4〜8歳くらいの子どもに（ぬりえが好きな大人にも）。
+おうちで何度でも印刷できます。A4 と USレターの PDF つき。
+無料ゲーム『Plink! Paint Parade』のプリンクが主人公。
+
+どの色にも、出番がある。Pop it!
+
+### タグ
+ぬりえ, 塗り絵, 印刷できる, プリント教材, 知育, めいろ, パズル, 子ども, かわいい, プリンク
+
+### 価格（PRICING.md）
+BOOTH 400円（PDF ダウンロード、A4＋レター）／ itch.io は無料＋おすすめ $2.99。印刷用なので Kindle は出さない
+
+### SNS 投稿文（日本語アカウント用、リンクは ?s=book-<id> つき）
+プリンクのぬりえ＆あそびブック。灰色になったヒュータウンを、ぬって、めいろで、とりもどそう。印刷して何度でも。#プリンク #ぬりえ #知育
+
 ## Free sample pages (post on Plink's TikTok / Instagram / Pinterest, 1 per day)
 1. dist/samples/sample1_colour_plink.jpg - "Colour Plink" (the character + colour guide; Pinterest-friendly)
 2. dist/samples/sample2_spot_differences.jpg - "Spot 6 Differences" (a puzzle people can play in the post itself)

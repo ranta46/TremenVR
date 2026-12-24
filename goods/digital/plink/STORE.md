@@ -12,7 +12,7 @@ Canon: Plink + parade blobs drawn only by the canonical cairo geometry (= paintp
 
 ## Description
 - EN: Pop it! Plink, the rainbow paint blob, leads the parade onto your screens. 6 bright wallpapers (phone, story, desktop) with the whole parade band, and 13 rainbow app icons + 1 avatar. From the game Plink! Paint Parade by Lanternfold Studio.
-- JA: Pop it! 虹色のペイントのかたまり「プリンク」がパレードを引き連れてあなたの画面へ。パレードの仲間たちと一緒のカラフルな壁紙6枚（スマホ・ストーリー・PC）と、虹色アプリアイコン13種＋アバター1種。ゲーム『Plink! Paint Parade』（Lanternfold Studio）より。
+- JA: Pop it! 虹色のペンキのかたまり「プリンク」がパレードを引き連れてあなたの画面へ。パレードの仲間たちと一緒のカラフルな壁紙6枚（スマホ・ストーリー・PC）と、虹色アプリアイコン13種＋アバター1種。ゲーム『Plink! Paint Parade』（Lanternfold Studio）より。
 
 ## Tags
 wallpaper, phone wallpaper, app icons, icon pack, rainbow, colorful, pastel, cute, kawaii, paint, parade, Plink, game character, Lanternfold Studio, 壁紙, スマホ壁紙, アイコン, ホーム画面, 虹色, パステル, かわいい, ゲーム
@@ -23,3 +23,8 @@ wallpaper, phone wallpaper, app icons, icon pack, rainbow, colorful, pastel, cut
 | itch.io | min $1.99 | min $4.99 (3 packs for ~2.5x one) | pay-what-you-want above the minimum; read average payment |
 | BOOTH | 300 JPY | 700 JPY | digital download item |
 Later: monthly new wallpaper = membership reward (REVENUE_STREAMS #8); free sample wallpaper on the game/book pages as a door (src-digital).
+
+## 日本語ストアテキスト（X7 仕上げ）
+- キャッチ: ホーム画面がパレードに。虹色のプリンクと仲間たちの壁紙6枚＋アイコン13種＋アバター。
+- 価格: BOOTH 300円 ／ 3作品セット 700円（ダウンロード商品）。itch.io は最低 $1.99。個人利用のみ。
+- SNS 投稿文（日本語）: プリンクの壁紙＆アイコンパック。ホーム画面をカラフルなパレードに。#プリンク #スマホ壁紙 #アイコン
