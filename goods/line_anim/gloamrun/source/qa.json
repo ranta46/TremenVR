@@ -1,0 +1,245 @@
+{
+"fails": 0,
+"rows": [
+{
+"file": "001.png",
+"name": "hi",
+"frames": 8,
+"secs": 1.0,
+"loops": 3,
+"kb": 76,
+"margin": 10,
+"bad": []
+},
+{
+"file": "002.png",
+"name": "smile",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 107,
+"margin": 10,
+"bad": []
+},
+{
+"file": "003.png",
+"name": "haha",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 77,
+"margin": 10,
+"bad": []
+},
+{
+"file": "004.png",
+"name": "love",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 143,
+"margin": 10,
+"bad": []
+},
+{
+"file": "005.png",
+"name": "wow",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 83,
+"margin": 10,
+"bad": []
+},
+{
+"file": "006.png",
+"name": "shock",
+"frames": 10,
+"secs": 1.0,
+"loops": 3,
+"kb": 81,
+"margin": 10,
+"bad": []
+},
+{
+"file": "007.png",
+"name": "question",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 133,
+"margin": 10,
+"bad": []
+},
+{
+"file": "008.png",
+"name": "hmm",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 52,
+"margin": 10,
+"bad": []
+},
+{
+"file": "009.png",
+"name": "cry",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 58,
+"margin": 10,
+"bad": []
+},
+{
+"file": "010.png",
+"name": "sleepy",
+"frames": 16,
+"secs": 4.0,
+"loops": 1,
+"kb": 78,
+"margin": 10,
+"bad": []
+},
+{
+"file": "011.png",
+"name": "shh",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 76,
+"margin": 10,
+"bad": []
+},
+{
+"file": "012.png",
+"name": "ok",
+"frames": 9,
+"secs": 1.0,
+"loops": 3,
+"kb": 56,
+"margin": 10,
+"bad": []
+},
+{
+"file": "013.png",
+"name": "no",
+"frames": 8,
+"secs": 1.0,
+"loops": 3,
+"kb": 67,
+"margin": 10,
+"bad": []
+},
+{
+"file": "014.png",
+"name": "thanks",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 140,
+"margin": 10,
+"bad": []
+},
+{
+"file": "015.png",
+"name": "lights_on",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 97,
+"margin": 10,
+"bad": []
+},
+{
+"file": "016.png",
+"name": "nervous_key",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 90,
+"margin": 10,
+"bad": []
+},
+{
+"file": "017.png",
+"name": "not_a_word",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 22,
+"margin": 10,
+"bad": []
+},
+{
+"file": "018.png",
+"name": "run",
+"frames": 8,
+"secs": 1.0,
+"loops": 4,
+"kb": 74,
+"margin": 10,
+"bad": []
+},
+{
+"file": "019.png",
+"name": "yay",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 94,
+"margin": 10,
+"bad": []
+},
+{
+"file": "020.png",
+"name": "this_way",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 107,
+"margin": 10,
+"bad": []
+},
+{
+"file": "021.png",
+"name": "hush",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 74,
+"margin": 10,
+"bad": []
+},
+{
+"file": "022.png",
+"name": "hush_peek",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 51,
+"margin": 10,
+"bad": []
+},
+{
+"file": "023.png",
+"name": "hush_point",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 66,
+"margin": 10,
+"bad": []
+},
+{
+"file": "024.png",
+"name": "hiding",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 80,
+"margin": 10,
+"bad": []
+}
+]
+}

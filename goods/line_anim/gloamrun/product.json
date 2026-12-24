@@ -1,0 +1,308 @@
+{
+ "id": "line-anim-stickers-gloamrun-X21",
+ "kind": "LINE animated sticker set (24 APNG 320x270 + main 240x240 APNG + tab 96x74)",
+ "ip": "Gloamrun (Rook & the Hush)",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "spec": {
+  "source": "LINE Creators Market animated-sticker guideline (creator.line.me/en/guideline/animationsticker/) - same known spec as X19/X20, not re-read from the build machine; VERIFY on launch day",
+  "size": "APNG max 320x270 (ours: exactly 320x270), transparent",
+  "count": "8/16/24 (this set: 24)",
+  "frames": "5-20",
+  "playback": "1-4 s, loops 1-4, total <= 4 s",
+  "file_kb": 300,
+  "main": "240x240 APNG",
+  "tab": "96x74 PNG",
+  "margin": "~10 px"
+ },
+ "source": [
+  "build.py (Rook word table in CANON voice + 1/2-line word-placement search with legibility floor + EDT die-cut per frame + fixed 320:270 crop + indexed-APNG saver)",
+  "goods/line_emoji_anim/gloamrun/build.py (X18 loops SPECS - the single source of Gloamrun motion; one sticker-size override: wow burst pulled in)",
+  "goods/line_emoji/gloamrun/build.py + goods/line/gloamrun/make_stickers.py (Stage, props, text_img lettering, tab)",
+  "TheHush/film_kit/gloamrun_engine.py (draw_rook / draw_hush, untouched)"
+ ],
+ "build": "python3 build.py --preset standard && python3 qa.py && for m in stills frames dark chat; do python3 sheet.py $m; done && python3 preview.py",
+ "presets": {
+  "draft": "stickers/*.png only",
+  "standard": "+ main.png + tab.png + masters/standard/NNN.png (640x540 APNG, 2x, lossless)",
+  "max": "masters/max/NNN/ffff.png native die-cut frames (not committed; deterministic)"
+ },
+ "outputs": [
+  "stickers/001-024.png (APNG 320x270)",
+  "main.png 240x240 APNG (Hi!)",
+  "tab.png 96x74",
+  "masters/standard/NNN.png",
+  "preview.gif (SNS/store preview, not an upload file)",
+  "contact_sheet_{stills,frames,dark,chat}.png"
+ ],
+ "qa": {
+  "script": "qa.py (APNG, 5-20 frames, whole 1-4 s, total <= 4 s, no duplicate consecutive frames, <= 300 KB, margin >= 8 px every frame, specks/halo every frame, 8/16/24 file list, main 240 APNG, tab)",
+  "fails": 0,
+  "max_kb": 143,
+  "rook_share_min": 0.608,
+  "rook_share_mean": 0.758,
+  "word_px_min": 36
+ },
+ "store": "STORE.md (EN/JA) -> launch_kit/line/gloamrun_anim_STORE.md",
+ "price": "250 JPY (animated-sticker tier, verify)",
+ "next": "v1.1 candidates: Rook smallest in 005 wow (diagonal word) / 019 yay (full body + hop + wings) / 006 shock - try a lower hop or bust framing for stickers; a Hush-night bonus set (Night 2) with Hush-only quiet loops",
+ "stickers": {
+  "001": {
+   "name": "hi",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "Hi!",
+   "scale": 0.3125,
+   "rook_share": 0.852,
+   "word_px": 58
+  },
+  "002": {
+   "name": "smile",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "All / aboard!",
+   "scale": 0.2404,
+   "rook_share": 0.751,
+   "word_px": 36
+  },
+  "003": {
+   "name": "haha",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Haha!",
+   "scale": 0.241,
+   "rook_share": 0.66,
+   "word_px": 50
+  },
+  "004": {
+   "name": "love",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Love / it!",
+   "scale": 0.2841,
+   "rook_share": 0.752,
+   "word_px": 44
+  },
+  "005": {
+   "name": "wow",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Wow!",
+   "scale": 0.2254,
+   "rook_share": 0.608,
+   "word_px": 50
+  },
+  "006": {
+   "name": "shock",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "No way!",
+   "scale": 0.2427,
+   "rook_share": 0.676,
+   "word_px": 39
+  },
+  "007": {
+   "name": "question",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Huh?",
+   "scale": 0.2857,
+   "rook_share": 0.782,
+   "word_px": 51
+  },
+  "008": {
+   "name": "hmm",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Hmm.",
+   "scale": 0.2385,
+   "rook_share": 0.705,
+   "word_px": 55
+  },
+  "009": {
+   "name": "cry",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Sorry...",
+   "scale": 0.2402,
+   "rook_share": 0.761,
+   "word_px": 37
+  },
+  "010": {
+   "name": "sleepy",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "word": "So tired...",
+   "scale": 0.2203,
+   "rook_share": 0.666,
+   "word_px": 42
+  },
+  "011": {
+   "name": "shh",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Shh.",
+   "scale": 0.2747,
+   "rook_share": 0.862,
+   "word_px": 57
+  },
+  "012": {
+   "name": "ok",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "OK!",
+   "scale": 0.3086,
+   "rook_share": 0.812,
+   "word_px": 61
+  },
+  "013": {
+   "name": "no",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "Nope.",
+   "scale": 0.2715,
+   "rook_share": 0.751,
+   "word_px": 48
+  },
+  "014": {
+   "name": "thanks",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Thank / you!",
+   "scale": 0.2467,
+   "rook_share": 0.747,
+   "word_px": 37
+  },
+  "015": {
+   "name": "lights_on",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Lights / on.",
+   "scale": 0.2388,
+   "rook_share": 0.751,
+   "word_px": 43
+  },
+  "016": {
+   "name": "nervous_key",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Not / scary!",
+   "scale": 0.261,
+   "rook_share": 0.831,
+   "word_px": 45
+  },
+  "017": {
+   "name": "not_a_word",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "...Not / a word.",
+   "scale": 0.2643,
+   "rook_share": 0.842,
+   "word_px": 41
+  },
+  "018": {
+   "name": "run",
+   "kind": "rook",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "word": "Run!",
+   "scale": 0.2788,
+   "rook_share": 0.856,
+   "word_px": 62
+  },
+  "019": {
+   "name": "yay",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "We made it!",
+   "scale": 0.2201,
+   "rook_share": 0.652,
+   "word_px": 44
+  },
+  "020": {
+   "name": "this_way",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "This / way!",
+   "scale": 0.2671,
+   "rook_share": 0.851,
+   "word_px": 41
+  },
+  "021": {
+   "name": "hush",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "",
+   "scale": 0.3351
+  },
+  "022": {
+   "name": "hush_peek",
+   "kind": "hush",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "",
+   "scale": 0.3386
+  },
+  "023": {
+   "name": "hush_point",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "",
+   "scale": 0.3337
+  },
+  "024": {
+   "name": "hiding",
+   "kind": "hush",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "",
+   "scale": 0.3333
+  }
+ }
+}

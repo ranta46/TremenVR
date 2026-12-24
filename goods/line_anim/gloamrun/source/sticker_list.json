@@ -1,0 +1,261 @@
+{
+ "preset": "standard",
+ "stickers": {
+  "001": {
+   "name": "hi",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "Hi!",
+   "scale": 0.3125,
+   "rook_share": 0.852,
+   "word_px": 58
+  },
+  "002": {
+   "name": "smile",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "All / aboard!",
+   "scale": 0.2404,
+   "rook_share": 0.751,
+   "word_px": 36
+  },
+  "003": {
+   "name": "haha",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Haha!",
+   "scale": 0.241,
+   "rook_share": 0.66,
+   "word_px": 50
+  },
+  "004": {
+   "name": "love",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Love / it!",
+   "scale": 0.2841,
+   "rook_share": 0.752,
+   "word_px": 44
+  },
+  "005": {
+   "name": "wow",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Wow!",
+   "scale": 0.2254,
+   "rook_share": 0.608,
+   "word_px": 50
+  },
+  "006": {
+   "name": "shock",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "No way!",
+   "scale": 0.2427,
+   "rook_share": 0.676,
+   "word_px": 39
+  },
+  "007": {
+   "name": "question",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Huh?",
+   "scale": 0.2857,
+   "rook_share": 0.782,
+   "word_px": 51
+  },
+  "008": {
+   "name": "hmm",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Hmm.",
+   "scale": 0.2385,
+   "rook_share": 0.705,
+   "word_px": 55
+  },
+  "009": {
+   "name": "cry",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Sorry...",
+   "scale": 0.2402,
+   "rook_share": 0.761,
+   "word_px": 37
+  },
+  "010": {
+   "name": "sleepy",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "word": "So tired...",
+   "scale": 0.2203,
+   "rook_share": 0.666,
+   "word_px": 42
+  },
+  "011": {
+   "name": "shh",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Shh.",
+   "scale": 0.2747,
+   "rook_share": 0.862,
+   "word_px": 57
+  },
+  "012": {
+   "name": "ok",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "OK!",
+   "scale": 0.3086,
+   "rook_share": 0.812,
+   "word_px": 61
+  },
+  "013": {
+   "name": "no",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "Nope.",
+   "scale": 0.2715,
+   "rook_share": 0.751,
+   "word_px": 48
+  },
+  "014": {
+   "name": "thanks",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Thank / you!",
+   "scale": 0.2467,
+   "rook_share": 0.747,
+   "word_px": 37
+  },
+  "015": {
+   "name": "lights_on",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Lights / on.",
+   "scale": 0.2388,
+   "rook_share": 0.751,
+   "word_px": 43
+  },
+  "016": {
+   "name": "nervous_key",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Not / scary!",
+   "scale": 0.261,
+   "rook_share": 0.831,
+   "word_px": 45
+  },
+  "017": {
+   "name": "not_a_word",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "...Not / a word.",
+   "scale": 0.2643,
+   "rook_share": 0.842,
+   "word_px": 41
+  },
+  "018": {
+   "name": "run",
+   "kind": "rook",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "word": "Run!",
+   "scale": 0.2788,
+   "rook_share": 0.856,
+   "word_px": 62
+  },
+  "019": {
+   "name": "yay",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "We made it!",
+   "scale": 0.2201,
+   "rook_share": 0.652,
+   "word_px": 44
+  },
+  "020": {
+   "name": "this_way",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "This / way!",
+   "scale": 0.2671,
+   "rook_share": 0.851,
+   "word_px": 41
+  },
+  "021": {
+   "name": "hush",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "",
+   "scale": 0.3351
+  },
+  "022": {
+   "name": "hush_peek",
+   "kind": "hush",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "",
+   "scale": 0.3386
+  },
+  "023": {
+   "name": "hush_point",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "",
+   "scale": 0.3337
+  },
+  "024": {
+   "name": "hiding",
+   "kind": "hush",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "",
+   "scale": 0.3333
+  }
+ }
+}
