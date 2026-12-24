@@ -1,0 +1,86 @@
+{
+ "id": "line-emoji-gloamrun-X15",
+ "kind": "LINE emoji set (40 static 180x180 + tab 96x74)",
+ "ip": "Gloamrun (Rook & the Hush)",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "source": [
+  "build.py (emoji specs: Rook busts/full body + the Hush + world symbols; white die-cut; no words)",
+  "goods/line/gloamrun/make_stickers.py (Stage, bust, hush_img, hush_and_rook, prop library - same look as the sticker set)",
+  "TheHush/film_kit/gloamrun_engine.py (repo next to TremenVR; draw_rook / draw_hush / draw_train = the exact calls the films use)",
+  "source/emoji_list.json (names + Rook share)"
+ ],
+ "build": "python3 build.py --preset max && python3 build.py --preset standard && python3 qa.py && python3 sheet.py check && python3 sheet.py dark && python3 sheet.py inline",
+ "requires": "python3, pillow, numpy, scipy (+ TheHush repo cloned next to TremenVR)",
+ "presets": {
+  "draft": "emoji/*.png only",
+  "standard": "emoji/001-040.png 180x180 + tab.png + masters/standard 360x360 (2x)",
+  "max": "masters/max = die-cut working render (~860 px, lossless) for print, a bigger future LINE spec or an animated emoji set"
+ },
+ "outputs": [
+  "emoji/001-040.png 180x180",
+  "tab.png 96x74",
+  "masters/<preset>/NNN.png",
+  "contact_sheet_check.png",
+  "contact_sheet_dark.png",
+  "contact_sheet_inline.png"
+ ],
+ "stores": {
+  "line": "not uploaded (owner, launch day)"
+ },
+ "qa": {
+  "script": "qa.py (size/mode, margin >= 4 px, < 1 MB, no specks, no dark halo, Rook share >= 0.60 for 001-028, file list, tab)",
+  "fails": 0,
+  "rook_mean_share": 0.835
+ },
+ "emoji": {
+  "001": "smile",
+  "002": "haha",
+  "003": "love",
+  "004": "wow",
+  "005": "shock",
+  "006": "question",
+  "007": "hmm",
+  "008": "sad",
+  "009": "cry",
+  "010": "sleepy",
+  "011": "shh",
+  "012": "hi",
+  "013": "ok",
+  "014": "no",
+  "015": "thanks",
+  "016": "hmph",
+  "017": "dont_move",
+  "018": "lights_on",
+  "019": "tired",
+  "020": "christmas",
+  "021": "morning",
+  "022": "night",
+  "023": "nervous_key",
+  "024": "not_a_word",
+  "025": "full_steam",
+  "026": "run",
+  "027": "yay",
+  "028": "this_way",
+  "029": "hush",
+  "030": "hush_peek",
+  "031": "hush_point",
+  "032": "hush_stare",
+  "033": "hiding",
+  "034": "honest_key",
+  "035": "signal_lamp",
+  "036": "train",
+  "037": "ticket",
+  "038": "moon",
+  "039": "sunrise",
+  "040": "heart"
+ },
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-25",
+   "why": "X15: third LINE emoji set (Ranta X13, Plink X14 done); completes the emoji ladder for all 3 IPs"
+  }
+ ]
+}

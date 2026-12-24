@@ -1,0 +1,164 @@
+{
+ "emoji": {
+  "001": {
+   "name": "smile",
+   "rook_share": 0.888
+  },
+  "002": {
+   "name": "haha",
+   "rook_share": 0.771
+  },
+  "003": {
+   "name": "love",
+   "rook_share": 0.766
+  },
+  "004": {
+   "name": "wow",
+   "rook_share": 0.667
+  },
+  "005": {
+   "name": "shock",
+   "rook_share": 0.786
+  },
+  "006": {
+   "name": "question",
+   "rook_share": 0.763
+  },
+  "007": {
+   "name": "hmm",
+   "rook_share": 0.888
+  },
+  "008": {
+   "name": "sad",
+   "rook_share": 0.889
+  },
+  "009": {
+   "name": "cry",
+   "rook_share": 0.889
+  },
+  "010": {
+   "name": "sleepy",
+   "rook_share": 0.752
+  },
+  "011": {
+   "name": "shh",
+   "rook_share": 0.888
+  },
+  "012": {
+   "name": "hi",
+   "rook_share": 0.881
+  },
+  "013": {
+   "name": "ok",
+   "rook_share": 0.754
+  },
+  "014": {
+   "name": "no",
+   "rook_share": 0.779
+  },
+  "015": {
+   "name": "thanks",
+   "rook_share": 0.826
+  },
+  "016": {
+   "name": "hmph",
+   "rook_share": 0.888
+  },
+  "017": {
+   "name": "dont_move",
+   "rook_share": 0.888
+  },
+  "018": {
+   "name": "lights_on",
+   "rook_share": 0.888
+  },
+  "019": {
+   "name": "tired",
+   "rook_share": 0.889
+  },
+  "020": {
+   "name": "christmas",
+   "rook_share": 0.763
+  },
+  "021": {
+   "name": "morning",
+   "rook_share": 0.7
+  },
+  "022": {
+   "name": "night",
+   "rook_share": 0.889
+  },
+  "023": {
+   "name": "nervous_key",
+   "rook_share": 0.888
+  },
+  "024": {
+   "name": "not_a_word",
+   "rook_share": 0.888
+  },
+  "025": {
+   "name": "full_steam",
+   "rook_share": 0.886
+  },
+  "026": {
+   "name": "run",
+   "rook_share": 0.857
+  },
+  "027": {
+   "name": "yay",
+   "rook_share": 0.888
+  },
+  "028": {
+   "name": "this_way",
+   "rook_share": 0.888
+  },
+  "029": {
+   "name": "hush",
+   "rook_share": 0
+  },
+  "030": {
+   "name": "hush_peek",
+   "rook_share": 0
+  },
+  "031": {
+   "name": "hush_point",
+   "rook_share": 0
+  },
+  "032": {
+   "name": "hush_stare",
+   "rook_share": 0
+  },
+  "033": {
+   "name": "hiding",
+   "rook_share": 0
+  },
+  "034": {
+   "name": "honest_key",
+   "rook_share": 0
+  },
+  "035": {
+   "name": "signal_lamp",
+   "rook_share": 0
+  },
+  "036": {
+   "name": "train",
+   "rook_share": 0
+  },
+  "037": {
+   "name": "ticket",
+   "rook_share": 0
+  },
+  "038": {
+   "name": "moon",
+   "rook_share": 0
+  },
+  "039": {
+   "name": "sunrise",
+   "rook_share": 0
+  },
+  "040": {
+   "name": "heart",
+   "rook_share": 0
+  }
+ }
+}
