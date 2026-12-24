@@ -1,0 +1,197 @@
+{
+ "preset": "standard",
+ "stickers": {
+  "001": {
+   "name": "hi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Hi!",
+   "scale": 0.2615
+  },
+  "002": {
+   "name": "yay",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4,
+   "word": "Yay!",
+   "scale": 0.2726
+  },
+  "003": {
+   "name": "haha",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Haha!",
+   "scale": 0.2828
+  },
+  "004": {
+   "name": "love",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Love it!",
+   "scale": 0.2568
+  },
+  "005": {
+   "name": "cry",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Sad...",
+   "scale": 0.3608
+  },
+  "006": {
+   "name": "wow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Wow!",
+   "scale": 0.2582
+  },
+  "007": {
+   "name": "surprised",
+   "frames": 12,
+   "secs": 1,
+   "loops": 3,
+   "word": "Oh!",
+   "scale": 0.2994
+  },
+  "008": {
+   "name": "question",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Huh?",
+   "scale": 0.276
+  },
+  "009": {
+   "name": "hmm",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Hmm...",
+   "scale": 0.2959
+  },
+  "010": {
+   "name": "sleepy",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "word": "So sleepy",
+   "scale": 0.2681
+  },
+  "011": {
+   "name": "shy",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "Hehe",
+   "scale": 0.3264
+  },
+  "012": {
+   "name": "glow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Glow on.",
+   "scale": 0.2607
+  },
+  "013": {
+   "name": "thanks",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Thank you!",
+   "scale": 0.2669
+  },
+  "014": {
+   "name": "ok",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "OK!",
+   "scale": 0.33
+  },
+  "015": {
+   "name": "no",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "No...",
+   "scale": 0.3268
+  },
+  "016": {
+   "name": "go",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4,
+   "word": "Let's go!",
+   "scale": 0.3185
+  },
+  "017": {
+   "name": "nervous",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "Uh-oh...",
+   "scale": 0.2804
+  },
+  "018": {
+   "name": "cold",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "word": "So cold!",
+   "scale": 0.2864
+  },
+  "019": {
+   "name": "shocked",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "word": "What?!",
+   "scale": 0.241
+  },
+  "020": {
+   "name": "jump",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4,
+   "word": "Woo-hoo!",
+   "scale": 0.2588
+  },
+  "021": {
+   "name": "for_you",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "word": "For you",
+   "scale": 0.2945
+  },
+  "022": {
+   "name": "good_night",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "word": "Good night",
+   "scale": 0.2705
+  },
+  "023": {
+   "name": "with_hoshi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Look!",
+   "scale": 0.2784
+  },
+  "024": {
+   "name": "hoshi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "word": "Twinkle!",
+   "scale": 0.2455
+  }
+ }
+}
