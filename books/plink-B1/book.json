@@ -5,7 +5,7 @@
  "subtitle": "16 funny four-panel comics from Hue Town",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.0.0",
+ "version": "1.1.0",
  "description": "Plink is loud, proud and the leader of the Paint Parade. He never loses. (He loses a lot.) Sixteen short, funny comics about Plink and his paint-blob friends in Hue Town.",
  "page": {
   "w": 1400,
@@ -13,10 +13,12 @@
  },
  "spreads": false,
  "cover": {
-  "image": "art/cover.png",
-  "itch_image": "art/itch.png",
+  "image": "art/cover_series.jpg",
+  "itch_image": "art/itch_series.jpg",
   "art_top": 0.0,
-  "title_color": "#fff3c4"
+  "title_color": "#fff3c4",
+  "prebaked": true,
+  "itch_prebaked": true
  },
  "intro": "Find the Grey's footprint in every comic!",
  "pages": [

@@ -5,7 +5,7 @@
  "subtitle": "A Paint Parade picture book",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.0.0",
+ "version": "1.1.0",
  "description": "Plink is loud. Plink is proud. When Hue Town goes grey, he plays the loudest parade ever - and nothing comes back. Then, one night, he hears a small, slow drum far away...",
  "page": {
   "w": 2048,
@@ -13,12 +13,14 @@
  },
  "spreads": true,
  "cover": {
-  "image": "art/cover.png",
-  "itch_image": "art/itch.png",
+  "image": "art/cover_series.jpg",
+  "itch_image": "art/itch_series.jpg",
   "wide_image": "art/cover_wide.png",
   "art_top": 0.3,
   "itch_art_top": 0,
-  "title_color": "#ffe9a8"
+  "title_color": "#ffe9a8",
+  "prebaked": true,
+  "itch_prebaked": true
  },
  "pages": [
   {

@@ -581,10 +581,10 @@ def write_book(alts):
              for i, (t, _) in enumerate(STRIPS, 1)]
     book = {
         "id": "plink-B1", "kind": "comic", "title": "Plink! Pop Comics", "subtitle": "16 funny four-panel comics from Hue Town",
-        "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
+        "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
         "description": "Plink is loud, proud and the leader of the Paint Parade. He never loses. (He loses a lot.) Sixteen short, funny comics about Plink and his paint-blob friends in Hue Town.",
         "page": {"w": 1400, "h": 2400}, "spreads": False,
-        "cover": {"image": "art/cover.png", "itch_image": "art/itch.png", "art_top": 0.0, "title_color": "#fff3c4"},
+        "cover": {"image": "art/cover_series.jpg", "itch_image": "art/itch_series.jpg", "prebaked": True, "itch_prebaked": True, "art_top": 0.0, "title_color": "#fff3c4"},
         "intro": "Find the Grey's footprint in every comic!",
         "pages": [{"image": "art/intro.png", "box": "none"}] + pages,
         "back": {"title": "One more parade?", "paras": ["Play with Plink in the free game Plink! Paint Parade.", "Every colour gets its turn. Pop it!"],

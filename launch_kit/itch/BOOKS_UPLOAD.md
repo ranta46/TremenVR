@@ -35,7 +35,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 3 | ranta-E1 | Ranta | short stories | Little Lights | Book | min $2.99 | 2 files (3.5) |
 | 4 | plink-G1 | Plink | printable activity book | Plink's Colour Parade | Book | free, suggested $2.99 | 2 files (15.0) |
 | 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 2 files (5.2) |
-| 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 2 files (10.4) |
+| 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 2 files (10.8) |
 | 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 5 files (9.6) |
 | 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 2 files (3.7) |
 | 9 | gloam-F1 | Gloamrun | lore / field guide | The Last Train Field Guide | Book | min $4.99 | 2 files (10.8) |
