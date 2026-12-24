@@ -46,7 +46,8 @@ W={
         +["offer-view-plush","offer-tap-plush","buy-intent-plush-2499","buy-intent-plush-2999","src-card"]
         +["card-open","card-save","card-share","card-m0","card-m1","card-m2"]
         +["fail-return","fail-lure"]
-        +["fail-shuffle","fail-dawn","fail-dawn-still","season1-done","s2-want"],
+        +["fail-shuffle","fail-dawn","fail-dawn-still","season1-done","s2-want"]
+        +["style-open","stars-short","ad-want-stars"]+["style-"+a+"-"+i for a in ("buy","use") for i in ("f-gold","f-blue","f-rose","f-moon","w-wood","w-blue","w-moss","w-brass","s-red","s-plum","s-teal")],
  # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
  "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open"]
         +["puzzle-"+i+"-"+x for i in R(1,10) for x in ("start","done")]
