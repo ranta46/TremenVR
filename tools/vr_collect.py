@@ -36,9 +36,9 @@ W={
         +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv","itch","crazy","reddit","mcard")]+["deco-open","deco-buy-roof","deco-buy-flag","deco-buy-lamp","member-share","fit-open","fit-buy-hat","fit-buy-cape","fit-buy-baton","fit-pack-want"],
  # Gloamrun character game (ranta46.github.io/TheHush/, 2D nights), counter since 2026-12-22; old ride = "ride" (classic.html)
  "gl": ["open","first-tap","ret-d1","ret-w1","home-open","retry-want","clue-want","pass-want","shop-open"]
-        +["night-"+i+"-"+x for i in R(1,19) for x in ("start","done")]
+        +["night-"+i+"-"+x for i in R(1,20) for x in ("start","done")]
         +["fail-"+b for b in ("count","hide","hide-air","lights","hush","signal","find","hum","call")]
-        +["day","core-done","ch1-done","ret-m1","away-seen","lock-seen","ad-want-unlock","share"]+["share-n"+i for i in R(1,19)]
+        +["day","core-done","ch1-done","ret-m1","away-seen","lock-seen","ad-want-unlock","share"]+["share-n"+i for i in R(1,20)]
         +[p+"-"+o for p in ("offer-view","offer-tap") for o in ("starter","pass","support")]
         +["buy-intent-starter-"+c for c in ("99","199")]+["buy-intent-pass-"+c for c in ("299","399","499")]+["buy-intent-support-499"]
         +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x","share")]
@@ -46,10 +46,10 @@ W={
         +["offer-view-plush","offer-tap-plush","buy-intent-plush-2499","buy-intent-plush-2999","src-card"]
         +["card-open","card-save","card-share","card-m0","card-m1","card-m2"]
         +["fail-return","fail-lure"]
-        +["fail-shuffle","fail-dawn","fail-dawn-still","season1-done","s2-want","fail-door","s2-n1-done","fail-hang","s2-n2-done","fail-ticket","s2-n3-done","fail-snow","s2-n4-done","fail-bells","s2-n5-done","offer-view-s1pack","offer-tap-s1pack","buy-intent-s1pack-499","buy-intent-s1pack-699"]
+        +["fail-shuffle","fail-dawn","fail-dawn-still","season1-done","s2-want","fail-door","s2-n1-done","fail-hang","s2-n2-done","fail-ticket","s2-n3-done","fail-snow","s2-n4-done","fail-bells","s2-n5-done","fail-beam","s2-n6-done","offer-view-s1pack","offer-tap-s1pack","buy-intent-s1pack-499","buy-intent-s1pack-699"]
         +["style-open","stars-short","ad-want-stars"]+["style-"+a+"-"+i for a in ("buy","use") for i in ("f-gold","f-blue","f-rose","f-moon","w-wood","w-blue","w-moss","w-brass","s-red","s-plum","s-teal")]
         +["wall-open","draw-open","draw-save","draw-share","draw-card-save","src-fan"]+["draw-n"+str(i) for i in R(1,4)]
-        +["watch-story","deep-lock"]+["deep-n"+str(i) for i in R(1,19)]
+        +["clue-"+p for p in ("pip","tam","wren","gus","ivy","bo","finn","kit","sola","hobb","moss","juno","dot","mira","bram","nell","lumi","puff","hazel","fern")]+["watch-story","deep-lock"]+["deep-n"+str(i) for i in R(1,20)]
         +["notap-5s"]+["left-notap-"+x for x in ("3","10","30","long")]+["soft-"+b for b in ("count","hide","hide-air","lights")],
  # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
  "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open","clip-tap","clip-made","clip-share","clip-save","clip-fail","clip-nosupport","src-clip"]
