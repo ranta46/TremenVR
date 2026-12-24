@@ -19,7 +19,7 @@ Input: books/<id>/book.json (paths relative to books/<id>/). Kinds:
              a paras[] item may be {"image", "alt"}: a spot illustration inside the chapter (ranta-E1).
   "gamebook" same as prose; each chapter is a numbered section, choices become internal links.
   "activity" print PDFs (A4 + Letter, 300 dpi, contain-fit with margins). pages[]: {image, title}
-Common: id, title, subtitle, author, lang, description, cover {image, itch_image, wide_image (landscape pages), title_color, fit, focus, prebaked, itch_prebaked},
+Common: id, title, subtitle, author, lang, description, cover {image, itch_image, wide_image (landscape pages), print_image (activity PDF cover page), title_color, fit, focus, prebaked, itch_prebaked},
         back {title, paras[], links[]}, page {w, h} (fixed kinds), spreads (bool, picture/comic).
 Rules enforced: every text is plain ASCII simple English (canon), text never overflows its box (error),
 images exist. Outputs: dist/<id>.pdf, dist/<id>.epub, dist/cover_1600x2560.png, dist/itch_630x500.png,
@@ -572,7 +572,9 @@ def build_activity(ctx):
     for name, (wmm, hmm) in {"A4": (210, 297), "Letter": (215.9, 279.4)}.items():
         W, H = int(wmm / 25.4 * 300), int(hmm / 25.4 * 300); m = int(W * 0.07); ims = []
         for i, pg in enumerate([{"image": b["cover"]["image"], "cover": True}] + b["pages"], 1):
-            if pg.get("cover"): im = compose_cover(ctx, W, H); ims.append(im); continue
+            if pg.get("cover"):
+                pi = b["cover"].get("print_image")   # designed print cover (A4 ratio, Letter-safe centre crop), e.g. tools/plink_covers.py
+                im = fit_image(ctx.img(pi), W, H, "cover") if pi else compose_cover(ctx, W, H); ims.append(im); continue
             im = Image.new("RGB", (W, H), "white"); d = ImageDraw.Draw(im); top = m
             if pg.get("title"):
                 f, lines, s = fit_text(d, check_text(pg["title"], f"page {i}"), "bold", W - 2 * m, H * .07, H * .035, H * .018)

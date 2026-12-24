@@ -1,6 +1,6 @@
-{"id": "plink-G1", "kind": "printable colouring + activity book (format G)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
+{"id": "plink-G1", "kind": "printable colouring + activity book (format G)", "version": "1.1.0", "preset": "standard", "date": "2026-12-25",
  "source": ["script.md", "art/make_art.py (LineCtx = canon colour drawing code -> line art)", "book.json (written by make_art.py)", "../plink-B1/art/make_art.py (residents + props)", "../../goods/line/plink/make_stickers.py (canon Plink geometry)", "../tools/build_book.py"],
- "build": "python3 books/plink-G1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/plink-G1",
+ "build": "python3 books/plink-G1/art/make_art.py --preset standard && python3 books/tools/plink_covers.py plink-G1 && python3 books/tools/build_book.py build books/plink-G1",
  "samples": "dist/samples = dist/pages p02 (Colour Plink), p12 (Spot 6 Differences), p21 (Someone Is Alone) as JPEG q88 1240x1754",
  "presets": {"draft": "1050x1400 pages", "standard": "2100x2800 pages (contain-fit into A4/Letter at 300 dpi)"},
  "stores": {"itch": "not uploaded", "booth": "not uploaded"}}

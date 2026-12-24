@@ -657,9 +657,10 @@ def write_book():
     pages = [{"image": f"art/p{n:02d}.png", "title": PAGES[n][0]} for n in sorted(PAGES)]
     book = {
         "id": "plink-G1", "kind": "activity", "title": "Plink's Colour Parade", "subtitle": "A colouring and activity book from Hue Town",
-        "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
+        "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
         "description": "Hue Town went grey! Help Plink and his paint-blob friends bring the colours back. 23 printable pages: colouring, mazes, dot to dot, colour by number, spot the difference, word search and a Paint Parade certificate. Answers included.",
-        "cover": {"image": "art/cover.png", "itch_image": "art/itch.png", "title_color": "#fff3c4", "art_top": 0.0},
+        "cover": {"image": "art/cover_series.jpg", "itch_image": "art/itch_series.jpg", "print_image": "art/cover_print.jpg",
+                  "prebaked": True, "itch_prebaked": True},   # series covers: python3 books/tools/plink_covers.py plink-G1
         "pages": pages,
         "back": {"title": "One more parade?", "paras": ["Play with Plink in the free game Plink! Paint Parade."], "links": ["ranta46.github.io/paintparade/?s=book-plink-G1"]}}
     json.dump(book, open(os.path.join(ROOT, "book.json"), "w"), indent=1)
