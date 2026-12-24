@@ -187,9 +187,9 @@
  },
  {
   "no": 32,
-  "id": "got_it",
-  "theme": "ok",
-  "word": "Got it!"
+  "id": "not_a_word",
+  "theme": "secret",
+  "word": "...Not a word."
  },
  {
   "no": 33,

@@ -170,8 +170,42 @@ def hush_img(hand="shh", eye=1.0, fade=0.4, sc=2.4, peek=None):
     return trim(big)
 
 # ------------------------------------------------------------------ layout + die-cut border + export
-def layout(art, txt=None, col=BRASS, where="right", size=None, gap=0.04):
-    """returns the composed RGBA (unbordered) sized for the content box. where: right | left | top | bottom | none"""
+MIN_TXT_SHORT = 60    # one short word (OK!, Yes!, Run!) is the whole message: keep it big
+MIN_TXT = 38          # v1.1: smallest allowed effective cap-line size of the words at 370x320 (legible in chat)
+
+def _compose(art, t, where, f, box_w, box_h, g):
+    """one candidate layout. f = share of the box the words may take (width for side, height for top/bottom).
+    returns (img, art_area, eff_text_scale) or None"""
+    if where in ("right", "left"):
+        tw = int(box_w * f); ts = min(1.0, tw / t.width, box_h * 0.9 / t.height)
+        tt = scale(t, ts) if ts < 1 else t
+        aw = box_w - tt.width - g
+        if aw <= 0: return None
+        a = scale(art, min(aw / art.width, box_h / art.height))
+        W_ = a.width + g + tt.width; H_ = max(a.height, tt.height)
+        out = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
+        ay = H_ - a.height
+        ty = int(max(0, min(H_ - tt.height, ay + a.height * 0.28 - tt.height / 2)))     # beside his head
+        if where == "right": out.alpha_composite(a, (0, ay)); out.alpha_composite(tt, (a.width + g, ty))
+        else: out.alpha_composite(tt, (0, ty)); out.alpha_composite(a, (tt.width + g, ay))
+    else:
+        th = int(box_h * f); ts = min(1.0, th / t.height, box_w / t.width)
+        tt = scale(t, ts) if ts < 1 else t
+        ah = box_h - tt.height - g
+        if ah <= 0: return None
+        a = scale(art, min(box_w / art.width, ah / art.height))
+        W_ = max(a.width, tt.width); H_ = a.height + g + tt.height
+        out = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
+        if where == "top": out.alpha_composite(tt, ((W_ - tt.width) // 2, 0)); out.alpha_composite(a, ((W_ - a.width) // 2, tt.height + g))
+        else: out.alpha_composite(a, ((W_ - a.width) // 2, 0)); out.alpha_composite(tt, ((W_ - tt.width) // 2, a.height + g))
+    # the whole piece is later fitted into the box: real scale of art/words = fit factor
+    fit = min(box_w / out.width, box_h / out.height, 1.0)
+    return out, a.width * a.height * fit * fit, ts * fit
+
+def layout(art, txt=None, col=BRASS, where="right", size=None, gap=0.04, alt=True):
+    """v1.1 layout search: tries the given side and the other axis (top<->right/left) with word shares 26-58 %,
+    keeps the candidate where the CHARACTER is biggest while the words stay >= MIN_TXT px (effective, at 370x320).
+    The designed side wins unless the other axis gives the character >= 10 % more area."""
     bw = border_px()
     box_w, box_h = (SW - 2 * MARGIN) * K - 2 * bw, (SH - 2 * MARGIN) * K - 2 * bw
     if not txt:
@@ -180,30 +214,20 @@ def layout(art, txt=None, col=BRASS, where="right", size=None, gap=0.04):
     size = size or (78 if lines == 1 and len(txt) <= 6 else 64 if len(max(txt.split("\n"), key=len)) <= 8 else 54)
     t = text_img(txt, size * K, col)
     g = int(gap * box_w)
-    if where in ("right", "left"):
-        # art gets full height first; the words shrink (never below 48% of the box) to make room
-        need = art.width * box_h / art.height
-        tw = int(max(box_w * 0.48, min(box_w * 0.58, box_w - need - g)))
-        if t.width > tw: t = scale(t, tw / t.width)
-        aw = box_w - t.width - g
-        a = scale(art, min(aw / art.width, box_h / art.height))
-        W_ = a.width + g + t.width; H_ = max(a.height, t.height)
-        out = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
-        ay = H_ - a.height
-        ty = int(max(0, min(H_ - t.height, ay + a.height * 0.28 - t.height / 2)))     # beside his head
-        if where == "right": out.alpha_composite(a, (0, ay)); out.alpha_composite(t, (a.width + g, ty))
-        else: out.alpha_composite(t, (0, ty)); out.alpha_composite(a, (t.width + g, ay))
-        return out
-    # top / bottom
-    th = min(t.height, int(box_h * 0.42))
-    if t.height > th or t.width > box_w: t = scale(t, min(th / t.height, box_w / t.width))
-    ah = box_h - t.height - g
-    a = scale(art, min(box_w / art.width, ah / art.height))
-    W_ = max(a.width, t.width); H_ = a.height + g + t.height
-    out = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
-    if where == "top": out.alpha_composite(t, ((W_ - t.width) // 2, 0)); out.alpha_composite(a, ((W_ - a.width) // 2, t.height + g))
-    else: out.alpha_composite(a, ((W_ - a.width) // 2, 0)); out.alpha_composite(t, ((W_ - t.width) // 2, a.height + g))
-    return out
+    sides = [where] + ([] if not alt else (["right"] if where in ("top", "bottom") else ["top"]))
+    best = {}
+    for w in sides:
+        for f in np.linspace(0.26, 0.58, 17):
+            r = _compose(art, t, w, f, box_w, box_h, g)
+            if not r: continue
+            img, area, ts = r
+            short = lines == 1 and len(txt) <= 5
+            if size * ts < (MIN_TXT_SHORT if short else MIN_TXT) and f < 0.58: continue          # words too small: skip (the widest share is always allowed)
+            if w not in best or area > best[w][1]: best[w] = (img, area)
+    pick = best.get(where) or next(iter(best.values()))
+    for w, v in best.items():
+        if w != where and v[1] > pick[1] * 1.10: pick = v
+    return pick[0]
 
 def border_px(): return 7 * K
 
@@ -235,6 +259,11 @@ def export(img, w=SW, h=SH, margin=MARGIN):
     out.alpha_composite(s, ((w - s.width) // 2, (h - s.height) // 2))
     a = np.array(out)
     a[a[..., 3] < 3] = 0                                    # no near-invisible dust
+    lab, nl = ndimage.label(a[..., 3] > 0)                  # v1.1: drop resampling specks apart from the body (tab QA find)
+    if nl > 1:
+        sz = ndimage.sum(a[..., 3] > 0, lab, range(1, nl + 1))
+        for k, v in enumerate(sz, 1):
+            if v < 30: a[lab == k] = 0
     return Image.fromarray(a)
 
 # ------------------------------------------------------------------ the 40 stickers
@@ -275,7 +304,7 @@ STICKERS = [
     ("thank_you", "thanks", "Thank\nyou!", lambda: layout(R("down", look=0.4, blink=1.0, props=lambda s: heart(s, 120, -300, 34)), "Thank\nyou!", TIE)),
     ("ok", "ok", "OK!", lambda: layout(R("point", look=0.5, beak=0.5), "OK!", BRASS)),
     ("full_steam", "go", "Full\nsteam!", lambda: layout(R("pull", look=0.6, beak=0.8, eye=1.4, props=lambda s: speed_lines(s, -200, -100, (-210, -150, -90))), "Full\nsteam!", SIGNAL)),
-    ("hold_the_bar", "careful", "Hold\nthe bar!", lambda: layout(R("pull", look=0.5, beak=0.7, eye=1.3), "Hold\nthe bar!", BRASS)),
+    ("hold_the_bar", "careful", "Hold\nthe bar!", lambda: layout(R("pull", look=0.5, beak=0.7, eye=1.3), "Hold\nthe bar!", BRASS, alt=False)),
     ("this_way", "this way", "This\nway!", lambda: layout(R("point", look=0.6, beak=0.5), "This\nway!", BRASS)),
     ("on_my_way", "coming", "On my\nway!", lambda: layout(R("ahead", look=0.7, beak=0.3, props=lambda s: speed_lines(s, -210, -110, (-200, -140, -80))), "On my\nway!", (110, 200, 255))),
     ("too_slow", "tease", "Hmph.\nToo slow.", lambda: layout(R("idle", face=-1, look=-0.8, tilt=-0.2), "Hmph.\nToo slow.", BRASS)),
@@ -300,7 +329,9 @@ STICKERS = [
     ("happy_new_year", "New Year", "Happy\nNew Year!", lambda: layout(R("wave", look=0.2, beak=0.6, props=lambda s: sun(s, 0, 4, 130)), "Happy\nNew Year!", (255, 170, 60), where="top")),
     ("happy_birthday", "birthday", "Happy\nBirthday!", lambda: layout(R("celebrate", look=0.3, beak=0.8, props=lambda s: cake(s, 170, 0, 1.5)), "Happy\nBirthday!", BRASS, where="top")),
     ("good_job", "praise", "Good\njob!", lambda: layout(R("point", look=0.4, beak=0.5, props=lambda s: star(s, 150, -320, 30)), "Good\njob!", BRASS)),
-    ("got_it", "ok", "Got it!", lambda: layout(R("idle", look=0.4, beak=0.4), "Got it!", BRASS)),
+    # v1.1: replaces "Got it!" (same idle pose as 05/10). CANON 2026-12-20 honest key: the key spins fast and gives him away,
+    # Rook glances at you and whispers "...Not a word." (he never says he was not scared = no lie)
+    ("not_a_word", "secret", "...Not\na word.", lambda: layout(R("down", look=0.9, beak=0.2, eye=0.8, props=lambda s: (key_whirl(s), drops(s, 85, -330, 0.8, n=1))), "...Not\na word.", WHISPER, size=56)),
     ("so_tired", "tired", "So\ntired...", lambda: layout(R("down", look=0.2, eye=0.35, blink=0.6, props=lambda s: zz(s, 100, -330, 0.8)), "So\ntired...", NIGHTBLUE, size=56)),
     ("hush_shh", "quiet", "", lambda: layout(hush_img("shh", fade=0.05))),
     ("hush_peek", "peek", "", lambda: layout(hush_img("none", peek=-25, fade=1.0))),

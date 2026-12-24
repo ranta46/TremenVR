@@ -1,6 +1,46 @@
-{"id": "line-gloamrun-X6", "kind": "LINE sticker set (40 static + main + tab)", "ip": "Gloamrun (Rook & the Hush)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
- "source": ["make_stickers.py", "source/stickers.json", "TheHush/film_kit/gloamrun_engine.py (repo next to TremenVR; draw_rook / draw_hush / draw_longback)"],
- "build": "python3 make_stickers.py --preset standard && python3 sheet.py check && python3 sheet.py dark",
- "presets": {"draft": "1x render (layout checks)", "standard": "2x render -> 370x320 store PNGs (masters/standard 2x)", "max": "4x render (masters/max) for a larger future LINE spec, print or animated set"},
- "outputs": ["stickers/01-40.png 370x320", "main.png 240x240", "tab.png 96x74", "masters/<preset>/NN.png"],
- "stores": {"line": "not uploaded (owner, launch day)"}}
+{
+ "id": "line-gloamrun-X6",
+ "kind": "LINE sticker set (40 static + main + tab)",
+ "ip": "Gloamrun (Rook & the Hush)",
+ "version": "1.1.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "source": [
+  "make_stickers.py",
+  "qa.py",
+  "sheet.py",
+  "source/stickers.json",
+  "TheHush/film_kit/gloamrun_engine.py (repo next to TremenVR; draw_rook / draw_hush / draw_longback)"
+ ],
+ "build": "python3 make_stickers.py --preset standard && python3 qa.py && python3 sheet.py check && python3 sheet.py dark",
+ "presets": {
+  "draft": "1x render (layout checks)",
+  "standard": "2x render -> 370x320 store PNGs (masters/standard 2x)",
+  "max": "4x render (masters/max) for a larger future LINE spec, print or animated set"
+ },
+ "outputs": [
+  "stickers/01-40.png 370x320",
+  "main.png 240x240",
+  "tab.png 96x74",
+  "masters/<preset>/NN.png",
+  "compare_v10_v11.jpg",
+  "contact_sheet_check.jpg",
+  "contact_sheet_dark.jpg"
+ ],
+ "stores": {
+  "line": "not uploaded (owner, launch day)"
+ },
+ "qa": "qa.py: 370x320/240x240/96x74, RGBA, margin >= 8 px, < 1 MB, no pixel dust islands, Rook height share; FAILS 0 required",
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-24",
+   "why": "first set"
+  },
+  {
+   "version": "1.1.0",
+   "date": "2026-12-25",
+   "why": "weakest goods item after X8-X11 (no qa, Rook small in wide poses); CONTENT_VERSIONING s6 craft/defects"
+  }
+ ]
+}
