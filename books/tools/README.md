@@ -89,3 +89,5 @@ break; the extra break is kept only for gamebooks). Lessons: an 8k-word novella 
 (Night Rounds) between action chapters is where the side character and the payoffs (map, "Ask me later") are planted. Film frames with a
 burned-in hook: build the cover from the clean band (y 430-1375) on a drawn star sky with a long (0.3 W) fade so the Hush's mask
 "rises out of the night" instead of a flat cut; the builder puts the title on the sky.
+
+`upload_checklist.py` (2026-12-25): one-page owner itch checklist for all finished books -> launch_kit/itch/BOOKS_UPLOAD.md + books_upload_order.png (+ LINKS.md once). Fails if a STORE.md short description > 100 chars, > 10 tags, or a finished book is missing from ORDER (add new books there).

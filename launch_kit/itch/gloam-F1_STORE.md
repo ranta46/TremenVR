@@ -9,7 +9,7 @@ dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample pa
 - JA (later): ラスト・トレイン フィールドガイド - ルークとハッシュ、そして家に帰る方法
 
 ## Short description (itch, <= 100 chars)
-Rook's own guide to Gloamrun: the Hush, its one rule, the last train, and the clues nobody has solved.
+Rook's guide to Gloamrun: the Hush, its one rule, the last train, and the clues nobody has solved.
 
 ## Description
 In Gloamrun, the night never ends. One last train runs from light to light - and its conductor, Rook, wrote you a guide.
