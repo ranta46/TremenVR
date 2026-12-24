@@ -36,12 +36,12 @@ W={
  # Gloamrun character game (ranta46.github.io/TheHush/, 2D nights), counter since 2026-12-22; old ride = "ride" (classic.html)
  "gl": ["open","first-tap","ret-d1","ret-w1","home-open","retry-want","clue-want","pass-want","shop-open"]
         +["night-"+i+"-"+x for i in R(1,14) for x in ("start","done")]
-        +["fail-"+b for b in ("count","hide","hide-air","lights","hush","signal")]
-        +["day","core-done","ch1-done","ret-m1","away-seen","lock-seen","ad-want-unlock","share"]+["share-n"+i for i in R(1,7)]
+        +["fail-"+b for b in ("count","hide","hide-air","lights","hush","signal","find","hum","call")]
+        +["day","core-done","ch1-done","ret-m1","away-seen","lock-seen","ad-want-unlock","share"]+["share-n"+i for i in R(1,10)]
         +[p+"-"+o for p in ("offer-view","offer-tap") for o in ("starter","pass","support")]
         +["buy-intent-starter-"+c for c in ("99","199")]+["buy-intent-pass-"+c for c in ("299","399","499")]+["buy-intent-support-499"]
         +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x","share")]
-        +["title-tap","count-help","retry","n1-b2","n1-b3"],
+        +["title-tap","count-help","retry","n1-b2","n1-b3","ch2-done"],
  # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
  "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open"]
         +["puzzle-"+i+"-"+x for i in R(1,10) for x in ("start","done")]
