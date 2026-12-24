@@ -1,0 +1,151 @@
+{
+ "id": "plink-A1",
+ "kind": "picture",
+ "title": "Plink and the Quiet Drum",
+ "subtitle": "A Paint Parade picture book",
+ "author": "Lanternfold Studio",
+ "lang": "en",
+ "version": "1.0.0",
+ "description": "Plink is loud. Plink is proud. When Hue Town goes grey, he plays the loudest parade ever - and nothing comes back. Then, one night, he hears a small, slow drum far away...",
+ "page": {
+  "w": 2048,
+  "h": 1536
+ },
+ "spreads": true,
+ "cover": {
+  "image": "art/cover.png",
+  "itch_image": "art/itch.png",
+  "wide_image": "art/cover_wide.png",
+  "art_top": 0.3,
+  "itch_art_top": 0,
+  "title_color": "#ffe9a8"
+ },
+ "pages": [
+  {
+   "image": "art/p01.png",
+   "text": "This is Plink. He leads the Paint Parade in Hue Town. Plink is loud. Plink is proud. \"Pop it!\"",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#3a2a4a"
+  },
+  {
+   "image": "art/p02.png",
+   "text": "His friends march with him: Bun, Petal, Scoop and Finn. \"Every colour gets its turn!\" says Plink. \"But I go first.\"",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#3a2a4a"
+  },
+  {
+   "image": "art/p03.png",
+   "text": "Then one day, the Grey came. Hue Town went grey. Every colour was gone.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#3b3b42"
+  },
+  {
+   "image": "art/p04.png",
+   "text": "\"I will bring the colour back!\" said Plink. \"With the LOUDEST parade EVER!\"",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#3b3b42"
+  },
+  {
+   "image": "art/p05.png",
+   "text": "BOOM! BOOM! BOOM! His friends shut their eyes tight. But not one colour came back. Not even a little bit.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#3b3b42"
+  },
+  {
+   "image": "art/p06.png",
+   "text": "That night, Plink could not sleep. Then he heard it. Tum... tum... tum... A small, slow drum, far away.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1c1b3a"
+  },
+  {
+   "image": "art/p07.png",
+   "text": "Plink followed the sound. On the road were little grey footprints. They looked just like his.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1c1b3a"
+  },
+  {
+   "image": "art/p08.png",
+   "text": "The footprints went to the old drum stage. Someone was sitting there, all alone. Someone grey.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1c1b3a"
+  },
+  {
+   "image": "art/p09.png",
+   "text": "\"Hey! That is MY song!\" shouted Plink. He hit his big drum. BOOM! BOOM!",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1c1b3a"
+  },
+  {
+   "image": "art/p10.png",
+   "text": "The small drum stopped. The grey one curled up, very, very small.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1c1b3a"
+  },
+  {
+   "image": "art/p11.png",
+   "text": "Plink looked at his big drum. He looked at the grey one. \"...Oh,\" said Plink, very quietly.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1c1b3a"
+  },
+  {
+   "image": "art/p12.png",
+   "text": "Plink put his baton down. He sat on the step. He did not say a thing. (That was very hard for Plink.)",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1c1b3a"
+  },
+  {
+   "image": "art/p13.png",
+   "text": "Then... tum. Tum. The grey drum began again, slow and soft. Plink tapped his drum with it. Tum... tum...",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1c1b3a"
+  },
+  {
+   "image": "art/p14.png",
+   "text": "They played together until the moon was high. And up in the sky, one grey star turned gold.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#12122c"
+  },
+  {
+   "image": "art/p15.png",
+   "text": "In the morning, the stage was empty. Someone had drawn a tiny star in the dust. Plink looked at his baton. It had the very same star.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#4a3a3a"
+  },
+  {
+   "image": "art/p16.png",
+   "text": "\"Every colour gets its turn,\" said Plink. \"Even grey.\" That night, he left the stage light on. Just in case.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#2a2244"
+  }
+ ],
+ "back": {
+  "title": "Pop it... softly.",
+  "paras": [
+   "Thank you for reading!",
+   "Did you find the Grey's footprint on every page?",
+   "Who IS the Grey? Nobody knows... yet.",
+   "Play with Plink in the free game Plink! Paint Parade:"
+  ],
+  "links": [
+   "ranta46.github.io/paintparade/?s=book-plink-A1",
+   "(c) 2026 Lanternfold Studio"
+  ],
+  "bg": "#2a1d3a"
+ }
+}

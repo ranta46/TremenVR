@@ -1,0 +1,2 @@
+fixed layout: 18 pages at 2048x1536 (cover + 16 + back)
+text: 287 words, 70 sentences, 4.1 words/sentence, long words: footprints
