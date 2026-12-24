@@ -83,3 +83,9 @@ Lessons: panel aspect 2.52 at zoom 1.8 (cy ~850) = two characters big; jumps nee
 a rotated mitten takes radians (ep42 rot), the cookie degrees; to hide a partner behind a snow pile draw it on a layer and erase below
 GROUND-40 first; "only eyes and flame show through steam" = draw Ranta again on a transparent layer and composite through soft ellipses
 (a rectangle mask shows the glow's square edge).
+
+gloam-D1 (2026-12-24, illustrated novella): prose PDFs no longer get a blank page before the back page (chapters already end with a page
+break; the extra break is kept only for gamebooks). Lessons: an 8k-word novella in B1 English fits ~49 pages at 6x9; a quiet chapter
+(Night Rounds) between action chapters is where the side character and the payoffs (map, "Ask me later") are planted. Film frames with a
+burned-in hook: build the cover from the clean band (y 430-1375) on a drawn star sky with a long (0.3 W) fade so the Hush's mask
+"rises out of the night" instead of a flat cut; the builder puts the title on the sky.

@@ -9,7 +9,8 @@
 8. DONE 2026-12-24 gloam-H1  "Survive the Night" gamebook (42 sections + how-to, 4,600 words, 5 endings, 17 stills from Films 42/47-53; PDF 47 p with tap links + reflowable EPUB valid, STORE.md; itch free + suggested $3.99).
 9. DONE 2026-12-24 plink-A1  "Plink and the Quiet Drum" (format A picture book, 16 pages + cover + back, 287 words; PDF + fixed EPUB valid, STORE.md; itch minimum $2.99 = format-A price pair with ranta-A1 free+suggested).
 10. DONE 2026-12-24 ranta-B1  "Ranta: Tiny Light Comics" (format B silent 4-panel comics, 16 strips + intro + cover + back = 19 pages; PDF + fixed EPUB valid, STORE.md; itch free + suggested $2.99 = Ranta's B pilot, price opposite to plink-B1).
-11. gloam-D1 novella next (completes the matrix: every IP has >= 2 formats).
+11. DONE 2026-12-24 gloam-D1  "Hold the Bar" (format D illustrated novella, Before You Board + 9 chapters, 8,100 words, 11 stills from Films 42-52; PDF 49 p + reflowable EPUB valid, STORE.md EN+JA; itch minimum $3.99). Matrix complete: every IP has >= 2 formats (Ranta A/B/E, Plink A/B/G, Gloamrun C/D/F/H).
+12. Next: no new pilots until store data exists (FORMATS minimum: 14 days live + 300 views). Meanwhile, one per run: (a) gloam-F1 v1.1 / gloam-D1 v1.1 when the PC renders BOOK STILL REQUESTs; (b) a 3-book Gloamrun bundle kit (C1+F1+H1 or D1) per the PRICING ladder; (c) owner upload checklist for itch (one page, all 10 books in order).
 Each book: books/<id>/book.json, art/, dist/ (epub, pdf, cover 1600x2560 + 630x500 itch cover), STORE.md (title, subtitle, description, tags, suggested price, 3 sample pages), and a line in books/LOG.md.
 
 ## Extra assets from the same pipelines (2026-12-24: the "goods sprint" task builds X1-X5 today; book task: books only today. Claim an item by adding "IN PROGRESS <task> <time>" to its line and pushing before starting; mark "DONE" when finished) (REVENUE_STREAMS.md; fit them between book steps, one per run at most)

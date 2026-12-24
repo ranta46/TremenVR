@@ -559,7 +559,7 @@ def prose_pdf(ctx, cov, ids):
         if not gb or c.get("page_break"): story.append(PageBreak())
         else: story.append(Spacer(1, 22))
     if b.get("back"):
-        bk = b["back"]; story += [PageBreak(), Paragraph(html.escape(bk.get("title", "Thank you")), head)]
+        bk = b["back"]; story += ([PageBreak()] if gb else []) + [Paragraph(html.escape(bk.get("title", "Thank you")), head)]
         story += [Paragraph(md_inline(p), body) for p in bk.get("paras", []) + bk.get("links", [])]
     doc.build(story)
     for f in os.listdir(ctx.dist):
