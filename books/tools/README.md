@@ -68,3 +68,9 @@ thick colour strokes -> hollow tubes, alpha effects (gloss, cheeks, shadows) dro
 coordinates (add your translate back); overlapping sub-path circles (clouds) need a union outline (ink circles grown by lw/2, then
 fill circles shrunk by lw/2 on the raw context); very dark accessories (Bun's hat) stay solid black; residents at r 640 fill a page
 and hide their props - r ~470 on a 2100x2800 page; activity pages carry no text in book.json, so the readability report says "no text".
+
+gloam-H1 (2026-12-24, gamebook): write the text by LABEL (story.py) and let a script give shuffled numbers (make_book.py, section 1 fixed) -
+links and "Turn to N" never go stale while rewriting. PDF fix: gamebook sections keep the number + first paragraph together and the last
+paragraph + choices together (KeepTogether), so no number sits alone at a page bottom. "*" in text is italics markup: use "-" for drawn lines.
+Burned-in hook text over sky (cover stills): fill the text mask with the same row's sky (left-edge median); pick a frame where the text does
+not touch the character (Film 51 @4.6 s, not 5.5 s) - inpainting/circle-fitting a hood top looked worse than choosing a better frame.

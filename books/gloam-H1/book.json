@@ -1,0 +1,999 @@
+{
+ "id": "gloam-H1",
+ "kind": "gamebook",
+ "title": "Survive the Night",
+ "subtitle": "A Gloamrun gamebook. You choose. Rook drives.",
+ "author": "Lanternfold Studio",
+ "lang": "en",
+ "version": "1.0.0",
+ "description": "You wake up on the last train in Gloamrun. The Hush is outside. Choose your way to the morning - 42 parts, 5 endings.",
+ "cover": {
+  "image": "art/cover.jpg",
+  "itch_image": "art/itch.jpg",
+  "art_top": 0.2,
+  "itch_art_top": 0.3,
+  "title_color": "#ffe2a8",
+  "focus": [
+   0.5,
+   0.0
+  ]
+ },
+ "back": {
+  "title": "Thank you, passenger",
+  "paras": [
+   "You rode the last train with Rook. Did you find all five endings? The best one has the morning in it.",
+   "Rook and the Hush are from the Gloamrun short films by Lanternfold Studio. You can ride the train yourself, too."
+  ],
+  "links": [
+   "Play Gloamrun: https://ranta46.github.io/TheHush/?s=book-gloam-H1",
+   "More Gloamrun books: Gloamrun: Night One (webtoon), The Last Train Field Guide",
+   "Made by Lanternfold Studio."
+  ]
+ },
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "How to Read This Book",
+   "nav": true,
+   "paras": [
+    "This is not a normal book. You do not read it from the first page to the last page.",
+    "In this book, **you** are the passenger on the last train in Gloamrun. At the end of each numbered part, you choose what to do. Then you turn to the number of your choice. (On a phone or e-reader, just tap it.)",
+    "Some choices lead to the morning. Some lead to more night. There are five endings. Only one of them is the best.",
+    "Before you start, learn the one rule of Gloamrun. Rook, the conductor, will tell you again. But you should know it now:",
+    "**The Hush does not move when it is in the light. It only steps in the dark - when a lamp blinks, or when you blink.**",
+    "Ready? Hold the bar."
+   ],
+   "choices": [
+    {
+     "text": "Start the night. Turn to 1.",
+     "to": "s1"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "title": "1",
+   "nav": true,
+   "paras": [
+    "You open your eyes. You are on a train.",
+    "It is night. Not a normal night. Outside the window, the sky is black, and there are no stars. The train rocks and rattles. Clack-clack. Clack-clack.",
+    "Down the long, dark aisle, something is walking toward you. Tick, tick, tick.",
+    "It is a bird. A small brass bird, gold like an old clock, in a blue coat and a blue cap. One of his eyes is white. The other eye is a red lamp. It blinks. On his back, a big brass key turns and turns.",
+    "\"Ticket?\" says the bird. His voice is fast and bright.",
+    "You look in your pockets. No ticket.",
+    "\"No ticket. Fine. Nobody gets left in the dark. Not on my train.\" He taps his cap. \"I'm Rook. Conductor. This is the last train in Gloamrun. Sit down. Hold the bar.\"",
+    "Under your seat there is a small box. In the box there is a little hand lamp, warm and yellow."
+   ],
+   "choices": [
+    {
+     "text": "Take the little lamp. Turn to 36.",
+     "to": "s36"
+    },
+    {
+     "text": "Leave it. Ask Rook a question. Turn to 7.",
+     "to": "s7"
+    }
+   ],
+   "image": "art/aisle.jpg",
+   "alt": "Rook walks toward you down the long, dark aisle of the train."
+  },
+  {
+   "id": "s2",
+   "title": "2",
+   "nav": false,
+   "paras": [
+    "\"Um...\" you say.",
+    "\"Three,\" says Rook. \"It was three. I counted for you. Next time you count for me.\" He does not take his eye off the window. \"Every blink, one step. Remember that.\"",
+    "The Hush is very close. Its face fills the whole window. You want to scream."
+   ],
+   "choices": [
+    {
+     "text": "Scream. Turn to 14.",
+     "to": "s14"
+    },
+    {
+     "text": "Stay very still. Stay very quiet. Turn to 35.",
+     "to": "s35"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "3",
+   "nav": false,
+   "paras": [
+    "You run to the washroom. There is a big round mirror on the wall. You pull it off.",
+    "Rook opens the window. Cold air comes in. You hold the mirror up so that it faces the hill.",
+    "The Hush sees the mirror. In the mirror, it sees a white face, with dark eyes and a long finger. It sees itself.",
+    "It stops. It looks at itself, and it does not move.",
+    "\"It sees itself,\" Rook whispers. \"It can't step. Ha! It's looking at the only thing in Gloamrun bigger and scarier than it!\"",
+    "He jumps down and starts to clear the snow.",
+    "You hold the mirror. Your arms start to hurt. The mirror is heavy. Then the train shakes, and the mirror starts to slip out of your hands."
+   ],
+   "choices": [
+    {
+     "text": "Let go of the bar. Catch the mirror with both hands. Turn to 28.",
+     "to": "s28"
+    },
+    {
+     "text": "Grab the bar. Let the mirror fall. Turn to 24.",
+     "to": "s24"
+    }
+   ],
+   "image": "art/mirror.jpg",
+   "alt": "The pale face of the Hush is seen in a round mirror."
+  },
+  {
+   "id": "s4",
+   "title": "4",
+   "nav": false,
+   "paras": [
+    "\"Passengers stay in their seats,\" says Rook.",
+    "You follow him anyway.",
+    "He sighs. \"Fine. Stay behind me. Right behind me.\"",
+    "You walk to the back of the train. The last car is full of bags and boxes. All of its lamps are out. It is very cold.",
+    "At the end of the car there is a small round window. Something white is in the window. A face. Two dark eyes. A long finger at its mouth.",
+    "Rook stops so fast that you walk into his back. His key goes tick-tick-tick.",
+    "\"...Okay. Okay. Nobody blink.\""
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 8.",
+     "to": "s8"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "5",
+   "nav": false,
+   "paras": [
+    "\"Three,\" you say.",
+    "\"Three. Good. You count like a conductor.\" Rook does not take his eye off the window. \"Now you know how it works. It steps when you blink. It steps when my lamp blinks. Every blink, one step.\"",
+    "\"So we just... don't blink?\"",
+    "\"You try it. I've been trying for years.\"",
+    "The Hush is very close. Its face fills the whole window. You want to scream."
+   ],
+   "choices": [
+    {
+     "text": "Scream. Turn to 14.",
+     "to": "s14"
+    },
+    {
+     "text": "Stay very still. Stay very quiet. Turn to 35.",
+     "to": "s35"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "6",
+   "nav": false,
+   "paras": [
+    "The train comes out of the tunnel. And there it is: a little station with every lamp on. Warm yellow light on the snow. A bell. A clock. People with blankets, waving.",
+    "\"Next light!\" calls Rook. \"Everybody off! Mind the gap! Mind the snow! Mind everything!\"",
+    "The passengers climb down. They are safe. You are safe.",
+    "Rook stands at the door and counts them, one by one. He counts you too. \"All here. Nobody left in the dark.\"",
+    "You step down onto the platform. Then you stop."
+   ],
+   "choices": [
+    {
+     "text": "Look back at the last window of the train. Turn to 27.",
+     "to": "s27"
+    },
+    {
+     "text": "Climb back on. Ride with Rook a little longer. Turn to 39.",
+     "to": "s39"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "7",
+   "nav": false,
+   "paras": [
+    "\"Why is it so dark?\" you ask.",
+    "Rook sits on the seat across from you. His key turns a little faster.",
+    "\"In Gloamrun, the night never ends. And the night has a face. We call it the Hush.\"",
+    "\"What is it?\"",
+    "\"Big. Quiet. It eats light. It eats sound. When it walks by, the lamps go out, and the music stops.\"",
+    "\"Why does it do that?\"",
+    "Rook looks at the dark window for a long time. \"I don't know. I won't make it up. Nobody knows.\"",
+    "Then the lights at the far end of the car go out. One. Then the next. Then the next.",
+    "Rook jumps up. \"Okay. Fun talk. Talk later.\""
+   ],
+   "choices": [
+    {
+     "text": "Look out of the window. Turn to 37.",
+     "to": "s37"
+    },
+    {
+     "text": "Follow Rook to the back of the train. Turn to 4.",
+     "to": "s4"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "8",
+   "nav": false,
+   "paras": [
+    "Rook stands between you and the window. His lamp is pointed at the Hush. The Hush is not moving.",
+    "\"Quick test,\" Rook says. \"Life or death. No pressure. When does the Hush take a step?\""
+   ],
+   "choices": [
+    {
+     "text": "When your lamp is bright. Turn to 31.",
+     "to": "s31"
+    },
+    {
+     "text": "When your lamp blinks. Turn to 25.",
+     "to": "s25"
+    }
+   ],
+   "image": "art/key.jpg",
+   "alt": "Rook stands in the train car. The brass key on his back is turning."
+  },
+  {
+   "id": "s9",
+   "title": "9",
+   "nav": false,
+   "paras": [
+    "Rook runs to the front of the train and starts to push the snow off the track.",
+    "\"You! Watch it for me!\" he calls. \"Just in case!\"",
+    "So you stand next to the snowman, and you both watch the Hush.",
+    "The wind blows. The snow flies into your eyes. You blink.",
+    "But nothing happens. No THUMP. The snowman is still looking. The Hush is still being looked at. It cannot move.",
+    "You grin at the snowman. The snowman does not grin back. It is very busy.",
+    "\"Clear!\" shouts Rook. \"All aboard! Full steam!\"",
+    "You climb back on. The train starts to move. Out of the back window you see the snowman on the hill, still watching. It gets smaller and smaller. It does its job until you cannot see it any more."
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 23.",
+     "to": "s23"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "10",
+   "nav": false,
+   "paras": [
+    "You stay hidden in the dark. You wait.",
+    "THUMP.",
+    "THUMP.",
+    "Then nothing. No sound at all. Not the wheels. Not Rook's key. Not your own breath. It is so quiet and so dark that you cannot tell if your eyes are open or closed.",
+    "Something very big is standing very close to you. You can feel it. Its finger is at its mouth. *Shhh.*",
+    "And then...",
+    "You open your eyes. You are on a train. It is night.",
+    "Down the long, dark aisle, a small brass bird is walking toward you. Tick, tick, tick.",
+    "\"Ticket?\"",
+    "The night has started again. In Gloamrun, the dark is when it walks. Next time, keep a light on."
+   ],
+   "choices": [],
+   "ending": "THE END? Not yet. Go back to 1 and start the night again.",
+   "page_break": true
+  },
+  {
+   "id": "s11",
+   "title": "11",
+   "nav": false,
+   "paras": [
+    "\"Turn off every light,\" you say. \"It can't find us in the dark.\"",
+    "Rook stops. \"In the dark, it steps.\"",
+    "\"But it won't see us.\"",
+    "Rook does not like it. But he is the conductor, and you are the passenger, and you asked. He turns the lamps off, one by one. Then he turns his own eye down, down, down, until it is just a tiny red dot.",
+    "Now it is completely dark.",
+    "THUMP.",
+    "THUMP.",
+    "THUMP.",
+    "The footsteps do not stop. In the dark, nothing is looking at the Hush. So it walks, and walks, and walks."
+   ],
+   "choices": [
+    {
+     "text": "Turn on the lights again. Now! Turn to 42.",
+     "to": "s42"
+    },
+    {
+     "text": "Stay hidden in the dark. Wait. Turn to 10.",
+     "to": "s10"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "12",
+   "nav": false,
+   "paras": [
+    "The train stops.",
+    "You and Rook look out. There is snow on the track. A lot of snow. A tall pole stands by the track, and dark trees stand all around.",
+    "And up on the white hill, very still, is the Hush. Watching.",
+    "\"Snow,\" says Rook. \"I need one minute to clear it. One minute.\" He looks at the hill. \"One minute is a long time. My lamp will blink. A lot.\"",
+    "He walks up and down. His key spins. Then he looks at you.",
+    "\"You're the passenger. You get to choose. What's the plan?\""
+   ],
+   "choices": [
+    {
+     "text": "\"Something must watch it. Something that never blinks.\" Turn to 30.",
+     "to": "s30"
+    },
+    {
+     "text": "\"There's a mirror in the washroom. Let it look at itself.\" Turn to 3.",
+     "to": "s3"
+    },
+    {
+     "text": "\"Take your lamp away from the train. Make it follow you.\" Turn to 41.",
+     "to": "s41"
+    },
+    {
+     "text": "\"Turn off every light. We hide.\" Turn to 11.",
+     "to": "s11"
+    }
+   ],
+   "image": "art/snowtrack.jpg",
+   "alt": "Rook stands next to a pole by the snowy track. Dark trees stand all around."
+  },
+  {
+   "id": "s13",
+   "title": "13",
+   "nav": false,
+   "paras": [
+    "Then the sun comes up.",
+    "It comes over the edge of the frozen lake, gold and pink and very, very bright. The light runs across the ice like water. It reaches the train. It reaches the window. It reaches the white face of the Hush.",
+    "The Hush does not run. It does not get angry. It just sinks. Slowly, it goes down into the snow, like a big black stone going down into a lake, until only its face is left. Its eyes look at you. Then it is gone.",
+    "\"It sinks in the sun,\" says Rook quietly. \"Not gone. It will be back. It always comes back. But not today.\"",
+    "Then he does something you have never seen him do. He opens his wings, and he flies. Just a little. Just to the top of the window, where the light is warm, and back down again.",
+    "\"Light,\" he says. \"With light, I can fly. Don't make it a big thing.\"",
+    {
+     "image": "art/longback.jpg",
+     "alt": "Big shadows swim across the morning snow next to the track."
+    },
+    "Far out over the lake, a huge shadow moves across the snow. Something very big is swimming in the morning sky. Rook waves at it. \"Old friend.\"",
+    "Then he turns to you. He lifts his beak. \"Hmph. Too slow,\" he says to the place where the Hush was.",
+    "His key goes click-click-click, very fast. He puts his wing on it. He looks at you out of the side of his eye.",
+    {
+     "image": "art/hmph.jpg",
+     "alt": "Rook lifts his beak: Hmph. Too slow."
+    },
+    "\"...Not a word.\"",
+    "You don't say a word. You just watch the sun with him."
+   ],
+   "choices": [],
+   "image": "art/sunrise.jpg",
+   "alt": "Morning. The sun is up, and the Hush sinks into the snow next to the train.",
+   "ending": "THE END. You survived the night - and you saw the morning. This is the best ending. Can you find all five?",
+   "page_break": true
+  },
+  {
+   "id": "s14",
+   "title": "14",
+   "nav": false,
+   "paras": [
+    "You open your mouth and scream as loud as you can.",
+    "There is no sound.",
+    "Nothing. Not your scream. Not the train. Not the clack-clack of the wheels. The Hush eats sound, and it has eaten yours. The whole car is silent, like the inside of a snowball.",
+    "In the silence, Rook's red eye blinks.",
+    "THUMP.",
+    "Somehow you can still hear that. Its footsteps are the only sound it lets you keep.",
+    "Rook grabs your sleeve with his wing. He turns his lamp up bright, bright red, and points it at the window. The Hush stops. It does not move in the light.",
+    "Slowly, the sound comes back. Clack-clack. Clack-clack.",
+    "\"Okay,\" Rook says. \"Screaming. Not great. Very normal. But not great.\""
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 8.",
+     "to": "s8"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "15",
+   "nav": false,
+   "paras": [
+    "You do not call Rook. You just watch.",
+    "The Hush is far away. It does not move. Not one bit.",
+    "Your eyes get dry. You blink.",
+    "THUMP.",
+    "The sound is low and deep. You feel it in your seat. When you open your eyes, the Hush is closer. It is at the bottom of the hill now.",
+    "You blink again. You cannot help it.",
+    "THUMP.",
+    "Closer. It is next to the track.",
+    "You try very hard not to blink. Your eyes hurt. You blink.",
+    "THUMP.",
+    "And now the white face is right outside your window. Its big eyes look in at you. Its finger is at its mouth.",
+    "Behind you, a small voice: \"Hey. Passenger. Quick question.\" It is Rook. \"How many steps did it take?\""
+   ],
+   "choices": [
+    {
+     "text": "Two steps. Turn to 2.",
+     "to": "s2"
+    },
+    {
+     "text": "Three steps. Turn to 5.",
+     "to": "s5"
+    },
+    {
+     "text": "Four steps. Turn to 2.",
+     "to": "s2"
+    }
+   ],
+   "image": "art/face.jpg",
+   "alt": "The white face of the Hush, with one long finger at its mouth."
+  },
+  {
+   "id": "s16",
+   "title": "16",
+   "nav": false,
+   "paras": [
+    "You have no lamp. You only have your eyes.",
+    "So you look at the Hush. You look right into its big dark eyes. And you do not blink.",
+    "**Try it now, for real.** Look at the dot below. Count to ten, slowly, and do not blink.",
+    "- - - - - - - - ( o ) - - - - - - - -",
+    "Did you blink?"
+   ],
+   "choices": [
+    {
+     "text": "I blinked. Turn to 40.",
+     "to": "s40"
+    },
+    {
+     "text": "I did not blink! Not once! Turn to 13.",
+     "to": "s13"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "title": "17",
+   "nav": false,
+   "paras": [
+    "You jump down into the snow and run after the red light.",
+    "It is so dark. The snow is deep. The trees are black. You cannot see the train behind you any more.",
+    "Then the red light turns around. Rook runs to you. His key is spinning so fast it whistles.",
+    "\"WHAT are you DOING? Passengers STAY! That's the whole JOB of a passenger!\"",
+    "Then he sees your face. You are cold and scared. His voice gets small. \"...You came to help. I know. Thank you. Now RUN.\"",
+    "You both run back to the train. But Rook's lamp blinks as he runs. THUMP. THUMP. THUMP. Behind you, the Hush follows the light.",
+    "You jump on. Rook pulls the lever. The train moves. But the Hush is right next to the last car."
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 42.",
+     "to": "s42"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "title": "18",
+   "nav": false,
+   "paras": [
+    "The train runs along the big frozen lake. The ice is gray. The sky is a very dark blue.",
+    "And the Hush is walking beside you, out on the ice. Very far away. But it is keeping up.",
+    "Rook stands at the window with his lamp. His eye is very bright. Every time it blinks, the Hush takes a step. THUMP. A little closer. THUMP. A little closer.",
+    "\"Look at the sky,\" says Rook. At the edge of the world, the dark blue is getting a little bit lighter. \"Sun's up soon. Hold on. Just hold on.\"",
+    "THUMP. Now the Hush is right outside your window. Its face looks in. Its finger is at its mouth.",
+    "Then Rook's lamp starts to flicker. On, off, on, off. It is tired. It is so tired."
+   ],
+   "choices": [
+    {
+     "text": "If you have the little lamp, shine it at the window. Turn to 34.",
+     "to": "s34"
+    },
+    {
+     "text": "If you do not have it, look at the Hush and do not blink. Turn to 16.",
+     "to": "s16"
+    }
+   ],
+   "image": "art/sunsoon.jpg",
+   "alt": "Rook at the window. He says: Sun's up soon. Hold on."
+  },
+  {
+   "id": "s19",
+   "title": "19",
+   "nav": false,
+   "paras": [
+    "The train goes into the tunnel. Behind you, the Hush stops at the opening. It is too big. Its long finger stays at its mouth. It watches you go.",
+    "Then it is dark. Completely dark. Only Rook's red eye blinks. On, off. On, off.",
+    "But nothing steps. Nothing can follow you here.",
+    "Rook sits down next to you. It is quiet. Just the wheels, and his key. Tick, tick, tick. For the first time tonight, it is slow.",
+    "\"Can I ask you something?\" you say."
+   ],
+   "choices": [
+    {
+     "text": "\"Were you scared back there?\" Turn to 20.",
+     "to": "s20"
+    },
+    {
+     "text": "\"Where is this train going?\" Turn to 26.",
+     "to": "s26"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "title": "20",
+   "nav": false,
+   "paras": [
+    "\"Were you scared back there?\"",
+    "Rook lifts his beak. He looks away. \"Hmph. Too slow.\"",
+    "Then, behind him, his key turns. Click-click-click. Very fast. Three times. His cap shakes three little shakes.",
+    "He puts one wing on the key, to make it stop. He looks at you out of the side of his eye.",
+    "\"...Not a word.\"",
+    "You don't say a word. But you smile, and he sees it, and he looks away again, fast.",
+    "Rook does not tell lies. He makes jokes. But his key always tells the truth."
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 6.",
+     "to": "s6"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "title": "21",
+   "nav": false,
+   "paras": [
+    "\"Every lamp!\" you shout. \"All of them! At once!\"",
+    "Rook looks at you. Then he runs. He hits switch after switch. You help. Lamps come on in every car, bright and yellow. Light pours out of every window and onto the snow.",
+    "The Hush is in the light now. All of it. From every window, something is looking at it.",
+    "It stops.",
+    "It stands very still on the snow, and the train pulls away from it. Slowly. Then faster. Then fast.",
+    "\"Every lamp,\" Rook says. \"Every lamp at once. Why did I never...\" He shakes his head. \"Because it uses a lot of oil. That's why. Worth it.\"",
+    "The last car is still with you. All of it."
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 23.",
+     "to": "s23"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "title": "22",
+   "nav": false,
+   "paras": [
+    "You and Rook pull the pin together. It is stiff and cold. Then - clunk - it comes out.",
+    "The last car rolls away from the train. It gets smaller and smaller behind you, alone on the dark track.",
+    "Without it, the train is fast. It flies up the hill. The Hush cannot keep up.",
+    "You look back. The Hush walks right past the lost car. It does not even look at it. It never wanted the car. It wanted the people.",
+    "Rook watches the car until it is gone. \"Passengers first,\" he says. \"Cars are just cars.\"",
+    "Then he sits down, and he is quiet for a long time, and his key turns very, very slowly.",
+    "Later, at the next station, everyone gets off safe. Every passenger. Nobody was left in the dark. Only the car."
+   ],
+   "choices": [],
+   "ending": "THE END: The Long Way. Everyone is safe, but the last car is lost. Can you save the whole train? Go back to 1 and try again.",
+   "page_break": true
+  },
+  {
+   "id": "s23",
+   "title": "23",
+   "nav": false,
+   "paras": [
+    "The train runs on through the snow. Clack-clack. Clack-clack.",
+    "Far behind you, the Hush is walking again. It is slow. But it does not stop. It never stops.",
+    "\"It always comes back,\" says Rook. \"I won't tell you it doesn't. It does.\"",
+    "Ahead, the track goes two ways. To the left, there is a small tunnel in the side of a mountain. To the right, the track goes the long way, around a big frozen lake.",
+    "\"The tunnel is short,\" Rook says. \"It's too big for our tunnel. It can't follow us in. But it's dark in there. Really dark.\"",
+    "\"And the lake?\"",
+    "\"The lake is long. Very long. And no tunnel. But...\" He looks at the sky. It is not black any more. It is a very, very dark blue. \"...but maybe, if we're lucky, the long way is long enough.\""
+   ],
+   "choices": [
+    {
+     "text": "Take the tunnel. Turn to 19.",
+     "to": "s19"
+    },
+    {
+     "text": "Take the long way around the lake. Turn to 18.",
+     "to": "s18"
+    }
+   ],
+   "image": "art/tunnel.jpg",
+   "alt": "The white face of the Hush at a small tunnel. It is too big to go in."
+  },
+  {
+   "id": "s24",
+   "title": "24",
+   "nav": false,
+   "paras": [
+    "You grab the bar. The mirror falls out of the window and lands in the snow, face down.",
+    "Now the Hush cannot see itself. And Rook's lamp is blinking as he digs.",
+    "THUMP. THUMP.",
+    "\"Clear!\" Rook shouts. He jumps on, and the train starts to move. But the Hush is close now, very close, right next to the last car.",
+    "\"It's okay,\" Rook says. \"It's okay. Mirrors are heavy. And slippery. And it's snowing. It's okay.\" His key does not believe him. It spins and spins."
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 42.",
+     "to": "s42"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "title": "25",
+   "nav": false,
+   "paras": [
+    "\"When your lamp blinks,\" you say.",
+    "\"Yes! When it's dark, it steps. When we look at it, it stays. That's the rule. The only rule we've got.\"",
+    "He taps his red eye. \"Problem is, I blink. Clockwork. So we keep moving. A moving light never goes out.\"",
+    "Then the brakes scream. The train is slowing down.",
+    "Rook's key spins. \"No, no, no. We do not stop. Stopping is the worst thing. Why are we stopping?\""
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 12.",
+     "to": "s12"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "title": "26",
+   "nav": false,
+   "paras": [
+    "\"Where is this train going?\"",
+    "\"From light to light,\" says Rook. \"Every town with a lamp still on. We pick people up. We take them to the next light. Then the next.\"",
+    "\"Are there other trains?\"",
+    "Rook is quiet for a while.",
+    "\"I look,\" he says. \"Every night, I look. I blink my lamp at the dark, and I look for a light that blinks back.\" He taps his red eye. \"Haven't found one. Yet.\"",
+    "He says yet like it is the most important word."
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 6.",
+     "to": "s6"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "title": "27",
+   "nav": false,
+   "paras": [
+    "You turn around and look back at the train.",
+    "Every window is yellow and warm. Every window but one. The last window of the last car is dark.",
+    "In the dark window, something opens. An eye. Big and pale and slanted. It looks at you.",
+    "Then it closes.",
+    "Rook is next to you. He saw it too. He does not say it was nothing. Rook does not tell lies.",
+    "\"...Tomorrow,\" he whispers. \"It knows our door.\"",
+    "He puts his wing on your shoulder. \"So we'll be ready. Same time tomorrow? Best seat's yours.\""
+   ],
+   "choices": [],
+   "image": "art/door.jpg",
+   "alt": "A big pale eye in the dark window of the train door.",
+   "ending": "THE END - for tonight. You are safe. But the Hush remembers your face. Night Two is coming...",
+   "page_break": true
+  },
+  {
+   "id": "s28",
+   "title": "28",
+   "nav": false,
+   "paras": [
+    "You let go of the bar and catch the mirror with both hands. You almost fall. But you hold it up.",
+    "The Hush is still looking at itself. It never moved.",
+    "\"Clear!\" shouts Rook. He jumps back on. \"All aboard! Full steam!\"",
+    "The train moves. You keep the mirror at the window as long as you can. When the hill is gone, you put it down. Your arms are shaking.",
+    "Rook looks at you. \"You let go of the bar.\"",
+    "\"Yes.\"",
+    "\"I always say hold the bar.\" He thinks about it. \"That was a good time not to. Don't tell anyone I said that.\""
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 23.",
+     "to": "s23"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "title": "29",
+   "nav": false,
+   "paras": [
+    "You hold the bar and stay in your seat. Rook runs to the back of the train. \"Stay there! Hold the bar!\"",
+    "Now you are alone in the car.",
+    "The windows are black. You can hear the wheels. Clack-clack. And far away, at the back of the train, you can hear Rook's key. Tick, tick, tick. It is getting faster.",
+    "Then there is another sound. Low and deep. THUMP.",
+    "Your seat shakes a little. Something very big just took one step.",
+    "Rook runs back down the aisle. \"Change of plan. You're helping.\""
+   ],
+   "choices": [
+    {
+     "text": "Go with him. Turn to 8.",
+     "to": "s8"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "title": "30",
+   "nav": false,
+   "paras": [
+    "\"Something that never blinks...\" Rook looks at the snow. He looks at you. His eye gets very bright. \"Oh, I like you.\"",
+    "You jump down into the snow. It is cold and deep. You roll a big ball. Rook rolls a smaller one. He pushes with his whole body, because he has wings, not hands.",
+    "You put the small ball on the big ball. Rook finds two black stones. Eyes. You find a stick. A nose.",
+    "Then you turn the snowman so it faces the hill.",
+    "The snowman looks at the Hush. The snowman never blinks. Snowmen can't.",
+    "The Hush does not move.",
+    "\"My friend never blinks,\" says Rook, and he pats the snowman. \"Best passenger I ever had. No offense.\""
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 9.",
+     "to": "s9"
+    }
+   ],
+   "image": "art/snowman.jpg",
+   "alt": "Rook stands next to the snowman. The snowman has stone eyes and a stick nose."
+  },
+  {
+   "id": "s31",
+   "title": "31",
+   "nav": false,
+   "paras": [
+    "\"When your lamp is bright?\" you say.",
+    "\"No! Look.\"",
+    "His red eye shines on the window. The Hush does not move. Then his eye blinks. Just for a moment, the car is dark.",
+    "THUMP.",
+    "When the light comes back, the Hush is closer. Much closer.",
+    "\"Bright lamp, it stays. Blink, it steps,\" says Rook. \"That one was my fault. I blinked to show you. Bad idea. Very bad idea.\"",
+    "The train starts to slow down. The brakes scream.",
+    "\"Oh no. Not now. Not NOW.\""
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 42.",
+     "to": "s42"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "title": "32",
+   "nav": false,
+   "paras": [
+    "\"Rook! There is something on the hill!\"",
+    "Rook runs to the window. He looks. His key goes tick-tick-tick, very fast.",
+    "\"Yep. That's it. That's the Hush.\" He tries to smile. \"Big, isn't it? Big and rude. It never buys a ticket.\"",
+    "Then he looks at you, and his voice is serious.",
+    "\"Listen. I have a job for you. You watch that window. If it moves, you tell me. Can you do that?\"",
+    "You nod.",
+    "\"Good. Passengers who help get the best seats.\" He points at your seat. \"That one. It's the best one.\""
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 8.",
+     "to": "s8"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "title": "33",
+   "nav": false,
+   "paras": [
+    "You blink. Rook blinks. Everybody blinks. You are only people, and one little clockwork bird.",
+    "THUMP.",
+    "Rook pulls you away from the window. \"New plan. Old plan. Run!\"",
+    "He pulls the lever all the way. The train goes faster and faster along the lake, as fast as it can, so fast the windows rattle. A moving light never goes out.",
+    "The Hush walks. The train runs. And for the rest of the night, it is just like that. It never gets you. You never get away.",
+    "When you get to the next station, it is still night. In Gloamrun, it is almost always night.",
+    "\"We made it,\" Rook says. \"We always make it. One more night.\" He tries to smile. \"Same time tomorrow?\""
+   ],
+   "choices": [],
+   "ending": "THE END: One More Night. You are safe, but the sun did not come. The morning is out there. Go back to 1 and find it.",
+   "page_break": true
+  },
+  {
+   "id": "s34",
+   "title": "34",
+   "nav": false,
+   "paras": [
+    "You take the little lamp out of your pocket. It is still warm. You hold it up to the window.",
+    "It is small. It only lights one window. But it lights this one. Its warm yellow light falls on the white face, and it does not blink. Not once.",
+    "The Hush stops.",
+    "Next to you, Rook's lamp blinks and blinks, and it does not matter. Your little light holds the Hush very still.",
+    "\"It does not blink,\" Rook whispers. \"Told you it was important.\""
+   ],
+   "choices": [
+    {
+     "text": "Hold it there. Turn to 13.",
+     "to": "s13"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "title": "35",
+   "nav": false,
+   "paras": [
+    "You do not scream. You do not move. You hold the bar so hard your hands hurt.",
+    "Rook comes to your side without a sound. He leans close. His voice is very small.",
+    "\"...Don't move.\"",
+    "You don't move.",
+    "Rook lifts his head. His red lamp eye gets brighter and brighter, and he points it at the window. The light falls on the white face.",
+    "The Hush stops. It stays very still, like a picture.",
+    "Rook lets out a long breath. His key is spinning very fast. \"Good. You're a natural.\" Then, a little louder, to the window: \"Hmph. Rude face.\"",
+    "His key goes tick-tick-tick."
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 8.",
+     "to": "s8"
+    }
+   ],
+   "image": "art/eye.jpg",
+   "alt": "Close up: Rook's red signal lamp eye glows in the dark."
+  },
+  {
+   "id": "s36",
+   "title": "36",
+   "nav": false,
+   "paras": [
+    "You pick up the little lamp. It is warm in your hands.",
+    "Rook sees it. His key stops for one tick. \"Oh. You found that.\"",
+    "\"Is it yours?\" you ask.",
+    "\"It's the train's. Now it's yours. Keep it.\" He points at his red eye. \"My lamp blinks. Clockwork. I can't stop it. That little one does not blink. It's small. It only lights one window. But it does not blink.\"",
+    "He says it like it is very important. You put the lamp in your pocket.",
+    "**Remember: you have the little lamp.**",
+    "Then the lights at the far end of the car go out. One. Then the next. Then the next."
+   ],
+   "choices": [
+    {
+     "text": "Look out of the window. Turn to 37.",
+     "to": "s37"
+    },
+    {
+     "text": "Stay in your seat and hold the bar. Turn to 29.",
+     "to": "s29"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "title": "37",
+   "nav": false,
+   "paras": [
+    "You press your face to the cold glass.",
+    "Far away, on a hill, there is a little town. Its windows are warm and yellow. You can see a bell tower.",
+    "Then the lights of the town start to go out. Not all at once. One by one, from the edge, like someone is eating them.",
+    "Something is standing behind the town. It is taller than the bell tower. It is black, like smoke. At the top there is a face, white like bone, with dark, slanted eyes. One long finger is at its mouth. *Shhh.*",
+    "The last light in the town goes out."
+   ],
+   "choices": [
+    {
+     "text": "Call Rook. Tell him now. Turn to 32.",
+     "to": "s32"
+    },
+    {
+     "text": "Keep watching. Do not look away. Turn to 15.",
+     "to": "s15"
+    }
+   ],
+   "image": "art/town.jpg",
+   "alt": "The Hush stands behind a little town. Its lights go out one by one."
+  },
+  {
+   "id": "s38",
+   "title": "38",
+   "nav": false,
+   "paras": [
+    "You wait.",
+    "You hold the bar with one hand and Rook's ticket punch with the other. You wait for a long time. It is very quiet. You cannot see his light at all.",
+    "You think: what if he does not come back?",
+    "Then, far away in the trees, a tiny red light. It is moving fast. It is getting bigger. Tick-tick-tick-tick-tick. Rook comes running out of the dark, as fast as his little brass legs can go. He jumps on the train, pushes the snow off the track with both wings, and pulls the big lever.",
+    "\"Full steam!\"",
+    "The train moves. Rook falls into the seat next to you. He takes his ticket punch back.",
+    "\"It follows lamps,\" he says. \"Not me. Just the lamp. Lucky me.\" He looks at you. \"You stayed.\"",
+    "\"You said stay.\"",
+    "\"People don't always.\" His key slows down, a little. \"Thank you.\""
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 23.",
+     "to": "s23"
+    }
+   ],
+   "image": "art/lake.jpg",
+   "alt": "The Hush stands over the snow. Far below, little Rook holds up his lamp."
+  },
+  {
+   "id": "s39",
+   "title": "39",
+   "nav": false,
+   "paras": [
+    "You climb back on.",
+    "Rook looks at you. \"This is your stop.\"",
+    "\"I know.\"",
+    "\"The next stop is far. Very far. It's the long way, around the lake.\"",
+    "\"I know.\"",
+    "His key does a happy little spin. He tries to hide it. \"Hmph. Fine. Passengers who help get the best seats.\"",
+    "The train leaves the warm station. It goes back out into the dark, onto the long track around the frozen lake."
+   ],
+   "choices": [
+    {
+     "text": "Go on. Turn to 18.",
+     "to": "s18"
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "title": "40",
+   "nav": false,
+   "paras": [
+    "You blinked. Everybody blinks.",
+    "THUMP.",
+    "The Hush is closer. Its face almost touches the glass. Rook stands next to you, and his lamp is flickering, and his key is spinning so fast it hums.",
+    "\"Again,\" he says. \"Try again. With me. We look together. One, two, three...\"",
+    "You look at the Hush together. You and Rook. A boy or a girl or whoever you are, and a little brass bird. Neither of you blinks. Your eyes burn.",
+    "**Try it again now.** Look at the dot. Count to ten. Do not blink.",
+    "- - - - - - - - ( o ) - - - - - - - -"
+   ],
+   "choices": [
+    {
+     "text": "This time I did it. Turn to 13.",
+     "to": "s13"
+    },
+    {
+     "text": "I blinked again. Turn to 33.",
+     "to": "s33"
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "title": "41",
+   "nav": false,
+   "paras": [
+    "Rook looks at you for a long moment.",
+    "\"That's a good plan,\" he says. \"I hate it. It's a good plan.\"",
+    "He gives you his ticket punch. \"Hold this. It's very important. It isn't. But hold it. Stay on the train. Hold the bar. Don't follow me. I mean it.\"",
+    "Then he jumps down into the snow. He walks away from the train, toward the dark trees, and he lets his red lamp blink. On, off. On, off. On purpose.",
+    "THUMP. THUMP. The Hush steps. But it does not step toward the train. It steps toward the blinking light.",
+    "\"Not the train,\" says Rook to the night. \"Follow my lamp.\"",
+    "His little red light goes far, far away, into the trees. The big black shape goes after it.",
+    "Then you cannot see either of them."
+   ],
+   "choices": [
+    {
+     "text": "Wait on the train, like he said. Turn to 38.",
+     "to": "s38"
+    },
+    {
+     "text": "Jump down and go after him. Turn to 17.",
+     "to": "s17"
+    }
+   ],
+   "image": "art/lamp.jpg",
+   "alt": "Rook stands in the doorway of the train with his lamp, ready to go."
+  },
+  {
+   "id": "s42",
+   "title": "42",
+   "nav": false,
+   "paras": [
+    "The Hush is right next to the train. You can see its black smoke out of every window on one side. Small pale eyes open in the smoke, one by one, and look in.",
+    "The train is moving, but it is slow. It is going up a hill, and the train is heavy.",
+    "\"Too slow,\" says Rook. \"We're too slow.\" He looks at the back of the train. At the last car, the one full of bags and boxes.",
+    "\"That car is heavy. Without it, we're fast.\" He goes to the big pin between the cars. \"Passengers first. Cars are just cars.\"",
+    "But his key is turning slowly now. It is not fear. It is something else."
+   ],
+   "choices": [
+    {
+     "text": "Help him pull the pin. Turn to 22.",
+     "to": "s22"
+    },
+    {
+     "text": "\"Wait! One more idea. Turn on every lamp on the train!\" Turn to 21.",
+     "to": "s21"
+    }
+   ],
+   "image": "art/smoke.jpg",
+   "alt": "Black smoke full of small pale eyes is right next to the train."
+  }
+ ]
+}

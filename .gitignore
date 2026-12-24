@@ -8,3 +8,4 @@ __pycache__/
 books/*/dist/pages/
 books/*/dist/_check/
 books/gloam-C1/art/frames/
+books/gloam-H1/art/frames/

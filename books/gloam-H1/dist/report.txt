@@ -1,0 +1,3 @@
+gamebook: 43 sections, 5 endings ['s10', 's13', 's22', 's27', 's33']
+prose: 43 chapters, 4648 words
+text: 4632 words, 1009 sentences, 4.6 words/sentence, long words: Completely, Passengers, completely, everything, flickering, passengers

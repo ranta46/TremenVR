@@ -537,8 +537,15 @@ def prose_pdf(ctx, cov, ids):
             im = ctx.img(c["image"]); r = min(doc.width / im.width, doc.height * .45 / im.height)
             tmp = os.path.join(ctx.dist, f"_ill{i}.jpg"); im.convert("RGB").save(tmp, quality=88)
             blk.append(RLImage(tmp, im.width * r, im.height * r)); blk.append(Spacer(1, 10))
-        story.append(KeepTogether(blk[:2]) if len(blk) > 1 else blk[0]); story += blk[2:]
-        for j, p in enumerate(c.get("paras", [])):
+        paras = c.get("paras", []); first_txt = next((j for j, p in enumerate(paras) if not isinstance(p, dict)), None)
+        if gb and not c.get("image") and first_txt == 0:   # gamebook: never leave a section number alone at a page bottom
+            blk.append(Paragraph(md_inline(paras[0]), body)); story.append(KeepTogether(blk)); paras = paras[1:]
+        else:
+            story.append(KeepTogether(blk[:2]) if len(blk) > 1 else blk[0]); story += blk[2:]
+        tail = []                                          # gamebook: last paragraph stays on the page with its choices
+        if gb and paras and not isinstance(paras[-1], dict) and (c.get("choices") or c.get("ending")):
+            tail = [Paragraph(md_inline(paras[-1]), body)]; paras = paras[:-1]
+        for j, p in enumerate(paras):
             if isinstance(p, dict):                     # spot illustration: keep it with the next paragraph
                 im = ctx.img(p["image"]); r = min(doc.width / im.width, doc.height * .42 / im.height)
                 tmp = os.path.join(ctx.dist, f"_ill{i}_{j}.jpg"); im.convert("RGB").save(tmp, quality=88)
@@ -546,8 +553,9 @@ def prose_pdf(ctx, cov, ids):
                 continue
             story.append(Paragraph(md_inline(p), body))
         for chx in c.get("choices", []):
-            story.append(Paragraph(f'&gt; <a href="#{chx["to"]}" color="#5b3a8c">{md_inline(chx["text"])}</a>', ch_st))
-        if c.get("ending"): story.append(Paragraph(md_inline(c["ending"]), end_st))
+            tail.append(Paragraph(f'&gt; <a href="#{chx["to"]}" color="#5b3a8c">{md_inline(chx["text"])}</a>', ch_st))
+        if c.get("ending"): tail.append(Paragraph(md_inline(c["ending"]), end_st))
+        if tail: story.append(KeepTogether(tail) if gb else tail[0]); story += [] if gb else tail[1:]
         if not gb or c.get("page_break"): story.append(PageBreak())
         else: story.append(Spacer(1, 22))
     if b.get("back"):
