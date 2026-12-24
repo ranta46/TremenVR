@@ -70,7 +70,8 @@ W={
         +["puzzle-"+i+"-"+x for i in R(46,50) for x in ("start","done")]+["ch9-start","chapter-9-done","bell-ring","frost-tap","ch10-offer-view","ch10-pass-tap"]
         +["puzzle-"+i+"-"+x for i in R(51,55) for x in ("start","done")]+["ch10-start","chapter-10-done","shut-tap","lamp-lit","ch11-offer-view","ch11-pass-tap"]
         +["puzzle-"+i+"-"+x for i in R(56,60) for x in ("start","done")]+["ch11-start","chapter-11-done","fur-breath","fur-keep","ch12-offer-view","ch12-pass-tap"]
-        +["vote-open","vote-from-end"]+["vote-"+v for v in ("donut","icecream","candle","kettle","pie","toast","duck","pudding","popsicle","lunchbox","egg","bowl")]
+        +["puzzle-"+i+"-"+x for i in R(61,65) for x in ("start","done")]+["ch12-start","chapter-12-done","fog-tap","fog-clear","ch13-offer-view","ch13-pass-tap","keep-11-look","keep-12-look"]
+        +["vote-open","vote-from-end"]+["vote-"+v for v in ("donut","icecream","candle","kettle","pie","toast","duck","pudding","popsicle","lunchbox","egg","bowl","cupcake","thermos","jelly","riceball")]
         +["box-open"]+["keep-"+str(i)+"-look" for i in range(1,11)]
         +["home-open","home-install","src-home"]
         +["visit-open","visit-light","visit-play","visit-home","visit-send-tap","visit-send-done","visit-send-copy","visit-back","src-visit"],
