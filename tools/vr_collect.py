@@ -49,7 +49,8 @@ W={
         +["fail-shuffle","fail-dawn","fail-dawn-still","season1-done","s2-want","fail-door","s2-n1-done"]
         +["style-open","stars-short","ad-want-stars"]+["style-"+a+"-"+i for a in ("buy","use") for i in ("f-gold","f-blue","f-rose","f-moon","w-wood","w-blue","w-moss","w-brass","s-red","s-plum","s-teal")]
         +["wall-open","draw-open","draw-save","draw-share","draw-card-save","src-fan"]+["draw-n"+str(i) for i in R(1,4)]
-        +["watch-story","deep-lock"]+["deep-n"+str(i) for i in R(1,15)],
+        +["watch-story","deep-lock"]+["deep-n"+str(i) for i in R(1,15)]
+        +["notap-5s"]+["left-notap-"+x for x in ("3","10","30","long")]+["soft-"+b for b in ("count","hide","hide-air","lights")],
  # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
  "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open","clip-tap","clip-made","clip-share","clip-save","clip-fail","clip-nosupport","src-clip"]
         +["puzzle-"+i+"-"+x for i in R(1,10) for x in ("start","done")]
