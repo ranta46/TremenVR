@@ -7,7 +7,7 @@
 "frames": 16,
 "secs": 2.0,
 "loops": 2,
-"kb": 228,
+"kb": 85,
 "margin": 9,
 "bad": []
 },
@@ -17,7 +17,7 @@
 "frames": 12,
 "secs": 1.0,
 "loops": 4,
-"kb": 203,
+"kb": 75,
 "margin": 9,
 "bad": []
 },
@@ -27,7 +27,7 @@
 "frames": 10,
 "secs": 1.0,
 "loops": 4,
-"kb": 181,
+"kb": 64,
 "margin": 9,
 "bad": []
 },
@@ -37,7 +37,7 @@
 "frames": 16,
 "secs": 2.0,
 "loops": 2,
-"kb": 272,
+"kb": 100,
 "margin": 9,
 "bad": []
 },
@@ -47,7 +47,7 @@
 "frames": 10,
 "secs": 1.0,
 "loops": 4,
-"kb": 171,
+"kb": 54,
 "margin": 9,
 "bad": []
 },
@@ -57,7 +57,7 @@
 "frames": 16,
 "secs": 2.0,
 "loops": 2,
-"kb": 262,
+"kb": 82,
 "margin": 9,
 "bad": []
 },
@@ -67,7 +67,7 @@
 "frames": 12,
 "secs": 1.0,
 "loops": 3,
-"kb": 199,
+"kb": 76,
 "margin": 9,
 "bad": []
 },
@@ -77,7 +77,7 @@
 "frames": 16,
 "secs": 2.0,
 "loops": 2,
-"kb": 299,
+"kb": 113,
 "margin": 9,
 "bad": []
 },
@@ -87,7 +87,7 @@
 "frames": 12,
 "secs": 2.0,
 "loops": 2,
-"kb": 169,
+"kb": 41,
 "margin": 9,
 "bad": []
 },
@@ -97,7 +97,7 @@
 "frames": 16,
 "secs": 4.0,
 "loops": 1,
-"kb": 276,
+"kb": 70,
 "margin": 9,
 "bad": []
 },
@@ -107,7 +107,7 @@
 "frames": 12,
 "secs": 2.0,
 "loops": 2,
-"kb": 225,
+"kb": 84,
 "margin": 9,
 "bad": []
 },
@@ -117,7 +117,7 @@
 "frames": 16,
 "secs": 2.0,
 "loops": 2,
-"kb": 250,
+"kb": 105,
 "margin": 9,
 "bad": []
 },
@@ -127,7 +127,7 @@
 "frames": 16,
 "secs": 2.0,
 "loops": 2,
-"kb": 274,
+"kb": 112,
 "margin": 9,
 "bad": []
 },
@@ -137,7 +137,7 @@
 "frames": 10,
 "secs": 1.0,
 "loops": 3,
-"kb": 197,
+"kb": 64,
 "margin": 9,
 "bad": []
 },
@@ -147,7 +147,7 @@
 "frames": 10,
 "secs": 1.0,
 "loops": 3,
-"kb": 170,
+"kb": 54,
 "margin": 9,
 "bad": []
 },
@@ -157,7 +157,7 @@
 "frames": 12,
 "secs": 1.0,
 "loops": 4,
-"kb": 260,
+"kb": 94,
 "margin": 9,
 "bad": []
 },
@@ -167,7 +167,7 @@
 "frames": 10,
 "secs": 1.0,
 "loops": 4,
-"kb": 289,
+"kb": 285,
 "margin": 9,
 "bad": []
 },
@@ -177,7 +177,7 @@
 "frames": 10,
 "secs": 1.0,
 "loops": 4,
-"kb": 195,
+"kb": 71,
 "margin": 9,
 "bad": []
 },
@@ -187,7 +187,7 @@
 "frames": 10,
 "secs": 1.0,
 "loops": 3,
-"kb": 185,
+"kb": 63,
 "margin": 9,
 "bad": []
 },
@@ -197,7 +197,7 @@
 "frames": 12,
 "secs": 1.0,
 "loops": 4,
-"kb": 185,
+"kb": 65,
 "margin": 9,
 "bad": []
 },
@@ -207,7 +207,7 @@
 "frames": 12,
 "secs": 2.0,
 "loops": 2,
-"kb": 229,
+"kb": 93,
 "margin": 9,
 "bad": []
 },
@@ -217,7 +217,7 @@
 "frames": 16,
 "secs": 4.0,
 "loops": 1,
-"kb": 278,
+"kb": 87,
 "margin": 9,
 "bad": []
 },
@@ -227,7 +227,7 @@
 "frames": 16,
 "secs": 2.0,
 "loops": 2,
-"kb": 295,
+"kb": 96,
 "margin": 9,
 "bad": []
 },
@@ -237,7 +237,7 @@
 "frames": 16,
 "secs": 2.0,
 "loops": 2,
-"kb": 236,
+"kb": 82,
 "margin": 9,
 "bad": []
 }

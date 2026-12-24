@@ -1,4 +1,4 @@
-"""LINE animated stickers "Ranta" (X19) - 24 APNG stickers 320x270 + main 240x240 APNG + tab 96x74, transparent.
+"""LINE animated stickers "Ranta" (X19, v1.1.0: 2-line word search + legibility floor, per-sticker prop pull, indexed saver) - 24 APNG stickers 320x270 + main 240x240 APNG + tab 96x74, transparent.
 Spec used (LINE Creators Market animated stickers, as known 2026-12; the guideline page could not be re-read from the
 build machine on 2026-12-25 -> VERIFY on launch day at creator.line.me/en/guideline/animationsticker/):
   APNG, max 320x270 (we use exactly 320x270), 5-20 frames, playback 1-4 s, loops 1-4, total <= 4 s,
@@ -26,6 +26,7 @@ _s = importlib.util.spec_from_file_location("ranta_emoji_anim", _p); A = importl
 M, E, B = A.M, A.E, A.B
 W_, H_, MARGIN = 320, 270, 10
 BORDER = 30            # white die-cut in working px (same as the emoji set)
+LEGIBLE = 38           # v1.1: min rendered font size in final 320x270 px (cap height ~27 px; v1.0 floor in practice)
 GAP = 40               # min working-px gap between the word and any art pixel on any frame
 INK = M.INK
 ORANGE, GOLD, PINK, BLUE, GREEN, RED, LILAC = M.ORANGE, M.GOLD, M.PINK, M.BLUE, M.GREEN, (240, 90, 90), (170, 140, 220)
@@ -43,19 +44,29 @@ WORDS = {
 }
 
 def word_tile(s, col, size, rot):
-    E.check_english(s)
-    f = M.fnt(size); sw = max(6, size // 9)
-    tmp = Image.new("RGBA", (int(size * len(s) * 0.9 + 200), int(size * 2.0)), (0, 0, 0, 0))
-    ImageDraw.Draw(tmp).text((tmp.width / 2, tmp.height / 2), s, font=f, fill=col + (255,), anchor="mm", stroke_width=sw, stroke_fill=INK + (255,))
+    """the word (1 or 2 lines, centred) in the static-set lettering: font fill + ink stroke"""
+    E.check_english(s.replace("\n", " "))
+    f = M.fnt(size); sw = max(6, size // 9); lines = s.count("\n") + 1
+    tmp = Image.new("RGBA", (int(size * max(len(l) for l in s.split("\n")) * 0.9 + 200), int(size * (1.2 * lines + 1))), (0, 0, 0, 0))
+    ImageDraw.Draw(tmp).multiline_text((tmp.width / 2, tmp.height / 2), s, font=f, fill=col + (255,), anchor="mm", align="center",
+                                       spacing=int(size * 0.02), stroke_width=sw, stroke_fill=INK + (255,))
     if rot: tmp = tmp.rotate(rot, resample=Image.BICUBIC, expand=True)
     return tmp.crop(tmp.getbbox())
 
+def variants(s):
+    """v1.1: the word as written + every 2-line break at a space (each line >= 2 letters), like the X20 Plink builder"""
+    out = [s]
+    for k, ch in enumerate(s):
+        if ch == " " and min(k, len(s) - k - 1) >= 2: out.append(s[:k] + "\n" + s[k + 1:])
+    return out
+
 PULL = 0.8             # props are drawn 0.8x and pulled 20 % toward Ranta (static set: HERO 1.32) -> Ranta reads bigger
-def _pull(im, c):
-    """scale a prop layer by PULL about the fixed point c (same transform on every frame -> no jitter)"""
-    w, h = round(im.width * PULL), round(im.height * PULL)
+PULLS = {"sleepy": 0.66, "shocked": 0.68, "good_night": 0.7}   # v1.1: props that held Ranta small are pulled in harder
+def _pull(im, c, pull=PULL):
+    """scale a prop layer by pull about the fixed point c (same transform on every frame -> no jitter)"""
+    w, h = round(im.width * pull), round(im.height * pull)
     sm = im.resize((w, h), Image.LANCZOS); o = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    o.alpha_composite(sm, (round(c[0] - c[0] * PULL), round(c[1] - c[1] * PULL))); return o
+    o.alpha_composite(sm, (round(c[0] - c[0] * pull), round(c[1] - c[1] * pull))); return o
 
 def raw_frames(sp):
     c = (A.FX, A.FY - 430)                          # middle of Ranta's body (Hoshi hero: middle of the star)
@@ -63,7 +74,8 @@ def raw_frames(sp):
     out = []
     for k in range(sp["n"]):
         back, hero, front = A.layers(sp, k / sp["n"])
-        img = _pull(back, c); img.alpha_composite(hero); img.alpha_composite(_pull(front, c)); out.append(img)
+        pl = PULLS.get(sp["name"], PULL)
+        img = _pull(back, c, pl); img.alpha_composite(hero); img.alpha_composite(_pull(front, c, pl)); out.append(img)
     return out
 
 def _fitk(box): return min((W_ - 2 * MARGIN) / (box[2] - box[0] + 2 * BORDER), (H_ - 2 * MARGIN) / (box[3] - box[1] + 2 * BORDER))
@@ -92,13 +104,18 @@ def place_word(frames, tile, bob):
 
 def build(sp):
     frames = raw_frames(sp)
-    s, col, size, rot = WORDS[sp["name"]]
-    best = None
-    for k in (1.0, 0.85, 0.72):                     # smaller word only if it lets Ranta grow by > 6 %
-        tile = word_tile(s, col, int(size * k), rot); bob = int(18 * k)
-        b = place_word(frames, tile, bob)
-        if b and (best is None or b[0][0] > best[0][0][0] * 1.06): best = (b, tile, bob)
-    (sc, x, y, box), tile, bob = best
+    s0, col, size, rot = WORDS[sp["name"]]
+    cands = []
+    # candidates: the word as written + 2-line breaks, each at 3 sizes; lettering must stay legible (font >= LEGIBLE px)
+    for s in variants(s0):
+        for k in (1.0, 0.85, 0.72):
+            tile = word_tile(s, col, int(size * k), rot); bob = int(18 * k)
+            b = place_word(frames, tile, bob)
+            if not b or size * k * b[0][0] < LEGIBLE: continue
+            cands.append((b, tile, bob, s, k))
+    top = max(c[0][0][0] for c in cands)            # biggest Ranta; among options within 2 % of it, the biggest lettering
+    best = max((c for c in cands if c[0][0][0] >= top * 0.98), key=lambda c: (size * c[4] * c[0][0][0], c[3] == s0))
+    (sc, x, y, box), tile, bob, s, kw = best
     out = []
     for i, f in enumerate(frames):
         p = i / sp["n"]
@@ -109,7 +126,9 @@ def build(sp):
     w, h = W_ / k, H_ / k                 # crop of exactly the target aspect, centred
     cx, cy = (full[0] + full[2]) / 2, (full[1] + full[3]) / 2
     crop = (int(cx - w / 2), int(cy - h / 2), int(cx + w / 2), int(cy + h / 2))
-    return [f.crop(crop) for f in out], dict(word=s, scale=round(k, 4))
+    hb = A.layers(sp, 0.0)[1].getchannel("A").getbbox()          # QA metric: Ranta (hero layer, frame 1) height share
+    share = (hb[3] - hb[1]) * k / H_
+    return [f.crop(crop) for f in out], dict(word=s.replace("\n", " / "), scale=round(k, 4), font_px=round(size * kw * k), ranta_share=round(share, 3))
 
 def to_size(im, w, h, margin):
     k = min((w - 2 * margin) / im.width, (h - 2 * margin) / im.height)
@@ -117,15 +136,18 @@ def to_size(im, w, h, margin):
     o = Image.new("RGBA", (w, h), (0, 0, 0, 0)); o.alpha_composite(sm, ((w - sm.width) // 2, (h - sm.height) // 2)); return o
 
 def save_apng(frs, path, secs, loops, max_kb=300):
-    """X16 saver (lossless, then one shared 256-colour palette); if still over the cap, fewer shared colours"""
-    sz = A.save_apng(frs, path, secs, loops, max_kb)
-    for ncol in (192, 128, 96, 64):
+    """lossless RGBA first; if over the cap: ONE shared palette for all frames (no flicker) saved as an 8-bit indexed
+    APNG with tRNS (v1.1, ported from the X20 Plink saver: indexed frames are ~1/3 the size of RGBA-quantized ones,
+    so the set keeps 256 colours where v1.0 had to drop to 64-128 -> smoother flame and glass gradients)"""
+    kw = dict(save_all=True, duration=A.durations(len(frs), secs), loop=loops, blend=0, default_image=False)
+    frs[0].save(path, format="PNG", optimize=True, append_images=frs[1:], disposal=1, **kw)
+    sz = os.path.getsize(path)
+    for ncol in (256, 192, 128, 96):
         if sz <= max_kb * 1024: break
         strip = Image.new("RGBA", (frs[0].width, frs[0].height * len(frs))); [strip.paste(f, (0, k * f.height)) for k, f in enumerate(frs)]
-        qs = strip.quantize(ncol, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).convert("RGBA"); h = frs[0].height
+        qs = strip.quantize(ncol, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE); h = frs[0].height
         q = [qs.crop((0, k * h, qs.width, (k + 1) * h)) for k in range(len(frs))]
-        q[0].save(path, format="PNG", optimize=True, save_all=True, append_images=q[1:], duration=A.durations(len(q), secs),
-                  loop=loops, disposal=1, blend=0, default_image=False); sz = os.path.getsize(path)
+        q[0].save(path, format="PNG", optimize=True, append_images=q[1:], disposal=0, **kw); sz = os.path.getsize(path)
     return sz
 
 PRESETS = {"draft": dict(masters=None), "standard": dict(masters=2), "max": dict(masters="native")}

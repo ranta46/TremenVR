@@ -7,7 +7,9 @@
    "secs": 2,
    "loops": 2,
    "word": "Hi!",
-   "scale": 0.2615
+   "scale": 0.2615,
+   "font_px": 68,
+   "ranta_share": 0.598
   },
   "002": {
    "name": "yay",
@@ -15,7 +17,9 @@
    "secs": 1,
    "loops": 4,
    "word": "Yay!",
-   "scale": 0.2726
+   "scale": 0.2726,
+   "font_px": 65,
+   "ranta_share": 0.657
   },
   "003": {
    "name": "haha",
@@ -23,15 +27,19 @@
    "secs": 1,
    "loops": 4,
    "word": "Haha!",
-   "scale": 0.2828
+   "scale": 0.2828,
+   "font_px": 51,
+   "ranta_share": 0.67
   },
   "004": {
    "name": "love",
    "frames": 16,
    "secs": 2,
    "loops": 2,
-   "word": "Love it!",
-   "scale": 0.2568
+   "word": "Love / it!",
+   "scale": 0.2812,
+   "font_px": 43,
+   "ranta_share": 0.655
   },
   "005": {
    "name": "cry",
@@ -39,7 +47,9 @@
    "secs": 1,
    "loops": 4,
    "word": "Sad...",
-   "scale": 0.3608
+   "scale": 0.3608,
+   "font_px": 57,
+   "ranta_share": 0.676
   },
   "006": {
    "name": "wow",
@@ -47,7 +57,9 @@
    "secs": 2,
    "loops": 2,
    "word": "Wow!",
-   "scale": 0.2582
+   "scale": 0.2582,
+   "font_px": 52,
+   "ranta_share": 0.679
   },
   "007": {
    "name": "surprised",
@@ -55,7 +67,9 @@
    "secs": 1,
    "loops": 3,
    "word": "Oh!",
-   "scale": 0.2994
+   "scale": 0.2994,
+   "font_px": 69,
+   "ranta_share": 0.742
   },
   "008": {
    "name": "question",
@@ -63,7 +77,9 @@
    "secs": 2,
    "loops": 2,
    "word": "Huh?",
-   "scale": 0.276
+   "scale": 0.2877,
+   "font_px": 64,
+   "ranta_share": 0.66
   },
   "009": {
    "name": "hmm",
@@ -71,15 +87,19 @@
    "secs": 2,
    "loops": 2,
    "word": "Hmm...",
-   "scale": 0.2959
+   "scale": 0.2959,
+   "font_px": 49,
+   "ranta_share": 0.673
   },
   "010": {
    "name": "sleepy",
    "frames": 16,
    "secs": 4,
    "loops": 1,
-   "word": "So sleepy",
-   "scale": 0.2681
+   "word": "So / sleepy",
+   "scale": 0.2987,
+   "font_px": 51,
+   "ranta_share": 0.59
   },
   "011": {
    "name": "shy",
@@ -87,23 +107,29 @@
    "secs": 2,
    "loops": 2,
    "word": "Hehe",
-   "scale": 0.3264
+   "scale": 0.3264,
+   "font_px": 59,
+   "ranta_share": 0.698
   },
   "012": {
    "name": "glow",
    "frames": 16,
    "secs": 2,
    "loops": 2,
-   "word": "Glow on.",
-   "scale": 0.2607
+   "word": "Glow / on.",
+   "scale": 0.2934,
+   "font_px": 52,
+   "ranta_share": 0.707
   },
   "013": {
    "name": "thanks",
    "frames": 16,
    "secs": 2,
    "loops": 2,
-   "word": "Thank you!",
-   "scale": 0.2669
+   "word": "Thank / you!",
+   "scale": 0.3261,
+   "font_px": 47,
+   "ranta_share": 0.703
   },
   "014": {
    "name": "ok",
@@ -111,7 +137,9 @@
    "secs": 1,
    "loops": 3,
    "word": "OK!",
-   "scale": 0.33
+   "scale": 0.33,
+   "font_px": 86,
+   "ranta_share": 0.787
   },
   "015": {
    "name": "no",
@@ -119,7 +147,9 @@
    "secs": 1,
    "loops": 3,
    "word": "No...",
-   "scale": 0.3268
+   "scale": 0.3268,
+   "font_px": 67,
+   "ranta_share": 0.726
   },
   "016": {
    "name": "go",
@@ -127,7 +157,9 @@
    "secs": 1,
    "loops": 4,
    "word": "Let's go!",
-   "scale": 0.3185
+   "scale": 0.3185,
+   "font_px": 48,
+   "ranta_share": 0.781
   },
   "017": {
    "name": "nervous",
@@ -135,15 +167,19 @@
    "secs": 1,
    "loops": 4,
    "word": "Uh-oh...",
-   "scale": 0.2804
+   "scale": 0.2921,
+   "font_px": 44,
+   "ranta_share": 0.625
   },
   "018": {
    "name": "cold",
    "frames": 10,
    "secs": 1,
    "loops": 4,
-   "word": "So cold!",
-   "scale": 0.2864
+   "word": "So / cold!",
+   "scale": 0.3171,
+   "font_px": 48,
+   "ranta_share": 0.642
   },
   "019": {
    "name": "shocked",
@@ -151,7 +187,9 @@
    "secs": 1,
    "loops": 3,
    "word": "What?!",
-   "scale": 0.241
+   "scale": 0.2515,
+   "font_px": 43,
+   "ranta_share": 0.597
   },
   "020": {
    "name": "jump",
@@ -159,23 +197,29 @@
    "secs": 1,
    "loops": 4,
    "word": "Woo-hoo!",
-   "scale": 0.2588
+   "scale": 0.2588,
+   "font_px": 39,
+   "ranta_share": 0.675
   },
   "021": {
    "name": "for_you",
    "frames": 12,
    "secs": 2,
    "loops": 2,
-   "word": "For you",
-   "scale": 0.2945
+   "word": "For / you",
+   "scale": 0.3195,
+   "font_px": 51,
+   "ranta_share": 0.732
   },
   "022": {
    "name": "good_night",
    "frames": 16,
    "secs": 4,
    "loops": 1,
-   "word": "Good night",
-   "scale": 0.2705
+   "word": "Good / night",
+   "scale": 0.2969,
+   "font_px": 50,
+   "ranta_share": 0.627
   },
   "023": {
    "name": "with_hoshi",
@@ -183,7 +227,9 @@
    "secs": 2,
    "loops": 2,
    "word": "Look!",
-   "scale": 0.2784
+   "scale": 0.2784,
+   "font_px": 62,
+   "ranta_share": 0.664
   },
   "024": {
    "name": "hoshi",
@@ -191,7 +237,9 @@
    "secs": 2,
    "loops": 2,
    "word": "Twinkle!",
-   "scale": 0.2455
+   "scale": 0.2455,
+   "font_px": 39,
+   "ranta_share": 0.646
   }
  }
 }
