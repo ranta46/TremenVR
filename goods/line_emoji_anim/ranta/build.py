@@ -163,8 +163,8 @@ def save_apng(frs, path, secs, loops, max_kb=300):
     frs[0].save(path, format="PNG", optimize=True, **kw)
     if os.path.getsize(path) > max_kb * 1024:
         strip = Image.new("RGBA", (frs[0].width, frs[0].height * len(frs))); [strip.paste(f, (0, k * f.height)) for k, f in enumerate(frs)]
-        pal = strip.quantize(256, method=Image.Quantize.FASTOCTREE)
-        q = [f.quantize(palette=pal, dither=Image.Dither.NONE).convert("RGBA") for f in frs]
+        qs = strip.quantize(256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).convert("RGBA")   # one palette for all frames
+        h = frs[0].height; q = [qs.crop((0, k * h, qs.width, (k + 1) * h)) for k in range(len(frs))]
         kw["append_images"] = q[1:]; q[0].save(path, format="PNG", optimize=True, **kw)
     return os.path.getsize(path)
 

@@ -1,0 +1,245 @@
+{
+"fails": 0,
+"rows": [
+{
+"file": "001.png",
+"name": "hi",
+"frames": 8,
+"secs": 1.0,
+"loops": 3,
+"kb": 154,
+"margin": 6,
+"bad": []
+},
+{
+"file": "002.png",
+"name": "yay",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 194,
+"margin": 5,
+"bad": []
+},
+{
+"file": "003.png",
+"name": "haha",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 243,
+"margin": 6,
+"bad": []
+},
+{
+"file": "004.png",
+"name": "love",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 238,
+"margin": 5,
+"bad": []
+},
+{
+"file": "005.png",
+"name": "cry",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 179,
+"margin": 6,
+"bad": []
+},
+{
+"file": "006.png",
+"name": "wow",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 231,
+"margin": 5,
+"bad": []
+},
+{
+"file": "007.png",
+"name": "shock",
+"frames": 10,
+"secs": 1.0,
+"loops": 3,
+"kb": 233,
+"margin": 5,
+"bad": []
+},
+{
+"file": "008.png",
+"name": "question",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 222,
+"margin": 5,
+"bad": []
+},
+{
+"file": "009.png",
+"name": "hm",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 247,
+"margin": 6,
+"bad": []
+},
+{
+"file": "010.png",
+"name": "sleepy",
+"frames": 16,
+"secs": 4.0,
+"loops": 1,
+"kb": 196,
+"margin": 5,
+"bad": []
+},
+{
+"file": "011.png",
+"name": "smug",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 264,
+"margin": 6,
+"bad": []
+},
+{
+"file": "012.png",
+"name": "wink",
+"frames": 12,
+"secs": 2.0,
+"loops": 2,
+"kb": 281,
+"margin": 6,
+"bad": []
+},
+{
+"file": "013.png",
+"name": "on_fire",
+"frames": 8,
+"secs": 1.0,
+"loops": 4,
+"kb": 206,
+"margin": 6,
+"bad": []
+},
+{
+"file": "014.png",
+"name": "thanks",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 208,
+"margin": 6,
+"bad": []
+},
+{
+"file": "015.png",
+"name": "ok",
+"frames": 10,
+"secs": 1.0,
+"loops": 3,
+"kb": 232,
+"margin": 5,
+"bad": []
+},
+{
+"file": "016.png",
+"name": "no",
+"frames": 10,
+"secs": 1.0,
+"loops": 3,
+"kb": 215,
+"margin": 6,
+"bad": []
+},
+{
+"file": "017.png",
+"name": "nervous",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 236,
+"margin": 6,
+"bad": []
+},
+{
+"file": "018.png",
+"name": "cold",
+"frames": 10,
+"secs": 1.0,
+"loops": 4,
+"kb": 237,
+"margin": 5,
+"bad": []
+},
+{
+"file": "019.png",
+"name": "pop_it",
+"frames": 8,
+"secs": 1.0,
+"loops": 4,
+"kb": 178,
+"margin": 5,
+"bad": []
+},
+{
+"file": "020.png",
+"name": "party",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 250,
+"margin": 6,
+"bad": []
+},
+{
+"file": "021.png",
+"name": "dizzy",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 228,
+"margin": 6,
+"bad": []
+},
+{
+"file": "022.png",
+"name": "hurry",
+"frames": 8,
+"secs": 1.0,
+"loops": 4,
+"kb": 185,
+"margin": 6,
+"bad": []
+},
+{
+"file": "023.png",
+"name": "parade",
+"frames": 16,
+"secs": 2.0,
+"loops": 2,
+"kb": 213,
+"margin": 5,
+"bad": []
+},
+{
+"file": "024.png",
+"name": "good_night",
+"frames": 16,
+"secs": 4.0,
+"loops": 1,
+"kb": 233,
+"margin": 6,
+"bad": []
+}
+]
+}

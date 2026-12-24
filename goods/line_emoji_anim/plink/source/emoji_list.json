@@ -1,0 +1,173 @@
+{
+ "preset": "standard",
+ "emoji": {
+  "001": {
+   "name": "hi",
+   "frames": 8,
+   "secs": 1,
+   "loops": 3,
+   "body_share": 0.598
+  },
+  "002": {
+   "name": "yay",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "body_share": 0.575
+  },
+  "003": {
+   "name": "haha",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "body_share": 0.656
+  },
+  "004": {
+   "name": "love",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.629
+  },
+  "005": {
+   "name": "cry",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "body_share": 0.598
+  },
+  "006": {
+   "name": "wow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.631
+  },
+  "007": {
+   "name": "shock",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "body_share": 0.571
+  },
+  "008": {
+   "name": "question",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.593
+  },
+  "009": {
+   "name": "hm",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.617
+  },
+  "010": {
+   "name": "sleepy",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "body_share": 0.61
+  },
+  "011": {
+   "name": "smug",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.652
+  },
+  "012": {
+   "name": "wink",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.654
+  },
+  "013": {
+   "name": "on_fire",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "body_share": 0.635
+  },
+  "014": {
+   "name": "thanks",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.622
+  },
+  "015": {
+   "name": "ok",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "body_share": 0.629
+  },
+  "016": {
+   "name": "no",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "body_share": 0.62
+  },
+  "017": {
+   "name": "nervous",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "body_share": 0.639
+  },
+  "018": {
+   "name": "cold",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "body_share": 0.625
+  },
+  "019": {
+   "name": "pop_it",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "body_share": 0.569
+  },
+  "020": {
+   "name": "party",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.593
+  },
+  "021": {
+   "name": "dizzy",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.566
+  },
+  "022": {
+   "name": "hurry",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "body_share": 0.642
+  },
+  "023": {
+   "name": "parade",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "body_share": 0.622
+  },
+  "024": {
+   "name": "good_night",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "body_share": 0.645
+  }
+ }
+}
