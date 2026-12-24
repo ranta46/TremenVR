@@ -1,0 +1,25 @@
+# Ranta Wallpaper + Icon Pack (X4) - store kit
+Files: wallpapers/ (phone 1170x2532 x3, story 1080x1920 x1, desktop 1920x1080 x2), icons/ (13 app icons 1024x1024 + avatar).
+Download zip: ../dist/ranta_wallpaper_icon_pack_v1.0.0.zip (has README_how_to_use.txt EN/JA: iPhone Shortcuts / Android launcher steps + personal-use licence).
+Bundle (all 3 IPs): ../dist/lanternfold_3_pack_bundle_v1.0.0.zip. Check: check_ranta.jpg (safe zones, icons at 60 px, home-screen mock). Rebuild: `python3 make_digital.py --preset standard` (max preset adds 1290x2796 + 2560x1440 + 3840x2160).
+Status: READY (assets only). Nothing is uploaded, no account was made: the OWNER uploads on launch day (launch_kit/README.md B1 itch, B3 BOOTH).
+Cover/screens for the store page: use check_ranta.jpg crops or the phone wallpapers; itch cover 630x500 can be cut from the desktop wallpaper.
+Canon: Ranta/Hoshi drawn only by ranta_engine.draw_ranta / draw_hoshi (geometry unchanged), world = canon night rooftop at scale. Silent: no words on the art. Paper lantern easter egg hidden in every wallpaper.
+
+## Title
+- EN: Ranta Wallpaper + Icon Pack
+- JA: ランタ 壁紙＋アイコンパック
+
+## Description
+- EN: Bring Ranta, the tiny shy lantern, to your phone and desktop. 6 cozy night-rooftop wallpapers (phone, story, desktop) with Hoshi the star, and 13 warm app icons + 1 avatar. A little light for every screen. Original character by Lanternfold Studio.
+- JA: 灯りを分けてくれる、ちょっと臆病なちいさなランタン「ランタ」をスマホとPCに。相棒の星ホシと過ごす夜の屋上の壁紙6枚（スマホ・ストーリー・PC）と、あたたかいアプリアイコン13種＋アバター1種。どの画面にも小さな灯りを。Lanternfold Studio のオリジナルキャラクターです。
+
+## Tags
+wallpaper, phone wallpaper, iPhone wallpaper, app icons, icon pack, aesthetic, cozy, night, lantern, cute, kawaii, Ranta, Hoshi, original character, Lanternfold Studio, 壁紙, スマホ壁紙, ロック画面, アイコン, ホーム画面, かわいい, ゆるい, ランタン, 夜空
+
+## Price (PRICING.md logic: itch = price-discovery lab, door items low, bundles ~2x a single, no permanent cuts)
+| store | single pack | 3-IP bundle | note |
+|---|---|---|---|
+| itch.io | free + suggested $2 (door: Ranta pilot alternates with the paid packs) | min $4.99 (3 packs for ~2.5x one) | pay-what-you-want above the minimum; read average payment |
+| BOOTH | 300 JPY | 700 JPY | digital download item |
+Later: monthly new wallpaper = membership reward (REVENUE_STREAMS #8); free sample wallpaper on the game/book pages as a door (src-digital).

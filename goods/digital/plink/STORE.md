@@ -1,0 +1,25 @@
+# Plink! Wallpaper + Icon Pack (X4) - store kit
+Files: wallpapers/ (phone 1170x2532 x3, story 1080x1920 x1, desktop 1920x1080 x2), icons/ (13 app icons 1024x1024 + avatar).
+Download zip: ../dist/plink_wallpaper_icon_pack_v1.0.0.zip (has README_how_to_use.txt EN/JA: iPhone Shortcuts / Android launcher steps + personal-use licence).
+Bundle (all 3 IPs): ../dist/lanternfold_3_pack_bundle_v1.0.0.zip. Check: check_plink.jpg (safe zones, icons at 60 px, home-screen mock). Rebuild: `python3 make_digital.py --preset standard` (max preset adds 1290x2796 + 2560x1440 + 3840x2160).
+Status: READY (assets only). Nothing is uploaded, no account was made: the OWNER uploads on launch day (launch_kit/README.md B1 itch, B3 BOOTH).
+Cover/screens for the store page: use check_plink.jpg crops or the phone wallpapers; itch cover 630x500 can be cut from the desktop wallpaper.
+Canon: Plink + parade blobs drawn only by the canonical cairo geometry (= paintparade plinkDraw / drawMember). Game peach + plum colours. No words. Paper lantern hidden in every wallpaper.
+
+## Title
+- EN: Plink! Wallpaper + Icon Pack
+- JA: プリンク！ 壁紙＋アイコンパック
+
+## Description
+- EN: Pop it! Plink, the rainbow paint blob, leads the parade onto your screens. 6 bright wallpapers (phone, story, desktop) with the whole parade band, and 13 rainbow app icons + 1 avatar. From the game Plink! Paint Parade by Lanternfold Studio.
+- JA: Pop it! 虹色のペイントのかたまり「プリンク」がパレードを引き連れてあなたの画面へ。パレードの仲間たちと一緒のカラフルな壁紙6枚（スマホ・ストーリー・PC）と、虹色アプリアイコン13種＋アバター1種。ゲーム『Plink! Paint Parade』（Lanternfold Studio）より。
+
+## Tags
+wallpaper, phone wallpaper, app icons, icon pack, rainbow, colorful, pastel, cute, kawaii, paint, parade, Plink, game character, Lanternfold Studio, 壁紙, スマホ壁紙, アイコン, ホーム画面, 虹色, パステル, かわいい, ゲーム
+
+## Price (PRICING.md logic: itch = price-discovery lab, door items low, bundles ~2x a single, no permanent cuts)
+| store | single pack | 3-IP bundle | note |
+|---|---|---|---|
+| itch.io | min $1.99 | min $4.99 (3 packs for ~2.5x one) | pay-what-you-want above the minimum; read average payment |
+| BOOTH | 300 JPY | 700 JPY | digital download item |
+Later: monthly new wallpaper = membership reward (REVENUE_STREAMS #8); free sample wallpaper on the game/book pages as a door (src-digital).

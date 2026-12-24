@@ -1,0 +1,5 @@
+{"id": "digital-packs-X4", "kind": "wallpaper + phone icon packs (Ranta, Plink, Gloamrun)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
+ "source": ["digilib.py", "ranta/make_digital.py", "plink/make_digital.py", "gloamrun/make_digital.py", "../../ranta/ranta_engine.py", "../line/ranta/make_stickers.py", "../line/plink/make_stickers.py", "TheHush/film_kit/gloamrun_engine.py (repo next to TremenVR)"],
+ "build": "for ip in ranta plink gloamrun; do python3 goods/digital/$ip/make_digital.py --preset standard; python3 goods/digital/check.py $ip; done; python3 goods/digital/package.py",
+ "presets": {"draft": "half size (layout checks)", "standard": "phone 1170x2532, story 1080x1920, desktop 1920x1080, icons 1024", "max": "adds phone 1290x2796, desktop 2560x1440 + 3840x2160"},
+ "stores": {"itch": "not uploaded", "booth": "not uploaded"}}
