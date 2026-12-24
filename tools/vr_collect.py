@@ -45,7 +45,8 @@ W={
  "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open"]
         +["puzzle-"+i+"-"+x for i in R(1,10) for x in ("start","done")]
         +[p+"-"+o for p in ("offer-view","offer-tap","buy-intent") for o in ("starter","pass","support")]+["price-"+t+"-tap" for t in ("1","3","5")]
-        +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x")],
+        +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x","share")]
+        +["door-open","door-start","door-done","gift-open","gift-give","bond-3","bond-5","share-tap","share-done"],
  "w05": ["echo","face","follow","look-down","rise","storm","touch","whoa"]+["bell-"+i for i in R(0,12)]
         +["quit-at-"+p for p in ("menu","","edge","face","glow","rise","spiral","storm")]+["quit-at-echo-"+i for i in R(0,12)],
 }
