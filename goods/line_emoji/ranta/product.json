@@ -1,0 +1,76 @@
+{
+ "id": "line-emoji-ranta-X13",
+ "kind": "LINE emoji set (40 static 180x180 + tab 96x74)",
+ "ip": "Ranta",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "source": [
+  "build.py (emoji specs = canon states + props; window layout keeps Ranta at full height)",
+  "TremenVR/ranta/ranta_engine.py (draw_ranta / draw_hoshi - the only Ranta geometry)",
+  "goods/line/ranta/make_stickers.py (shared prop library: heart, sparkle, drop, mug, cookie, gift, cake, paper lantern, THE SHARE spark)",
+  "source/emoji_list.json"
+ ],
+ "build": "python3 build.py --preset standard && python3 sheet.py check && python3 sheet.py dark && python3 sheet.py inline && python3 qa.py",
+ "presets": {
+  "draft": "emoji/*.png only",
+  "standard": "emoji/001-040.png 180x180 + tab.png + masters/standard 360x360 (2x)",
+  "max": "masters/max = native working-canvas crop (lossless, ~700-900 px) for print, a bigger future LINE spec or an animated emoji set"
+ },
+ "outputs": [
+  "emoji/001-040.png 180x180",
+  "tab.png 96x74",
+  "masters/<preset>/NNN.png"
+ ],
+ "qa": {
+  "script": "qa.py (size/mode, margin >= 4 px, < 1 MB, no specks, no dark halo, file list 001-040, tab)",
+  "fails": 0,
+  "ranta_glass_height_mean": 0.351
+ },
+ "emoji": {
+  "001": "smile",
+  "002": "happy",
+  "003": "haha",
+  "004": "love",
+  "005": "sad",
+  "006": "cry",
+  "007": "wow",
+  "008": "surprised",
+  "009": "question",
+  "010": "hmm",
+  "011": "sleepy",
+  "012": "shy",
+  "013": "glow",
+  "014": "tired",
+  "015": "cold",
+  "016": "thanks",
+  "017": "ok",
+  "018": "no",
+  "019": "nervous",
+  "020": "yay",
+  "021": "shocked",
+  "022": "peek",
+  "023": "hi",
+  "024": "go",
+  "025": "jump",
+  "026": "for_you",
+  "027": "good_night",
+  "028": "with_hoshi",
+  "029": "hoshi",
+  "030": "hoshi_sleep",
+  "031": "heart",
+  "032": "share_spark",
+  "033": "paper_lantern",
+  "034": "mug",
+  "035": "cookie",
+  "036": "gift",
+  "037": "cake",
+  "038": "snowflake",
+  "039": "moon",
+  "040": "sparkle"
+ },
+ "changelog": "CHANGELOG.md",
+ "stores": {
+  "line": "not uploaded (owner, launch day)"
+ }
+}
