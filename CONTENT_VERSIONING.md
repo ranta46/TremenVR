@@ -29,3 +29,9 @@ Rule: we never sell a one-off file. We sell the OUTPUT of a source that can be r
 2. Compare old vs new side by side; ship only if clearly better.
 3. Bump minor versions, write changelogs, re-export store files, update launch_kit/STATUS.md.
 4. Re-upload to each store (owner), announce "remastered" editions in the shorts (a free marketing moment).
+
+## 5. AUTOMATIC remastering (owner: "automatically", 2026-12-24)
+- GPU watch (PC film task, every run): reads Blender Cycles devices (name, type, VRAM) and writes TremenVR/hardware.json. If a new/stronger GPU appears (discrete GPU, more VRAM, or CUDA/OptiX/HIP/Metal device not seen before), it sets "upgrade_detected": date and fills REMASTER_QUEUE.md with every 3D product (books stills, covers, goods, game art renders).
+- 3D re-render (PC film task): works through REMASTER_QUEUE.md with --preset max only when the GPU-safety rules allow (no film render running, stock >= 1); results go to masters/ via the cloud.
+- Weekly remaster (cloud task, Sundays): for every product, rebuild with the best preset available (hardware.json decides 3D; 2D builders/style passes improve over time), compare old vs new side by side, keep only clearly better versions, bump minor version, write CHANGELOG, re-export store files, update launch_kit/STATUS.md.
+- Delivery: web games deploy automatically (instant update for all players). Store files (itch, KDP, BOOTH, LINE, POD) are collected into launch_kit/UPDATE_PACK/<date>/ with a one-line upload list; the owner uploads (Claude never handles store credentials or API keys). If the owner later sets up an official uploader with their own key on their PC, the PC task can run it.
