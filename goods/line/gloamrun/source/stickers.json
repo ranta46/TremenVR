@@ -1,0 +1,242 @@
+[
+ {
+  "no": 1,
+  "id": "all_aboard",
+  "theme": "greeting",
+  "word": "All aboard!"
+ },
+ {
+  "no": 2,
+  "id": "good_morning",
+  "theme": "morning",
+  "word": "Morning!"
+ },
+ {
+  "no": 3,
+  "id": "good_night",
+  "theme": "night",
+  "word": "Good night."
+ },
+ {
+  "no": 4,
+  "id": "thank_you",
+  "theme": "thanks",
+  "word": "Thank you!"
+ },
+ {
+  "no": 5,
+  "id": "ok",
+  "theme": "ok",
+  "word": "OK!"
+ },
+ {
+  "no": 6,
+  "id": "full_steam",
+  "theme": "go",
+  "word": "Full steam!"
+ },
+ {
+  "no": 7,
+  "id": "hold_the_bar",
+  "theme": "careful",
+  "word": "Hold the bar!"
+ },
+ {
+  "no": 8,
+  "id": "this_way",
+  "theme": "this way",
+  "word": "This way!"
+ },
+ {
+  "no": 9,
+  "id": "on_my_way",
+  "theme": "coming",
+  "word": "On my way!"
+ },
+ {
+  "no": 10,
+  "id": "too_slow",
+  "theme": "tease",
+  "word": "Hmph. Too slow."
+ },
+ {
+  "no": 11,
+  "id": "shh",
+  "theme": "quiet",
+  "word": "Shh."
+ },
+ {
+  "no": 12,
+  "id": "dont_move",
+  "theme": "scared",
+  "word": "...Don't move."
+ },
+ {
+  "no": 13,
+  "id": "eek",
+  "theme": "shock",
+  "word": "!!"
+ },
+ {
+  "no": 14,
+  "id": "we_made_it",
+  "theme": "happy",
+  "word": "We made it!"
+ },
+ {
+  "no": 15,
+  "id": "lights_on",
+  "theme": "bright",
+  "word": "Lights on."
+ },
+ {
+  "no": 16,
+  "id": "sorry",
+  "theme": "sorry",
+  "word": "Sorry..."
+ },
+ {
+  "no": 17,
+  "id": "hmm",
+  "theme": "thinking",
+  "word": "Hmm."
+ },
+ {
+  "no": 18,
+  "id": "question",
+  "theme": "question",
+  "word": "?"
+ },
+ {
+  "no": 19,
+  "id": "wow",
+  "theme": "wow",
+  "word": "Wow!"
+ },
+ {
+  "no": 20,
+  "id": "no_way",
+  "theme": "no",
+  "word": "No way!"
+ },
+ {
+  "no": 21,
+  "id": "yes",
+  "theme": "yes",
+  "word": "Yes!"
+ },
+ {
+  "no": 22,
+  "id": "haha",
+  "theme": "laugh",
+  "word": "Haha!"
+ },
+ {
+  "no": 23,
+  "id": "ticket_please",
+  "theme": "joke",
+  "word": "Ticket, please."
+ },
+ {
+  "no": 24,
+  "id": "here",
+  "theme": "here",
+  "word": "Here!"
+ },
+ {
+  "no": 25,
+  "id": "see_you",
+  "theme": "see you",
+  "word": "See you!"
+ },
+ {
+  "no": 26,
+  "id": "wait",
+  "theme": "wait",
+  "word": "Wait!"
+ },
+ {
+  "no": 27,
+  "id": "not_scary",
+  "theme": "brave",
+  "word": "Not scary!"
+ },
+ {
+  "no": 28,
+  "id": "merry_christmas",
+  "theme": "Christmas",
+  "word": "Merry Christmas!"
+ },
+ {
+  "no": 29,
+  "id": "happy_new_year",
+  "theme": "New Year",
+  "word": "Happy New Year!"
+ },
+ {
+  "no": 30,
+  "id": "happy_birthday",
+  "theme": "birthday",
+  "word": "Happy Birthday!"
+ },
+ {
+  "no": 31,
+  "id": "good_job",
+  "theme": "praise",
+  "word": "Good job!"
+ },
+ {
+  "no": 32,
+  "id": "got_it",
+  "theme": "ok",
+  "word": "Got it!"
+ },
+ {
+  "no": 33,
+  "id": "so_tired",
+  "theme": "tired",
+  "word": "So tired..."
+ },
+ {
+  "no": 34,
+  "id": "hush_shh",
+  "theme": "quiet",
+  "word": ""
+ },
+ {
+  "no": 35,
+  "id": "hush_peek",
+  "theme": "peek",
+  "word": ""
+ },
+ {
+  "no": 36,
+  "id": "hush_point",
+  "theme": "you",
+  "word": ""
+ },
+ {
+  "no": 37,
+  "id": "hiding",
+  "theme": "hide",
+  "word": ""
+ },
+ {
+  "no": 38,
+  "id": "long_back",
+  "theme": "hi",
+  "word": "Hi!"
+ },
+ {
+  "no": 39,
+  "id": "run",
+  "theme": "hurry",
+  "word": "Run!"
+ },
+ {
+  "no": 40,
+  "id": "bye",
+  "theme": "bye",
+  "word": "Bye!"
+ }
+]

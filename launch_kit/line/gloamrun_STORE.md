@@ -1,0 +1,68 @@
+# LINE sticker set "Gloamrun: Rook & the Hush" (X6) - store kit
+Status: READY (assets only; the OWNER uploads on launch day, see launch_kit/README.md). Nothing is uploaded, no account was made.
+Files: goods/line/gloamrun/stickers/01.png-40.png (370x320, transparent PNG, >= 10 px margin, < 100 KB each), main.png 240x240, tab.png 96x74.
+Check: contact_sheet_check.jpg (transparency grid) + contact_sheet_dark.jpg (dark chat theme). Rebuild: `python3 make_stickers.py --preset standard && python3 sheet.py check && python3 sheet.py dark`.
+Upload zip on launch day: `mkdir up && cp stickers/*.png main.png tab.png up/ && cd up && zip ../gloamrun_line.zip *.png` (01.png..40.png + main.png + tab.png in one zip).
+Canon (TheHush/film_kit/CANON.md): Rook, the Hush and the Long Back drawn only by gloamrun_engine (geometry/colours/12 poses untouched). Only Rook has words (his own voice: short commands, jokes, whisper "...Don't move." with the lamp dimmed). The Hush never speaks (no words on its stickers) and points only in #36. Rook hides with eye 0.35 (#37, canon hiding rule). #27 "Not scary!" = the honest key spinning fast (canon 2026-12-20). #29 sunrise = the first dawn in nine years (Film 1). Simple English only (check_english).
+Re-check the LINE Creators Market guidelines on launch day (sizes, banned content, price list).
+
+## Title (max 40 chars)
+- EN: Gloamrun: Rook the Night Conductor
+- JA: ゴーラムラン 夜の車掌ルーク
+
+## Description (max 160 chars)
+- EN: Rook, the brave clockwork crow who drives the last train through endless night. 40 stickers: All aboard!, Shh., Good night, Run! and more. Hold the bar!
+- JA: 終わらない夜を走る最後の列車の車掌、ぜんまい仕掛けのカラス「ルーク」。All aboard! / Shh. / おやすみ / Run! など毎日使える40種。夜の巨人ハッシュも登場。
+
+## Creator / copyright
+- Creator name: Lanternfold Studio
+- Copyright: (c) Lanternfold Studio
+
+## Price (PRICING.md logic)
+- Suggested: 120 JPY (lowest LINE tier) = the "door" item of the Gloamrun ladder (same as the Ranta / Plink sets): reach first; every sent sticker is a free ad for the films and the game.
+- Later sets (animated Rook, "Night 2" set with the Hush moving one step when the lamp blinks) at 250 JPY; never a permanent cut on this set - use LINE sales events. Log results in REVENUE.md.
+
+## Tags / search keywords (LINE picks tags from its own list per sticker; use these as the choice)
+crow, train, conductor, night, spooky, cute, brave, adventure, greeting, thanks, good night, shh, Christmas, New Year, birthday, Rook, Gloamrun, カラス, 電車, 車掌, 夜, ちょっとこわい, かわいい, あいさつ, おやすみ
+
+## Sticker list (no. / id / word on the sticker)
+- 01 all_aboard: All aboard!
+- 02 good_morning: Morning!
+- 03 good_night: Good night.
+- 04 thank_you: Thank you!
+- 05 ok: OK!
+- 06 full_steam: Full steam!
+- 07 hold_the_bar: Hold the bar!
+- 08 this_way: This way!
+- 09 on_my_way: On my way!
+- 10 too_slow: Hmph. Too slow.
+- 11 shh: Shh.
+- 12 dont_move: ...Don't move.
+- 13 eek: !!
+- 14 we_made_it: We made it!
+- 15 lights_on: Lights on.
+- 16 sorry: Sorry...
+- 17 hmm: Hmm.
+- 18 question: ?
+- 19 wow: Wow!
+- 20 no_way: No way!
+- 21 yes: Yes!
+- 22 haha: Haha!
+- 23 ticket_please: Ticket, please.
+- 24 here: Here!
+- 25 see_you: See you!
+- 26 wait: Wait!
+- 27 not_scary: Not scary!
+- 28 merry_christmas: Merry Christmas!
+- 29 happy_new_year: Happy New Year!
+- 30 happy_birthday: Happy Birthday!
+- 31 good_job: Good job!
+- 32 got_it: Got it!
+- 33 so_tired: So tired...
+- 34 hush_shh: (no text)
+- 35 hush_peek: (no text)
+- 36 hush_point: (no text)
+- 37 hiding: (no text)
+- 38 long_back: Hi!
+- 39 run: Run!
+- 40 bye: Bye!
