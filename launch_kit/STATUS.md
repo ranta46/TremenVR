@@ -1,0 +1,12 @@
+# Readiness tracker (updated by every task that finishes a sellable asset)
+| asset | IP | store(s) | files | store text | price | ready? |
+|---|---|---|---|---|---|---|
+| Plink! Paint Parade (web game) | Plink | itch, CrazyGames | paintparade portal build | crazygames_submission.txt | free (IAP later) | yes (re-export after rebuild) |
+| Gloamrun: Rook and the Hush (web game) | Gloamrun | itch | TheHush | - | free (IAP later) | building |
+| Ranta's Lantern House (web game) | Ranta | itch | paintparade/ranta | - | free (IAP later) | building |
+| Books (8 formats) | all | itch, BOOTH, KDP | TremenVR/books/<id>/dist | STORE.md | PRICING.md | building |
+| LINE stickers | Ranta, Plink | LINE | TremenVR/goods/line | - | - | planned |
+| POD designs | all | SUZURI, BOOTH | TremenVR/goods/pod | - | - | planned |
+| Wallpaper/icon packs | all | itch, BOOTH | TremenVR/goods/digital | - | - | planned |
+| Legal pages (privacy, terms) | games | all games | launch_kit/legal | - | - | planned |
+| Brand kit (Lanternfold Studio) | all | all stores | launch_kit/brand | - | - | planned |

@@ -15,3 +15,4 @@ X1. LINE sticker set "Ranta" (40 stickers, 370x320 png, transparent, simple Engl
 X2. LINE sticker set "Plink" (40) -> goods/line/plink/
 X3. POD designs (sticker sheet, acrylic stand, T-shirt print 4500x5400 transparent) for each IP -> goods/pod/<ip>/
 X4. Wallpaper + phone icon packs (3 IPs) -> goods/digital/<ip>/
+X5. Launch kit upkeep: whenever a book or goods asset is finished, update TremenVR/launch_kit/STATUS.md and put a copy of its store texts in launch_kit/<store>/. Once: write launch_kit/legal/ (privacy policy + terms drafts for the 3 games) and launch_kit/brand/ (Lanternfold Studio icon 1024, banner 1920x480, short/long bio in English and Japanese).
