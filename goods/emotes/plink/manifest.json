@@ -1,0 +1,406 @@
+{
+ "static": {
+  "001": {
+   "name": "smile",
+   "discord": "plink_smile",
+   "twitch": "Smile"
+  },
+  "002": {
+   "name": "happy",
+   "discord": "plink_happy",
+   "twitch": "Happy"
+  },
+  "003": {
+   "name": "haha",
+   "discord": "plink_haha",
+   "twitch": "Haha"
+  },
+  "004": {
+   "name": "love",
+   "discord": "plink_love",
+   "twitch": "Love"
+  },
+  "005": {
+   "name": "sad",
+   "discord": "plink_sad",
+   "twitch": "Sad"
+  },
+  "006": {
+   "name": "cry",
+   "discord": "plink_cry",
+   "twitch": "Cry"
+  },
+  "007": {
+   "name": "wow",
+   "discord": "plink_wow",
+   "twitch": "Wow"
+  },
+  "008": {
+   "name": "shock",
+   "discord": "plink_shock",
+   "twitch": "Shock"
+  },
+  "009": {
+   "name": "question",
+   "discord": "plink_question",
+   "twitch": "Question"
+  },
+  "010": {
+   "name": "hm",
+   "discord": "plink_hm",
+   "twitch": "Hm"
+  },
+  "011": {
+   "name": "smug",
+   "discord": "plink_smug",
+   "twitch": "Smug"
+  },
+  "012": {
+   "name": "sleepy",
+   "discord": "plink_sleepy",
+   "twitch": "Sleepy"
+  },
+  "013": {
+   "name": "wink",
+   "discord": "plink_wink",
+   "twitch": "Wink"
+  },
+  "014": {
+   "name": "on_fire",
+   "discord": "plink_on_fire",
+   "twitch": "OnFire"
+  },
+  "015": {
+   "name": "tired",
+   "discord": "plink_tired",
+   "twitch": "Tired"
+  },
+  "016": {
+   "name": "cold",
+   "discord": "plink_cold",
+   "twitch": "Cold"
+  },
+  "017": {
+   "name": "thanks",
+   "discord": "plink_thanks",
+   "twitch": "Thanks"
+  },
+  "018": {
+   "name": "ok",
+   "discord": "plink_ok",
+   "twitch": "Ok"
+  },
+  "019": {
+   "name": "no",
+   "discord": "plink_no",
+   "twitch": "No"
+  },
+  "020": {
+   "name": "nervous",
+   "discord": "plink_nervous",
+   "twitch": "Nervous"
+  },
+  "021": {
+   "name": "pop_it",
+   "discord": "plink_pop_it",
+   "twitch": "PopIt"
+  },
+  "022": {
+   "name": "dizzy",
+   "discord": "plink_dizzy",
+   "twitch": "Dizzy"
+  },
+  "023": {
+   "name": "peek",
+   "discord": "plink_peek",
+   "twitch": "Peek"
+  },
+  "024": {
+   "name": "hi",
+   "discord": "plink_hi",
+   "twitch": "Hi"
+  },
+  "025": {
+   "name": "hugs",
+   "discord": "plink_hugs",
+   "twitch": "Hugs"
+  },
+  "026": {
+   "name": "party",
+   "discord": "plink_party",
+   "twitch": "Party"
+  },
+  "027": {
+   "name": "hurry",
+   "discord": "plink_hurry",
+   "twitch": "Hurry"
+  },
+  "028": {
+   "name": "unstoppable",
+   "discord": "plink_unstoppable",
+   "twitch": "Unstoppable"
+  },
+  "029": {
+   "name": "hat",
+   "discord": "plink_hat",
+   "twitch": "Hat"
+  },
+  "030": {
+   "name": "baton",
+   "discord": "plink_baton",
+   "twitch": "Baton"
+  },
+  "031": {
+   "name": "rainbow_heart",
+   "discord": "plink_rainbow_heart",
+   "twitch": "RainbowHeart"
+  },
+  "032": {
+   "name": "pixels",
+   "discord": "plink_pixels",
+   "twitch": "Pixels"
+  },
+  "033": {
+   "name": "splat",
+   "discord": "plink_splat",
+   "twitch": "Splat"
+  },
+  "034": {
+   "name": "drum",
+   "discord": "plink_drum",
+   "twitch": "Drum"
+  },
+  "035": {
+   "name": "bun",
+   "discord": "plink_bun",
+   "twitch": "Bun"
+  },
+  "036": {
+   "name": "petal",
+   "discord": "plink_petal",
+   "twitch": "Petal"
+  },
+  "037": {
+   "name": "scoop",
+   "discord": "plink_scoop",
+   "twitch": "Scoop"
+  },
+  "038": {
+   "name": "finn",
+   "discord": "plink_finn",
+   "twitch": "Finn"
+  },
+  "039": {
+   "name": "dot",
+   "discord": "plink_dot",
+   "twitch": "Dot"
+  },
+  "040": {
+   "name": "tock",
+   "discord": "plink_tock",
+   "twitch": "Tock"
+  }
+ },
+ "animated": {
+  "001": {
+   "name": "hi",
+   "discord": "plink_hi",
+   "twitch": "Hi",
+   "frames": 8,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "002": {
+   "name": "yay",
+   "discord": "plink_yay",
+   "twitch": "Yay",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "003": {
+   "name": "haha",
+   "discord": "plink_haha",
+   "twitch": "Haha",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "004": {
+   "name": "love",
+   "discord": "plink_love",
+   "twitch": "Love",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "005": {
+   "name": "cry",
+   "discord": "plink_cry",
+   "twitch": "Cry",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "006": {
+   "name": "wow",
+   "discord": "plink_wow",
+   "twitch": "Wow",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "007": {
+   "name": "shock",
+   "discord": "plink_shock",
+   "twitch": "Shock",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "008": {
+   "name": "question",
+   "discord": "plink_question",
+   "twitch": "Question",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "009": {
+   "name": "hm",
+   "discord": "plink_hm",
+   "twitch": "Hm",
+   "frames": 12,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "010": {
+   "name": "sleepy",
+   "discord": "plink_sleepy",
+   "twitch": "Sleepy",
+   "frames": 16,
+   "ms": 4000,
+   "sticker_colors": 256
+  },
+  "011": {
+   "name": "smug",
+   "discord": "plink_smug",
+   "twitch": "Smug",
+   "frames": 12,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "012": {
+   "name": "wink",
+   "discord": "plink_wink",
+   "twitch": "Wink",
+   "frames": 12,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "013": {
+   "name": "on_fire",
+   "discord": "plink_on_fire",
+   "twitch": "OnFire",
+   "frames": 8,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "014": {
+   "name": "thanks",
+   "discord": "plink_thanks",
+   "twitch": "Thanks",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "015": {
+   "name": "ok",
+   "discord": "plink_ok",
+   "twitch": "Ok",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "016": {
+   "name": "no",
+   "discord": "plink_no",
+   "twitch": "No",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "017": {
+   "name": "nervous",
+   "discord": "plink_nervous",
+   "twitch": "Nervous",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "018": {
+   "name": "cold",
+   "discord": "plink_cold",
+   "twitch": "Cold",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "019": {
+   "name": "pop_it",
+   "discord": "plink_pop_it",
+   "twitch": "PopIt",
+   "frames": 8,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "020": {
+   "name": "party",
+   "discord": "plink_party",
+   "twitch": "Party",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "021": {
+   "name": "dizzy",
+   "discord": "plink_dizzy",
+   "twitch": "Dizzy",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "022": {
+   "name": "hurry",
+   "discord": "plink_hurry",
+   "twitch": "Hurry",
+   "frames": 8,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "023": {
+   "name": "parade",
+   "discord": "plink_parade",
+   "twitch": "Parade",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "024": {
+   "name": "good_night",
+   "discord": "plink_good_night",
+   "twitch": "GoodNight",
+   "frames": 16,
+   "ms": 4000,
+   "sticker_colors": 256
+  }
+ },
+ "badges": {
+  "1m": "splat",
+  "2m": "pixels",
+  "3m": "drum",
+  "6m": "baton",
+  "9m": "hat",
+  "12m": "rainbow_heart"
+ }
+}

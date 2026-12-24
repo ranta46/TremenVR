@@ -1,0 +1,36 @@
+{
+ "fails": [],
+ "warns": [],
+ "stats": {
+  "ranta": {
+   "static": 40,
+   "animated": 24,
+   "badges": 6,
+   "max_kb": {
+    "discord_gif": 67,
+    "sticker": 109
+   },
+   "fill_mean": 0.914
+  },
+  "plink": {
+   "static": 40,
+   "animated": 24,
+   "badges": 6,
+   "max_kb": {
+    "discord_gif": 91,
+    "sticker": 201
+   },
+   "fill_mean": 0.914
+  },
+  "gloamrun": {
+   "static": 40,
+   "animated": 27,
+   "badges": 6,
+   "max_kb": {
+    "discord_gif": 92,
+    "sticker": 163
+   },
+   "fill_mean": 0.914
+  }
+ }
+}

@@ -1,0 +1,406 @@
+{
+ "static": {
+  "001": {
+   "name": "smile",
+   "discord": "ranta_smile",
+   "twitch": "Smile"
+  },
+  "002": {
+   "name": "happy",
+   "discord": "ranta_happy",
+   "twitch": "Happy"
+  },
+  "003": {
+   "name": "haha",
+   "discord": "ranta_haha",
+   "twitch": "Haha"
+  },
+  "004": {
+   "name": "love",
+   "discord": "ranta_love",
+   "twitch": "Love"
+  },
+  "005": {
+   "name": "sad",
+   "discord": "ranta_sad",
+   "twitch": "Sad"
+  },
+  "006": {
+   "name": "cry",
+   "discord": "ranta_cry",
+   "twitch": "Cry"
+  },
+  "007": {
+   "name": "wow",
+   "discord": "ranta_wow",
+   "twitch": "Wow"
+  },
+  "008": {
+   "name": "surprised",
+   "discord": "ranta_surprised",
+   "twitch": "Surprised"
+  },
+  "009": {
+   "name": "question",
+   "discord": "ranta_question",
+   "twitch": "Question"
+  },
+  "010": {
+   "name": "hmm",
+   "discord": "ranta_hmm",
+   "twitch": "Hmm"
+  },
+  "011": {
+   "name": "sleepy",
+   "discord": "ranta_sleepy",
+   "twitch": "Sleepy"
+  },
+  "012": {
+   "name": "shy",
+   "discord": "ranta_shy",
+   "twitch": "Shy"
+  },
+  "013": {
+   "name": "glow",
+   "discord": "ranta_glow",
+   "twitch": "Glow"
+  },
+  "014": {
+   "name": "tired",
+   "discord": "ranta_tired",
+   "twitch": "Tired"
+  },
+  "015": {
+   "name": "cold",
+   "discord": "ranta_cold",
+   "twitch": "Cold"
+  },
+  "016": {
+   "name": "thanks",
+   "discord": "ranta_thanks",
+   "twitch": "Thanks"
+  },
+  "017": {
+   "name": "ok",
+   "discord": "ranta_ok",
+   "twitch": "Ok"
+  },
+  "018": {
+   "name": "no",
+   "discord": "ranta_no",
+   "twitch": "No"
+  },
+  "019": {
+   "name": "nervous",
+   "discord": "ranta_nervous",
+   "twitch": "Nervous"
+  },
+  "020": {
+   "name": "yay",
+   "discord": "ranta_yay",
+   "twitch": "Yay"
+  },
+  "021": {
+   "name": "shocked",
+   "discord": "ranta_shocked",
+   "twitch": "Shocked"
+  },
+  "022": {
+   "name": "peek",
+   "discord": "ranta_peek",
+   "twitch": "Peek"
+  },
+  "023": {
+   "name": "hi",
+   "discord": "ranta_hi",
+   "twitch": "Hi"
+  },
+  "024": {
+   "name": "go",
+   "discord": "ranta_go",
+   "twitch": "Go"
+  },
+  "025": {
+   "name": "jump",
+   "discord": "ranta_jump",
+   "twitch": "Jump"
+  },
+  "026": {
+   "name": "for_you",
+   "discord": "ranta_for_you",
+   "twitch": "ForYou"
+  },
+  "027": {
+   "name": "good_night",
+   "discord": "ranta_good_night",
+   "twitch": "GoodNight"
+  },
+  "028": {
+   "name": "with_hoshi",
+   "discord": "ranta_with_hoshi",
+   "twitch": "WithHoshi"
+  },
+  "029": {
+   "name": "hoshi",
+   "discord": "ranta_hoshi",
+   "twitch": "Hoshi"
+  },
+  "030": {
+   "name": "hoshi_sleep",
+   "discord": "ranta_hoshi_sleep",
+   "twitch": "HoshiSleep"
+  },
+  "031": {
+   "name": "heart",
+   "discord": "ranta_heart",
+   "twitch": "Heart"
+  },
+  "032": {
+   "name": "share_spark",
+   "discord": "ranta_share_spark",
+   "twitch": "ShareSpark"
+  },
+  "033": {
+   "name": "paper_lantern",
+   "discord": "ranta_paper_lantern",
+   "twitch": "PaperLantern"
+  },
+  "034": {
+   "name": "mug",
+   "discord": "ranta_mug",
+   "twitch": "Mug"
+  },
+  "035": {
+   "name": "cookie",
+   "discord": "ranta_cookie",
+   "twitch": "Cookie"
+  },
+  "036": {
+   "name": "gift",
+   "discord": "ranta_gift",
+   "twitch": "Gift"
+  },
+  "037": {
+   "name": "cake",
+   "discord": "ranta_cake",
+   "twitch": "Cake"
+  },
+  "038": {
+   "name": "snowflake",
+   "discord": "ranta_snowflake",
+   "twitch": "Snowflake"
+  },
+  "039": {
+   "name": "moon",
+   "discord": "ranta_moon",
+   "twitch": "Moon"
+  },
+  "040": {
+   "name": "sparkle",
+   "discord": "ranta_sparkle",
+   "twitch": "Sparkle"
+  }
+ },
+ "animated": {
+  "001": {
+   "name": "hi",
+   "discord": "ranta_hi",
+   "twitch": "Hi",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "002": {
+   "name": "yay",
+   "discord": "ranta_yay",
+   "twitch": "Yay",
+   "frames": 12,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "003": {
+   "name": "haha",
+   "discord": "ranta_haha",
+   "twitch": "Haha",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "004": {
+   "name": "love",
+   "discord": "ranta_love",
+   "twitch": "Love",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "005": {
+   "name": "cry",
+   "discord": "ranta_cry",
+   "twitch": "Cry",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "006": {
+   "name": "wow",
+   "discord": "ranta_wow",
+   "twitch": "Wow",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "007": {
+   "name": "surprised",
+   "discord": "ranta_surprised",
+   "twitch": "Surprised",
+   "frames": 12,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "008": {
+   "name": "question",
+   "discord": "ranta_question",
+   "twitch": "Question",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "009": {
+   "name": "hmm",
+   "discord": "ranta_hmm",
+   "twitch": "Hmm",
+   "frames": 12,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "010": {
+   "name": "sleepy",
+   "discord": "ranta_sleepy",
+   "twitch": "Sleepy",
+   "frames": 16,
+   "ms": 4000,
+   "sticker_colors": 256
+  },
+  "011": {
+   "name": "shy",
+   "discord": "ranta_shy",
+   "twitch": "Shy",
+   "frames": 12,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "012": {
+   "name": "glow",
+   "discord": "ranta_glow",
+   "twitch": "Glow",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "013": {
+   "name": "thanks",
+   "discord": "ranta_thanks",
+   "twitch": "Thanks",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "014": {
+   "name": "ok",
+   "discord": "ranta_ok",
+   "twitch": "Ok",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "015": {
+   "name": "no",
+   "discord": "ranta_no",
+   "twitch": "No",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "016": {
+   "name": "go",
+   "discord": "ranta_go",
+   "twitch": "Go",
+   "frames": 12,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "017": {
+   "name": "nervous",
+   "discord": "ranta_nervous",
+   "twitch": "Nervous",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "018": {
+   "name": "cold",
+   "discord": "ranta_cold",
+   "twitch": "Cold",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "019": {
+   "name": "shocked",
+   "discord": "ranta_shocked",
+   "twitch": "Shocked",
+   "frames": 10,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "020": {
+   "name": "jump",
+   "discord": "ranta_jump",
+   "twitch": "Jump",
+   "frames": 12,
+   "ms": 1000,
+   "sticker_colors": 256
+  },
+  "021": {
+   "name": "for_you",
+   "discord": "ranta_for_you",
+   "twitch": "ForYou",
+   "frames": 12,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "022": {
+   "name": "good_night",
+   "discord": "ranta_good_night",
+   "twitch": "GoodNight",
+   "frames": 16,
+   "ms": 4000,
+   "sticker_colors": 256
+  },
+  "023": {
+   "name": "with_hoshi",
+   "discord": "ranta_with_hoshi",
+   "twitch": "WithHoshi",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  },
+  "024": {
+   "name": "hoshi",
+   "discord": "ranta_hoshi",
+   "twitch": "Hoshi",
+   "frames": 16,
+   "ms": 2000,
+   "sticker_colors": 256
+  }
+ },
+ "badges": {
+  "1m": "share_spark",
+  "2m": "mug",
+  "3m": "paper_lantern",
+  "6m": "hoshi",
+  "9m": "moon",
+  "12m": "heart"
+ }
+}

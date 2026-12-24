@@ -1,0 +1,98 @@
+{
+ "id": "emote-packs-X23",
+ "kind": "Discord + Twitch emote packs (3 IPs: static emoji, animated emoji, stickers, emotes, sub badges)",
+ "ip": "Ranta / Plink / Gloamrun (Rook & the Hush)",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "spec": {
+  "source": "Discord support (emoji 128x128 <=256 KB, name 2-32 [A-Za-z0-9_]; stickers 320x320 PNG/APNG <=512 KB) and Twitch creator help (emotes 112/56/28 PNG or GIF <=1 MB, animated <=60 frames; sub badges 72/36/18) - known specs, not re-read from the build machine; VERIFY on launch day",
+  "discord_emoji": "128x128 PNG / GIF, <= 256 KB",
+  "discord_sticker": "320x320 APNG, <= 512 KB",
+  "twitch_emote": "112 / 56 / 28 PNG or GIF (<= 60 frames), <= 1 MB",
+  "twitch_badge": "72 / 36 / 18 PNG"
+ },
+ "source": [
+  "goods/line_emoji/<ip>/masters/max (static art, native die-cut from ranta_engine / plinkDraw / gloamrun_engine)",
+  "goods/line_emoji_anim/<ip>/masters/standard (360 px APNG loops = the single motion source)",
+  "build.py (fit_square: tight art bbox, one fixed box per loop, premultiplied resize, 1-px clear ring; GIF: shared palette + white-matte 1-bit alpha; APNG: X20 indexed shared-palette saver)"
+ ],
+ "build": "python3 build.py --preset standard && python3 qa.py && python3 sheet.py",
+ "presets": {
+  "draft": "discord static emoji only",
+  "standard": "all store files + masters/standard 512 + dist zips",
+  "max": "+ masters/max 1024 static masters (not committed, deterministic)"
+ },
+ "outputs": {
+  "ranta": {
+   "discord/emoji": 40,
+   "discord/emoji_anim": 24,
+   "discord/stickers": 24,
+   "twitch/emotes": "40 x 112/56/28",
+   "twitch/emotes_anim": "24 x 112/56/28",
+   "twitch/badges": "6 x 72/36/18 {'1m': 'share_spark', '2m': 'mug', '3m': 'paper_lantern', '6m': 'hoshi', '9m': 'moon', '12m': 'heart'}"
+  },
+  "plink": {
+   "discord/emoji": 40,
+   "discord/emoji_anim": 24,
+   "discord/stickers": 24,
+   "twitch/emotes": "40 x 112/56/28",
+   "twitch/emotes_anim": "24 x 112/56/28",
+   "twitch/badges": "6 x 72/36/18 {'1m': 'splat', '2m': 'pixels', '3m': 'drum', '6m': 'baton', '9m': 'hat', '12m': 'rainbow_heart'}"
+  },
+  "gloamrun": {
+   "discord/emoji": 40,
+   "discord/emoji_anim": 27,
+   "discord/stickers": 27,
+   "twitch/emotes": "40 x 112/56/28",
+   "twitch/emotes_anim": "27 x 112/56/28",
+   "twitch/badges": "6 x 72/36/18 {'1m': 'ticket', '2m': 'honest_key', '3m': 'signal_lamp', '6m': 'moon', '9m': 'train', '12m': 'sunrise'}"
+  }
+ },
+ "dist": [
+  "dist/ranta_emote_pack_v1.0.0.zip",
+  "dist/plink_emote_pack_v1.0.0.zip",
+  "dist/gloamrun_emote_pack_v1.0.0.zip",
+  "dist/lanternfold_emote_bundle_v1.0.0.zip (git-ignored: run build.py)"
+ ],
+ "qa": {
+  "script": "qa.py (sizes, formats, KB caps, frame caps, name rules, 1-px clear edge ring every frame, specks, dark-edge halo)",
+  "fails": 0,
+  "warns": 0,
+  "stats": {
+   "ranta": {
+    "static": 40,
+    "animated": 24,
+    "badges": 6,
+    "max_kb": {
+     "discord_gif": 67,
+     "sticker": 109
+    },
+    "fill_mean": 0.914
+   },
+   "plink": {
+    "static": 40,
+    "animated": 24,
+    "badges": 6,
+    "max_kb": {
+     "discord_gif": 91,
+     "sticker": 201
+    },
+    "fill_mean": 0.914
+   },
+   "gloamrun": {
+    "static": 40,
+    "animated": 27,
+    "badges": 6,
+    "max_kb": {
+     "discord_gif": 92,
+     "sticker": 163
+    },
+    "fill_mean": 0.914
+   }
+  }
+ },
+ "store": "<ip>/STORE.md (EN/JA) -> launch_kit/itch/<ip>_EMOTES_STORE.md + launch_kit/booth/<ip>_EMOTES_STORE.md",
+ "price": "itch: Ranta / Gloamrun min $3.99, Plink free + suggested $3 (door), bundle min $8.99; BOOTH 500 JPY / bundle 1,200 JPY",
+ "next": "v1.1 candidates: bust-crop variants for Ranta (tall lantern reads small at 28 px); Gloamrun Hush-night extra emotes; animated badges if Twitch adds them"
+}
