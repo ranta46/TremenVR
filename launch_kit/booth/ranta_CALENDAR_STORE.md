@@ -1,9 +1,9 @@
 # Ranta 2027 Printable Calendar (X25) - store kit
-Version 1.0.0 (CHANGELOG.md). Status: READY (assets only). Nothing is uploaded, no account was made: the OWNER uploads on launch day (launch_kit/README.md: itch + BOOTH).
+Version 1.1.0 (CHANGELOG.md). Status: READY (assets only). Nothing is uploaded, no account was made: the OWNER uploads on launch day (launch_kit/README.md: itch + BOOTH).
 Files (300 dpi, built by ../build.py from the canonical character code): print/ranta_calendar_2027_A4_sun.pdf, _A4_mon.pdf, _Letter_sun.pdf, _Letter_mon.pdf
 (13 pages each: cover with year-at-a-glance + 12 months, one scene per month)
 + 72 monthly calendar WALLPAPERS (X25b, wallib.py): wallpapers/phone_1170x2532_{sun,mon}/ (iPhone), phone_1080x2400_{sun,mon}/ (Android 20:9), desktop_1920x1080_{sun,mon}/ - 12 months each, same month scenes, lock-screen clock zone (top 27 %) and dock/taskbar kept clear. PDFs + zips are git-ignored (72 MB for 3 IPs): run `cd goods/calendar && python3 build.py && python3 docs.py` (~40 s).
-Download zip: ../dist/ranta_calendar_2027_v1.0.0.zip (+ HOW_TO_PRINT.txt EN/JA); bundle ../dist/lanternfold_calendar_2027_bundle_v1.0.0.zip.
+Download zip: ../dist/ranta_calendar_2027_v1.1.0.zip (+ HOW_TO_PRINT.txt EN/JA); bundle ../dist/lanternfold_calendar_2027_bundle_v1.1.0.zip.
 Store images: contact_sheet.jpg (cover + months), contact_sheet_wallpapers.jpg (phone + desktop months, safe zones), page 1 (cover) as the itch cover crop 630x500, a photo of the printed calendar on a wall later (owner).
 Masters: masters/max (600 dpi PNG pages A4/Letter Sunday, art re-drawn 2x; `python3 build.py --preset max`). QA: ../qa.py 0 FAILS, 0 WARNS (art share min 0.76); ../qa_walls.py 0 FAILS, 0 WARNS (72 wallpapers, character share of its box min 0.767). Wallpaper masters: masters/max/wallpapers (phone 1290x2796 + 1440x3200, desktop 3840x2160 4K).
 SELL WINDOW: a 2027 calendar sells from now to about February 2027. Launch it first among the goods (owner launch day). Next year: set YEAR = 2028 in callib.py -> v2.0.0 (new content), same pages.

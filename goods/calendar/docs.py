@@ -5,6 +5,7 @@ import os, sys, json, shutil, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import callib as L
 V, Y = L.VERSION, L.YEAR
+V10_CHAR = dict(ranta=0.241, plink=0.288, gloamrun=0.295)   # X28: v1.0.0 phone character height / screen (measured with wallib.core_bbox on the v1.0.0 layout)
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 DATE = "2026-12-25"
 IPS = {
@@ -109,7 +110,7 @@ if __name__ == "__main__":
                   scenes=scenes, qa=dict(fails=len(qa["FAILS"]), warns=len(qa["WARNS"]), **qa["stats"][ip], walls_fails=len(qw["FAILS"]), walls_warns=len(qw["WARNS"]), walls=qw["stats"][ip]),
                   stores=dict(itch=d["price"], booth="400 JPY", bundle_itch="min $5.99", bundle_booth="1,000 JPY"))
         json.dump(pj, open(os.path.join(here, "product.json"), "w"), indent=1, ensure_ascii=False)
-        open(os.path.join(here, "CHANGELOG.md"), "w").write(f"# {d['name']} {Y} calendar - CHANGELOG\n## {V} ({DATE})\n- EN: First edition: cover with year-at-a-glance + 12 month scenes; A4 + US Letter, Sunday + Monday start.\n- JA: 初版：1年カレンダーの表紙＋毎月ちがう絵の12か月。A4・レター、日曜・月曜はじまり。\n- EN: Monthly calendar wallpapers added before release (X25b): phone 1170x2532 + 1080x2400 and desktop 1920x1080, Sunday + Monday start, 72 files.\n- JA: 発売前に毎月のカレンダー壁紙を追加：スマホ 1170x2532・1080x2400、PC 1920x1080、日曜・月曜はじまり（72枚）。\n")
+        open(os.path.join(here, "CHANGELOG.md"), "w").write(f"# {d['name']} {Y} calendar - CHANGELOG\n## 1.1.0 ({DATE})\n- EN: Phone wallpapers: the character is scaled by itself, not by the sky decorations (wallib.core_bbox) -> bigger on the lock screen (phone character height mean {qw['stats'][ip]['phone_character_h_mean']} of the screen, v1.0.0: {V10_CHAR[ip]}); big sky friends (Hoshi, hearts) move down below the clock, small sparkles fade out before it. Print PDFs and desktop wallpapers unchanged except the version in the footer.\n- JA: スマホ壁紙：空のかざりではなくキャラクター自身の大きさで配置し、ロック画面でより大きく表示（画面高さに対する平均 {qw['stats'][ip]['phone_character_h_mean']}、v1.0.0 は {V10_CHAR[ip]}）。ホシなど大きな空のなかまは時計の下へ、小さなきらきらは時計の手前で消えるように。印刷用PDFとPC壁紙は（フッターの版数以外）変更なし。\n## 1.0.0 ({DATE})\n- EN: First edition: cover with year-at-a-glance + 12 month scenes; A4 + US Letter, Sunday + Monday start.\n- JA: 初版：1年カレンダーの表紙＋毎月ちがう絵の12か月。A4・レター、日曜・月曜はじまり。\n- EN: Monthly calendar wallpapers added before release (X25b): phone 1170x2532 + 1080x2400 and desktop 1920x1080, Sunday + Monday start, 72 files.\n- JA: 発売前に毎月のカレンダー壁紙を追加：スマホ 1170x2532・1080x2400、PC 1920x1080、日曜・月曜はじまり（72枚）。\n")
         for store in ("itch", "booth"):
             dst = os.path.join(ROOT, "launch_kit", store); os.makedirs(dst, exist_ok=True)
             shutil.copy(os.path.join(here, "STORE.md"), os.path.join(dst, f"{ip}_CALENDAR_STORE.md"))

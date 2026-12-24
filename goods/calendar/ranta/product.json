@@ -2,7 +2,7 @@
  "id": "calendar-2027-ranta-X25",
  "kind": "printable 2027 wall calendar (cover + 12 months)",
  "ip": "Ranta",
- "version": "1.0.0",
+ "version": "1.1.0",
  "preset": "standard",
  "date": "2026-12-25",
  "spec": {
@@ -76,7 +76,9 @@
   "walls": {
    "files": 72,
    "art_share_min": 0.767,
-   "art_share_mean": 0.983
+   "art_share_mean": 0.997,
+   "phone_character_h_min": 0.3,
+   "phone_character_h_mean": 0.314
   }
  },
  "stores": {

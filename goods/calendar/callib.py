@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "cards"))
 import cardlib as CL
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 YEAR = 2027
 PRESETS = {
     "draft":    dict(dpi=120, k=0.4, out="masters/draft"),   # layout check only (git-ignored)

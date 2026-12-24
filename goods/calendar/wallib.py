@@ -17,6 +17,9 @@ import os, json
 from PIL import Image, ImageDraw, ImageFilter
 import callib as L
 CL = L.CL
+import numpy as np
+from scipy import ndimage
+WALL_VERSION = L.VERSION   # v1.1.0: phone layout scales by the CHARACTER (core), not by the sky decorations (print part stays callib.VERSION)
 
 WPRESETS = {
     "draft":    dict(k=0.4, phone=[(585, 1266)], desktop=[(960, 540)], out="masters/draft/wallpapers", starts=["sun"]),
@@ -70,14 +73,73 @@ def card(S, month, start, w, h, colour):
     return img, dict(rows=len(wk), day_px=fn.size, title_px=size, weekday_px=int(fs),
                     title_box=[pad, t.width + pad, w - pad - yr.width])
 
+def core_bbox(art):
+    """the character (+ props standing on the ground) inside the month art: the largest alpha blob plus every blob
+    >= 3 % of it whose bottom is in the lowest 12 % of the art; floating sky things (Hoshi, stars, hearts, drops,
+    confetti) are left out - they may rise into the fading sky band"""
+    a = np.asarray(art.getchannel("A")) > 8
+    lab, n = ndimage.label(ndimage.binary_dilation(a, iterations=max(1, art.width // 300)))
+    if n == 0: return (0, 0, art.width, art.height)
+    sizes = ndimage.sum(a, lab, range(1, n + 1)); objs = ndimage.find_objects(lab)
+    big = [i + 1 for i, v in enumerate(sizes) if v == sizes.max() or (v >= sizes.max() * 0.03 and objs[i][0].stop >= art.height * 0.88)]
+    ys, xs = np.nonzero(np.isin(lab, big) & a)
+    return (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1)
+
+PHONE = dict(core_top=0.285, deco_top=0.20, clock=0.27, xmin=0.03, xmax=0.97)   # v1.1 phone: fractions of H / W
+
+def place_phone(art, W, H, gy):
+    """v1.1: biggest scale where the character's top stays below the clock zone (core_top), the art fits the width,
+    and it is never upscaled past the drawn size; decorations may rise to deco_top and fade out before the clock zone"""
+    cb = core_bbox(art)
+    s = min((gy - H * PHONE["core_top"]) / max(1, art.height - cb[1]),     # bottom of the art on the ground line
+            W * (PHONE["xmax"] - PHONE["xmin"]) / art.width, 1.0)
+    a = art.resize((max(1, int(art.width * s)), max(1, int(art.height * s))), Image.LANCZOS)
+    return a, s, [int(v * s) for v in cb]
+
+def lift_sky_objects(lay, core_box, H):
+    """v1.1: a BIG floating sky object (Hoshi, a big heart; >= 1.5 % of the largest blob) that the bigger scale pushed
+    into the clock/fade band is moved down just below it (full opacity, no ghost), unless it would then touch the character"""
+    A = np.asarray(lay.getchannel("A")) > 8; clock = int(np.ceil(H * PHONE["clock"])) + 4
+    lab, n = ndimage.label(ndimage.binary_dilation(A, iterations=4))
+    if n < 2: return lay
+    sizes = ndimage.sum(A, lab, range(1, n + 1)); objs = ndimage.find_objects(lab)
+    cx0, cy0, cx1, cy1 = core_box; pad = int(H * 0.01)
+    arr = np.asarray(lay).copy(); out = arr.copy()
+    for i, (sy, sx) in enumerate(objs):
+        if sizes[i] < sizes.max() * 0.015 or sy.start >= clock: continue
+        if sx.start < cx1 and sx.stop > cx0 and sy.stop > cy0: continue                    # part of / above the character
+        dy = clock - sy.start
+        nb = (sx.start, sy.start + dy, sx.stop, sy.stop + dy)
+        if nb[0] < cx1 + pad and nb[2] > cx0 - pad and nb[3] > cy0 - pad: continue          # would touch the character -> fade instead
+        m = lab[sy, sx] == i + 1
+        out[sy, sx][m] = 0
+        tgt = out[sy.start + dy:sy.stop + dy, sx]; tgt[m] = arr[sy, sx][m]
+    return Image.fromarray(out)
+
 def wallpaper(S, art, month, start, W, H, kind, colour):
     Lo = LAYOUT[kind]
     img, gy = bg_at(S, W, H, Lo["ground"])
     ax0, atop, ax1 = Lo["art"]
     box_w, box_h = int(W * (ax1 - ax0)), gy - int(H * atop)
-    a, _ = CL.fit_into(art, box_w, box_h)
-    ax = int(W * (ax0 + ax1) / 2 - a.width / 2); ay = gy - a.height + int(H * 0.008 if kind == "phone" else H * 0.012)
-    img.alpha_composite(a, (ax, ay))
+    if kind == "phone":
+        a, _, cb = place_phone(art, W, H, gy)
+        ax = int(W / 2 - (cb[0] + cb[2]) / 2); ax = max(int(W * PHONE["xmin"]), min(ax, int(W * PHONE["xmax"]) - a.width))
+        ay = gy - a.height + int(H * 0.008)
+        lay_ = Image.new("RGBA", (W, H), (0, 0, 0, 0)); lay_.alpha_composite(a, (max(ax, 0), ay) if ax >= 0 else (0, ay))
+        lay_ = lift_sky_objects(lay_, core_box=[ax + cb[0], ay + cb[1], ax + cb[2], ay + cb[3]], H=H)
+        y0, y1 = int(H * PHONE["deco_top"]), int(H * PHONE["clock"])        # small sky decorations fade out before the lock-screen clock
+        ramp = np.ones(H, np.float32); ramp[:y0] = 0; ramp[y0:y1] = np.linspace(0, 1, y1 - y0)
+        al = (np.asarray(lay_.getchannel("A"), np.float32) * ramp[:, None]).astype(np.uint8)
+        lay_.putalpha(Image.fromarray(al)); img.alpha_composite(lay_)
+        core = [ax + cb[0], ay + cb[1], ax + cb[2], ay + cb[3]]
+        atop = PHONE["clock"]; ax0, ax1 = PHONE["xmin"], PHONE["xmax"]
+        vis = lay_.getchannel("A").getbbox() or (ax, ay, ax + a.width, ay + a.height)
+        a_box = [vis[0], max(vis[1], -(-H * 27 // 100)), vis[2], vis[3]]
+    else:
+        a, _ = CL.fit_into(art, box_w, box_h)
+        ax = int(W * (ax0 + ax1) / 2 - a.width / 2); ay = gy - a.height + int(H * 0.012)
+        img.alpha_composite(a, (ax, ay))
+        core = None; a_box = [ax, ay, ax + a.width, ay + a.height]
     cx0, cy0, cx1, cy1 = [int(v * (W if i % 2 == 0 else H)) for i, v in enumerate(Lo["card"])]
     cimg, info = card(S, month, start, cx1 - cx0, cy1 - cy0, colour)
     sh = Image.new("RGBA", img.size, (0, 0, 0, 0))                          # soft drop shadow so the card sits on the scene
@@ -85,14 +147,14 @@ def wallpaper(S, art, month, start, W, H, kind, colour):
     sh.paste((0, 0, 0, 90), (cx0 + so, cy0 + so * 2, cx1 + so, cy1 + so * 2), cimg.getchannel("A"))
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(so * 1.5)))
     img.alpha_composite(cimg, (cx0, cy0))
-    lay = dict(W=W, H=H, kind=kind, month=month, start=start, art=[ax, ay, ax + a.width, ay + a.height],
+    lay = dict(W=W, H=H, kind=kind, month=month, start=start, art=a_box, core=core,
                art_box=[int(W * ax0), int(H * atop), int(W * ax1), gy], card=[cx0, cy0, cx1, cy1], **info)
     return img.convert("RGB"), lay
 
 def build_walls(S, here, preset="standard"):
     P = WPRESETS[preset]; out = os.path.join(here, P["out"])
     arts = [CL.trim(mo["art"](P["k"])) for mo in S.MONTH_ART]
-    log = dict(ip=S.ID, version=L.VERSION, year=L.YEAR, preset=preset, walls=[])
+    log = dict(ip=S.ID, version=WALL_VERSION, year=L.YEAR, preset=preset, walls=[])
     for kind in ("phone", "desktop"):
         for (W, H) in P[kind]:
             for start in P["starts"]:
@@ -125,4 +187,4 @@ def sheet(S, here, log, preset):
             [(o(w), f"{w['W']}x{w['H']} {w['start']}") for w in other]]
     name = "contact_sheet_wallpapers.jpg" if preset == "standard" else f"contact_sheet_wallpapers_{preset}.jpg"
     dst = os.path.join(here, name) if preset == "standard" else os.path.join(here, WPRESETS[preset]["out"], name)
-    D.contact_sheet(rows, dst, f"{S.NAME} {L.YEAR} calendar wallpapers v{L.VERSION} ({preset})", heights=[700, 700, 400, 400, 400, 600])
+    D.contact_sheet(rows, dst, f"{S.NAME} {L.YEAR} calendar wallpapers v{WALL_VERSION} ({preset})", heights=[700, 700, 400, 400, 400, 600])

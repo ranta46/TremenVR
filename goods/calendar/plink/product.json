@@ -2,7 +2,7 @@
  "id": "calendar-2027-plink-X25",
  "kind": "printable 2027 wall calendar (cover + 12 months)",
  "ip": "Plink",
- "version": "1.0.0",
+ "version": "1.1.0",
  "preset": "standard",
  "date": "2026-12-25",
  "spec": {
@@ -76,7 +76,9 @@
   "walls": {
    "files": 72,
    "art_share_min": 0.602,
-   "art_share_mean": 0.873
+   "art_share_mean": 0.872,
+   "phone_character_h_min": 0.266,
+   "phone_character_h_mean": 0.306
   }
  },
  "stores": {
