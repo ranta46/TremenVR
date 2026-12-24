@@ -1,0 +1,192 @@
+{
+ "id": "line-emoji-anim-ranta-X16",
+ "kind": "LINE animated emoji set (24 APNG 180x180 + tab 96x74)",
+ "ip": "Ranta",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "spec": {
+  "source": "https://creator.line.me/en/guideline/animationemoji/ (+ /detail/), checked 2026-12-25",
+  "size": "180x180 APNG, transparent",
+  "count": "8-40 (this set: 24)",
+  "frames": "5-20",
+  "playback": "1/2/3/4 whole seconds, time x loops <= 4 s",
+  "still": "frame 1 = the still image, must show the feeling",
+  "file_kb_cap_ours": 300,
+  "tab": "96x74 PNG"
+ },
+ "source": [
+  "build.py (24 motion specs: canon state as a function of loop phase p; frame 1 = clearest pose; one fixed window per loop = no jitter)",
+  "TremenVR/ranta/ranta_engine.py (draw_ranta / draw_hoshi - the only Ranta geometry; flame flicker from t)",
+  "goods/line_emoji/ranta/build.py (static emoji set: props bang/qmark/moon/hoshi + clean_alpha) and goods/line/ranta/make_stickers.py (shared prop library, outline)",
+  "source/emoji_list.json"
+ ],
+ "build": "python3 build.py --preset standard && python3 qa.py && python3 sheet.py stills && python3 sheet.py frames && python3 sheet.py dark && python3 sheet.py inline && python3 preview.py",
+ "presets": {
+  "draft": "emoji/*.png APNG only",
+  "standard": "+ tab.png + masters/standard/NNN.png (360x360 APNG, lossless, 2x)",
+  "max": "masters/max/NNN/ffff.png native-crop frames (~800 px, lossless) - not committed (size); deterministic, rebuild on demand for video/GIF/a bigger spec"
+ },
+ "outputs": [
+  "emoji/001-024.png (APNG 180x180)",
+  "tab.png 96x74",
+  "masters/standard/NNN.png",
+  "preview.gif (store/SNS preview, not an upload file)",
+  "contact_sheet_{stills,frames,dark,inline}.png"
+ ],
+ "qa": {
+  "script": "qa.py (APNG, 5-20 frames, whole 1-4 s, time x loops <= 4 s, no duplicate consecutive frames, <= 300 KB, margin >= 3 px on every frame, no specks/halo on any frame, file list, tab)",
+  "fails": 0,
+  "max_kb": 254
+ },
+ "emoji": {
+  "001": {
+   "name": "hi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "002": {
+   "name": "yay",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4
+  },
+  "003": {
+   "name": "haha",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4
+  },
+  "004": {
+   "name": "love",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "005": {
+   "name": "cry",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4
+  },
+  "006": {
+   "name": "wow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "007": {
+   "name": "surprised",
+   "frames": 12,
+   "secs": 1,
+   "loops": 3
+  },
+  "008": {
+   "name": "question",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "009": {
+   "name": "hmm",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2
+  },
+  "010": {
+   "name": "sleepy",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1
+  },
+  "011": {
+   "name": "shy",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2
+  },
+  "012": {
+   "name": "glow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "013": {
+   "name": "thanks",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "014": {
+   "name": "ok",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3
+  },
+  "015": {
+   "name": "no",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3
+  },
+  "016": {
+   "name": "go",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4
+  },
+  "017": {
+   "name": "nervous",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4
+  },
+  "018": {
+   "name": "cold",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4
+  },
+  "019": {
+   "name": "shocked",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3
+  },
+  "020": {
+   "name": "jump",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4
+  },
+  "021": {
+   "name": "for_you",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2
+  },
+  "022": {
+   "name": "good_night",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1
+  },
+  "023": {
+   "name": "with_hoshi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "024": {
+   "name": "hoshi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  }
+ },
+ "changelog": "CHANGELOG.md",
+ "stores": {
+  "line": "not uploaded (owner, launch day)"
+ }
+}

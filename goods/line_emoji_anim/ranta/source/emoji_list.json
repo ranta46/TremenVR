@@ -1,0 +1,149 @@
+{
+ "preset": "standard",
+ "emoji": {
+  "001": {
+   "name": "hi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "002": {
+   "name": "yay",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4
+  },
+  "003": {
+   "name": "haha",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4
+  },
+  "004": {
+   "name": "love",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "005": {
+   "name": "cry",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4
+  },
+  "006": {
+   "name": "wow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "007": {
+   "name": "surprised",
+   "frames": 12,
+   "secs": 1,
+   "loops": 3
+  },
+  "008": {
+   "name": "question",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "009": {
+   "name": "hmm",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2
+  },
+  "010": {
+   "name": "sleepy",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1
+  },
+  "011": {
+   "name": "shy",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2
+  },
+  "012": {
+   "name": "glow",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "013": {
+   "name": "thanks",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "014": {
+   "name": "ok",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3
+  },
+  "015": {
+   "name": "no",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3
+  },
+  "016": {
+   "name": "go",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4
+  },
+  "017": {
+   "name": "nervous",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4
+  },
+  "018": {
+   "name": "cold",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4
+  },
+  "019": {
+   "name": "shocked",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3
+  },
+  "020": {
+   "name": "jump",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4
+  },
+  "021": {
+   "name": "for_you",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2
+  },
+  "022": {
+   "name": "good_night",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1
+  },
+  "023": {
+   "name": "with_hoshi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  },
+  "024": {
+   "name": "hoshi",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2
+  }
+ }
+}
