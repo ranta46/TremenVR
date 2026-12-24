@@ -5,7 +5,8 @@
 | Gloamrun: Rook and the Hush (web game) | Gloamrun | itch | TheHush | - | free (IAP later) | building |
 | Ranta's Lantern House (web game) | Ranta | itch | paintparade/ranta | - | free (IAP later) | building |
 | Books (8 formats) | all | itch, BOOTH, KDP | TremenVR/books/<id>/dist | STORE.md | PRICING.md | building |
-| LINE stickers | Ranta, Plink | LINE | TremenVR/goods/line | - | - | planned |
+| LINE stickers: Ranta (40 + main + tab) | Ranta | LINE | TremenVR/goods/line/ranta | launch_kit/line/ranta_STORE.md | 120 JPY (door) | yes (2026-12-24) |
+| LINE stickers: Plink (40) | Plink | LINE | TremenVR/goods/line/plink | - | - | planned |
 | POD designs | all | SUZURI, BOOTH | TremenVR/goods/pod | - | - | planned |
 | Wallpaper/icon packs | all | itch, BOOTH | TremenVR/goods/digital | - | - | planned |
 | Legal pages (privacy, terms) | games | all games | launch_kit/legal | - | - | planned |
