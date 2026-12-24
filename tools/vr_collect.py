@@ -41,7 +41,7 @@ W={
         +["day","core-done","ch1-done","ret-m1","away-seen","lock-seen","ad-want-unlock","share"]+["share-n"+i for i in R(1,20)]
         +[p+"-"+o for p in ("offer-view","offer-tap") for o in ("starter","pass","support")]
         +["buy-intent-starter-"+c for c in ("99","199")]+["buy-intent-pass-"+c for c in ("299","399","499")]+["buy-intent-support-499"]
-        +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x","share")]
+        +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x","share","pwa")]
         +["title-tap","count-help","retry","n1-b2","n1-b3","ch2-done"]
         +["offer-view-plush","offer-tap-plush","buy-intent-plush-2499","buy-intent-plush-2999","src-card"]
         +["card-open","card-save","card-share","card-m0","card-m1","card-m2"]
