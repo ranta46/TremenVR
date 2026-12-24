@@ -12,5 +12,5 @@
 | LINE stickers: Plink (40 + main + tab) | Plink | LINE | TremenVR/goods/line/plink | launch_kit/line/plink_STORE.md | 120 JPY (door) | yes (2026-12-24) |
 | POD designs: Ranta / Plink / Gloamrun (each: 2 T-shirts 4500x5400, A5 sticker sheet + cut, 12 die-cut stickers, acrylic stand + base) | all | SUZURI, BOOTH (pixivFACTORY) | TremenVR/goods/pod/<ip> | launch_kit/suzuri/, launch_kit/booth/ <ip>_POD_STORE.md | creator margin: stickers +100 JPY (door), tee +700-800, sheet +300, acrylic +500 | yes (2026-12-24) |
 | Wallpaper + icon packs: Ranta / Plink / Gloamrun (each: 3 phone 1170x2532, 1 story 1080x1920, 2 desktop 1920x1080, 13 app icons 1024 + avatar; zips + 3-IP bundle) | all | itch, BOOTH | TremenVR/goods/digital (dist/*.zip) | launch_kit/itch/, launch_kit/booth/ <ip>_DIGITAL_STORE.md | itch: Ranta free+suggested $2, Plink/Gloamrun min $1.99, bundle min $4.99; BOOTH 300 / bundle 700 JPY | yes (2026-12-24) |
-| Legal pages (privacy, terms) | games | all games | launch_kit/legal | - | - | planned |
-| Brand kit (Lanternfold Studio) | all | all stores | launch_kit/brand | - | - | planned |
+| Legal pages: privacy policy + terms, EN/JA, one set for all 3 games (+ hostable html/) | games | all games, Google Play, portals | launch_kit/legal | README.md (owner fills [[...]], hosts html/) | - | draft ready for owner review (2026-12-24) |
+| Brand kit (Lanternfold Studio): icon 1024, mark PNG/SVG, logo on dark/light, banner 1920x480, colours, EN/JA short+long bios | all | all stores + socials | launch_kit/brand | BRAND.md | - | yes (2026-12-24) |

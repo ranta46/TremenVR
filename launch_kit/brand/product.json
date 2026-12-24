@@ -1,0 +1,3 @@
+{"id": "lanternfold-brand-kit", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
+ "build": "python3 launch_kit/brand/make_brand.py --preset standard", "check": "python3 launch_kit/brand/check_brand.py",
+ "changelog": ["1.0.0 (2026-12-24): icon 1024, transparent + flat mark, SVG mark, logo on dark/light, banner 1920x480 with Rook/Ranta/Plink, BRAND.md (colours, rules, EN/JA bios) / 初版"]}
