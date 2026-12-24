@@ -8,7 +8,8 @@
 7. DONE 2026-12-24 plink-G1  "Plink's Colour Parade" (format G: colour cover + 23 printable pages - 7 colouring, 2 mazes, dot to dot, 2 colour-by-number, spot 6, count, footprints, 2 draw pages, word search, parade scene, the Grey beat page, certificate, answers; A4 + Letter 300 dpi PDFs, STORE.md; itch free + suggested $2.99).
 8. DONE 2026-12-24 gloam-H1  "Survive the Night" gamebook (42 sections + how-to, 4,600 words, 5 endings, 17 stills from Films 42/47-53; PDF 47 p with tap links + reflowable EPUB valid, STORE.md; itch free + suggested $3.99).
 9. DONE 2026-12-24 plink-A1  "Plink and the Quiet Drum" (format A picture book, 16 pages + cover + back, 287 words; PDF + fixed EPUB valid, STORE.md; itch minimum $2.99 = format-A price pair with ranta-A1 free+suggested).
-10. ranta-B1 comics (4-panel, Ranta silent gags) next; then gloam-D1 novella (to complete the matrix).
+10. DONE 2026-12-24 ranta-B1  "Ranta: Tiny Light Comics" (format B silent 4-panel comics, 16 strips + intro + cover + back = 19 pages; PDF + fixed EPUB valid, STORE.md; itch free + suggested $2.99 = Ranta's B pilot, price opposite to plink-B1).
+11. gloam-D1 novella next (completes the matrix: every IP has >= 2 formats).
 Each book: books/<id>/book.json, art/, dist/ (epub, pdf, cover 1600x2560 + 630x500 itch cover), STORE.md (title, subtitle, description, tags, suggested price, 3 sample pages), and a line in books/LOG.md.
 
 ## Extra assets from the same pipelines (2026-12-24: the "goods sprint" task builds X1-X5 today; book task: books only today. Claim an item by adding "IN PROGRESS <task> <time>" to its line and pushing before starting; mark "DONE" when finished) (REVENUE_STREAMS.md; fit them between book steps, one per run at most)

@@ -1,0 +1,425 @@
+{
+ "id": "ranta-B1",
+ "kind": "comic",
+ "title": "Ranta: Tiny Light Comics",
+ "subtitle": "16 silent four-panel comics",
+ "author": "Lanternfold Studio",
+ "lang": "en",
+ "version": "1.0.0",
+ "description": "Ranta is a little lantern who never says a word. He is a bit shy, he has no hands, and snow on his flame goes fsss. Sixteen short, silent comics about Ranta and his cozy friends on a snowy roof at night.",
+ "page": {
+  "w": 1400,
+  "h": 2400
+ },
+ "spreads": false,
+ "cover": {
+  "image": "art/cover.png",
+  "itch_image": "art/itch.png",
+  "art_top": 0.3,
+  "title_color": "#fff3c4"
+ },
+ "pages": [
+  {
+   "image": "art/intro.png",
+   "box": "none",
+   "alt": "This is Ranta. He is a little lantern. He does not talk. He shares his light. Find the little paper lantern in every comic!"
+  },
+  {
+   "strip": {
+    "title": "1. Fsss!",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s01_p1.png",
+      "alt": "Ranta smiles at you."
+     },
+     {
+      "image": "art/s01_p2.png",
+      "alt": "One snowflake falls on his flame."
+     },
+     {
+      "image": "art/s01_p3.png",
+      "alt": "Fsss. His flame is very small."
+     },
+     {
+      "image": "art/s01_p4.png",
+      "alt": "Pop! His flame is big again."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "2. Look First",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s02_p1.png",
+      "alt": "Ranta meets a cold little mug."
+     },
+     {
+      "image": "art/s02_p2.png",
+      "alt": "Ranta looks. He always looks first."
+     },
+     {
+      "image": "art/s02_p3.png",
+      "alt": "He looks... and looks. The mug looks back."
+     },
+     {
+      "image": "art/s02_p4.png",
+      "alt": "Much later. Snow on both. Still looking."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "3. Boo?",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s03_p1.png",
+      "alt": "Ranta walks on the roof. La la la."
+     },
+     {
+      "image": "art/s03_p2.png",
+      "alt": "A cookie jumps up out of the snow!"
+     },
+     {
+      "image": "art/s03_p3.png",
+      "alt": "Boing! Ranta jumps very high."
+     },
+     {
+      "image": "art/s03_p4.png",
+      "alt": "Ranta hides in the snow. The cookie is sorry."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "4. No Hands",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s04_p1.png",
+      "alt": "A little mitten sits alone in the cold."
+     },
+     {
+      "image": "art/s04_p2.png",
+      "alt": "The mitten holds out its thumb. Wear me?"
+     },
+     {
+      "image": "art/s04_p3.png",
+      "alt": "Ranta looks at his sides. He has no hands."
+     },
+     {
+      "image": "art/s04_p4.png",
+      "alt": "He leans close. The mitten hugs his warm glass."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "5. Toasty",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s05_p1.png",
+      "alt": "Ranta and a happy mug. A marshmallow is in the mug."
+     },
+     {
+      "image": "art/s05_p2.png",
+      "alt": "The marshmallow jumps onto his flame!"
+     },
+     {
+      "image": "art/s05_p3.png",
+      "alt": "It gets warm and golden. It smiles."
+     },
+     {
+      "image": "art/s05_p4.png",
+      "alt": "It falls asleep on Ranta. It will not go."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "6. Too Much Puff",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s06_p1.png",
+      "alt": "A little bun is cold. It shivers."
+     },
+     {
+      "image": "art/s06_p2.png",
+      "alt": "Ranta shares his light. Ting!"
+     },
+     {
+      "image": "art/s06_p3.png",
+      "alt": "The bun is warm. PUFF!"
+     },
+     {
+      "image": "art/s06_p4.png",
+      "alt": "Big steam! Only Ranta's eyes and flame are out."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "7. Whee!",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s07_p1.png",
+      "alt": "The teapot is warm. Rattle, rattle."
+     },
+     {
+      "image": "art/s07_p2.png",
+      "alt": "Ranta leans close to look."
+     },
+     {
+      "image": "art/s07_p3.png",
+      "alt": "WHEEE! The teapot sings very loud."
+     },
+     {
+      "image": "art/s07_p4.png",
+      "alt": "Ranta jumps up very high. The teapot laughs."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "8. Snow Hat",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s08_p1.png",
+      "alt": "A little tree with lots of snow. It smiles at Ranta."
+     },
+     {
+      "image": "art/s08_p2.png",
+      "alt": "Brrr! The tree shakes and shakes."
+     },
+     {
+      "image": "art/s08_p3.png",
+      "alt": "The snow flies up. Oh no!"
+     },
+     {
+      "image": "art/s08_p4.png",
+      "alt": "Splat! A snow hat for Ranta. Fsss."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "9. Reach",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s09_p1.png",
+      "alt": "Hoshi the star is grey and dim. Ranta looks up."
+     },
+     {
+      "image": "art/s09_p2.png",
+      "alt": "He jumps. Too low."
+     },
+     {
+      "image": "art/s09_p3.png",
+      "alt": "He jumps with all his might. Still too low."
+     },
+     {
+      "image": "art/s09_p4.png",
+      "alt": "Hoshi comes down to him. Ting! Both glow."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "10. Copy Me",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s10_p1.png",
+      "alt": "Ranta hops. The cookie hops too."
+     },
+     {
+      "image": "art/s10_p2.png",
+      "alt": "Ranta leans. The cookie leans too."
+     },
+     {
+      "image": "art/s10_p3.png",
+      "alt": "The cookie waves its arms. Ranta has no arms."
+     },
+     {
+      "image": "art/s10_p4.png",
+      "alt": "Ranta wiggles his whole body. The cookie laughs."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "11. Hide and Seek",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s11_p1.png",
+      "alt": "Ranta closes his eyes and counts."
+     },
+     {
+      "image": "art/s11_p2.png",
+      "alt": "Where is the mitten? Something red is in the snow."
+     },
+     {
+      "image": "art/s11_p3.png",
+      "alt": "He looks up at the sky. Not there!"
+     },
+     {
+      "image": "art/s11_p4.png",
+      "alt": "His warm light melts the snow. Found you!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "12. Lights On",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s12_p1.png",
+      "alt": "The little tree has dark lights."
+     },
+     {
+      "image": "art/s12_p2.png",
+      "alt": "Ranta shares his light with one bulb. Ting!"
+     },
+     {
+      "image": "art/s12_p3.png",
+      "alt": "The lights come on. Pip, pip, pip!"
+     },
+     {
+      "image": "art/s12_p4.png",
+      "alt": "They blink so fast. Ranta is dizzy!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "13. Warm Seat",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s13_p1.png",
+      "alt": "The bun sits next to warm Ranta."
+     },
+     {
+      "image": "art/s13_p2.png",
+      "alt": "The cookie and the mitten come close too."
+     },
+     {
+      "image": "art/s13_p3.png",
+      "alt": "The mug and the teapot come too. It is very full!"
+     },
+     {
+      "image": "art/s13_p4.png",
+      "alt": "Everyone sleeps on warm Ranta. He smiles."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "14. Light for All",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s14_p1.png",
+      "alt": "Ranta shares his light with the mug. Ting!"
+     },
+     {
+      "image": "art/s14_p2.png",
+      "alt": "Then the cookie, the mitten and the bun come. Me too, please!"
+     },
+     {
+      "image": "art/s14_p3.png",
+      "alt": "He shares with everyone. Now his flame is tiny."
+     },
+     {
+      "image": "art/s14_p4.png",
+      "alt": "They all send light back. His flame is big and bright!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "15. Ptoo!",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s15_p1.png",
+      "alt": "Snow is stuck in the teapot's nose. It puffs and puffs."
+     },
+     {
+      "image": "art/s15_p2.png",
+      "alt": "Ranta leans in to look. He always looks first."
+     },
+     {
+      "image": "art/s15_p3.png",
+      "alt": "Ptoo! The snowball pops out!"
+     },
+     {
+      "image": "art/s15_p4.png",
+      "alt": "It lands on Ranta's flame. Fsssss!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "16. Glow On",
+    "bg": "#fff8ec",
+    "panels": [
+     {
+      "image": "art/s16_p1.png",
+      "alt": "Ranta and all his friends."
+     },
+     {
+      "image": "art/s16_p2.png",
+      "alt": "Ranta is a little shy."
+     },
+     {
+      "image": "art/s16_p3.png",
+      "alt": "He shares a light with you. Ting!"
+     },
+     {
+      "image": "art/s16_p4.png",
+      "alt": "Glow on."
+     }
+    ]
+   }
+  }
+ ],
+ "back": {
+  "title": "Glow on.",
+  "paras": [
+   "Play with Ranta in the free game Ranta's Lantern House.",
+   "Shared light comes back bigger."
+  ],
+  "links": [
+   "ranta46.github.io/paintparade/ranta/?s=book-ranta-B1",
+   "More books: Ranta and the Cold Little Mug, Little Lights",
+   "(c) 2026 Lanternfold Studio"
+  ],
+  "bg": "#1d1a33"
+ }
+}

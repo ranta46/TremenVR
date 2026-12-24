@@ -1,0 +1,2 @@
+fixed layout: 19 pages at 1400x2400 (cover + 17 + back)
+text: 494 words, 123 sentences, 4.0 words/sentence, long words: marshmallow

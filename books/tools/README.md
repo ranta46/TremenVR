@@ -74,3 +74,12 @@ links and "Turn to N" never go stale while rewriting. PDF fix: gamebook sections
 paragraph + choices together (KeepTogether), so no number sits alone at a page bottom. "*" in text is italics markup: use "-" for drawn lines.
 Burned-in hook text over sky (cover stills): fill the text mask with the same row's sky (left-edge median); pick a frame where the text does
 not touch the character (Film 51 @4.6 s, not 5.5 s) - inpainting/circle-fitting a hood top looked worse than choosing a better frame.
+
+ranta-B1 (2026-12-24, silent comic): art/cast.py draws every canon partner by its episode's own function with a state dict built from
+the episode's *_state keys (mug ep40 via ranta-A1, mitten ep42, cookie ep44, bun ep48, teapot ep55, tree ep57) - partners whose
+position is a module global (ep55.TX, ep57.TX) are moved by setting it before the draw; use partner clock t=1.0 (no fixed blink there).
+Wordless strips: no "caption", only sound words drawn on the finished panel (sfx(), Comic Relief with stroke) + panel "alt" for EPUB.
+Lessons: panel aspect 2.52 at zoom 1.8 (cy ~850) = two characters big; jumps need zoom ~1.42 and cy ~640-700 or the flame/feet are cut;
+a rotated mitten takes radians (ep42 rot), the cookie degrees; to hide a partner behind a snow pile draw it on a layer and erase below
+GROUND-40 first; "only eyes and flame show through steam" = draw Ranta again on a transparent layer and composite through soft ellipses
+(a rectangle mask shows the glow's square edge).
