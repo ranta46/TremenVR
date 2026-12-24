@@ -1,6 +1,6 @@
 # ranta-E1 "Little Lights" - store kit (format E: short-story collection, pilot)
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
-Files: dist/ranta-E1.pdf (30 pages, 6x9 in), dist/ranta-E1.epub (reflowable EPUB3, epubcheck VALID, works on every e-reader / phone),
+Files: dist/ranta-E1.pdf (29 pages, 6x9 in), dist/ranta-E1.epub (reflowable EPUB3, epubcheck VALID, works on every e-reader / phone),
 dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages).
 Rebuild: see product.json (stories.md is the source of truth for the text).
 

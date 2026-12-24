@@ -91,3 +91,11 @@ burned-in hook: build the cover from the clean band (y 430-1375) on a drawn star
 "rises out of the night" instead of a flat cut; the builder puts the title on the sky.
 
 `upload_checklist.py` (2026-12-25): one-page owner itch checklist for all finished books -> launch_kit/itch/BOOKS_UPLOAD.md + books_upload_order.png (+ LINKS.md once). Fails if a STORE.md short description > 100 chars, > 10 tags, or a finished book is missing from ORDER (add new books there).
+
+qa_books.py (2026-12-25): one command for all finished books -> books/QA.md, exit 1 on any FAIL.
+    python3 books/tools/qa_books.py [--no-epubcheck]
+Checks product.json version == newest CHANGELOG, dist files (PDF opens, covers 1600x2560 + 630x500, 3 samples), epubcheck,
+EPUB dc:title == STORE title, ASCII, STORE fields (short <= 100, tags <= 10, itch price, ?s=book-<id>, JA section),
+launch_kit/itch copy == STORE.md, CANON_LINT phrases (EN + JA) and words per sentence. First run found: Gloamrun C1/F1/H1 said
+"the night never ends" (canon has mornings: Film 1 ending, Film 51) - fixed to "the nights last for years"; ranta-E1 product.json
+behind its CHANGELOG; ranta-E1 launch_kit copy stale. Lesson: when a book is fixed, rebuild every bundle zip that contains it.

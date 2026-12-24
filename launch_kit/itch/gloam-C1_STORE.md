@@ -14,7 +14,7 @@ Rebuild: see product.json.
 A giant that only moves when the lamp blinks. A brass conductor. One last train. Don't blink.
 
 ## Description
-In Gloamrun, the night never ends. One last train still runs from light to light - and you are on it.
+In Gloamrun, the nights last for years. One last train still runs from light to light - and you are on it.
 
 Then the window shakes. It is not the wind.
 The Hush is a giant with a white face. It never speaks. It only moves when the lamp blinks.

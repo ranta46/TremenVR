@@ -358,7 +358,7 @@ def build_pages(grows=None):
 
     p = page("Part 1 - The Land", "Gloamrun")
     p.photo(TOWN_HUSH, 700)
-    p.text("Gloamrun is a land where the night never ends. There is no sun here. There are only lights: lamps, windows and a few warm towns.\n"
+    p.text("Gloamrun is a land of very long nights. Morning comes, but not often. Most of the time, there are only lights: lamps, windows and a few warm towns.\n"
            "The night here has a face. We call it the Hush. When the Hush comes, every light goes out and every sound stops.")
     p.note("So we keep our light moving. A moving light does not go out.")
     part = {"1": p.n}
@@ -531,7 +531,7 @@ if __name__ == "__main__":
     book = {"id": "gloam-F1", "kind": "picture", "title": "The Last Train Field Guide",
             "subtitle": "Rook, the Hush, and how to get home",
             "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
-            "description": "A field guide to Gloamrun, the land where the night never ends: Rook the brass conductor, the Hush, "
+            "description": "A field guide to Gloamrun, the land of very long nights: Rook the brass conductor, the Hush, "
                            "its one rule, the last train, and the clues nobody has solved yet.",
             "page": {"w": W, "h": H}, "spreads": False,
             "cover": {"image": "art/cover.jpg", "prebaked": True, "itch_image": "art/itch.jpg", "title_color": "#ffe2aa", "title_pos": "top"},

@@ -1,4 +1,4 @@
-episode 1: 16209px tall, 14 reader pages, 14 canvas slices of 800x1280
+episode 1: 16163px tall, 14 reader pages, 14 canvas slices of 800x1280
 episode 2: 15399px tall, 13 reader pages, 13 canvas slices of 800x1280
 episode 3: 15452px tall, 13 reader pages, 13 canvas slices of 800x1280
-text: 384 words, 104 sentences, 3.7 words/sentence, long words: none
+text: 383 words, 104 sentences, 3.7 words/sentence, long words: none

@@ -12,7 +12,7 @@ dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample im
 You wake on the last train. The Hush is outside. 42 parts, 5 endings - can you reach the morning?
 
 ## Description
-You open your eyes. You are on a train. It is night - the kind of night that never ends.
+You open your eyes. You are on a train. It is night - the kind of night that lasts for years.
 A small brass bird in a conductor's cap walks down the aisle. "Ticket? ...No ticket. Fine. Nobody gets left in the dark."
 
 Outside, something tall is putting out the lights of a town, one by one. It only moves in the dark. And Rook's lamp eye blinks.
@@ -43,7 +43,7 @@ gamebook, choose-your-own-adventure, interactive-fiction, horror, creepy-cute, m
 - キャッチ（短い説明・100字以内）: 目がさめると、最後の列車の中。外にはハッシュ。42パート、エンディング5つ。あなたは朝までたどりつける？
 
 ### 説明文
-目をあけると、列車の中。夜です。終わらない種類の夜。
+目をあけると、列車の中。夜です。何年も明けない種類の夜。
 車掌帽をかぶった真ちゅうの小鳥が、通路を歩いてきます。「切符は？ ……なし。いいさ。暗闇に置いていかれる乗客はいない。」
 
 窓の外では、背の高いなにかが、町の明かりをひとつずつ消しています。暗い時だけ動くもの。そして、ルークの信号灯の目がまたたく。

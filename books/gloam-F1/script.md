@@ -1,7 +1,7 @@
 # gloam-F1 "The Last Train Field Guide" - script (format F lore book pilot, 22 pages + cover + back)
 Voice: a field guide written by Rook for "you, the passenger" (Rook's notes = his own lines: short, fast, honest).
 Canon check (TheHush/film_kit/CANON.md, 2026-12-24) - every line checked:
-- World: night never ends; the Hush = the night's face, lights + sound go out; last train light to light; Kesmoor (steep roofs,
+- World: very long nights (morning comes, but not often - CANON first morning / Film 51); the Hush = the night's face, lights + sound go out; last train light to light; Kesmoor (steep roofs,
   station, bell tower, taken on the first night); the Long Back (sky whale, Rook's old friend, blue spots); first morning after
   nine years (the Hush sank, Rook flew). Nothing new invented about places or people.
 - Rook: passengers first; "a moving light does not go out"; jokes when scared, never mocks fear; does not hate the Hush (fear,

@@ -1,4 +1,4 @@
-{"id": "ranta-E1", "kind": "short-story collection (format E)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
+{"id": "ranta-E1", "kind": "short-story collection (format E)", "version": "1.0.1", "preset": "standard", "date": "2026-12-24",
  "source": ["stories.md", "make_book_json.py", "art/make_art.py", "../tools/ranta_still.py", "../../ranta/ranta_engine.py",
             "../../ranta/episodes/ep42.py", "../../ranta/episodes/ep44.py", "../../ranta/episodes/ep50.py", "../../ranta/episodes/ep51.py", "../../ranta/episodes/ep53.py"],
  "build": "python3 books/ranta-E1/art/make_art.py --preset standard && python3 books/ranta-E1/make_book_json.py && python3 books/tools/build_book.py build books/ranta-E1",

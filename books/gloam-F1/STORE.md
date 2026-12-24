@@ -12,7 +12,7 @@ dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample pa
 Rook's guide to Gloamrun: the Hush, its one rule, the last train, and the clues nobody has solved.
 
 ## Description
-In Gloamrun, the night never ends. One last train runs from light to light - and its conductor, Rook, wrote you a guide.
+In Gloamrun, the nights last for years. One last train runs from light to light - and its conductor, Rook, wrote you a guide.
 
 Inside:
 - The land: Gloamrun, the last train, Kesmoor, the Long Back, the first morning

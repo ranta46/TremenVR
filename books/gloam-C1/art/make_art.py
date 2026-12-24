@@ -78,7 +78,7 @@ def sfx(im, text, x, y, size=150, rot=-8, color=(236, 240, 250)):
 # (film, time, y0, y1, caption, bubbles[(text, cx, cy, tail, whisper)], sfx[(text, x, y, size, rot)], alt)
 EP = [
  ("Episode 1: The Window", "To be continued: the train stopped. Did the Hush?", [
-  (52, 14.5, 370, 1370, "Gloamrun is a land where the night never ends. One last train still runs, from light to light. You are on it.", [], [], "The last train, its windows lit, in the snow."),
+  (52, 14.5, 370, 1370, "Gloamrun is a land of very long nights. One last train still runs, from light to light. You are on it.", [], [], "The last train, its windows lit, in the snow."),
   (43, 15.0, 370, 1920, "This is Rook, the conductor. He is a brass bird. The key on his back never stops.", [("Tickets, please! Thank you, folks.", 680, 300, (330, 820), False)], [], "Rook looks out of the train window."),
   (43, 0.5, 420, 1375, "Then the window shakes. It is not the wind.", [("...Huh?", 190, 560, (260, 760), True)], [], "A huge white face looks in at the window."),
   (43, 8.0, 370, 1375, "The Hush. The night has a face. When it comes, every light and every sound goes out.", [], [], "The Hush, finger at its mouth."),
@@ -145,7 +145,7 @@ def main():
     frame(52, 12.0).crop((0, 380, 1080, 1240)).save(os.path.join(HERE, "itch.jpg"), quality=93)
     book = {"id": "gloam-C1", "kind": "webtoon", "title": "Gloamrun: Night One",
             "subtitle": "A webtoon in 3 episodes. Don't blink.", "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
-            "description": "In Gloamrun the night never ends. The Hush, a giant with a white face, only moves when the lamp blinks. Rook, the brass conductor of the last train, has to get you home.",
+            "description": "In Gloamrun the nights last for years. The Hush, a giant with a white face, only moves when the lamp blinks. Rook, the brass conductor of the last train, has to get you home.",
             "cover": {"image": "art/cover.jpg", "itch_image": "art/itch.jpg", "title_color": "#ffe2aa"},
             "episodes": episodes,
             "back": {"title": "Thank you for riding!", "paras": ["Rook and the Hush star in Gloamrun, a free game and a film series by Lanternfold Studio."],

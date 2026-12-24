@@ -35,7 +35,7 @@ sec("take_lamp", [
 sec("ask", [
  "\"Why is it so dark?\" you ask.",
  "Rook sits on the seat across from you. His key turns a little faster.",
- "\"In Gloamrun, the night never ends. And the night has a face. We call it the Hush.\"",
+ "\"In Gloamrun, the nights last for years. And the night has a face. We call it the Hush.\"",
  "\"What is it?\"",
  "\"Big. Quiet. It eats light. It eats sound. When it walks by, the lamps go out, and the music stops.\"",
  "\"Why does it do that?\"",

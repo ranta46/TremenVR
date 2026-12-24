@@ -1,4 +1,4 @@
-{"id": "gloam-H1", "kind": "gamebook (format H)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
+{"id": "gloam-H1", "kind": "gamebook (format H)", "version": "1.0.1", "preset": "standard", "date": "2026-12-25",
  "source": ["story.py (full text, labels)", "make_book.py (shuffled numbers -> book.json, section_map.json)", "script.md", "art/make_art.py (17 stills + cover/itch from Films 42,47-53 via ffmpeg; art/frames is gitignored)", "../tools/build_book.py"],
  "build": "python3 books/gloam-H1/art/make_art.py --videos <ranta-videos clone> && python3 books/gloam-H1/make_book.py && python3 books/tools/build_book.py build books/gloam-H1",
  "outputs": {"pdf": "dist/gloam-H1.pdf (6x9 in, 47 pages, internal links: tap a choice)", "epub": "dist/gloam-H1.epub (reflowable, internal links, epubcheck VALID)", "cover": "dist/cover_1600x2560.png", "itch": "dist/itch_630x500.png"},

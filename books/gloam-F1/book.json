@@ -6,7 +6,7 @@
  "author": "Lanternfold Studio",
  "lang": "en",
  "version": "1.0.0",
- "description": "A field guide to Gloamrun, the land where the night never ends: Rook the brass conductor, the Hush, its one rule, the last train, and the clues nobody has solved yet.",
+ "description": "A field guide to Gloamrun, the land of very long nights: Rook the brass conductor, the Hush, its one rule, the last train, and the clues nobody has solved yet.",
  "page": {
   "w": 1400,
   "h": 2000
@@ -43,7 +43,7 @@
   {
    "image": "art/p/p03.png",
    "box": "none",
-   "alt": "Gloamrun Gloamrun is a land where the night never ends. There is no sun here. There are only lights: lamps, windows and a few warm towns. The night here has a face. We call it the Hush. When the Hush comes, every light goes out and every sound stops. So we keep our light moving. A moving light does not go out."
+   "alt": "Gloamrun Gloamrun is a land of very long nights. Morning comes, but not often. Most of the time, there are only lights: lamps, windows and a few warm towns. The night here has a face. We call it the Hush. When the Hush comes, every light goes out and every sound stops. So we keep our light moving. A moving light does not go out."
   },
   {
    "image": "art/p/p04.png",
