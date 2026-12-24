@@ -33,7 +33,7 @@ W={
         +["ch3-board-"+i for i in R(1,6)]+["ch3-fail-"+i for i in R(1,6)]
         +["ch1-board-"+i for i in R(1,6)]+["ch1-fail-"+i for i in R(1,6)]
         +[p+"-"+o for p in ("offer-view","offer-tap","buy-intent") for o in ("starter","pass","support")]+["price-"+t+"-tap" for t in ("1","3","5")]
-        +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv","itch","crazy","reddit","mcard")]+["deco-open","deco-buy-roof","deco-buy-flag","deco-buy-lamp","member-share"],
+        +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv","itch","crazy","reddit","mcard")]+["deco-open","deco-buy-roof","deco-buy-flag","deco-buy-lamp","member-share","fit-open","fit-buy-hat","fit-buy-cape","fit-buy-baton","fit-pack-want"],
  # Gloamrun character game (ranta46.github.io/TheHush/, 2D nights), counter since 2026-12-22; old ride = "ride" (classic.html)
  "gl": ["open","first-tap","ret-d1","ret-w1","home-open","retry-want","clue-want","pass-want","shop-open"]
         +["night-"+i+"-"+x for i in R(1,14) for x in ("start","done")]
