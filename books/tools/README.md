@@ -34,3 +34,9 @@ ranta_still.py (2026-12-24, ranta-A1): hi-res Ranta stills from the canon engine
 - Draw key emotional details (a tear) bigger than in the films: a still page has no motion to carry it.
 - Keep the egg away from props that move between pages (the snow pile hid it once).
 - cover.wide_image (landscape fixed-layout cover) and cover.itch_image (own framing, no clutter under the title) are supported.
+
+plink-B1 (2026-12-24, comic): strip panels can carry "alt" (the dialogue drawn as speech bubbles in the art) -> EPUB alt text +
+readability report. Lessons: page 1400x2400, panel box 1232x489, draw panels at 1.5x (1848x734); bubble text 84 px on the canvas
+(~56 px on the page) is the smallest that reads on a phone, so keep each bubble <= ~30 characters. Python default args are bound
+at def time: when a cover/intro draws on another canvas size, pass gy= explicitly (a global GY swap does not move the characters).
+Lying-down poses pivot at the feet: raise gy by ~R so the body is not cut by the ground line.

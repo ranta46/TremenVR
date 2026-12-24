@@ -1,0 +1,407 @@
+{
+ "id": "plink-B1",
+ "kind": "comic",
+ "title": "Plink! Pop Comics",
+ "subtitle": "16 funny four-panel comics from Hue Town",
+ "author": "Lanternfold Studio",
+ "lang": "en",
+ "version": "1.0.0",
+ "description": "Plink is loud, proud and the leader of the Paint Parade. He never loses. (He loses a lot.) Sixteen short, funny comics about Plink and his paint-blob friends in Hue Town.",
+ "page": {
+  "w": 1400,
+  "h": 2400
+ },
+ "spreads": false,
+ "cover": {
+  "image": "art/cover.png",
+  "itch_image": "art/itch.png",
+  "art_top": 0.0,
+  "title_color": "#fff3c4"
+ },
+ "intro": "Find the Grey's footprint in every comic!",
+ "pages": [
+  {
+   "image": "art/intro.png",
+   "box": "none"
+  },
+  {
+   "strip": {
+    "title": "1. Hi, I am Plink!",
+    "panels": [
+     {
+      "image": "art/s01_p1.png",
+      "alt": "Hi! I am Plink!"
+     },
+     {
+      "image": "art/s01_p2.png",
+      "alt": "I lead the Paint Parade!"
+     },
+     {
+      "image": "art/s01_p3.png",
+      "alt": "Watch my baton!"
+     },
+     {
+      "image": "art/s01_p4.png",
+      "alt": "...and that was my hat."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "2. The Last Pixel",
+    "panels": [
+     {
+      "image": "art/s02_p1.png",
+      "alt": "One pixel left. Easy."
+     },
+     {
+      "image": "art/s02_p2.png",
+      "alt": "...come on."
+     },
+     {
+      "image": "art/s02_p3.png",
+      "alt": "COME ON!!"
+     },
+     {
+      "image": "art/s02_p4.png",
+      "alt": "Tick tock. Pop. I was warming it up."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "3. Line Up!",
+    "panels": [
+     {
+      "image": "art/s03_p1.png",
+      "alt": "Line up! Every colour gets its turn!"
+     },
+     {
+      "image": "art/s03_p2.png",
+      "alt": "Me first! No, ME!"
+     },
+     {
+      "image": "art/s03_p3.png",
+      "alt": "STOP!"
+     },
+     {
+      "image": "art/s03_p4.png",
+      "alt": "I go first. I am ALL the colours."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "4. Watch a Pro",
+    "panels": [
+     {
+      "image": "art/s04_p1.png",
+      "alt": "Relax. I never lose."
+     },
+     {
+      "image": "art/s04_p2.png",
+      "alt": "...hm."
+     },
+     {
+      "image": "art/s04_p3.png",
+      "alt": "Uh oh."
+     },
+     {
+      "image": "art/s04_p4.png",
+      "alt": "...one more parade."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "5. One of Every Colour",
+    "panels": [
+     {
+      "image": "art/s05_p1.png",
+      "alt": "One of every colour, please!"
+     },
+     {
+      "image": "art/s05_p2.png",
+      "alt": "Coming right up!"
+     },
+     {
+      "image": "art/s05_p3.png",
+      "alt": "Steady... steady..."
+     },
+     {
+      "image": "art/s05_p4.png",
+      "alt": "Perfect! I am the cone now."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "6. Grey Footprints",
+    "panels": [
+     {
+      "image": "art/s06_p1.png",
+      "alt": "Grey footprints!"
+     },
+     {
+      "image": "art/s06_p2.png",
+      "alt": "The Grey was here!"
+     },
+     {
+      "image": "art/s06_p3.png",
+      "alt": "...oh. They are mine."
+     },
+     {
+      "image": "art/s06_p4.png",
+      "alt": "False alarm!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "7. A Seat for You",
+    "panels": [
+     {
+      "image": "art/s07_p1.png",
+      "alt": "I always save a seat for you!"
+     },
+     {
+      "image": "art/s07_p2.png",
+      "alt": "No seat for me..."
+     },
+     {
+      "image": "art/s07_p3.png",
+      "alt": "Plink! Over here!"
+     },
+     {
+      "image": "art/s07_p4.png",
+      "alt": "Thank you, Bun. Always."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "8. Nice Boom",
+    "panels": [
+     {
+      "image": "art/s08_p1.png",
+      "alt": "Flowers go BOOM. Nice boom."
+     },
+     {
+      "image": "art/s08_p2.png",
+      "alt": "Flowers do not go boom."
+     },
+     {
+      "image": "art/s08_p3.png",
+      "alt": "Watch."
+     },
+     {
+      "image": "art/s08_p4.png",
+      "alt": "...Nice boom."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "9. Swim Wide",
+    "panels": [
+     {
+      "image": "art/s09_p1.png",
+      "alt": "I swim wide. I pop wide!"
+     },
+     {
+      "image": "art/s09_p2.png",
+      "alt": "Wow! So fast!"
+     },
+     {
+      "image": "art/s09_p3.png",
+      "alt": "WIIIDE!"
+     },
+     {
+      "image": "art/s09_p4.png",
+      "alt": "Sorry! Next time... swim thin."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "10. Any Colour",
+    "panels": [
+     {
+      "image": "art/s10_p1.png",
+      "alt": "Any colour? I can paint it!"
+     },
+     {
+      "image": "art/s10_p2.png",
+      "alt": "Paint me GOLD!"
+     },
+     {
+      "image": "art/s10_p3.png",
+      "alt": "So shiny!"
+     },
+     {
+      "image": "art/s10_p4.png",
+      "alt": "Who are you? It is ME! Dot, paint me back!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "11. Practice",
+    "panels": [
+     {
+      "image": "art/s11_p1.png",
+      "alt": "Practice time! Baton up!"
+     },
+     {
+      "image": "art/s11_p2.png",
+      "alt": "Spin, spin, spin!"
+     },
+     {
+      "image": "art/s11_p3.png",
+      "alt": "The town is spinning..."
+     },
+     {
+      "image": "art/s11_p4.png",
+      "alt": "Bravo! Yes. That was the plan."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "12. Tick Tock",
+    "panels": [
+     {
+      "image": "art/s12_p1.png",
+      "alt": "Zzz..."
+     },
+     {
+      "image": "art/s12_p2.png",
+      "alt": "Tick tock."
+     },
+     {
+      "image": "art/s12_p3.png",
+      "alt": "TICK TOCK!"
+     },
+     {
+      "image": "art/s12_p4.png",
+      "alt": "Parade time?! No. It is 3 a.m. I just like it."
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "13. On Fire",
+    "panels": [
+     {
+      "image": "art/s13_p1.png",
+      "alt": "Pop!"
+     },
+     {
+      "image": "art/s13_p2.png",
+      "alt": "Pop pop!"
+     },
+     {
+      "image": "art/s13_p3.png",
+      "alt": "Pop pop pop! I am ON FIRE!"
+     },
+     {
+      "image": "art/s13_p4.png",
+      "alt": "NOT LIKE THAT! I got you!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "14. Hue Town",
+    "panels": [
+     {
+      "image": "art/s14_p1.png",
+      "alt": "Hue Town was full of colour."
+     },
+     {
+      "image": "art/s14_p2.png",
+      "alt": "Then the Grey came."
+     },
+     {
+      "image": "art/s14_p3.png",
+      "alt": "Where did the colour go?"
+     },
+     {
+      "image": "art/s14_p4.png",
+      "alt": "I will bring it back. Pop it!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "15. One More Parade",
+    "panels": [
+     {
+      "image": "art/s15_p1.png",
+      "alt": "Nooo! My parade!"
+     },
+     {
+      "image": "art/s15_p2.png",
+      "alt": "..."
+     },
+     {
+      "image": "art/s15_p3.png",
+      "alt": "Hey, Plink. We are here."
+     },
+     {
+      "image": "art/s15_p4.png",
+      "alt": "ONE MORE PARADE!"
+     }
+    ]
+   }
+  },
+  {
+   "strip": {
+    "title": "16. See You!",
+    "panels": [
+     {
+      "image": "art/s16_p1.png",
+      "alt": "You read the whole book!"
+     },
+     {
+      "image": "art/s16_p2.png",
+      "alt": "So... are we friends now?"
+     },
+     {
+      "image": "art/s16_p3.png",
+      "alt": "YES! Best friends!"
+     },
+     {
+      "image": "art/s16_p4.png",
+      "alt": "See you at the next parade!"
+     }
+    ]
+   }
+  }
+ ],
+ "back": {
+  "title": "One more parade?",
+  "paras": [
+   "Play with Plink in the free game Plink! Paint Parade.",
+   "Every colour gets its turn. Pop it!"
+  ],
+  "links": [
+   "ranta46.github.io/paintparade/?s=book-plink-B1"
+  ],
+  "bg": "#2a1d3a"
+ }
+}

@@ -1,0 +1,6 @@
+{"id": "plink-B1", "kind": "4-panel gag comic (format B)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
+ "source": ["script.md", "art/make_art.py", "book.json (written by make_art.py)", "../../goods/line/plink/make_stickers.py (canon Plink geometry)", "../tools/build_book.py"],
+ "build": "python3 books/plink-B1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/plink-B1",
+ "samples": "dist/samples = dist/pages p04 (strip 2), p09 (strip 7), p15 (strip 13) as JPEG q88",
+ "presets": {"draft": "924x367 panels", "standard": "1848x734 panels (1.5x the 1232x489 panel box)"},
+ "stores": {"itch": "not uploaded", "kdp": "not uploaded", "booth": "not uploaded"}}

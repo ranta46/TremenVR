@@ -10,7 +10,8 @@ Input: books/<id>/book.json (paths relative to books/<id>/). Kinds:
   "picture"  fixed-layout EPUB3 (+ landscape spreads) + PDF. pages[]: {image, text, box, fit, bg, color}
              box: bottom | top | overlay-bottom | overlay-top | none | text (text-only page)
   "comic"    fixed-layout EPUB3 + PDF. pages[] as picture, or {"strip": {title, panels:[{image, caption}]}}
-             (4-panel strip composed on one page).
+             (4-panel strip composed on one page). Panel "alt": dialogue drawn in the art
+             (speech bubbles) -> EPUB alt text + readability report; not drawn by the builder.
   "webtoon"  episodes[]: {title, panels:[{image, caption, say, gap}]} -> 800px-wide long PNG per episode,
              800x1280 slices (Webtoon Canvas limit), PDF of slices, reflowable EPUB of slices.
   "prose"    reflowable EPUB3 + 6x9in PDF. chapters[]: {id, title, image, paras[], choices[{text,to}]}
@@ -194,7 +195,7 @@ def compose_strip(ctx, st, W, H, n):
     top = int(m * .6 + th + gap); avail = H - top - m * .6
     ph = int((avail - gap * (k - 1)) / k)
     for i, p in enumerate(panels):
-        y = top + i * (ph + gap); cap = check_text(p.get("caption", ""), f"strip {n} panel {i+1}")
+        y = top + i * (ph + gap); cap = check_text(p.get("caption", ""), f"strip {n} panel {i+1}"); check_text(p.get("alt", ""), f"strip {n} panel {i+1} alt")
         ch = int(ph * 0.22) if cap else 0
         art = fit_image(ctx.img(p["image"]), W - 2 * m, ph - ch, p.get("fit", "cover"), tuple(p.get("focus", (.5, .5))), bg)
         img.paste(art, (m, y))
@@ -347,7 +348,7 @@ def build_fixed(ctx):
     ims = [im.convert("RGB") for _, im in pages]
     ims[0].save(pdf, "PDF", resolution=300, save_all=True, append_images=ims[1:], title=b["title"], author=b.get("author", "Lanternfold Studio"))
     # EPUB fixed layout
-    ctx._imgs = []; items = []; texts = [""] + [pg.get("text", "") or " ".join(p.get("caption", "") for p in pg.get("strip", {}).get("panels", [])) for pg in b["pages"]] + [""]
+    ctx._imgs = []; items = []; texts = [""] + [pg.get("text", "") or " ".join(p.get("caption", "") or p.get("alt", "") for p in pg.get("strip", {}).get("panels", [])) for pg in b["pages"]] + [""]
     spreads = b.get("spreads", b["kind"] == "picture")
     for k, (name, im) in enumerate(pages):
         fn = "cover.jpg" if name == "cover" else f"{name}.jpg"
@@ -570,7 +571,7 @@ def build(root):
     compose_cover(ctx, 630, 500, itch=True).save(os.path.join(ctx.dist, "itch_630x500.png"))
     texts = [p.get("text", "") for p in book.get("pages", [])] + [p for c in book.get("chapters", []) for p in c.get("paras", [])] + \
             [x.get("caption", "") + " " + x.get("say", "") for e in book.get("episodes", []) for x in e["panels"]] + \
-            [x.get("caption", "") for p in book.get("pages", []) for x in p.get("strip", {}).get("panels", [])]
+            [x.get("caption", "") or x.get("alt", "") for p in book.get("pages", []) for x in p.get("strip", {}).get("panels", [])]
     ctx.report.append("text: " + readability(texts))
     open(os.path.join(ctx.dist, "report.txt"), "w").write("\n".join(ctx.report) + "\n")
     print("\n".join(ctx.report)); return ctx
