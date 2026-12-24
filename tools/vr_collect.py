@@ -59,7 +59,8 @@ W={
         +["puzzle-"+i+"-"+x for i in R(16,20) for x in ("start","done")]+["ch3-start","dusk-meet","chapter-3-done","dark-reveal"]
         +["light-send-tap","light-send-done","light-send-copy","gift-recv","src-gift","send-menu"]+[p+"-giftpass" for p in ("offer-view","offer-tap","buy-intent")]+["price-2-tap"]
         +["walk-offer","walk-start","walk-back","walk-back-later","walk-cut","diary-open"]+["walk-page-"+i for i in R(1,12)]
-        +["puzzle-"+i+"-"+x for i in R(21,25) for x in ("start","done")]+["ch4-start","chapter-4-done","star-pair","ch5-offer-view","ch5-pass-tap"],
+        +["puzzle-"+i+"-"+x for i in R(21,25) for x in ("start","done")]+["ch4-start","chapter-4-done","star-pair","ch5-offer-view","ch5-pass-tap"]
+        +["puzzle-"+i+"-"+x for i in R(26,30) for x in ("start","done")]+["ch5-start","chapter-5-done","paper-lit","ch6-offer-view","ch6-pass-tap","clip-from-end"],
  "w05": ["echo","face","follow","look-down","rise","storm","touch","whoa"]+["bell-"+i for i in R(0,12)]
         +["quit-at-"+p for p in ("menu","","edge","face","glow","rise","spiral","storm")]+["quit-at-echo-"+i for i in R(0,12)],
 }
