@@ -2,6 +2,7 @@ HOW TO PRINT - 2027 calendar (Lanternfold Studio)
 1. Pick your file: A4 (Europe, Japan, most of the world) or Letter (US, Canada); _sun = weeks start on Sunday, _mon = weeks start on Monday.
 2. Print at 100 % / "Actual size" (no "fit to page"), portrait. 13 pages: cover with the whole year + 12 months.
 3. Thick matte paper (160-250 g/m2) looks best. Punch one hole at the top centre to hang it, or clip the pages.
+4. Wallpapers (folder wallpapers/): phone_1170x2532 = iPhone, phone_1080x2400 = Android, desktop_1920x1080 = computer; _sun / _mon = week start. Set this month's picture as your lock screen or desktop; the clock area at the top stays clear.
 Licence: print as many as you like for yourself, your family, your class or as a gift. Please do not sell or re-upload the files or printed calendars.
 Updates: when we improve the art, you can download the new version for free from the same page.
 
@@ -9,5 +10,6 @@ Updates: when we improve the art, you can download the new version for free from
 1. 用紙を選ぶ: A4（日本・ヨーロッパなど）／Letter（アメリカ・カナダ）。_sun は日曜はじまり、_mon は月曜はじまりです。
 2. 倍率100％（「実際のサイズ」、ページに合わせない）、縦向きで印刷。全13ページ（年間カレンダーの表紙＋12か月）。
 3. 厚めのマット紙（160〜250 g/m²）がおすすめ。上の中央に穴をあけて吊るすか、クリップでとめてください。
+4. 壁紙（wallpapers フォルダ）: phone_1170x2532 = iPhone、phone_1080x2400 = Android、desktop_1920x1080 = パソコン。_sun／_mon は週のはじまり。その月の画像をロック画面やデスクトップに設定してください（上の時計の部分はあけてあります）。
 ライセンス: ご自身・ご家族・クラス・プレゼント用なら何枚でも印刷OK。データや印刷したカレンダーの販売・再配布はご遠慮ください。
 アップデート: 絵が良くなったときは、同じページから無料で新しい版をダウンロードできます。

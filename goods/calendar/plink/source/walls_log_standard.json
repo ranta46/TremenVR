@@ -1,0 +1,2528 @@
+{
+ "ip": "plink",
+ "version": "1.0.0",
+ "year": 2027,
+ "preset": "standard",
+ "walls": [
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 1,
+   "start": "sun",
+   "art": [
+    95,
+    754,
+    1075,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 99,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    436,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_01_january.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 2,
+   "start": "sun",
+   "art": [
+    82,
+    778,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 96,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    460,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_02_february.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 3,
+   "start": "sun",
+   "art": [
+    117,
+    754,
+    1052,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    385,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_03_march.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 4,
+   "start": "sun",
+   "art": [
+    82,
+    827,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 98,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    282,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_04_april.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 5,
+   "start": "sun",
+   "art": [
+    111,
+    754,
+    1058,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 99,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    249,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_05_may.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 6,
+   "start": "sun",
+   "art": [
+    106,
+    754,
+    1064,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    316,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_06_june.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 7,
+   "start": "sun",
+   "art": [
+    82,
+    906,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 96,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    248,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_07_july.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 8,
+   "start": "sun",
+   "art": [
+    82,
+    816,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 100,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    389,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_08_august.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 9,
+   "start": "sun",
+   "art": [
+    189,
+    754,
+    981,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 98,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    540,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_09_september.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 10,
+   "start": "sun",
+   "art": [
+    118,
+    754,
+    1051,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    491,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_10_october.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 11,
+   "start": "sun",
+   "art": [
+    82,
+    869,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    590,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_11_november.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 12,
+   "start": "sun",
+   "art": [
+    82,
+    842,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    584,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/plink_2027_12_december.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 1,
+   "start": "mon",
+   "art": [
+    95,
+    754,
+    1075,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 99,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    436,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_01_january.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 2,
+   "start": "mon",
+   "art": [
+    82,
+    778,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 4,
+   "day_px": 50,
+   "title_px": 96,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    460,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_02_february.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 3,
+   "start": "mon",
+   "art": [
+    117,
+    754,
+    1052,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    385,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_03_march.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 4,
+   "start": "mon",
+   "art": [
+    82,
+    827,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 98,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    282,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_04_april.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 5,
+   "start": "mon",
+   "art": [
+    111,
+    754,
+    1058,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 99,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    249,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_05_may.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 6,
+   "start": "mon",
+   "art": [
+    106,
+    754,
+    1064,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    316,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_06_june.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 7,
+   "start": "mon",
+   "art": [
+    82,
+    906,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 96,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    248,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_07_july.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 8,
+   "start": "mon",
+   "art": [
+    82,
+    816,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 100,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    389,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_08_august.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 9,
+   "start": "mon",
+   "art": [
+    189,
+    754,
+    981,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 98,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    540,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_09_september.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 10,
+   "start": "mon",
+   "art": [
+    118,
+    754,
+    1051,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    491,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_10_october.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 11,
+   "start": "mon",
+   "art": [
+    82,
+    869,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    590,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_11_november.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 12,
+   "start": "mon",
+   "art": [
+    82,
+    842,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    584,
+    848
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/plink_2027_12_december.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 1,
+   "start": "sun",
+   "art": [
+    76,
+    716,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 95,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    417,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_01_january.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 2,
+   "start": "sun",
+   "art": [
+    76,
+    757,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 90,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    431,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_02_february.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 3,
+   "start": "sun",
+   "art": [
+    97,
+    715,
+    983,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    362,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_03_march.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 4,
+   "start": "sun",
+   "art": [
+    76,
+    802,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 92,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    264,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_04_april.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 5,
+   "start": "sun",
+   "art": [
+    91,
+    715,
+    989,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 95,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    238,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_05_may.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 6,
+   "start": "sun",
+   "art": [
+    86,
+    715,
+    994,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    297,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_06_june.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 7,
+   "start": "sun",
+   "art": [
+    76,
+    875,
+    1003,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 90,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    231,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_07_july.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 8,
+   "start": "sun",
+   "art": [
+    76,
+    792,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 96,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    370,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_08_august.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 9,
+   "start": "sun",
+   "art": [
+    165,
+    715,
+    915,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 92,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    508,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_09_september.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 10,
+   "start": "sun",
+   "art": [
+    97,
+    715,
+    982,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    464,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_10_october.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 11,
+   "start": "sun",
+   "art": [
+    76,
+    841,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    557,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_11_november.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 12,
+   "start": "sun",
+   "art": [
+    76,
+    816,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    552,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/plink_2027_12_december.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 1,
+   "start": "mon",
+   "art": [
+    76,
+    716,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 95,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    417,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_01_january.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 2,
+   "start": "mon",
+   "art": [
+    76,
+    757,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 4,
+   "day_px": 48,
+   "title_px": 90,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    431,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_02_february.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 3,
+   "start": "mon",
+   "art": [
+    97,
+    715,
+    983,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    362,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_03_march.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 4,
+   "start": "mon",
+   "art": [
+    76,
+    802,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 92,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    264,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_04_april.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 5,
+   "start": "mon",
+   "art": [
+    91,
+    715,
+    989,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 95,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    238,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_05_may.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 6,
+   "start": "mon",
+   "art": [
+    86,
+    715,
+    994,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    297,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_06_june.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 7,
+   "start": "mon",
+   "art": [
+    76,
+    875,
+    1003,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 90,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    231,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_07_july.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 8,
+   "start": "mon",
+   "art": [
+    76,
+    792,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 96,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    370,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_08_august.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 9,
+   "start": "mon",
+   "art": [
+    165,
+    715,
+    915,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 92,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    508,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_09_september.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 10,
+   "start": "mon",
+   "art": [
+    97,
+    715,
+    982,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    464,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_10_october.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 11,
+   "start": "mon",
+   "art": [
+    76,
+    841,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    557,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_11_november.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 12,
+   "start": "mon",
+   "art": [
+    76,
+    816,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    552,
+    780
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/plink_2027_12_december.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 1,
+   "start": "sun",
+   "art": [
+    249,
+    317,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 108,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    452,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_01_january.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 2,
+   "start": "sun",
+   "art": [
+    249,
+    352,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 99,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    451,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_02_february.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 3,
+   "start": "sun",
+   "art": [
+    249,
+    286,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 146,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    453,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_03_march.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 4,
+   "start": "sun",
+   "art": [
+    249,
+    391,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 128,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    332,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_04_april.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 5,
+   "start": "sun",
+   "art": [
+    249,
+    295,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 130,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    293,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_05_may.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 6,
+   "start": "sun",
+   "art": [
+    249,
+    302,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 151,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    377,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_06_june.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 7,
+   "start": "sun",
+   "art": [
+    249,
+    455,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 126,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    287,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_07_july.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 8,
+   "start": "sun",
+   "art": [
+    249,
+    383,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 125,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    452,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_08_august.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 9,
+   "start": "sun",
+   "art": [
+    249,
+    164,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 84,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    450,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_09_september.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 10,
+   "start": "sun",
+   "art": [
+    249,
+    285,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 110,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    450,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_10_october.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 11,
+   "start": "sun",
+   "art": [
+    249,
+    425,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 90,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    452,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_11_november.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 12,
+   "start": "sun",
+   "art": [
+    249,
+    404,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 91,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    452,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/plink_2027_12_december.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 1,
+   "start": "mon",
+   "art": [
+    249,
+    317,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 108,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    452,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_01_january.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 2,
+   "start": "mon",
+   "art": [
+    249,
+    352,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 4,
+   "day_px": 33,
+   "title_px": 99,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    451,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_02_february.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 3,
+   "start": "mon",
+   "art": [
+    249,
+    286,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 146,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    453,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_03_march.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 4,
+   "start": "mon",
+   "art": [
+    249,
+    391,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 128,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    332,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_04_april.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 5,
+   "start": "mon",
+   "art": [
+    249,
+    295,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 130,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    293,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_05_may.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 6,
+   "start": "mon",
+   "art": [
+    249,
+    302,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 151,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    377,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_06_june.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 7,
+   "start": "mon",
+   "art": [
+    249,
+    455,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 126,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    287,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_07_july.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 8,
+   "start": "mon",
+   "art": [
+    249,
+    383,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 125,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    452,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_08_august.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 9,
+   "start": "mon",
+   "art": [
+    249,
+    164,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 84,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    450,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_09_september.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 10,
+   "start": "mon",
+   "art": [
+    249,
+    285,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 110,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    450,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_10_october.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 11,
+   "start": "mon",
+   "art": [
+    249,
+    425,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 90,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    452,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_11_november.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 12,
+   "start": "mon",
+   "art": [
+    249,
+    404,
+    1055,
+    962
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    950
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 91,
+   "weekday_px": 28,
+   "title_box": [
+    30,
+    452,
+    478
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/plink_2027_12_december.jpg"
+  }
+ ]
+}

@@ -3,7 +3,8 @@
     python3 build.py --all    = standard (print PDFs, 4 variants x 13 pages per IP) + qa ; add --max for 600 dpi masters
 Presets (callib.PRESETS): draft 120 dpi A4-Sunday only (masters/draft) | standard 300 dpi print PDFs in <ip>/print |
 max 600 dpi PNG page masters with the art re-drawn at 2x (masters/max, git-ignored).
-Output PDFs are git-ignored (72 MB, rebuilt in ~30 s): run this before packaging (docs.py makes the zips in dist/).
+Each IP also builds its 12 monthly WALLPAPERS (wallib.py, X25b: phone 1170x2532 + 1080x2400, desktop 1920x1080, Sun + Mon) -> <ip>/wallpapers/; qa_walls.py checks them.
+Output PDFs + wallpapers are git-ignored (72 MB, rebuilt in ~3 min): run this before packaging (docs.py makes the zips in dist/).
 Needs TheHush cloned next to TremenVR (Gloamrun engine) and pip cairocffi (Plink).
 """
 import os, sys, subprocess, argparse
@@ -16,7 +17,9 @@ if __name__ == "__main__":
     presets = (["standard"] + (["max"] if a.max else [])) if a.all else [a.preset]
     rc = 0
     for pre in presets:
-        procs = [subprocess.Popen([sys.executable, os.path.join(HERE, ip, "make_calendar.py"), "--preset", pre]) for ip in ips]
-        for p in procs: p.wait(); rc |= p.returncode
+        for ip in ips:                                     # one IP at a time: 3 parallel jobs (52 pages of 300 dpi each in memory) hit the 8 GB cloud limit
+            for part in ("print", "walls"):
+                rc |= subprocess.run([sys.executable, os.path.join(HERE, ip, "make_calendar.py"), "--preset", pre, "--part", part]).returncode
         rc |= subprocess.run([sys.executable, os.path.join(HERE, "qa.py"), "--preset", pre, *ips]).returncode
+        rc |= subprocess.run([sys.executable, os.path.join(HERE, "qa_walls.py"), "--preset", pre, *ips]).returncode   # X25b wallpapers
     sys.exit(rc)

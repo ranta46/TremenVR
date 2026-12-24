@@ -34,7 +34,21 @@
    "print/ranta_calendar_2027_Letter_sun.pdf",
    "print/ranta_calendar_2027_Letter_mon.pdf"
   ],
-  "pages_per_pdf": 13
+  "pages_per_pdf": 13,
+  "wallpapers": {
+   "folders": [
+    "wallpapers/phone_1170x2532_sun/",
+    "wallpapers/phone_1170x2532_mon/",
+    "wallpapers/phone_1080x2400_sun/",
+    "wallpapers/phone_1080x2400_mon/",
+    "wallpapers/desktop_1920x1080_sun/",
+    "wallpapers/desktop_1920x1080_mon/"
+   ],
+   "per_folder": 12,
+   "format": "JPEG q93 4:4:4",
+   "safe_zones": "phone: top 27 % sky only (status bar + lock-screen clock), bottom 12 % floor only; desktop: left 12 % icon column, bottom 7 % taskbar",
+   "source": "wallib.py + the same MONTH_ART"
+  }
  },
  "scenes": [
   "card 07_happy_new_year",
@@ -56,7 +70,14 @@
   "variants": 4,
   "pages": 52,
   "art_share_min": 0.76,
-  "art_share_mean": 0.777
+  "art_share_mean": 0.777,
+  "walls_fails": 0,
+  "walls_warns": 0,
+  "walls": {
+   "files": 72,
+   "art_share_min": 0.767,
+   "art_share_mean": 0.983
+  }
  },
  "stores": {
   "itch": "min $2.99",

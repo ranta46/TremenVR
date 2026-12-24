@@ -1,0 +1,2528 @@
+{
+ "ip": "gloamrun",
+ "version": "1.0.0",
+ "year": 2027,
+ "preset": "standard",
+ "walls": [
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 1,
+   "start": "sun",
+   "art": [
+    86,
+    754,
+    1083,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 97,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    467,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_01_january.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 2,
+   "start": "sun",
+   "art": [
+    181,
+    754,
+    988,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 91,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    477,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_02_february.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 3,
+   "start": "sun",
+   "art": [
+    171,
+    754,
+    998,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 111,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    396,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_03_march.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 4,
+   "start": "sun",
+   "art": [
+    108,
+    754,
+    1061,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 89,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    280,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_04_april.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 5,
+   "start": "sun",
+   "art": [
+    82,
+    781,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 97,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    257,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_05_may.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 6,
+   "start": "sun",
+   "art": [
+    113,
+    754,
+    1057,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    348,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_06_june.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 7,
+   "start": "sun",
+   "art": [
+    82,
+    819,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 91,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    259,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_07_july.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 8,
+   "start": "sun",
+   "art": [
+    162,
+    754,
+    1008,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 94,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    393,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_08_august.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 9,
+   "start": "sun",
+   "art": [
+    159,
+    754,
+    1011,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 92,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    574,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_09_september.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 10,
+   "start": "sun",
+   "art": [
+    82,
+    809,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 111,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    514,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_10_october.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 11,
+   "start": "sun",
+   "art": [
+    83,
+    754,
+    1086,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 111,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    643,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_11_november.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 12,
+   "start": "sun",
+   "art": [
+    120,
+    754,
+    1050,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 111,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    626,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_sun/gloamrun_2027_12_december.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 1,
+   "start": "mon",
+   "art": [
+    86,
+    754,
+    1083,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 97,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    467,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_01_january.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 2,
+   "start": "mon",
+   "art": [
+    181,
+    754,
+    988,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 4,
+   "day_px": 50,
+   "title_px": 91,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    477,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_02_february.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 3,
+   "start": "mon",
+   "art": [
+    171,
+    754,
+    998,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 111,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    396,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_03_march.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 4,
+   "start": "mon",
+   "art": [
+    108,
+    754,
+    1061,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 89,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    280,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_04_april.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 5,
+   "start": "mon",
+   "art": [
+    82,
+    781,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 97,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    257,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_05_may.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 6,
+   "start": "mon",
+   "art": [
+    113,
+    754,
+    1057,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 115,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    348,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_06_june.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 7,
+   "start": "mon",
+   "art": [
+    82,
+    819,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 91,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    259,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_07_july.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 8,
+   "start": "mon",
+   "art": [
+    162,
+    754,
+    1008,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 94,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    393,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_08_august.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 9,
+   "start": "mon",
+   "art": [
+    159,
+    754,
+    1011,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 92,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    574,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_09_september.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 10,
+   "start": "mon",
+   "art": [
+    82,
+    809,
+    1088,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 111,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    514,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_10_october.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 11,
+   "start": "mon",
+   "art": [
+    83,
+    754,
+    1086,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 111,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    643,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_11_november.jpg"
+  },
+  {
+   "W": 1170,
+   "H": 2532,
+   "kind": "phone",
+   "month": 12,
+   "start": "mon",
+   "art": [
+    120,
+    754,
+    1050,
+    1539
+   ],
+   "art_box": [
+    81,
+    734,
+    1088,
+    1519
+   ],
+   "card": [
+    70,
+    1607,
+    1099,
+    2215
+   ],
+   "rows": 5,
+   "day_px": 40,
+   "title_px": 111,
+   "weekday_px": 28,
+   "title_box": [
+    51,
+    626,
+    839
+   ],
+   "file": "wallpapers/phone_1170x2532_mon/gloamrun_2027_12_december.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 1,
+   "start": "sun",
+   "art": [
+    76,
+    729,
+    1003,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 91,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    438,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_01_january.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 2,
+   "start": "sun",
+   "art": [
+    157,
+    716,
+    922,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 86,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    450,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_02_february.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 3,
+   "start": "sun",
+   "art": [
+    148,
+    715,
+    932,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 106,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    377,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_03_march.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 4,
+   "start": "sun",
+   "art": [
+    88,
+    715,
+    991,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 85,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    265,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_04_april.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 5,
+   "start": "sun",
+   "art": [
+    76,
+    760,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 91,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    241,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_05_may.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 6,
+   "start": "sun",
+   "art": [
+    92,
+    715,
+    987,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    328,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_06_june.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 7,
+   "start": "sun",
+   "art": [
+    76,
+    795,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 86,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    244,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_07_july.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 8,
+   "start": "sun",
+   "art": [
+    139,
+    715,
+    941,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 89,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    371,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_08_august.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 9,
+   "start": "sun",
+   "art": [
+    136,
+    715,
+    944,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 88,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    548,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_09_september.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 10,
+   "start": "sun",
+   "art": [
+    76,
+    785,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 106,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    490,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_10_october.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 11,
+   "start": "sun",
+   "art": [
+    76,
+    734,
+    1003,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 106,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    613,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_11_november.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 12,
+   "start": "sun",
+   "art": [
+    99,
+    715,
+    981,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 106,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    596,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_sun/gloamrun_2027_12_december.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 1,
+   "start": "mon",
+   "art": [
+    76,
+    729,
+    1003,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 91,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    438,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_01_january.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 2,
+   "start": "mon",
+   "art": [
+    157,
+    716,
+    922,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 4,
+   "day_px": 48,
+   "title_px": 86,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    450,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_02_february.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 3,
+   "start": "mon",
+   "art": [
+    148,
+    715,
+    932,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 106,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    377,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_03_march.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 4,
+   "start": "mon",
+   "art": [
+    88,
+    715,
+    991,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 85,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    265,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_04_april.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 5,
+   "start": "mon",
+   "art": [
+    76,
+    760,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 91,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    241,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_05_may.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 6,
+   "start": "mon",
+   "art": [
+    92,
+    715,
+    987,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 109,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    328,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_06_june.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 7,
+   "start": "mon",
+   "art": [
+    76,
+    795,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 86,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    244,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_07_july.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 8,
+   "start": "mon",
+   "art": [
+    139,
+    715,
+    941,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 6,
+   "day_px": 32,
+   "title_px": 89,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    371,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_08_august.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 9,
+   "start": "mon",
+   "art": [
+    136,
+    715,
+    944,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 88,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    548,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_09_september.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 10,
+   "start": "mon",
+   "art": [
+    76,
+    785,
+    1004,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 106,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    490,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_10_october.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 11,
+   "start": "mon",
+   "art": [
+    76,
+    734,
+    1003,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 106,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    613,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_11_november.jpg"
+  },
+  {
+   "W": 1080,
+   "H": 2400,
+   "kind": "phone",
+   "month": 12,
+   "start": "mon",
+   "art": [
+    99,
+    715,
+    981,
+    1459
+   ],
+   "art_box": [
+    75,
+    696,
+    1004,
+    1440
+   ],
+   "card": [
+    64,
+    1524,
+    1015,
+    2100
+   ],
+   "rows": 5,
+   "day_px": 38,
+   "title_px": 106,
+   "weekday_px": 26,
+   "title_box": [
+    47,
+    596,
+    771
+   ],
+   "file": "wallpapers/phone_1080x2400_mon/gloamrun_2027_12_december.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 1,
+   "start": "sun",
+   "art": [
+    249,
+    317,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 97,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    446,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_01_january.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 2,
+   "start": "sun",
+   "art": [
+    250,
+    168,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 88,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    442,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_02_february.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 3,
+   "start": "sun",
+   "art": [
+    249,
+    187,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 133,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    445,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_03_march.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 4,
+   "start": "sun",
+   "art": [
+    249,
+    288,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 118,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    333,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_04_april.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 5,
+   "start": "sun",
+   "art": [
+    249,
+    344,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 126,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    298,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_05_may.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 6,
+   "start": "sun",
+   "art": [
+    249,
+    282,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 151,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    419,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_06_june.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 7,
+   "start": "sun",
+   "art": [
+    249,
+    374,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 120,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    305,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_07_july.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 8,
+   "start": "sun",
+   "art": [
+    249,
+    204,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 114,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    444,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_08_august.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 9,
+   "start": "sun",
+   "art": [
+    249,
+    209,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 73,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    446,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_09_september.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 10,
+   "start": "sun",
+   "art": [
+    250,
+    366,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 99,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    442,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_10_october.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 11,
+   "start": "sun",
+   "art": [
+    249,
+    321,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 77,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    441,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_11_november.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 12,
+   "start": "sun",
+   "art": [
+    249,
+    272,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 80,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    444,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_sun/gloamrun_2027_12_december.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 1,
+   "start": "mon",
+   "art": [
+    249,
+    317,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 97,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    446,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_01_january.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 2,
+   "start": "mon",
+   "art": [
+    250,
+    168,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 4,
+   "day_px": 33,
+   "title_px": 88,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    442,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_02_february.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 3,
+   "start": "mon",
+   "art": [
+    249,
+    187,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 133,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    445,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_03_march.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 4,
+   "start": "mon",
+   "art": [
+    249,
+    288,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 118,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    333,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_04_april.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 5,
+   "start": "mon",
+   "art": [
+    249,
+    344,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 126,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    298,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_05_may.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 6,
+   "start": "mon",
+   "art": [
+    249,
+    282,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 151,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    419,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_06_june.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 7,
+   "start": "mon",
+   "art": [
+    249,
+    374,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 120,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    305,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_07_july.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 8,
+   "start": "mon",
+   "art": [
+    249,
+    204,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 6,
+   "day_px": 33,
+   "title_px": 114,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    444,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_08_august.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 9,
+   "start": "mon",
+   "art": [
+    249,
+    209,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 73,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    446,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_09_september.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 10,
+   "start": "mon",
+   "art": [
+    250,
+    366,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 99,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    442,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_10_october.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 11,
+   "start": "mon",
+   "art": [
+    249,
+    321,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 77,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    441,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_11_november.jpg"
+  },
+  {
+   "W": 1920,
+   "H": 1080,
+   "kind": "desktop",
+   "month": 12,
+   "start": "mon",
+   "art": [
+    249,
+    272,
+    1055,
+    951
+   ],
+   "art_box": [
+    249,
+    108,
+    1056,
+    939
+   ],
+   "card": [
+    1152,
+    108,
+    1766,
+    907
+   ],
+   "rows": 5,
+   "day_px": 33,
+   "title_px": 80,
+   "weekday_px": 26,
+   "title_box": [
+    30,
+    444,
+    471
+   ],
+   "file": "wallpapers/desktop_1920x1080_mon/gloamrun_2027_12_december.jpg"
+  }
+ ]
+}

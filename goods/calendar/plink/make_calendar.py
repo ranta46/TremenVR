@@ -20,5 +20,8 @@ MONTH_ART = [
 COVER = dict(art=lambda k: K.scene("yes", k))
 if __name__ == "__main__":
     import argparse
-    ap = argparse.ArgumentParser(); ap.add_argument("--preset", default="standard", choices=L.PRESETS); a = ap.parse_args()
-    L.build_ip(sys.modules[__name__], HERE, a.preset)
+    ap = argparse.ArgumentParser(); ap.add_argument("--preset", default="standard", choices=L.PRESETS)
+    ap.add_argument("--part", default="all", choices=["all", "print", "walls"]); a = ap.parse_args()
+    if a.part != "walls": L.build_ip(sys.modules[__name__], HERE, a.preset)
+    if a.part != "print":
+        import wallib; wallib.build_walls(sys.modules[__name__], HERE, a.preset)   # X25b monthly wallpapers

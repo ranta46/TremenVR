@@ -1,0 +1,27 @@
+{
+ "preset": "draft",
+ "version": "1.0.0",
+ "year": 2027,
+ "FAILS": [],
+ "WARNS": [],
+ "stats": {
+  "ranta": {
+   "variants": 1,
+   "pages": 13,
+   "art_share_min": 0.762,
+   "art_share_mean": 0.777
+  },
+  "plink": {
+   "variants": 1,
+   "pages": 13,
+   "art_share_min": 0.602,
+   "art_share_mean": 0.782
+  },
+  "gloamrun": {
+   "variants": 1,
+   "pages": 13,
+   "art_share_min": 0.575,
+   "art_share_mean": 0.773
+  }
+ }
+}
