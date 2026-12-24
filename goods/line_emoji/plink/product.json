@@ -1,0 +1,76 @@
+{
+ "id": "line-emoji-plink-X14",
+ "kind": "LINE emoji set (40 static 180x180 + tab 96x74)",
+ "ip": "Plink",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "source": [
+  "build.py (emoji specs = canon moods + sticker face/arm states + props; window layout keeps Plink at full height; never the Grey)",
+  "goods/line/plink/make_stickers.py (canonical Plink cairo geometry = paintparade index.html plinkDraw; shared prop library + residents drawMember look)",
+  "source/emoji_list.json (names + body share)"
+ ],
+ "build": "python3 build.py --preset max && python3 build.py --preset standard && python3 sheet.py check && python3 sheet.py dark && python3 sheet.py inline && python3 qa.py",
+ "requires": "python3, cairocffi, pillow, numpy, scipy",
+ "presets": {
+  "draft": "emoji/*.png only",
+  "standard": "emoji/001-040.png 180x180 + tab.png + masters/standard 360x360 (2x)",
+  "max": "masters/max = native vector-render crop (lossless, ~800-1000 px) for print, a bigger future LINE spec or an animated emoji set"
+ },
+ "outputs": [
+  "emoji/001-040.png 180x180",
+  "tab.png 96x74",
+  "masters/<preset>/NNN.png"
+ ],
+ "qa": {
+  "script": "qa.py (size/mode, margin >= 4 px, < 1 MB, no specks, no dark halo, Plink body share >= 0.45, file list 001-040, tab)",
+  "fails": 0,
+  "plink_body_share_mean": 0.63
+ },
+ "emoji": {
+  "001": "smile",
+  "002": "happy",
+  "003": "haha",
+  "004": "love",
+  "005": "sad",
+  "006": "cry",
+  "007": "wow",
+  "008": "shock",
+  "009": "question",
+  "010": "hm",
+  "011": "smug",
+  "012": "sleepy",
+  "013": "wink",
+  "014": "on_fire",
+  "015": "tired",
+  "016": "cold",
+  "017": "thanks",
+  "018": "ok",
+  "019": "no",
+  "020": "nervous",
+  "021": "pop_it",
+  "022": "dizzy",
+  "023": "peek",
+  "024": "hi",
+  "025": "hugs",
+  "026": "party",
+  "027": "hurry",
+  "028": "unstoppable",
+  "029": "hat",
+  "030": "baton",
+  "031": "rainbow_heart",
+  "032": "pixels",
+  "033": "splat",
+  "034": "drum",
+  "035": "bun",
+  "036": "petal",
+  "037": "scoop",
+  "038": "finn",
+  "039": "dot",
+  "040": "tock"
+ },
+ "changelog": "CHANGELOG.md",
+ "stores": {
+  "line": "not uploaded (owner, launch day)"
+ }
+}

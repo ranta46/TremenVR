@@ -1,0 +1,165 @@
+{
+ "preset": "standard",
+ "emoji": {
+  "001": {
+   "name": "smile",
+   "body_share": 0.683
+  },
+  "002": {
+   "name": "happy",
+   "body_share": 0.664
+  },
+  "003": {
+   "name": "haha",
+   "body_share": 0.669
+  },
+  "004": {
+   "name": "love",
+   "body_share": 0.665
+  },
+  "005": {
+   "name": "sad",
+   "body_share": 0.667
+  },
+  "006": {
+   "name": "cry",
+   "body_share": 0.592
+  },
+  "007": {
+   "name": "wow",
+   "body_share": 0.664
+  },
+  "008": {
+   "name": "shock",
+   "body_share": 0.568
+  },
+  "009": {
+   "name": "question",
+   "body_share": 0.621
+  },
+  "010": {
+   "name": "hm",
+   "body_share": 0.639
+  },
+  "011": {
+   "name": "smug",
+   "body_share": 0.667
+  },
+  "012": {
+   "name": "sleepy",
+   "body_share": 0.624
+  },
+  "013": {
+   "name": "wink",
+   "body_share": 0.67
+  },
+  "014": {
+   "name": "on_fire",
+   "body_share": 0.664
+  },
+  "015": {
+   "name": "tired",
+   "body_share": 0.505
+  },
+  "016": {
+   "name": "cold",
+   "body_share": 0.566
+  },
+  "017": {
+   "name": "thanks",
+   "body_share": 0.623
+  },
+  "018": {
+   "name": "ok",
+   "body_share": 0.668
+  },
+  "019": {
+   "name": "no",
+   "body_share": 0.668
+  },
+  "020": {
+   "name": "nervous",
+   "body_share": 0.639
+  },
+  "021": {
+   "name": "pop_it",
+   "body_share": 0.666
+  },
+  "022": {
+   "name": "dizzy",
+   "body_share": 0.581
+  },
+  "023": {
+   "name": "peek",
+   "body_share": 0.596
+  },
+  "024": {
+   "name": "hi",
+   "body_share": 0.638
+  },
+  "025": {
+   "name": "hugs",
+   "body_share": 0.575
+  },
+  "026": {
+   "name": "party",
+   "body_share": 0.609
+  },
+  "027": {
+   "name": "hurry",
+   "body_share": 0.667
+  },
+  "028": {
+   "name": "unstoppable",
+   "body_share": 0.577
+  },
+  "029": {
+   "name": "hat",
+   "body_share": 0.0
+  },
+  "030": {
+   "name": "baton",
+   "body_share": 0.0
+  },
+  "031": {
+   "name": "rainbow_heart",
+   "body_share": 0.0
+  },
+  "032": {
+   "name": "pixels",
+   "body_share": 0.0
+  },
+  "033": {
+   "name": "splat",
+   "body_share": 0.0
+  },
+  "034": {
+   "name": "drum",
+   "body_share": 0.0
+  },
+  "035": {
+   "name": "bun",
+   "body_share": 0.0
+  },
+  "036": {
+   "name": "petal",
+   "body_share": 0.0
+  },
+  "037": {
+   "name": "scoop",
+   "body_share": 0.0
+  },
+  "038": {
+   "name": "finn",
+   "body_share": 0.0
+  },
+  "039": {
+   "name": "dot",
+   "body_share": 0.0
+  },
+  "040": {
+   "name": "tock",
+   "body_share": 0.0
+  }
+ }
+}
