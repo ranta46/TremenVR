@@ -12,11 +12,11 @@ Thrill 7 / wonder 2 / fear 1. Simple English (B1). -->
 
 In Gloamrun, the night is very long.
 
-Some nights last for years. Morning comes, but not often, and it never stays. Most of the time there is only the dark, wide and quiet, and a few small places where people keep their lamps lit. Between those places runs one train.
+Some nights last for years. Morning comes, but not often, and it never stays. Most of the time there is only the dark, wide and quiet. Here and there are a few small places where people keep their lamps lit. Between those places runs one train.
 
 It is the last train. And its conductor is a crow.
 
-He is not a real crow. He is made of brass, with gold feet and a gold tail, and a big gold key in his back that turns and turns and never stops. He wears a blue coat with six gold buttons, a white shirt and a red tie. His cap is blue, with a red band and a little gold badge. His left eye is white, with a black dot in the middle. His right eye is a red signal lamp.
+He is not a real crow. He is made of brass, with gold feet and a gold tail. In his back there is a big gold key. It turns and turns and never stops. He wears a blue coat with six gold buttons, a white shirt and a red tie. His cap is blue, with a red band and a little gold badge. His left eye is white, with a black dot in the middle. His right eye is a red signal lamp.
 
 His name is Rook.
 
@@ -26,13 +26,13 @@ Rook hopped down from the train and walked along the platform. Tick, tick, tick 
 
 "Evening, folks," he said. "Last train. No more trains after this one. Tickets, please. Big steps. Mind the gap."
 
-He punched every ticket. He counted every person. When a small child could not reach the step, Rook pulled down the little ladder and held it until she was on board.
+He punched every ticket. He counted every person. A small child could not reach the step. Rook pulled down the little ladder and held it until she was on board.
 
 "Forty-one," he said at last. "Forty-one passengers. Good number. I like odd numbers. Nobody can split them."
 
 Nobody laughed. That was all right. Rook did not tell jokes for laughs. He told them because they helped.
 
-He went back to his own car at the end of the train. It was the oldest car, small and red, with a round window at the back. This was where Rook lived. He had a narrow bed in there, and a shelf of tickets, and a map of the line with old stops crossed out in black. There was a little stove for coal, and a tin cup, and above the bed a timetable so old that the paper had gone brown. Rook knew every stop on it by heart. Half of them were gone now.
+He went back to his own car at the end of the train. It was the oldest car, small and red, with a round window at the back. This was where Rook lived. He had a narrow bed in there, and a shelf of tickets. On the wall was a map of the line, with old stops crossed out in black. There was a little stove for coal, and a tin cup. Above the bed hung a timetable so old that the paper had gone brown. Rook knew every stop on it by heart. Half of them were gone now.
 
 He opened a wooden box by the door. Inside were small lamps, each one no bigger than an apple, each one with a tiny flame behind glass.
 
@@ -90,7 +90,7 @@ Rook's key began to turn a little faster. Tick-tick-tick.
 
 For a long time, nothing happened.
 
-The train ran through a forest of black pines. Snow lay on the branches. The small lamps glowed in the windows, forty-one little flames in a row, and the passengers held them in their laps and watched the dark.
+The train ran through a forest of black pines. Snow lay on the branches. The small lamps glowed in the windows, forty-one little flames in a row. The passengers held them in their laps and watched the dark.
 
 Rook walked up and down the aisle. He checked the windows. He checked the doors. He told a man to stop tapping his foot.
 
@@ -156,7 +156,7 @@ THUMP. Four.
 
 Rook ran to the back of the car. He hit the lamp with his wing. It came back on.
 
-Too late. The face was at the window now. Right at the glass. Rook could see the cracks in the white mask. He could see a small third eye on its forehead. Behind the mask, the Hush's body was black smoke, and the smoke moved, and in the smoke there were many tiny pale eyes, opening and closing.
+Too late. The face was at the window now. Right at the glass. Rook could see the cracks in the white mask. He could see a small third eye on its forehead. Behind the mask, the Hush's body was black smoke, and the smoke moved. In the smoke there were many tiny pale eyes, opening and closing.
 
 The passengers held their small lamps up to the glass. Forty-one little lights, all pointing at the Hush.
 
@@ -186,11 +186,11 @@ Nobody moved.
 
 Then the ceiling lamps came back on. Buzz. Flick. Light, everywhere.
 
-And ahead of the train, out of the forest, came the signal lamps of the line. Tall poles with lamps on top, one after another, all lit and shining, running along the track like a row of guards.
+And ahead of the train, out of the forest, came the signal lamps of the line. Tall poles with lamps on top stood one after another, all lit and shining. They ran along the track like a row of guards.
 
 "Ha! The lamp road!" Rook shouted. "Full steam! Hold the bar!"
 
-He ran to the front, and he threw coal into the fire, and the train jumped forward. The lamp poles flashed past. Light, light, light, light. In all that light, the Hush could not take one step. It stood in the snow, as still as a statue, and the train pulled away from it, faster and faster, until the white face was only a small white dot far behind.
+He ran to the front, and he threw coal into the fire, and the train jumped forward. The lamp poles flashed past. Light, light, light, light. In all that light, the Hush could not take one step. It stood in the snow, as still as a statue. The train pulled away from it, faster and faster. Soon the white face was only a small white dot far behind.
 
 Then it was gone.
 
@@ -212,7 +212,7 @@ Rook put one wing on his key to stop it. He looked at the passengers out of the 
 
 An hour later, the train stopped.
 
-It did not stop slowly. It stopped with a long, low groan, and a hiss of steam, and everybody fell forward into the seat in front of them.
+It did not stop slowly. It stopped with a long, low groan and a hiss of steam. Everybody fell forward into the seat in front of them.
 
 Rook was in the engine. He looked out. In front of the train, across the line, there was a wall of snow. It had come down from the hill, and it was higher than the engine.
 
@@ -262,7 +262,7 @@ Then he had an idea. It was a silly idea. Most of his good ideas were silly.
 
 "Keep digging," he said. "I'll be right back. Don't watch me. Watch it."
 
-He took a big pile of snow and made a ball. Then a bigger ball. Then a head. He worked very fast. When he was done, there was a snowman standing on the track behind the train, between the passengers and the Hush. It had two black coal eyes and a crooked coal smile.
+He took a big pile of snow and made a ball. Then a bigger ball. Then a head. He worked very fast. When he was done, a snowman stood on the track behind the train. It stood between the passengers and the Hush. It had two black coal eyes and a crooked coal smile.
 
 Rook took the brightest lamp from the box. He set it in the snowman's hands, so its little window pointed down the line, right at the Hush's face.
 
@@ -304,13 +304,13 @@ The passengers sat in their seats with their coats pulled tight. Their hands wer
 
 Rook could not make the train warmer. The old pipes under the seats had not worked for years. But he had a stove in his own car, and a tin cup, and a big kettle.
 
-So he made hot water. He filled the tin cup, and he walked it all the way to the first car, and gave it to the first passenger. "Drink half. Pass it on," he said. Then he walked back and filled it again.
+So he made hot water. He filled the tin cup. He walked it all the way to the first car and gave it to the first passenger. "Drink half. Pass it on," he said. Then he walked back and filled it again.
 
 He did that forty-one times. It took a long time. He did not mind. Walking up and down the train was what he did at night anyway. He called it his rounds.
 
 On his twentieth trip, he noticed that someone was following him.
 
-It was a boy. Not big, not small. He had a wool hat and a scarf that was too long for him, and a small lamp held in both hands. He walked three steps behind Rook all the way to the back of the train. When Rook stopped, he stopped. When Rook turned around, the boy looked at the ceiling.
+It was a boy. Not big, not small. He had a wool hat and a scarf that was too long for him. He held a small lamp in both hands. He walked three steps behind Rook all the way to the back of the train. When Rook stopped, he stopped. When Rook turned around, the boy looked at the ceiling.
 
 "Hmm," said Rook. "Can't sleep?"
 
@@ -378,11 +378,11 @@ He pointed at it, and then at Rook, with a question on his face.
 
 "Ask me later," said Rook.
 
-The boy did not ask again. Ten minutes later, he was asleep, sitting up, with his head against the wall and the small lamp still in his lap.
+The boy did not ask again. Ten minutes later, he was asleep, sitting up. His head was against the wall, and the small lamp was still in his lap.
 
 Rook took the lamp very carefully and turned it up a little. He put a blanket over the boy. Then he sat there for a long time, not moving, so the boy would not wake up.
 
-When the train went around the side of the valley, and the brakes began to sigh, Rook carried him back to the first car, and set him down in his seat, and put the little lamp back in his hands.
+The train went around the side of the valley, and the brakes began to sigh. Rook carried him back to the first car. He set him down in his seat and put the little lamp back in his hands.
 
 The boy opened one eye.
 
@@ -456,7 +456,7 @@ Then he stopped.
 
 Behind him were the passengers. Forty-one of them, with their small lamps and their sleeping children. And somewhere out there, back up the line, was the Hush.
 
-Rook knew what a blink was. A blink was a call. Every time a light went dark, even for a moment, the Hush took a step toward it. A signal lamp blinking on and off, in the middle of the night, in the middle of a train full of people, was not just hello.
+Rook knew what a blink was. A blink was a call. Every time a light went dark, even for a moment, the Hush took a step toward it. A signal lamp blinking on and off in the middle of the night was not just hello. Not with a train full of people.
 
 It was come here.
 
@@ -480,7 +480,7 @@ He was quiet for a while.
 
 It was the boy who saw the dark first.
 
-He tugged at Rook's coat and pointed back. Rook looked down the train, all the way through the open doors between the cars, to his own little red car at the end.
+He tugged at Rook's coat and pointed back. Rook looked down the train, through the open doors between the cars. At the very end was his own little red car.
 
 The lamps in his car were going out.
 
@@ -490,7 +490,7 @@ Then the dark came into the next car.
 
 THUMP.
 
-There was no flicker this time. No blink. The Hush did not need one. It was so close now that its own dark was eating the light, and every lamp it ate gave it another step.
+There was no flicker this time. No blink. The Hush did not need one. It was so close now that its own dark was eating the light. Every lamp it ate gave it another step.
 
 THUMP.
 
@@ -524,7 +524,7 @@ Forty-one faces looked at him. They knew. He could see that they knew.
 
 Then he ran.
 
-He ran to the back, through the dark cars, all the way to his own. He reached down, between the last car and the one in front of it, and he pulled the big iron pin.
+He ran to the back, through the dark cars, all the way to his own. He reached down between the last car and the one in front of it. He pulled the big iron pin.
 
 CLANK.
 
@@ -556,7 +556,7 @@ THUMP.
 
 Another.
 
-Rook kept blinking. Tick-tick-tick-tick went his key, faster than it had ever gone. He was a small brass crow on the roof of a small red car, in the middle of the biggest dark in the world, and the Hush was coming for his light.
+Rook kept blinking. Tick-tick-tick-tick went his key, faster than it had ever gone. He was a small brass crow on the roof of a small red car, in the biggest dark in the world. And the Hush was coming for his light.
 
 "That's it," he whispered. "That's it. Look at me. Not them. Me."
 
@@ -584,7 +584,7 @@ It did not touch him. It never touched. It only looked, with its finger at its m
 
 Then, slowly, it turned its face away. Up the line. Toward the mountain.
 
-Far up the line, at the foot of the mountain, the last of forty-one small lamps went into the black mouth of the tunnel.
+Far up the line, at the foot of the mountain, was the tunnel. The last of the forty-one small lamps went into its black mouth.
 
 And was gone.
 
@@ -672,7 +672,7 @@ And Rook's wings stopped working.
 
 "Oh," he said.
 
-He fell. Not far. He came down hard on the roof of the first car, with a big brass BONG, and rolled, and grabbed the edge with his feet just in time.
+He fell. Not far. He came down hard on the roof of the first car with a big brass BONG. He rolled, and grabbed the edge with his feet just in time.
 
 He hung there for a moment, upside down, looking in through the window.
 
@@ -684,7 +684,7 @@ Then he climbed in through the window and stood up and fixed his cap. He walked 
 
 "Thirty-nine," he said. "Forty. Forty-one."
 
-Then he sat down on the end of a seat, very suddenly, because his legs did not want to hold him up any more.
+Then he sat down on the end of a seat, very suddenly. His legs did not want to hold him up any more.
 
 The boy with the long scarf sat down next to him. He did not say anything. He just leaned on Rook's arm, the way the sleeping child had leaned on her mother.
 
@@ -696,7 +696,7 @@ The lake was very wide. The line ran along its edge for a long, long way.
 
 Out on the ice, the Hush was walking with them.
 
-It was not close. Not yet. It walked across the frozen lake, slowly, as tall as a house, and every time a lamp on the train blinked, it took one step closer.
+It was not close. Not yet. It walked across the frozen lake, slowly, as tall as a house. Every time a lamp on the train blinked, it took one step closer.
 
 And the lamps on the train were blinking.
 
@@ -726,7 +726,7 @@ Forty-one heads nodded.
 
 "Everybody to the windows. Lamps up. Find your neighbor."
 
-The passengers went to the windows on the lake side. They held up their small lamps, side by side, a long row of little lights all the way down the train. Out on the ice, the Hush stood in their light, and did not move.
+The passengers went to the windows on the lake side. They held up their small lamps, side by side. A long row of little lights ran all the way down the train. Out on the ice, the Hush stood in their light, and did not move.
 
 A lamp went low. Its owner tapped the woman next to her. The woman held her lamp up higher. The first lamp shook, and blinked, and came back.
 
@@ -774,7 +774,7 @@ Nobody moved.
 
 And the sun came up.
 
-It came over the edge of the lake like a slow gold coin, and a long line of light ran across the ice, and touched the train, and touched the window, and touched the white mask of the Hush.
+It came over the edge of the lake like a slow gold coin. A long line of light ran across the ice. It touched the train. It touched the window. It touched the white mask of the Hush.
 
 The Hush did not shout. It never did. It did not get angry. It never did that either.
 
@@ -800,7 +800,7 @@ He smiled. A crow's beak does not really smile, but he did it anyway.
 
 The train came into the morning station a little after the sun.
 
-It was a small station by the edge of the lake, with a white platform, and flowers in boxes, and real daylight on everything. The people there had been waiting all night with their lamps lit, and when they heard the whistle, they ran out to meet the train.
+It was a small station by the edge of the lake. It had a white platform and flowers in boxes, and real daylight on everything. The people there had waited all night with their lamps lit. When they heard the whistle, they ran out to meet the train.
 
 Rook hopped down onto the platform. He stood by the door.
 
@@ -844,7 +844,7 @@ Rook put one wing on his key. He looked down at the boy out of the side of his w
 
 The boy grinned. He did not say a word.
 
-Rook walked to the end of the platform, where the rails went off into the west. Out there, far away, the night was still waiting. It always was. Even in the morning, you could see it, a dark line at the edge of the sky, the way you can see the sea from a hill.
+Rook walked to the end of the platform, where the rails went off into the west. Out there, far away, the night was still waiting. It always was. Even in the morning, you could see it: a dark line at the edge of the sky. It was like seeing the sea from a hill.
 
 He did what he did every night. Every morning too, sometimes.
 
@@ -870,7 +870,7 @@ His key, in his back, was ticking. But not fast now. Slow, and warm, and steady.
 
 "...That's not a train," he said at last.
 
-He was honest. He was always honest. It was not a train. It was not another conductor, or another light in the dark, or the answer to the question he asked every night.
+He was honest. He was always honest. It was not a train. It was not another conductor, or another light in the dark. It was not the answer to the question he asked every night.
 
 He looked at the forty-one small lights.
 

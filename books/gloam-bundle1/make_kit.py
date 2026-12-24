@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BOOKS = os.path.dirname(HERE)
 FONTS = os.path.join(BOOKS, "tools", "fonts")
 DIST = os.path.join(HERE, "dist")
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 PRESET = sys.argv[sys.argv.index("--preset") + 1] if "--preset" in sys.argv else "standard"
 SCALE = {"draft": 0.5, "standard": 1.0, "max": 1.0}[PRESET]
 

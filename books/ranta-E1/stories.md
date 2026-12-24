@@ -33,19 +33,19 @@ BOOP! The mitten's thumb sprang up and hit Ranta right on the nose.
 
 Ranta blinked. The mitten blinked. Then the mitten made a tiny sound, almost like a laugh. It was the first warm sound of the night.
 
-Ranta leaned in again, slowly this time. He tipped his whole body forward, so his flame came close to the mitten. There was a soft "ting." A little spark jumped from his flame, made a small jump through the air, and landed right in the middle of the mitten.
+Ranta leaned in again, slowly this time. He tipped his whole body forward, so his flame came close to the mitten. There was a soft "ting." A little spark jumped from his flame. It made a small jump through the air and landed right in the middle of the mitten.
 
 Ranta's flame got small. Very small. Sharing always makes it small for a while.
 
 But the mitten began to change. The gray went away. A warm red came back into every stitch, from the cuff to the thumb. On its palm, a little heart began to glow.
 
-The mitten looked at its glowing heart. Then a loose bit of yarn at the end of its cuff began to glow too. The glowing yarn lifted up into the air. It went up, and up, and then it flew. It drew a long line of light across the dark sky, over the street, all the way to a roof far away.
+The mitten looked at its glowing heart. Then a loose bit of yarn at the end of its cuff began to glow too. The glowing yarn lifted up into the air. It went up, and up, and then it flew. It drew a long line of light across the dark sky. It went over the street, all the way to a roof far away.
 
 On that far roof, something small and dark lit up. Red, with a heart on its palm.
 
 The other mitten!
 
-It jumped onto the glowing yarn and slid down it, all the way across the sky, WHEEE, and landed in the snow next to its pair. The two mittens hugged so hard that they fell over.
+It jumped onto the glowing yarn and slid down it, all the way across the sky. WHEEE! It landed in the snow next to its pair. The two mittens hugged so hard that they fell over.
 
 Then the long line of light did something new. All its light came together into one warm little ball. The ball floated across the roof, slowly, slowly, and went right into Ranta's tiny flame.
 
@@ -61,7 +61,7 @@ BOOP. A soft one, this time.
 
 Ranta was looking at the city lights when he heard it. Tap tap tap tap. Little running feet, coming fast across the roof.
 
-He turned around. A gingerbread cookie was running toward him. It had a round head, short arms and short legs, and three candy buttons on its tummy: red, green and yellow.
+He turned around. A gingerbread cookie was running toward him. It had a round head, short arms and short legs. It had three candy buttons on its tummy: red, green and yellow.
 
 But the cookie was not warm and brown. It was gray and frosty. And it was running in a very strange way. Its arms did not move. Its legs did not bend. It ran like a little wooden board.
 
@@ -153,7 +153,7 @@ The scarf opened its eyes. It looked at Ranta's tiny, shaking flame. Then it did
 
 Then it flew.
 
-The scarf jumped up into the wind. It was not afraid of the wind now. It rode on it. It flew up in big waves, higher than the antenna, higher than the water tank, and behind it, it left a wide ribbon of light across the whole sky. Red, cream and gold, like a road made of colors over the sleeping city.
+The scarf jumped up into the wind. It was not afraid of the wind now. It rode on it. It flew up in big waves, higher than the antenna, higher than the water tank. Behind it, it left a wide ribbon of light across the whole sky. Red, cream and gold, like a road made of colors over the sleeping city.
 
 From the end of the ribbon, one small curl of light came floating down. It floated into Ranta's flame.
 
@@ -195,13 +195,13 @@ Ranta sat down by the ice. The teddy bear sat down too, on the other side of the
 
 There was only one thing that Ranta could do. The same thing as always.
 
-He stood next to the ice and leaned in very carefully, so close that his flame almost touched the top of the block. This time he did not let his face touch it. "Ting." A spark jumped from his flame, went straight through the ice, and landed in the stitched heart on the teddy bear's tummy.
+He stood next to the ice and leaned in very carefully. His flame almost touched the top of the block. This time he did not let his face touch it. "Ting." A spark jumped from his flame and went straight through the ice. It landed in the stitched heart on the teddy bear's tummy.
 
 Ranta's flame went small and pale.
 
 The heart began to glow. It glowed gold, like a little window at night. The warm color went out from the heart, into the bear's arms, its legs, its round ears. Honey brown. Soft and warm.
 
-Then the ice began to crack. Tik. Tik tik. Little lines ran all through the block, faster and faster, and then the whole block broke into a thousand sparkles that fell around them like glitter.
+Then the ice began to crack. Tik. Tik tik. Little lines ran all through the block, faster and faster. Then the whole block broke into a thousand sparkles. They fell around them like glitter.
 
 The teddy bear was free.
 
@@ -257,7 +257,7 @@ Ranta watched it. He did not understand all of it. But he understood one thing. 
 
 Ranta's flame went pale for a moment. Then it went bright again.
 
-He stood up, came back, and leaned forward very carefully, flame first, so that it came close to the top of the rice cake. "Ting." A spark jumped from his flame and landed on top.
+He stood up and came back. He leaned forward very carefully, flame first, close to the top of the rice cake. "Ting." A spark jumped from his flame and landed on top.
 
 Ranta's flame went small.
 
@@ -285,7 +285,7 @@ Then it dropped something. A little gold star, falling, falling, right into Rant
 
 Ranta hopped two times under the moonlight.
 
-Much later, when the night was almost over and the sky was turning blue, the moon came slowly down from the sky.
+Much later, the night was almost over and the sky was turning blue. The moon came slowly down from the sky.
 
 POF. POF. It bounced across the roof and stopped next to Ranta, a little rice cake again. Soft and warm this time.
 
@@ -347,7 +347,7 @@ The moon dropped a star. Ting.
 
 And from high in the sky, Hoshi the star sent down one last spark of its own. Ting.
 
-Ranta's flame began to grow. The blue went away. Small. Then normal. Then bigger. Then bigger than it had ever been. It was so bright that the whole roof turned gold, and the snow sparkled, and every window in the city seemed to shine back.
+Ranta's flame began to grow. The blue went away. Small. Then normal. Then bigger. Then bigger than it had ever been. It was so bright that the whole roof turned gold, and the snow sparkled. Every window in the city seemed to shine back.
 
 Ranta opened his eyes.
 

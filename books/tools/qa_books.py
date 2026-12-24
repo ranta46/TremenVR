@@ -8,7 +8,7 @@ One command checks all books/<id>/ with a STORE.md and writes books/QA.md:
   store     title / subtitle / short (<= 100) / tags (<= 10) / itch price line / ?s=book-<id> link / JA section
   sync      launch_kit/itch/<id>_STORE.md == books/<id>/STORE.md (byte for byte)
   canon     phrase lint across book text + store text (CANON_LINT below: lines that contradict an IP's CANON)
-  reading   words per sentence of the book text (simple English: <= 9 for A-C/G, <= 12 for D-F/H) + sentences > 25 words
+  reading   words per sentence of the book text (simple English: <= 9 for A-C/G, <= 12 for D-F/H) + every sentence over LONG (15 A-C/G, 20 E, 22 D/F/H)
 Exit code 1 when any FAIL. Re-run after any book / STORE change:  python3 books/tools/qa_books.py [--no-epubcheck]
 """
 import os, re, sys, json, shutil, subprocess, zipfile, html
@@ -48,10 +48,15 @@ def epub_text(path):
     return ' '.join(out), meta
 
 
-def reading(text):
-    sents = [s.strip() for s in re.split(r'(?<=[.!?])\s+|\n', text) if re.search(r'[A-Za-z]', s)]
+LONG = {'A': 15, 'B': 15, 'C': 15, 'G': 15, 'D': 22, 'E': 20, 'F': 22, 'H': 22}  # max words in one sentence
+
+
+def reading(text, max_words=25):
+    # split after . ! ? (also when a closing quote follows) and at paragraph gaps; skip back-matter link lines
+    sents = [s.strip() for s in re.split(r'(?:(?<=[.!?])|(?<=[.!?]["\u201d]))\s+|\n|\s{2,}', text)
+             if re.search(r'[A-Za-z]', s) and 'http' not in s]
     words = re.findall(r"[A-Za-z']+", text)
-    long_s = [s for s in sents if len(re.findall(r"[A-Za-z']+", s)) > 25]
+    long_s = [s for s in sents if len(re.findall(r"[A-Za-z']+", s)) > max_words]
     return len(words) / max(1, len(sents)), long_s
 
 
@@ -128,10 +133,10 @@ def qa(bid, use_ec=True):
             if hits: add('FAIL', 'canon', f'{where}: "{", ".join(sorted(hits))}" - {why}')
     # reading
     if text and not bundle:
-        wps, long_s = reading(text)
-        lim = LIMIT.get(fmt, 12)
-        add('WARN' if wps > lim else 'ok', 'reading', f'{wps:.1f} words/sentence (limit {lim})')
-        for s in long_s[:3]: add('WARN', 'reading', f'long sentence ({len(s.split())} w): {s[:90]}...')
+        lim, mx = LIMIT.get(fmt, 12), LONG.get(fmt, 22)
+        wps, long_s = reading(text, mx)
+        add('WARN' if wps > lim else 'ok', 'reading', f'{wps:.1f} words/sentence (limit {lim}), {len(long_s)} sentences over {mx} words')
+        for s in long_s: add('WARN', 'reading', f'long sentence ({len(re.findall(r"[A-Za-z\']+", s))} w): {s[:90]}...')
     return R
 
 

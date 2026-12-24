@@ -1,2 +1,2 @@
-prose: 7 chapters, 3896 words
-text: 3896 words, 520 sentences, 7.5 words/sentence, long words: Everything, gingerbread, remembered, understand, understood
+prose: 7 chapters, 3891 words
+text: 3891 words, 533 sentences, 7.3 words/sentence, long words: Everything, gingerbread, remembered, understand, understood

@@ -3,3 +3,4 @@
 - store text (2026-12-24, X7): complete Japanese store section added (title, catch, description, tags, JPY price, SNS post). / 日本語ストアテキストを追加。
 - 1.0.1 (2026-12-25) canon fix (qa_books.py): section 7 "the night never ends" -> "the nights last for years" (CANON mornings; the book's own Morning ending). PDF/EPUB rebuilt; looked at.
 - 1.1.0 (2026-12-25) series cover (books/tools/gloam_covers.py): one Gloamrun trade dress from the F1 cover (navy, brass frame, Anton title, framed film still with a contrast grade); new prebaked cover + designed itch 630x500 (title readable at 315x250 browse size). Book pages unchanged. PDF/EPUB rebuilt, epubcheck VALID, cover pages looked at. / シリーズ共通の表紙に変更（中身は同じ）。
+- 1.1.1 (2026-12-25) simple-English pass: 2 long sentences split (sections 15/24 text only; numbers, paths and endings unchanged). / 長い文2か所を短く。

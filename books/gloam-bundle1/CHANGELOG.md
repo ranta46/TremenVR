@@ -2,3 +2,4 @@
 - 1.0.0 (2026-12-25) first edition: box art, itch/social covers, Start Here bonus (Rook's letter + reading order, ride log), BOOTH/Gumroad zip of the 4 Gloamrun books. / 初版：セット表紙、Start Here 特典、BOOTH/Gumroad 用 zip。
 - 1.0.1 (2026-12-25) zip rebuilt with the canon-fixed books (gloam-C1/F1/H1 1.0.1: "the nights last for years", not "the night never ends"). Box art and bonus unchanged. / 正典修正版の本で zip を作り直し。
 - 1.1.0 (2026-12-25) rebuilt with the 4 books at 1.1.0 (series covers); box art: centre card lowered so both side titles show; zip v1.1.0. / 4冊の新表紙で再ビルド。
+- 1.1.1 (2026-12-25) rebuilt zip with gloam-D1/H1 1.1.1 (simple-English pass). / 中身の2冊を1.1.1に更新。

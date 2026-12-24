@@ -37,7 +37,7 @@ for no, p in enumerate(parts, 1):
     chapters.append(ch)
 book = {
     "id": "gloam-D1", "kind": "prose", "title": "Hold the Bar", "subtitle": "A Gloamrun novella about Rook, the last train and the Hush",
-    "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
+    "author": "Lanternfold Studio", "lang": "en", "version": "1.1.1",
     "description": "One long night on the last train in Gloamrun. Rook the brass crow must bring 41 passengers to the morning - with the Hush one step behind.",
     "cover": {"image": "art/cover_series.jpg", "prebaked": True, "itch_image": "art/itch_series.jpg", "itch_prebaked": True, "title_color": "#ffe2aa"},
     "chapters": chapters,

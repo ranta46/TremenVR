@@ -387,7 +387,7 @@ sec("stare_blink", [
 sec("end_morning", [
  "Then the sun comes up.",
  "It comes over the edge of the frozen lake, gold and pink and very, very bright. The light runs across the ice like water. It reaches the train. It reaches the window. It reaches the white face of the Hush.",
- "The Hush does not run. It does not get angry. It just sinks. Slowly, it goes down into the snow, like a big black stone going down into a lake, until only its face is left. Its eyes look at you. Then it is gone.",
+ "The Hush does not run. It does not get angry. It just sinks. Slowly, it goes down into the snow, like a big black stone going down into a lake. Soon only its face is left. Its eyes look at you. Then it is gone.",
  "\"It sinks in the sun,\" says Rook quietly. \"Not gone. It will be back. It always comes back. But not today.\"",
  "Then he does something you have never seen him do. He opens his wings, and he flies. Just a little. Just to the top of the window, where the light is warm, and back down again.",
  "\"Light,\" he says. \"With light, I can fly. Don't make it a big thing.\"",
@@ -417,7 +417,7 @@ sec("end_longway", [
  "Without it, the train is fast. It flies up the hill. The Hush cannot keep up.",
  "You look back. The Hush walks right past the lost car. It does not even look at it. It never wanted the car. It wanted the people.",
  "Rook watches the car until it is gone. \"Passengers first,\" he says. \"Cars are just cars.\"",
- "Then he sits down, and he is quiet for a long time, and his key turns very, very slowly.",
+ "Then he sits down. He is quiet for a long time, and his key turns very, very slowly.",
  "Later, at the next station, everyone gets off safe. Every passenger. Nobody was left in the dark. Only the car.",
  ], end="THE END: The Long Way. Everyone is safe, but the last car is lost. Can you save the whole train? Go back to 1 and try again.")
 
