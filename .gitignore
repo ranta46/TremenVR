@@ -25,3 +25,5 @@ goods/calendar/*/print/
 goods/calendar/dist/
 goods/calendar/*/masters/
 goods/calendar/*/wallpapers/
+# X26 social kit: max masters (2160 px) rebuilt by goods/social/build.py --preset max (~1 min)
+goods/social/masters/

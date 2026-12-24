@@ -1,0 +1,527 @@
+{
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "posts": [
+  {
+   "ip": "ranta",
+   "kind": "newyear",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "art": [
+    103,
+    320,
+    977,
+    1252
+   ],
+   "title": [
+    55,
+    130,
+    1025,
+    260
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/newyear-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "newyear",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "art": [
+    89,
+    590,
+    991,
+    1552
+   ],
+   "title": [
+    55,
+    344,
+    1025,
+    474
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/newyear-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/line-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/line-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_emoji",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/line_emoji-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_emoji",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/line_emoji-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "digital",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/digital-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "digital",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/digital-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "cards",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/cards-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "cards",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/cards-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "calendar",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/calendar-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "calendar",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/calendar-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "pod",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/pod-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "pod",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/pod-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_anim",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/line_anim-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_anim",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/line_anim-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_emoji_anim",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/line_emoji_anim-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_emoji_anim",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/line_emoji_anim-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "emotes",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/emotes-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "emotes",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/emotes-ranta_story_1080x1920.jpg"
+  }
+ ]
+}

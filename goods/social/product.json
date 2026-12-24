@@ -1,0 +1,8 @@
+{"id": "goods-social-X26", "kind": "Goods social kit: 30 promo posts (27 goods products + 3 New Year 2027 greetings) x feed 1080x1350 + story 1080x1920, EN/JA captions", "ip": ["Ranta", "Plink", "Rook & the Hush"], "version": "1.0.0", "preset": "standard", "date": "2026-12-25",
+ "source": ["posts.py (post specs, image words, EN/JA caption templates, lane order)", "build.py (layouts + showcase renderers; backgrounds + New Year art from goods/calendar/<ip>/make_calendar.py = canonical character code; showcases from each product's own built files)", "source/build_log_<preset>.json"],
+ "build": "python3 build.py --preset standard && python3 qa.py && python3 sheet.py --fmt feed && python3 sheet.py --fmt story && python3 docs.py",
+ "presets": {"draft": "540 wide (masters/draft, layout check)", "standard": "1080x1350 + 1080x1920 JPEG -> launch_kit/social/goods/<ip>/", "max": "2160x2700 + 2160x3840 (masters/max, git-ignored; art re-drawn 2x)"},
+ "depends_on": "rebuild after any goods product changes (calendar wallpapers must be built: goods/calendar/build.py)",
+ "outputs": ["launch_kit/social/goods/<ip>/<kind>-<ip>_{feed_1080x1350,story_1080x1920}.jpg", "launch_kit/social/GOODS_POSTS.md", "contact_sheet_feed.jpg", "contact_sheet_story.jpg"],
+ "qa": {"standard": "60 images, 0 FAILS", "max": "60 images, 0 FAILS"},
+ "changelog": "CHANGELOG.md", "stores": {"socials": "not posted (owner)"}}

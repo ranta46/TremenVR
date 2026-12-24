@@ -1,0 +1,1567 @@
+{
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "posts": [
+  {
+   "ip": "ranta",
+   "kind": "newyear",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "art": [
+    103,
+    320,
+    977,
+    1252
+   ],
+   "title": [
+    55,
+    130,
+    1025,
+    260
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/newyear-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "newyear",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "art": [
+    89,
+    590,
+    991,
+    1552
+   ],
+   "title": [
+    55,
+    344,
+    1025,
+    474
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/newyear-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/line-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/line-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_emoji",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/line_emoji-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_emoji",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/line_emoji-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "digital",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/digital-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "digital",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/digital-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "cards",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/cards-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "cards",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/cards-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "calendar",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/calendar-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "calendar",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/calendar-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "pod",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/pod-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "pod",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/pod-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_anim",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/line_anim-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_anim",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/line_anim-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_emoji_anim",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/line_emoji_anim-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "line_emoji_anim",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/line_emoji_anim-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "emotes",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    283,
+    125,
+    796,
+    284
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/ranta/emotes-ranta_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "ranta",
+   "kind": "emotes",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    283,
+    352,
+    796,
+    511
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/ranta/emotes-ranta_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "newyear",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "art": [
+    43,
+    457,
+    1036,
+    1252
+   ],
+   "title": [
+    57,
+    130,
+    1023,
+    268
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/newyear-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "newyear",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "art": [
+    43,
+    757,
+    1036,
+    1552
+   ],
+   "title": [
+    57,
+    344,
+    1023,
+    482
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/newyear-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/line-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/line-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_emoji",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/line_emoji-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_emoji",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/line_emoji-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "digital",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/digital-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "digital",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/digital-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "cards",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/cards-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "cards",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/cards-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "calendar",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/calendar-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "calendar",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/calendar-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "pod",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/pod-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "pod",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/pod-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_anim",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/line_anim-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_anim",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/line_anim-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_emoji_anim",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/line_emoji_anim-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_emoji_anim",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/line_emoji_anim-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "emotes",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    338,
+    126,
+    741,
+    283
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/plink/emotes-plink_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "emotes",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    338,
+    353,
+    741,
+    510
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/plink/emotes-plink_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "newyear",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "art": [
+    43,
+    471,
+    1036,
+    1252
+   ],
+   "title": [
+    55,
+    130,
+    1025,
+    260
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/newyear-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "newyear",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "art": [
+    43,
+    771,
+    1036,
+    1552
+   ],
+   "title": [
+    55,
+    344,
+    1025,
+    474
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/newyear-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/line-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/line-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_emoji",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/line_emoji-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_emoji",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/line_emoji-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "digital",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/digital-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "digital",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/digital-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "cards",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/cards-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "cards",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/cards-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "calendar",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/calendar-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "calendar",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/calendar-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "pod",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/pod-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "pod",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/pod-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_anim",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/line_anim-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_anim",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/line_anim-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_emoji_anim",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/line_emoji_anim-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_emoji_anim",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/line_emoji_anim-gloamrun_story_1080x1920.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "emotes",
+   "fmt": "feed",
+   "W": 1080,
+   "H": 1350,
+   "title": [
+    79,
+    150,
+    1001,
+    259
+   ],
+   "panel": [
+    40,
+    318,
+    1040,
+    1222
+   ],
+   "foot": [
+    40,
+    1262,
+    1040,
+    1324
+   ],
+   "file": "launch_kit/social/goods/gloamrun/emotes-gloamrun_feed_1080x1350.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "emotes",
+   "fmt": "story",
+   "W": 1080,
+   "H": 1920,
+   "title": [
+    79,
+    377,
+    1001,
+    486
+   ],
+   "panel": [
+    40,
+    556,
+    1040,
+    1566
+   ],
+   "foot": [
+    40,
+    1592,
+    1040,
+    1654
+   ],
+   "file": "launch_kit/social/goods/gloamrun/emotes-gloamrun_story_1080x1920.jpg"
+  }
+ ]
+}

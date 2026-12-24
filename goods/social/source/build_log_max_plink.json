@@ -1,0 +1,527 @@
+{
+ "version": "1.0.0",
+ "preset": "max",
+ "date": "2026-12-25",
+ "posts": [
+  {
+   "ip": "plink",
+   "kind": "newyear",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "art": [
+    86,
+    913,
+    2073,
+    2504
+   ],
+   "title": [
+    110,
+    260,
+    2050,
+    534
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/newyear-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "newyear",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "art": [
+    86,
+    1513,
+    2073,
+    3104
+   ],
+   "title": [
+    110,
+    688,
+    2050,
+    962
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/newyear-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/line-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/line-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_emoji",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/line_emoji-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_emoji",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/line_emoji-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "digital",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/digital-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "digital",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/digital-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "cards",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/cards-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "cards",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/cards-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "calendar",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/calendar-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "calendar",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/calendar-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "pod",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/pod-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "pod",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/pod-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_anim",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/line_anim-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_anim",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/line_anim-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_emoji_anim",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/line_emoji_anim-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "line_emoji_anim",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/line_emoji_anim-plink_story_2160x3840.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "emotes",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    677,
+    253,
+    1483,
+    567
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/plink/emotes-plink_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "plink",
+   "kind": "emotes",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    677,
+    707,
+    1483,
+    1021
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/plink/emotes-plink_story_2160x3840.jpg"
+  }
+ ]
+}

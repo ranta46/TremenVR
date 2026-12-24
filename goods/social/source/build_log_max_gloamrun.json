@@ -1,0 +1,527 @@
+{
+ "version": "1.0.0",
+ "preset": "max",
+ "date": "2026-12-25",
+ "posts": [
+  {
+   "ip": "gloamrun",
+   "kind": "newyear",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "art": [
+    86,
+    941,
+    2073,
+    2504
+   ],
+   "title": [
+    111,
+    260,
+    2048,
+    519
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/newyear-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "newyear",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "art": [
+    86,
+    1541,
+    2073,
+    3104
+   ],
+   "title": [
+    111,
+    688,
+    2048,
+    947
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/newyear-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/line-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/line-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_emoji",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/line_emoji-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_emoji",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/line_emoji-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "digital",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/digital-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "digital",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/digital-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "cards",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/cards-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "cards",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/cards-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "calendar",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/calendar-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "calendar",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/calendar-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "pod",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/pod-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "pod",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/pod-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_anim",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/line_anim-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_anim",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/line_anim-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_emoji_anim",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/line_emoji_anim-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "line_emoji_anim",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/line_emoji_anim-gloamrun_story_2160x3840.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "emotes",
+   "fmt": "feed",
+   "W": 2160,
+   "H": 2700,
+   "title": [
+    154,
+    301,
+    2006,
+    519
+   ],
+   "panel": [
+    80,
+    636,
+    2080,
+    2444
+   ],
+   "foot": [
+    80,
+    2524,
+    2080,
+    2648
+   ],
+   "file": "goods/social/masters/max/gloamrun/emotes-gloamrun_feed_2160x2700.jpg"
+  },
+  {
+   "ip": "gloamrun",
+   "kind": "emotes",
+   "fmt": "story",
+   "W": 2160,
+   "H": 3840,
+   "title": [
+    154,
+    755,
+    2006,
+    973
+   ],
+   "panel": [
+    80,
+    1112,
+    2080,
+    3132
+   ],
+   "foot": [
+    80,
+    3184,
+    2080,
+    3308
+   ],
+   "file": "goods/social/masters/max/gloamrun/emotes-gloamrun_story_2160x3840.jpg"
+  }
+ ]
+}
