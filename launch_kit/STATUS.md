@@ -6,7 +6,7 @@
 | Ranta's Lantern House (web game) | Ranta | itch | paintparade/ranta | - | free (IAP later) | building |
 | Books (8 formats) | all | itch, BOOTH, KDP | TremenVR/books/<id>/dist | STORE.md | PRICING.md | building |
 | LINE stickers: Ranta (40 + main + tab) | Ranta | LINE | TremenVR/goods/line/ranta | launch_kit/line/ranta_STORE.md | 120 JPY (door) | yes (2026-12-24) |
-| LINE stickers: Plink (40) | Plink | LINE | TremenVR/goods/line/plink | - | - | planned |
+| LINE stickers: Plink (40 + main + tab) | Plink | LINE | TremenVR/goods/line/plink | launch_kit/line/plink_STORE.md | 120 JPY (door) | yes (2026-12-24) |
 | POD designs | all | SUZURI, BOOTH | TremenVR/goods/pod | - | - | planned |
 | Wallpaper/icon packs | all | itch, BOOTH | TremenVR/goods/digital | - | - | planned |
 | Legal pages (privacy, terms) | games | all games | launch_kit/legal | - | - | planned |
