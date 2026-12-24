@@ -10,7 +10,7 @@
 9. gloam-D1  novella; plink-A1 picture book; ranta-B1 comics (to complete the matrix).
 Each book: books/<id>/book.json, art/, dist/ (epub, pdf, cover 1600x2560 + 630x500 itch cover), STORE.md (title, subtitle, description, tags, suggested price, 3 sample pages), and a line in books/LOG.md.
 
-## Extra assets from the same pipelines (REVENUE_STREAMS.md; fit them between book steps, one per run at most)
+## Extra assets from the same pipelines (2026-12-24: the "goods sprint" task builds X1-X5 today; book task: books only today. Claim an item by adding "IN PROGRESS <task> <time>" to its line and pushing before starting; mark "DONE" when finished) (REVENUE_STREAMS.md; fit them between book steps, one per run at most)
 X1. LINE sticker set "Ranta" (40 stickers, 370x320 png, transparent, simple English/no text, LINE Creators Market guidelines) + main/tab images + store text -> TremenVR/goods/line/ranta/
 X2. LINE sticker set "Plink" (40) -> goods/line/plink/
 X3. POD designs (sticker sheet, acrylic stand, T-shirt print 4500x5400 transparent) for each IP -> goods/pod/<ip>/
