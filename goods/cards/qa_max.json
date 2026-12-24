@@ -1,0 +1,26 @@
+{
+ "preset": "max",
+ "dpi": 600,
+ "fails": [],
+ "warns": [],
+ "stats": {
+  "ranta": {
+   "files": 27,
+   "min_text_mm": 11.0,
+   "min_art_share": 0.548,
+   "max_overlap": 0.047
+  },
+  "plink": {
+   "files": 27,
+   "min_text_mm": 12.1,
+   "min_art_share": 0.439,
+   "max_overlap": 0.047
+  },
+  "gloamrun": {
+   "files": 27,
+   "min_text_mm": 11.0,
+   "min_art_share": 0.496,
+   "max_overlap": 0.047
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "preset": "standard",
+ "dpi": 300,
+ "fails": [],
+ "warns": [],
+ "stats": {
+  "ranta": {
+   "files": 32,
+   "min_text_mm": 11.0,
+   "min_art_share": 0.548,
+   "max_overlap": 0.047,
+   "postcards_A4_MB": 3.0,
+   "postcards_Letter_MB": 3.0,
+   "greeting_cards_A4_MB": 5.0,
+   "greeting_cards_Letter_MB": 4.8,
+   "gift_tags_A4_MB": 0.8,
+   "gift_tags_Letter_MB": 0.8
+  },
+  "plink": {
+   "files": 32,
+   "min_text_mm": 12.1,
+   "min_art_share": 0.438,
+   "max_overlap": 0.048,
+   "postcards_A4_MB": 3.1,
+   "postcards_Letter_MB": 3.1,
+   "greeting_cards_A4_MB": 5.1,
+   "greeting_cards_Letter_MB": 4.9,
+   "gift_tags_A4_MB": 0.9,
+   "gift_tags_Letter_MB": 0.9
+  },
+  "gloamrun": {
+   "files": 32,
+   "min_text_mm": 11.0,
+   "min_art_share": 0.496,
+   "max_overlap": 0.047,
+   "postcards_A4_MB": 3.2,
+   "postcards_Letter_MB": 3.2,
+   "greeting_cards_A4_MB": 5.3,
+   "greeting_cards_Letter_MB": 5.3,
+   "gift_tags_A4_MB": 0.9,
+   "gift_tags_Letter_MB": 0.9
+  }
+ }
+}

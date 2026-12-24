@@ -17,3 +17,6 @@ books/tools/.frames/
 # X23 emote packs: zips + max masters are rebuilt by goods/emotes/build.py (1 min)
 goods/emotes/dist/
 goods/emotes/masters/max/
+# X24 printable cards: zips + 600 dpi masters are rebuilt by goods/cards/build.py --all && docs.py (~4 min)
+goods/cards/dist/
+goods/cards/*/masters/max/

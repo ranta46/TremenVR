@@ -1,0 +1,22 @@
+Plink printable cards v1.0.0 - Lanternfold Studio
+HOW TO PRINT (EN)
+- Print at 100 % / "actual size" (not "fit to page"). Matte card stock 200-300 gsm (A4 or US Letter) looks best.
+- postcards_A4.pdf (A6 148 x 105 mm) / postcards_Letter.pdf (4 x 6 in): 2 cards per sheet. Page 1 = fronts, page 2 = backs:
+  print double-sided, "flip on long edge" (or print page 1, put the sheet back in, print page 2). Cut on the black corner marks.
+- greeting_cards_A4.pdf / _Letter.pdf: 8 folded cards, 5 x 7 in (fits A7 / C6-size envelopes). Each card = 2 pages (outside, inside):
+  print double-sided, "flip on SHORT edge". Cut on the corner marks, fold on the small dashed marks at the top and bottom.
+- gift_tags_A4.pdf / _Letter.pdf: 12 tags (46 x 86 mm). Cut on the grey lines, punch the small circle, add a ribbon.
+- Single images (PNG, 300 dpi, 3 mm / 1/8 in bleed) are in postcards/ and folded/ for photo-print shops.
+LICENCE: print as many as you like for yourself, family, friends, school and your own gifts. Please do not sell the files or
+printed cards, and do not re-upload the files. Free updates: re-download this item when a new version is posted.
+
+印刷のしかた（日本語）
+- 「実際のサイズ（100%）」で印刷してください（「用紙に合わせる」はオフ）。厚手のマット紙（200〜300 g/m²、A4 またはレター）がおすすめです。
+- postcards_A4.pdf（A6 148×105 mm）／ postcards_Letter.pdf（4×6 インチ）：1枚に2枚分。1ページ目が表、2ページ目が裏です。
+  両面印刷「長辺とじ」（または1ページ目を印刷して紙を入れ直し、2ページ目を印刷）。黒いトンボで切ってください。
+- greeting_cards_A4.pdf ／ _Letter.pdf：二つ折りカード8種（5×7 インチ）。1枚＝2ページ（外側・内側）。両面印刷「短辺とじ」。
+  トンボで切り、上下の小さな点線の位置で折ってください。
+- gift_tags_A4.pdf ／ _Letter.pdf：ギフトタグ12枚（46×86 mm）。グレーの線で切り、丸い印に穴をあけてリボンを通してください。
+- 1枚ずつの画像（PNG・300 dpi・塗り足し3 mm）は postcards/ と folded/ にあります。写真プリント店でも使えます。
+ライセンス：ご自身・ご家族・お友だち・学校・プレゼント用なら何枚でも印刷できます。データや印刷したカードの販売、再配布はご遠慮ください。
+アップデートは無料：新しい版が出たら、このページから再ダウンロードしてください。

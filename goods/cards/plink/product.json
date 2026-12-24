@@ -1,0 +1,99 @@
+{
+ "id": "printable-cards-plink-X24",
+ "kind": "printable cards (postcards, folded greeting cards, gift tags)",
+ "ip": "Plink",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "spec": {
+  "postcard": "A6 148x105 mm + 3 mm bleed; 4x6 in + 1/8 in bleed; 300 dpi RGB",
+  "folded": "5x7 in panel, side fold, on A4/Letter landscape, duplex short edge",
+  "tags": "46x86 mm, 12 per A4/Letter",
+  "safe_zone": "5 mm inside the trim",
+  "words": ">= 6 mm, simple English"
+ },
+ "source": [
+  "plink/make_cards.py (scenes: canonical character code, see its docstring)",
+  "cardlib.py (layout, backs, sheets, crop marks, PDFs)",
+  "docs.py (store texts, zips)"
+ ],
+ "build": "python3 build.py --all && python3 docs.py",
+ "presets": {
+  "draft": "150 dpi, art scale 0.45x -> masters/draft",
+  "standard": "300 dpi, art scale 1.0x -> .",
+  "max": "600 dpi, art scale 2.0x -> masters/max"
+ },
+ "outputs": {
+  "postcards": 8,
+  "postcard_sizes": [
+   "A6",
+   "4x6"
+  ],
+  "folded_cards": 8,
+  "gift_tags": 12,
+  "pdfs": [
+   "print/plink_gift_tags_A4.pdf",
+   "print/plink_gift_tags_Letter.pdf",
+   "print/plink_greeting_cards_A4.pdf",
+   "print/plink_greeting_cards_Letter.pdf",
+   "print/plink_postcards_A4.pdf",
+   "print/plink_postcards_Letter.pdf"
+  ]
+ },
+ "cards": [
+  {
+   "id": "01_thank_you",
+   "front": "Thank / you!",
+   "inside": "Thank you so much!"
+  },
+  {
+   "id": "02_happy_birthday",
+   "front": "Happy / Birthday!",
+   "inside": "Have a happy, colourful birthday!"
+  },
+  {
+   "id": "03_congrats",
+   "front": "Congrats!",
+   "inside": "YES! You did it! Pop pop pop!"
+  },
+  {
+   "id": "04_good_luck",
+   "front": "Good / luck!",
+   "inside": "You can do it! I am cheering for you!"
+  },
+  {
+   "id": "05_take_care",
+   "front": "Take / care",
+   "inside": "Take care, and rest well."
+  },
+  {
+   "id": "06_happy_holidays",
+   "front": "Happy / Holidays!",
+   "inside": "Happy holidays! Every colour gets its turn."
+  },
+  {
+   "id": "07_happy_new_year",
+   "front": "Happy / New Year!",
+   "inside": "Have a bright new year!"
+  },
+  {
+   "id": "08_pop_it",
+   "front": "Pop it!",
+   "inside": "You are the best! Pop it!"
+  }
+ ],
+ "stores": {
+  "itch": "min $2.99",
+  "booth": "400 JPY",
+  "bundle_itch": "min $5.99",
+  "bundle_booth": "1,000 JPY"
+ },
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-25",
+   "en": "First edition: 8 postcards (A6 + 4x6), 8 folded cards, 12 gift tags, A4 + Letter PDFs.",
+   "ja": "初版：ポストカード8種（A6・4×6）、二つ折りカード8種、ギフトタグ12枚、A4・レターPDF。"
+  }
+ ]
+}

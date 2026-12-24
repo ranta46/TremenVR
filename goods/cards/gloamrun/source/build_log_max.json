@@ -1,0 +1,596 @@
+{
+ "ip": "gloamrun",
+ "version": "1.0.0",
+ "preset": "max",
+ "dpi": 600,
+ "cards": [
+  {
+   "id": "01_thank_you",
+   "words": [
+    "Thank",
+    "you!"
+   ],
+   "inside": [
+    "Thank you.",
+    "I mean it."
+   ],
+   "layouts": {
+    "postcard_A6": {
+     "W": 3638,
+     "H": 2622,
+     "bleed": 71,
+     "safe": 189,
+     "art": [
+      1493,
+      326,
+      3449,
+      2228
+     ],
+     "text": [
+      189,
+      731,
+      1558,
+      1685
+     ],
+     "text_px": 389
+    },
+    "postcard_4x6": {
+     "W": 3750,
+     "H": 2550,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      1538,
+      200,
+      3557,
+      2163
+     ],
+     "text": [
+      194,
+      686,
+      1604,
+      1670
+     ],
+     "text_px": 400
+    },
+    "card_5x7": {
+     "W": 3150,
+     "H": 4350,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      248,
+      1147,
+      2902,
+      3729
+     ],
+     "text": [
+      916,
+      193,
+      2234,
+      1111
+     ],
+     "text_px": 374
+    }
+   }
+  },
+  {
+   "id": "02_happy_birthday",
+   "words": [
+    "Happy",
+    "Birthday!"
+   ],
+   "inside": [
+    "Happy birthday!",
+    "Full steam ahead!"
+   ],
+   "layouts": {
+    "postcard_A6": {
+     "W": 3638,
+     "H": 2622,
+     "bleed": 71,
+     "safe": 189,
+     "art": [
+      1493,
+      754,
+      3449,
+      2228
+     ],
+     "text": [
+      190,
+      882,
+      1557,
+      1534
+     ],
+     "text_px": 272
+    },
+    "postcard_4x6": {
+     "W": 3750,
+     "H": 2550,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      1538,
+      641,
+      3557,
+      2163
+     ],
+     "text": [
+      193,
+      842,
+      1604,
+      1514
+     ],
+     "text_px": 281
+    },
+    "card_5x7": {
+     "W": 3150,
+     "H": 4350,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      193,
+      1646,
+      2957,
+      3729
+     ],
+     "text": [
+      612,
+      193,
+      2538,
+      1111
+     ],
+     "text_px": 383
+    }
+   }
+  },
+  {
+   "id": "03_congrats",
+   "words": [
+    "Congrats!"
+   ],
+   "inside": [
+    "You made it!",
+    "I knew you would."
+   ],
+   "layouts": {
+    "postcard_A6": {
+     "W": 3638,
+     "H": 2622,
+     "bleed": 71,
+     "safe": 189,
+     "art": [
+      1493,
+      414,
+      3449,
+      2228
+     ],
+     "text": [
+      189,
+      1027,
+      1558,
+      1389
+     ],
+     "text_px": 266
+    },
+    "postcard_4x6": {
+     "W": 3750,
+     "H": 2550,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      1538,
+      290,
+      3557,
+      2163
+     ],
+     "text": [
+      193,
+      991,
+      1604,
+      1365
+     ],
+     "text_px": 274
+    },
+    "card_5x7": {
+     "W": 3150,
+     "H": 4350,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      193,
+      1165,
+      2957,
+      3729
+     ],
+     "text": [
+      196,
+      288,
+      2953,
+      1017
+     ],
+     "text_px": 536
+    }
+   }
+  },
+  {
+   "id": "04_good_luck",
+   "words": [
+    "Good",
+    "luck!"
+   ],
+   "inside": [
+    "This way!",
+    "You can do it."
+   ],
+   "layouts": {
+    "postcard_A6": {
+     "W": 3638,
+     "H": 2622,
+     "bleed": 71,
+     "safe": 189,
+     "art": [
+      1493,
+      373,
+      3449,
+      2228
+     ],
+     "text": [
+      262,
+      735,
+      1484,
+      1681
+     ],
+     "text_px": 421
+    },
+    "postcard_4x6": {
+     "W": 3750,
+     "H": 2550,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      1538,
+      248,
+      3557,
+      2163
+     ],
+     "text": [
+      308,
+      719,
+      1490,
+      1636
+     ],
+     "text_px": 408
+    },
+    "card_5x7": {
+     "W": 3150,
+     "H": 4350,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      214,
+      1147,
+      2935,
+      3729
+     ],
+     "text": [
+      982,
+      193,
+      2167,
+      1111
+     ],
+     "text_px": 409
+    }
+   }
+  },
+  {
+   "id": "05_take_care",
+   "words": [
+    "Take",
+    "care"
+   ],
+   "inside": [
+    "Rest well.",
+    "We keep watch."
+   ],
+   "layouts": {
+    "postcard_A6": {
+     "W": 3638,
+     "H": 2622,
+     "bleed": 71,
+     "safe": 189,
+     "art": [
+      1493,
+      698,
+      3449,
+      2228
+     ],
+     "text": [
+      314,
+      735,
+      1433,
+      1682
+     ],
+     "text_px": 421
+    },
+    "postcard_4x6": {
+     "W": 3750,
+     "H": 2550,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      1538,
+      584,
+      3557,
+      2163
+     ],
+     "text": [
+      357,
+      720,
+      1440,
+      1636
+     ],
+     "text_px": 408
+    },
+    "card_5x7": {
+     "W": 3150,
+     "H": 4350,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      193,
+      1567,
+      2957,
+      3729
+     ],
+     "text": [
+      1032,
+      193,
+      2118,
+      1112
+     ],
+     "text_px": 409
+    }
+   }
+  },
+  {
+   "id": "06_happy_holidays",
+   "words": [
+    "Happy",
+    "Holidays!"
+   ],
+   "inside": [
+    "Happy holidays!",
+    "Lights on."
+   ],
+   "layouts": {
+    "postcard_A6": {
+     "W": 3638,
+     "H": 2622,
+     "bleed": 71,
+     "safe": 189,
+     "art": [
+      1493,
+      578,
+      3449,
+      2228
+     ],
+     "text": [
+      191,
+      882,
+      1555,
+      1534
+     ],
+     "text_px": 272
+    },
+    "postcard_4x6": {
+     "W": 3750,
+     "H": 2550,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      1538,
+      460,
+      3556,
+      2163
+     ],
+     "text": [
+      195,
+      842,
+      1603,
+      1514
+     ],
+     "text_px": 281
+    },
+    "card_5x7": {
+     "W": 3150,
+     "H": 4350,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      193,
+      1398,
+      2957,
+      3729
+     ],
+     "text": [
+      614,
+      193,
+      2536,
+      1111
+     ],
+     "text_px": 383
+    }
+   }
+  },
+  {
+   "id": "07_happy_new_year",
+   "words": [
+    "Happy",
+    "New Year!"
+   ],
+   "inside": [
+    "A new sun.",
+    "A new year."
+   ],
+   "layouts": {
+    "postcard_A6": {
+     "W": 3638,
+     "H": 2622,
+     "bleed": 71,
+     "safe": 189,
+     "art": [
+      1493,
+      689,
+      3449,
+      2228
+     ],
+     "text": [
+      191,
+      923,
+      1555,
+      1493
+     ],
+     "text_px": 260
+    },
+    "postcard_4x6": {
+     "W": 3750,
+     "H": 2550,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      1538,
+      575,
+      3556,
+      2163
+     ],
+     "text": [
+      194,
+      884,
+      1604,
+      1472
+     ],
+     "text_px": 269
+    },
+    "card_5x7": {
+     "W": 3150,
+     "H": 4350,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      193,
+      1554,
+      2957,
+      3729
+     ],
+     "text": [
+      478,
+      194,
+      2672,
+      1110
+     ],
+     "text_px": 418
+    }
+   }
+  },
+  {
+   "id": "08_all_aboard",
+   "words": [
+    "All",
+    "aboard!"
+   ],
+   "inside": [
+    "See you on",
+    "the last train!"
+   ],
+   "layouts": {
+    "postcard_A6": {
+     "W": 3638,
+     "H": 2622,
+     "bleed": 71,
+     "safe": 189,
+     "art": [
+      1493,
+      617,
+      3449,
+      2228
+     ],
+     "text": [
+      189,
+      843,
+      1558,
+      1573
+     ],
+     "text_px": 325
+    },
+    "postcard_4x6": {
+     "W": 3750,
+     "H": 2550,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      1538,
+      500,
+      3557,
+      2163
+     ],
+     "text": [
+      193,
+      802,
+      1605,
+      1554
+     ],
+     "text_px": 335
+    },
+    "card_5x7": {
+     "W": 3150,
+     "H": 4350,
+     "bleed": 75,
+     "safe": 193,
+     "art": [
+      193,
+      1452,
+      2957,
+      3729
+     ],
+     "text": [
+      713,
+      193,
+      2437,
+      1111
+     ],
+     "text_px": 409
+    }
+   }
+  }
+ ],
+ "files": [
+  "postcards/01_thank_you_A6.png",
+  "postcards/01_thank_you_4x6.png",
+  "folded/01_thank_you_5x7.png",
+  "postcards/02_happy_birthday_A6.png",
+  "postcards/02_happy_birthday_4x6.png",
+  "folded/02_happy_birthday_5x7.png",
+  "postcards/03_congrats_A6.png",
+  "postcards/03_congrats_4x6.png",
+  "folded/03_congrats_5x7.png",
+  "postcards/04_good_luck_A6.png",
+  "postcards/04_good_luck_4x6.png",
+  "folded/04_good_luck_5x7.png",
+  "postcards/05_take_care_A6.png",
+  "postcards/05_take_care_4x6.png",
+  "folded/05_take_care_5x7.png",
+  "postcards/06_happy_holidays_A6.png",
+  "postcards/06_happy_holidays_4x6.png",
+  "folded/06_happy_holidays_5x7.png",
+  "postcards/07_happy_new_year_A6.png",
+  "postcards/07_happy_new_year_4x6.png",
+  "folded/07_happy_new_year_5x7.png",
+  "postcards/08_all_aboard_A6.png",
+  "postcards/08_all_aboard_4x6.png",
+  "folded/08_all_aboard_5x7.png",
+  "postcards/back_A6.png",
+  "postcards/back_4x6.png",
+  "folded/back_panel_5x7.png"
+ ]
+}
