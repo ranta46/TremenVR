@@ -61,6 +61,8 @@ SUCCESS
    -> TAKE (Plink): a famous face does not sell a gate. Keep chapters 1-2 (12 boards) fully free so the story is long enough to love and share; any paid step stays small and optional ($0.99-2.99 early access/cosmetics), never one big wall after a short demo.
    -> DO NOT TAKE: one big up-front price after a tiny free slice; always-online friction.
 FAILURE
+23. **Garten of Banban (Euphoric Brothers, 2023) - YouTubers sell a cute-scary cast, padding loses the adults** - chapter 1 free on Steam 2023-01-06, front page next day; chapter 2 trailer 1.1M views in a month, Markiplier's playthrough 2.6M in two months (Know Your Meme); later chapters ~$9.99 each (Niche Gamer). Critics: slow pacing "to pad the gameplay out past the two hours needed" for a Steam refund, reused store assets, "padded gameplay that adds nothing"; the only uncritical fans are "very little kids" who watch others play (Niche Gamer); "despite a heavily negative response, viewers push for content creators" to play each new game (Boss Rush 2023-08-24). Take: creator videos can carry a character cast, but never pad a night to sell it - each Gloamrun night stays short, with one new beat that people want to watch AND play; reputation with adults (who pay) matters more than view spikes.
+
 6. **Angry Birds** - 14+ games by 2013, spin-offs, merch and movies diluted the brand; aggressive microtransactions/pay-to-win; little innovation (YourStory, Medium, Philox).
    -> ONE game per IP, deepen it; never pay-to-win; fair monetization; protect the character's charm.
 
