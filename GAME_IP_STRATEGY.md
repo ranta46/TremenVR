@@ -98,6 +98,8 @@ FAILURE
    -> TAKE (Ranta): our own small web game is the right first step (we own the data and the margin); keep every event tracked so the game answers "which friend / chapter do people love?" before any merch or licensing talk.
 6. **Angry Birds** - 14+ games by 2013, spin-offs, merch and movies diluted the brand; aggressive microtransactions/pay-to-win; little innovation (YourStory, Medium, Philox).
    -> ONE game per IP, deepen it; never pay-to-win; fair monetization; protect the character's charm.
+41. **Pokémon GO Winter Holiday (Niantic, Dec 22-28 2026) - a short, dated seasonal event on top of the normal game** - ~6.5 days; limited costumed characters to catch (free), a free event pass track plus a paid Deluxe track (US$4.99), avatar outfits sold in the shop that stay after the event; extra tasks unlock mid-event (Dec 25) to bring players back (pokemongo.com/en/post/winter-holiday-2026).
+   -> TAKE (Plink): short dated events with ONE free event-only cosmetic for finishing (Snow Day Parade -> Snow hat, Dec 24 - Jan 7) give lapsed players a date-bound reason to return and give clips a timely topic; later a paid "deluxe" track can sit beside the free one. DO NOT TAKE: selling the event story itself or making the free reward need money.
 
 
 ## Updatable: games and their assets follow CONTENT_VERSIONING.md (quality presets for art/renders).
