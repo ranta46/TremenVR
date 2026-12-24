@@ -1,0 +1,45 @@
+{
+ "id": "goods-shorts-X27",
+ "kind": "Goods promo shorts: 9 vertical videos (3 IPs x animated stickers / animated emoji / goods-shop montage), 9:16 1080x1920 MP4 H.264 + AAC, 11-14 s, EN/JA captions",
+ "ip": [
+  "Ranta",
+  "Plink",
+  "Rook & the Hush"
+ ],
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "source": [
+  "shorts.py (chat scripts, grid picks, captions, end lines - data only)",
+  "build.py (timeline + renderer + audio; background/fonts/colours via goods/social/build.py -> goods/calendar/<ip>/make_calendar.py; characters = goods/line_anim + goods/line_emoji_anim masters/standard APNG; shop = launch_kit/social/goods/<ip>/*_story_1080x1920.jpg (X26))",
+  "sound = ranta/ranta_sound.py, paintparade/marketing/cut.py soundtrack(), TheHush/film_kit/gloamrun_sound.py",
+  "source/build_log_<preset>.json"
+ ],
+ "build": "python3 build.py --preset standard && python3 qa.py && python3 sheet.py && python3 docs.py",
+ "presets": {
+  "draft": "540x960 15 fps (masters/draft, timing check)",
+  "standard": "1080x1920 30 fps CRF 20 -> launch_kit/social/goods_shorts/<ip>/",
+  "max": "2160x3840 30 fps (masters/max, git-ignored; sharper once sticker/emoji masters/max exist)"
+ },
+ "depends_on": "rebuild after goods/line_anim, goods/line_emoji_anim or goods/social change (needs pip cairocffi for Plink, TheHush + paintparade cloned next to TremenVR)",
+ "outputs": [
+  "launch_kit/social/goods_shorts/ranta/short-stickers-ranta_1080x1920.mp4",
+  "launch_kit/social/goods_shorts/ranta/short-emoji-ranta_1080x1920.mp4",
+  "launch_kit/social/goods_shorts/ranta/short-shop-ranta_1080x1920.mp4",
+  "launch_kit/social/goods_shorts/plink/short-stickers-plink_1080x1920.mp4",
+  "launch_kit/social/goods_shorts/plink/short-emoji-plink_1080x1920.mp4",
+  "launch_kit/social/goods_shorts/plink/short-shop-plink_1080x1920.mp4",
+  "launch_kit/social/goods_shorts/gloamrun/short-stickers-gloamrun_1080x1920.mp4",
+  "launch_kit/social/goods_shorts/gloamrun/short-emoji-gloamrun_1080x1920.mp4",
+  "launch_kit/social/goods_shorts/gloamrun/short-shop-gloamrun_1080x1920.mp4",
+  "launch_kit/social/GOODS_SHORTS.md",
+  "goods/shorts/contact_sheet_all.jpg"
+ ],
+ "qa": {
+  "standard": "9 shorts, 0 FAILS, 0 WARNS"
+ },
+ "changelog": "CHANGELOG.md",
+ "stores": {
+  "socials": "not posted (owner)"
+ }
+}
