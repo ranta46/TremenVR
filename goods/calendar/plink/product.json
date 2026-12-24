@@ -1,0 +1,67 @@
+{
+ "id": "calendar-2027-plink-X25",
+ "kind": "printable 2027 wall calendar (cover + 12 months)",
+ "ip": "Plink",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "spec": {
+  "papers": "A4 210x297 mm, US Letter 8.5x11 in, portrait",
+  "week_start": [
+   "sun",
+   "mon"
+  ],
+  "dpi": 300,
+  "margin": "8 mm white (home printers)",
+  "cells": "16 mm min (qa)",
+  "words": "simple English month/weekday names, no holidays"
+ },
+ "source": [
+  "plink/make_calendar.py (month scenes from canonical character code via goods/cards/plink/make_cards.py)",
+  "callib.py (grid, layout, cover, PDFs)",
+  "docs.py (store texts, zips)"
+ ],
+ "build": "python3 build.py && python3 docs.py   (add --all --max for 600 dpi masters)",
+ "presets": {
+  "draft": "120 dpi, art scale 0.4x -> masters/draft",
+  "standard": "300 dpi, art scale 1.0x -> .",
+  "max": "600 dpi, art scale 2.0x -> masters/max"
+ },
+ "outputs": {
+  "pdfs": [
+   "print/plink_calendar_2027_A4_sun.pdf",
+   "print/plink_calendar_2027_A4_mon.pdf",
+   "print/plink_calendar_2027_Letter_sun.pdf",
+   "print/plink_calendar_2027_Letter_mon.pdf"
+  ],
+  "pages_per_pdf": 13
+ },
+ "scenes": [
+  "sticker happy_new_year",
+  "sticker love_it",
+  "sticker good_morning",
+  "sticker lets_parade",
+  "sticker team",
+  "sticker one_more_parade",
+  "sticker unstoppable",
+  "sticker snack_time",
+  "sticker you_can_do_it",
+  "sticker pop_it",
+  "sticker tea_time",
+  "sticker merry_christmas"
+ ],
+ "qa": {
+  "fails": 0,
+  "warns": 0,
+  "variants": 4,
+  "pages": 52,
+  "art_share_min": 0.603,
+  "art_share_mean": 0.785
+ },
+ "stores": {
+  "itch": "free + suggested $2.99",
+  "booth": "400 JPY",
+  "bundle_itch": "min $5.99",
+  "bundle_booth": "1,000 JPY"
+ }
+}

@@ -1,0 +1,525 @@
+{
+ "ip": "gloamrun",
+ "version": "1.0.0",
+ "year": 2027,
+ "preset": "draft",
+ "dpi": 120,
+ "pages": [
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 0,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    807
+   ],
+   "art": [
+    372,
+    302,
+    903,
+    716
+   ],
+   "title": [
+    71,
+    267,
+    437,
+    463
+   ],
+   "title_px": 135,
+   "grid": [
+    38,
+    835,
+    954,
+    1337
+   ]
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 1,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    163,
+    97,
+    829,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    318,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "card 07_happy_new_year"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 2,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    227,
+    97,
+    764,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    335,
+    791
+   ],
+   "title_px": 64,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 01_thank_you"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 3,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    220,
+    97,
+    771,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    280,
+    791
+   ],
+   "title_px": 78,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 04_good_luck"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 4,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    178,
+    97,
+    813,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    195,
+    791
+   ],
+   "title_px": 62,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 08_all_aboard"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 5,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    149,
+    97,
+    843,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    176,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "card 02_happy_birthday"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 6,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    181,
+    97,
+    811,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    249,
+    791
+   ],
+   "title_px": 83,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "rain on the platform"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 7,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    153,
+    97,
+    839,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    182,
+    791
+   ],
+   "title_px": 64,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "moon night, looking ahead"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 8,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    214,
+    97,
+    778,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    276,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 03_congrats"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 9,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    212,
+    97,
+    780,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    406,
+    791
+   ],
+   "title_px": 65,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "the honest key spins"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 10,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    135,
+    97,
+    856,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    362,
+    791
+   ],
+   "title_px": 78,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "hiding: lamp dimmed, the Hush looms"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 11,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    161,
+    97,
+    830,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    453,
+    791
+   ],
+   "title_px": 78,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 05_take_care"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 12,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    186,
+    97,
+    806,
+    621
+   ],
+   "title": [
+    38,
+    720,
+    441,
+    791
+   ],
+   "title_px": 78,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 06_happy_holidays"
+  }
+ ],
+ "files": [
+  "print/gloamrun_calendar_2027_A4_sun.pdf"
+ ]
+}

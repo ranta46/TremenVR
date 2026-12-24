@@ -1,0 +1,15 @@
+{
+ "preset": "max",
+ "version": "1.0.0",
+ "year": 2027,
+ "FAILS": [],
+ "WARNS": [],
+ "stats": {
+  "ranta": {
+   "variants": 2,
+   "pages": 26,
+   "art_share_min": 0.761,
+   "art_share_mean": 0.777
+  }
+ }
+}

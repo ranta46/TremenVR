@@ -20,3 +20,7 @@ goods/emotes/masters/max/
 # X24 printable cards: zips + 600 dpi masters are rebuilt by goods/cards/build.py --all && docs.py (~4 min)
 goods/cards/dist/
 goods/cards/*/masters/max/
+# X25 calendars: print PDFs, zips and 600 dpi masters are rebuilt by goods/calendar/build.py && docs.py (~40 s)
+goods/calendar/*/print/
+goods/calendar/dist/
+goods/calendar/*/masters/

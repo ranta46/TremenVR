@@ -1,0 +1,525 @@
+{
+ "ip": "ranta",
+ "version": "1.0.0",
+ "year": 2027,
+ "preset": "draft",
+ "dpi": 120,
+ "pages": [
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 0,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    807
+   ],
+   "art": [
+    397,
+    122,
+    903,
+    708
+   ],
+   "title": [
+    71,
+    248,
+    437,
+    474
+   ],
+   "title_px": 135,
+   "grid": [
+    38,
+    835,
+    954,
+    1337
+   ]
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 1,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    253,
+    97,
+    738,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    318,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "card 07_happy_new_year"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 2,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    229,
+    97,
+    763,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    335,
+    791
+   ],
+   "title_px": 64,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 01_thank_you"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 3,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    266,
+    97,
+    726,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    280,
+    791
+   ],
+   "title_px": 78,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 04_good_luck"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 4,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    277,
+    97,
+    715,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    195,
+    791
+   ],
+   "title_px": 62,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "spring walk (lets_go pose + hearts)"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 5,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    289,
+    97,
+    702,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    176,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "card 02_happy_birthday"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 6,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    270,
+    97,
+    721,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    249,
+    791
+   ],
+   "title_px": 83,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "rain drops (Ranta looks up, still glowing)"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 7,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    269,
+    97,
+    722,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    182,
+    791
+   ],
+   "title_px": 64,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "summer night with Hoshi"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 8,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    205,
+    97,
+    786,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    276,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 03_congrats"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 9,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    164,
+    97,
+    828,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    406,
+    791
+   ],
+   "title_px": 65,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "snack time (cookie)"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 10,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    257,
+    97,
+    735,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    362,
+    791
+   ],
+   "title_px": 78,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "card 08_glow_on"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 11,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    185,
+    97,
+    807,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    453,
+    791
+   ],
+   "title_px": 78,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 05_take_care"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 12,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    242,
+    97,
+    750,
+    615
+   ],
+   "title": [
+    38,
+    720,
+    441,
+    791
+   ],
+   "title_px": 78,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "card 06_happy_holidays"
+  }
+ ],
+ "files": [
+  "print/ranta_calendar_2027_A4_sun.pdf"
+ ]
+}

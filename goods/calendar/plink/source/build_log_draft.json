@@ -1,0 +1,525 @@
+{
+ "ip": "plink",
+ "version": "1.0.0",
+ "year": 2027,
+ "preset": "draft",
+ "dpi": 120,
+ "pages": [
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 0,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    807
+   ],
+   "art": [
+    372,
+    290,
+    903,
+    723
+   ],
+   "title": [
+    71,
+    257,
+    437,
+    481
+   ],
+   "title_px": 147,
+   "grid": [
+    38,
+    835,
+    954,
+    1337
+   ]
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 1,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    165,
+    97,
+    827,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    302,
+    791
+   ],
+   "title_px": 68,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "sticker happy_new_year"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 2,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    146,
+    97,
+    845,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    317,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker love_it"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 3,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    180,
+    97,
+    812,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    276,
+    791
+   ],
+   "title_px": 83,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker good_morning"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 4,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    122,
+    97,
+    870,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    191,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker lets_parade"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 5,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    176,
+    97,
+    815,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    175,
+    791
+   ],
+   "title_px": 68,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "sticker team"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 6,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    172,
+    97,
+    819,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    233,
+    791
+   ],
+   "title_px": 85,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker one_more_parade"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 7,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    75,
+    97,
+    917,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    172,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker unstoppable"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 8,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    127,
+    97,
+    864,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    271,
+    791
+   ],
+   "title_px": 69,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker snack_time"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 9,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    228,
+    97,
+    763,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    365,
+    791
+   ],
+   "title_px": 66,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker you_can_do_it"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 10,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    180,
+    97,
+    812,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    353,
+    791
+   ],
+   "title_px": 83,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    17.7
+   ],
+   "rows": 6,
+   "day_px": 18,
+   "scene": "sticker pop_it"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 11,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    98,
+    97,
+    894,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    424,
+    791
+   ],
+   "title_px": 83,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker tea_time"
+  },
+  {
+   "W": 992,
+   "H": 1403,
+   "margin": 38,
+   "month": 12,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    38,
+    38,
+    954,
+    701
+   ],
+   "art": [
+    113,
+    97,
+    878,
+    628
+   ],
+   "title": [
+    38,
+    720,
+    420,
+    791
+   ],
+   "title_px": 83,
+   "grid": [
+    38,
+    838,
+    954,
+    1341
+   ],
+   "cell_mm": [
+    27.7,
+    21.3
+   ],
+   "rows": 5,
+   "day_px": 22,
+   "scene": "sticker merry_christmas"
+  }
+ ],
+ "files": [
+  "print/plink_calendar_2027_A4_sun.pdf"
+ ]
+}

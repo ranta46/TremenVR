@@ -1,0 +1,1063 @@
+{
+ "ip": "ranta",
+ "version": "1.0.0",
+ "year": 2027,
+ "preset": "max",
+ "dpi": 600,
+ "pages": [
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 0,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    4039
+   ],
+   "art": [
+    1973,
+    609,
+    4517,
+    3546
+   ],
+   "title": [
+    354,
+    1235,
+    2187,
+    2382
+   ],
+   "title_px": 675,
+   "grid": [
+    189,
+    4181,
+    4772,
+    6685
+   ]
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 1,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1337,
+    473,
+    3623,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1398,
+    3709
+   ],
+   "title_px": 283,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    19.5
+   ],
+   "rows": 6,
+   "day_px": 101,
+   "scene": "card 07_happy_new_year"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 2,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1226,
+    473,
+    3735,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1446,
+    3709
+   ],
+   "title_px": 270,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "card 01_thank_you"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 3,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1395,
+    473,
+    3565,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1211,
+    3709
+   ],
+   "title_px": 330,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "card 04_good_luck"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 4,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1450,
+    473,
+    3511,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    867,
+    3709
+   ],
+   "title_px": 266,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "spring walk (lets_go pose + hearts)"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 5,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1507,
+    473,
+    3454,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    785,
+    3709
+   ],
+   "title_px": 283,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    19.5
+   ],
+   "rows": 6,
+   "day_px": 101,
+   "scene": "card 02_happy_birthday"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 6,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1419,
+    473,
+    3542,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1080,
+    3709
+   ],
+   "title_px": 349,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "rain drops (Ranta looks up, still glowing)"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 7,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1412,
+    473,
+    3548,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    801,
+    3709
+   ],
+   "title_px": 270,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "summer night with Hoshi"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 8,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1115,
+    473,
+    3845,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1200,
+    3709
+   ],
+   "title_px": 279,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "card 03_congrats"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 9,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    921,
+    473,
+    4040,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1736,
+    3709
+   ],
+   "title_px": 273,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "snack time (cookie)"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 10,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1353,
+    473,
+    3608,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1560,
+    3709
+   ],
+   "title_px": 330,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    19.5
+   ],
+   "rows": 6,
+   "day_px": 101,
+   "scene": "card 08_glow_on"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 11,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1019,
+    473,
+    3942,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1944,
+    3709
+   ],
+   "title_px": 330,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "card 05_take_care"
+  },
+  {
+   "W": 4961,
+   "H": 7016,
+   "margin": 189,
+   "month": 12,
+   "start": "sun",
+   "paper": "A4",
+   "panel": [
+    189,
+    189,
+    4772,
+    3308
+   ],
+   "art": [
+    1286,
+    473,
+    3674,
+    2908
+   ],
+   "title": [
+    189,
+    3402,
+    1892,
+    3709
+   ],
+   "title_px": 330,
+   "grid": [
+    189,
+    3945,
+    4772,
+    6709
+   ],
+   "cell_mm": [
+    27.7,
+    23.4
+   ],
+   "rows": 5,
+   "day_px": 121,
+   "scene": "card 06_happy_holidays"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 0,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    3797
+   ],
+   "art": [
+    2274,
+    589,
+    4652,
+    3334
+   ],
+   "title": [
+    354,
+    1132,
+    2242,
+    2277
+   ],
+   "title_px": 696,
+   "grid": [
+    189,
+    3939,
+    4911,
+    6269
+   ]
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 1,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1529,
+    455,
+    3570,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1398,
+    3389
+   ],
+   "title_px": 283,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    18.8
+   ],
+   "rows": 6,
+   "day_px": 97,
+   "scene": "card 07_happy_new_year"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 2,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1430,
+    455,
+    3670,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1446,
+    3389
+   ],
+   "title_px": 270,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "card 01_thank_you"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 3,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1581,
+    455,
+    3518,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1211,
+    3389
+   ],
+   "title_px": 330,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "card 04_good_luck"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 4,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1630,
+    455,
+    3470,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    867,
+    3389
+   ],
+   "title_px": 266,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "spring walk (lets_go pose + hearts)"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 5,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1681,
+    455,
+    3419,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    785,
+    3389
+   ],
+   "title_px": 283,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    18.8
+   ],
+   "rows": 6,
+   "day_px": 97,
+   "scene": "card 02_happy_birthday"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 6,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1602,
+    455,
+    3498,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1080,
+    3389
+   ],
+   "title_px": 349,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "rain drops (Ranta looks up, still glowing)"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 7,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1596,
+    455,
+    3503,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    801,
+    3389
+   ],
+   "title_px": 270,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "summer night with Hoshi"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 8,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1331,
+    455,
+    3769,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1200,
+    3389
+   ],
+   "title_px": 279,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "card 03_congrats"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 9,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1158,
+    455,
+    3942,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1736,
+    3389
+   ],
+   "title_px": 273,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "snack time (cookie)"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 10,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1543,
+    455,
+    3557,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1560,
+    3389
+   ],
+   "title_px": 330,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    18.8
+   ],
+   "rows": 6,
+   "day_px": 97,
+   "scene": "card 08_glow_on"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 11,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1245,
+    455,
+    3854,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1944,
+    3389
+   ],
+   "title_px": 330,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "card 05_take_care"
+  },
+  {
+   "W": 5100,
+   "H": 6600,
+   "margin": 189,
+   "month": 12,
+   "start": "sun",
+   "paper": "Letter",
+   "panel": [
+    189,
+    189,
+    4911,
+    2988
+   ],
+   "art": [
+    1484,
+    455,
+    3616,
+    2629
+   ],
+   "title": [
+    189,
+    3082,
+    1892,
+    3389
+   ],
+   "title_px": 330,
+   "grid": [
+    189,
+    3625,
+    4911,
+    6293
+   ],
+   "cell_mm": [
+    28.6,
+    22.6
+   ],
+   "rows": 5,
+   "day_px": 117,
+   "scene": "card 06_happy_holidays"
+  }
+ ],
+ "files": [
+  "pages/A4_sun/00_cover.png",
+  "pages/A4_sun/01_january.png",
+  "pages/A4_sun/02_february.png",
+  "pages/A4_sun/03_march.png",
+  "pages/A4_sun/04_april.png",
+  "pages/A4_sun/05_may.png",
+  "pages/A4_sun/06_june.png",
+  "pages/A4_sun/07_july.png",
+  "pages/A4_sun/08_august.png",
+  "pages/A4_sun/09_september.png",
+  "pages/A4_sun/10_october.png",
+  "pages/A4_sun/11_november.png",
+  "pages/A4_sun/12_december.png",
+  "pages/Letter_sun/00_cover.png",
+  "pages/Letter_sun/01_january.png",
+  "pages/Letter_sun/02_february.png",
+  "pages/Letter_sun/03_march.png",
+  "pages/Letter_sun/04_april.png",
+  "pages/Letter_sun/05_may.png",
+  "pages/Letter_sun/06_june.png",
+  "pages/Letter_sun/07_july.png",
+  "pages/Letter_sun/08_august.png",
+  "pages/Letter_sun/09_september.png",
+  "pages/Letter_sun/10_october.png",
+  "pages/Letter_sun/11_november.png",
+  "pages/Letter_sun/12_december.png"
+ ]
+}

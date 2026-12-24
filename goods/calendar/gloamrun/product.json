@@ -1,0 +1,67 @@
+{
+ "id": "calendar-2027-gloamrun-X25",
+ "kind": "printable 2027 wall calendar (cover + 12 months)",
+ "ip": "Rook & the Hush",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "spec": {
+  "papers": "A4 210x297 mm, US Letter 8.5x11 in, portrait",
+  "week_start": [
+   "sun",
+   "mon"
+  ],
+  "dpi": 300,
+  "margin": "8 mm white (home printers)",
+  "cells": "16 mm min (qa)",
+  "words": "simple English month/weekday names, no holidays"
+ },
+ "source": [
+  "gloamrun/make_calendar.py (month scenes from canonical character code via goods/cards/gloamrun/make_cards.py)",
+  "callib.py (grid, layout, cover, PDFs)",
+  "docs.py (store texts, zips)"
+ ],
+ "build": "python3 build.py && python3 docs.py   (add --all --max for 600 dpi masters)",
+ "presets": {
+  "draft": "120 dpi, art scale 0.4x -> masters/draft",
+  "standard": "300 dpi, art scale 1.0x -> .",
+  "max": "600 dpi, art scale 2.0x -> masters/max"
+ },
+ "outputs": {
+  "pdfs": [
+   "print/gloamrun_calendar_2027_A4_sun.pdf",
+   "print/gloamrun_calendar_2027_A4_mon.pdf",
+   "print/gloamrun_calendar_2027_Letter_sun.pdf",
+   "print/gloamrun_calendar_2027_Letter_mon.pdf"
+  ],
+  "pages_per_pdf": 13
+ },
+ "scenes": [
+  "card 07_happy_new_year",
+  "card 01_thank_you",
+  "card 04_good_luck",
+  "card 08_all_aboard",
+  "card 02_happy_birthday",
+  "rain on the platform",
+  "star night, looking ahead (the sky moon is the background's)",
+  "card 03_congrats",
+  "the honest key spins",
+  "hiding: lamp dimmed, the Hush looms",
+  "card 05_take_care",
+  "card 06_happy_holidays"
+ ],
+ "qa": {
+  "fails": 0,
+  "warns": 0,
+  "variants": 4,
+  "pages": 52,
+  "art_share_min": 0.575,
+  "art_share_mean": 0.774
+ },
+ "stores": {
+  "itch": "min $2.99",
+  "booth": "400 JPY",
+  "bundle_itch": "min $5.99",
+  "bundle_booth": "1,000 JPY"
+ }
+}
