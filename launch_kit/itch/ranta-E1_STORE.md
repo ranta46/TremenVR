@@ -1,0 +1,60 @@
+# ranta-E1 "Little Lights" - store kit (format E: short-story collection, pilot)
+Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
+Files: dist/ranta-E1.pdf (30 pages, 6x9 in), dist/ranta-E1.epub (reflowable EPUB3, epubcheck VALID, works on every e-reader / phone),
+dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages).
+Rebuild: see product.json (stories.md is the source of truth for the text).
+
+## Title / subtitle
+- Title: Little Lights
+- Subtitle: Six warm stories about Ranta
+- JA (for BOOTH later): ちいさな あかり - ランタの あったか おはなし 6つ
+
+## Short description (itch, <= 100 chars)
+Six cozy bedtime stories about a shy little lantern who cannot talk, but always shares his light.
+
+## Description (itch / BOOTH / KDP)
+Ranta is a little lantern who lives on a rooftop in a big city. He cannot talk. He has no arms. He is a little shy.
+But when he finds someone who is cold, lost or alone, he does the one thing he always does: he shares his light.
+
+Six nights on Ranta's roof:
+1. The Mitten Who Was Alone - a mitten has lost its other half.
+2. Too Cold to Bend - a gingerbread cookie is too frozen to get up. (BONK!)
+3. The Scarf in the Wind - a scarf ties itself in a knot, and Ranta must be brave in the wind.
+4. The Bear in the Ice - a teddy bear knocks from inside a block of ice. Tok tok.
+5. Puff, Puff, Moon - a rice cake, hard as a rock, wants to shine in the sky.
+6. When Ranta's Light Went Out - Ranta gives away almost all of his light... and finds out what his friends will do.
+
+- 6 complete stories + "Meet Ranta", about 3,900 words, 16 color illustrations
+- Simple English (short sentences): good for bedtime reading, early readers and English learners
+- PDF (print or read anywhere) + EPUB (any e-reader, phone or tablet)
+- Every friend in the book is from the Ranta short films
+
+The light you share comes back bigger. Glow on.
+
+## Tags (itch allows 10)
+short-stories, bedtime-story, children, cozy, kindness, winter, christmas, cute, english-learning, ranta
+
+## Price (PRICING.md stage 1)
+- itch.io: MINIMUM price $2.99 (buyers may pay more). Reason: PRICING.md alternates pilots per IP - Ranta's first book (ranta-A1)
+  is "free + suggested $2.99", so this one is the "minimum price" pilot at the SAME price point: the pair shows how many Ranta
+  readers pay when they must vs when they may.
+- Later stores (stage 2): Kindle $2.99 (70% band; EPUB 1.5 MB), BOOTH 400 JPY. Bundle with ranta-A1 at ~2x a single later (PRICING ladder).
+
+## Free sample pages (post on Ranta's Instagram / TikTok / YouTube community, 1 per day)
+1. dist/samples/sample1_p02_meet_ranta.jpg - "Meet Ranta" (who he is; the hook for new readers)
+2. dist/samples/sample2_p09_cookie_fireworks.jpg - story 2, the cookie's sprinkle fireworks (the fun)
+3. dist/samples/sample3_p13_scarf_ribbon.jpg - story 3, the scarf keeps the wind off Ranta's tiny flame (the feeling)
+(Story 6 is never sampled: it is the payoff.)
+Post text: "Ranta's first story book: six cozy nights on his roof. <itch link>?s=book-ranta-E1 #ranta #bedtimestory #cozy"
+
+## Links (all carry ?s=book-ranta-E1 so book readers are counted as src-book-ranta-E1)
+- In the book (back page): https://ranta46.github.io/paintparade/ranta/?s=book-ranta-E1 (Ranta's Lantern House game)
+- itch page link to the game: https://ranta46.github.io/paintparade/ranta/?s=book-ranta-E1
+- From socials to the itch page: <itch page url>?s=book-ranta-E1
+
+## Upload checklist (owner, itch.io first)
+1. itch.io -> Upload new project -> Kind: "Downloadable", Classification: "Book".
+2. Pricing: "Paid" -> minimum $2.99 (leave "let people pay more" on).
+3. Upload dist/ranta-E1.pdf and dist/ranta-E1.epub; cover dist/itch_630x500.png; screenshots: the 3 samples.
+4. Paste title, short description, description and tags. Visibility: Public. Tell Claude the page URL (it goes into books/LOG.md).
+5. KDP later: AI-generated content declaration (art from our own code pipeline; text written with AI help).

@@ -80,3 +80,29 @@ class Still:
             col, a = tint; out.alpha_composite(Image.new("RGBA", out.size, tuple(col) + (int(255 * a),)))
         out.alpha_composite(eng.build_vignette(out.width, out.height))
         return out.convert("RGB")
+
+
+def episode_frame(ep, t, egg=True):
+    """The full 2560x1440 canvas of a canon episode at time t (no caption, no title card, no vignette).
+    Same drawing calls as eng.Renderer.frame, so book stills match the shorts exactly (ranta-E1)."""
+    bg = eng.build_background(getattr(ep, "BG_SEED", 3))
+    if egg: eng.draw_egg(bg, ep)
+    fr = bg.copy()
+    eng.draw_stars(fr, t, ep.stars())
+    rs = ep.ranta_state(t)
+    ep.draw_scene(fr, t, rs)
+    if rs["x"] > -280: eng.draw_ranta(fr, t, rs)
+    if hasattr(ep, "draw_front"): ep.draw_front(fr, t, rs)
+    return fr
+
+
+def crop_still(fr, cam=None, out_w=1600, aspect=3 / 2, ep=None, t=None, vignette=True):
+    """Crop a canvas with a book camera (cx, cy, zoom); cam=None uses the episode's own camera(t)."""
+    if cam is None: cam = ep.camera(t)
+    cx, cy, z = cam
+    vh = H / z; vw = min(W, vh * aspect); vh = vw / aspect
+    cx = eng.clamp(cx, vw / 2, W - vw / 2); cy = eng.clamp(cy, vh / 2, H - vh / 2)
+    out = fr.crop((int(cx - vw / 2), int(cy - vh / 2), int(cx + vw / 2), int(cy + vh / 2)))
+    out = out.resize((out_w, int(round(out_w / aspect))), Image.LANCZOS)
+    if vignette: out.alpha_composite(eng.build_vignette(out.width, out.height))
+    return out.convert("RGB")

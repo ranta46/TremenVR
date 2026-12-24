@@ -15,7 +15,8 @@ Input: books/<id>/book.json (paths relative to books/<id>/). Kinds:
              (speech bubbles) -> EPUB alt text + readability report; not drawn by the builder.
   "webtoon"  episodes[]: {title, end, panels:[{image, caption, say, speech, alt, gap}]} (speech = bubbles drawn in the art, for the report) -> 800px-wide long PNG per episode,
              800x1280 slices (Webtoon Canvas limit), PDF of slices, reflowable EPUB of slices.
-  "prose"    reflowable EPUB3 + 6x9in PDF. chapters[]: {id, title, image, paras[], choices[{text,to}]}
+  "prose"    reflowable EPUB3 + 6x9in PDF. chapters[]: {id, title, image, alt, paras[], choices[{text,to}]}
+             a paras[] item may be {"image", "alt"}: a spot illustration inside the chapter (ranta-E1).
   "gamebook" same as prose; each chapter is a numbered section, choices become internal links.
   "activity" print PDFs (A4 + Letter, 300 dpi, contain-fit with margins). pages[]: {image, title}
 Common: id, title, subtitle, author, lang, description, cover {image, itch_image, wide_image (landscape pages), title_color, fit, focus, prebaked},
@@ -464,7 +465,12 @@ def build_prose(ctx):
         if c.get("image"):
             fn = f"ill{i:03d}.jpg"; im = ctx.img(c["image"]).convert("RGB"); im.thumbnail((1400, 1400))
             ctx._imgs.append((fn, jpg_bytes(im))); body.append(f'<figure><img src="../images/{fn}" alt="{html.escape(c.get("alt", "Picture"))}"/></figure>')
-        for p in c.get("paras", []):
+        for j, p in enumerate(c.get("paras", [])):
+            if isinstance(p, dict):                     # spot illustration inside the chapter {"image", "alt"}
+                fn = f"ill{i:03d}_{j:03d}.jpg"; im = ctx.img(p["image"]).convert("RGB"); im.thumbnail((1400, 1400))
+                ctx._imgs.append((fn, jpg_bytes(im)))
+                body.append(f'<figure><img src="../images/{fn}" alt="{html.escape(check_text(p.get("alt", "Picture"), f"chapter {i}"))}"/></figure>')
+                continue
             check_text(p, f"chapter {i}"); words += len(p.split()); body.append(f"<p>{md_inline(p)}</p>")
         if c.get("choices"):
             body.append('<div class="choices">')
@@ -532,7 +538,13 @@ def prose_pdf(ctx, cov, ids):
             tmp = os.path.join(ctx.dist, f"_ill{i}.jpg"); im.convert("RGB").save(tmp, quality=88)
             blk.append(RLImage(tmp, im.width * r, im.height * r)); blk.append(Spacer(1, 10))
         story.append(KeepTogether(blk[:2]) if len(blk) > 1 else blk[0]); story += blk[2:]
-        story += [Paragraph(md_inline(p).replace("<i>", "<i>"), body) for p in c.get("paras", [])]
+        for j, p in enumerate(c.get("paras", [])):
+            if isinstance(p, dict):                     # spot illustration: keep it with the next paragraph
+                im = ctx.img(p["image"]); r = min(doc.width / im.width, doc.height * .42 / im.height)
+                tmp = os.path.join(ctx.dist, f"_ill{i}_{j}.jpg"); im.convert("RGB").save(tmp, quality=88)
+                story.append(Spacer(1, 6)); story.append(RLImage(tmp, im.width * r, im.height * r)); story.append(Spacer(1, 10))
+                continue
+            story.append(Paragraph(md_inline(p), body))
         for chx in c.get("choices", []):
             story.append(Paragraph(f'&gt; <a href="#{chx["to"]}" color="#5b3a8c">{md_inline(chx["text"])}</a>', ch_st))
         if c.get("ending"): story.append(Paragraph(md_inline(c["ending"]), end_st))
@@ -543,7 +555,7 @@ def prose_pdf(ctx, cov, ids):
         story += [Paragraph(md_inline(p), body) for p in bk.get("paras", []) + bk.get("links", [])]
     doc.build(story)
     for f in os.listdir(ctx.dist):
-        if f.startswith("_"): os.remove(os.path.join(ctx.dist, f))
+        if f.startswith("_") and os.path.isfile(os.path.join(ctx.dist, f)): os.remove(os.path.join(ctx.dist, f))
 
 
 def build_activity(ctx):
@@ -586,7 +598,7 @@ def build(root):
     else: raise BookError(f"unknown kind {kind}")
     compose_cover(ctx, 1600, 2560).save(os.path.join(ctx.dist, "cover_1600x2560.png"))
     compose_cover(ctx, 630, 500, itch=True).save(os.path.join(ctx.dist, "itch_630x500.png"))
-    texts = [p.get("text", "") or p.get("alt", "") for p in book.get("pages", [])] + [p for c in book.get("chapters", []) for p in c.get("paras", [])] + \
+    texts = [p.get("text", "") or p.get("alt", "") for p in book.get("pages", [])] + [p for c in book.get("chapters", []) for p in c.get("paras", []) if isinstance(p, str)] + \
             [x.get("caption", "") + " " + x.get("say", "") + " " + x.get("speech", "") for e in book.get("episodes", []) for x in e["panels"]] + \
             [x.get("caption", "") or x.get("alt", "") for p in book.get("pages", []) for x in p.get("strip", {}).get("panels", [])]
     ctx.report.append("text: " + readability(texts))

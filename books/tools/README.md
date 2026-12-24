@@ -52,3 +52,12 @@ box "none" + "alt" (all text on the page) so EPUB alt + readability still work. 
 rebuild with the first photo taller (cap ~380 px) so no page has an empty bottom; a prebaked 1600x2560 cover is cropped to the page ratio
 in the PDF (0.7 vs 0.625 = ~137 px off top and bottom) - keep frame and text inside; word marks ("NOT TRUE") need a wider marker column;
 the 2D-era films (1-28) look different from the 3D films (29+) - use 3D frames only for character consistency.
+
+ranta-E1 (2026-12-24, prose short stories): ranta_still.episode_frame(ep, t) + crop_still(...) give a canon episode's full 2x canvas
+at any time (same draw calls as the shorts, no caption/title card) -> stories that retell an episode get pixel-true stills for free.
+A prose paras[] item may be {"image", "alt"} (spot illustration mid-chapter; EPUB figure + PDF image). Chapter "ending" = centered
+closing line (used for "Glow on."). Lessons: write the story AFTER looking at the episode frames (the rice cake story first said "no moon",
+but the frames have a thin moon; the cookie falls on its back, not its face); a wide group (6 characters) does not fit a portrait crop -
+render it landscape and set it into a tall sky (cover()); a full-width 3:2 illustration in a 6x9 PDF can push to the next page and leave
+a half-empty page - acceptable in a chapter book, but keep the last chapter's final lines short so the ending page looks intentional.
+Fixed: prose_pdf cleanup no longer tries to delete dist/_check (a directory).
