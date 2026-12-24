@@ -3,3 +3,7 @@
 ranta/out/
 ranta/tmp/
 __pycache__/
+
+# Book build outputs (rebuildable; samples/ is kept)
+books/*/dist/pages/
+books/*/dist/_check/

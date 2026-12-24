@@ -4,6 +4,7 @@
 | Plink! Paint Parade (web game) | Plink | itch, CrazyGames | paintparade portal build | crazygames_submission.txt | free (IAP later) | yes (re-export after rebuild) |
 | Gloamrun: Rook and the Hush (web game) | Gloamrun | itch | TheHush | - | free (IAP later) | building |
 | Ranta's Lantern House (web game) | Ranta | itch | paintparade/ranta | - | free (IAP later) | building |
+| Book: Ranta and the Cold Little Mug (picture book, 16 p) | Ranta | itch (first), KDP, BOOTH | TremenVR/books/ranta-A1/dist | launch_kit/itch/ranta-A1_STORE.md | itch free + suggested $2.99 | yes (2026-12-24) |
 | Books (8 formats) | all | itch, BOOTH, KDP | TremenVR/books/<id>/dist | STORE.md | PRICING.md | building |
 | LINE stickers: Ranta (40 + main + tab) | Ranta | LINE | TremenVR/goods/line/ranta | launch_kit/line/ranta_STORE.md | 120 JPY (door) | yes (2026-12-24) |
 | LINE stickers: Plink (40 + main + tab) | Plink | LINE | TremenVR/goods/line/plink | launch_kit/line/plink_STORE.md | 120 JPY (door) | yes (2026-12-24) |

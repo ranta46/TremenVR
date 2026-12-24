@@ -1,0 +1,149 @@
+{
+ "id": "ranta-A1",
+ "kind": "picture",
+ "title": "Ranta and the Cold Little Mug",
+ "subtitle": "A warm winter picture book",
+ "author": "Lanternfold Studio",
+ "lang": "en",
+ "version": "1.0.0",
+ "description": "On a snowy rooftop, a shy little lantern finds a mug stuck in the snow, cold and alone. Ranta has no hands and no words. But he has a light, and a light can be shared.",
+ "page": {
+  "w": 2048,
+  "h": 1536
+ },
+ "spreads": true,
+ "cover": {
+  "image": "art/cover.png",
+  "itch_image": "art/itch.png",
+  "art_top": 0.3,
+  "itch_art_top": 0,
+  "title_color": "#ffe2a8",
+  "wide_image": "art/cover_wide.png"
+ },
+ "pages": [
+  {
+   "image": "art/p01.png",
+   "text": "It was a snowy night. On a quiet rooftop sat a little lantern. His name was Ranta.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p02.png",
+   "text": "Ranta liked to watch the city. Every window down below was warm and bright.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p03.png",
+   "text": "Then... FWUMP! Something fell into the snow, right next to him. Ranta jumped!",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p04.png",
+   "text": "It was a little mug, stuck in the snow. It was cold. It was covered in frost. It did not move.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p05.png",
+   "text": "Ranta was a little scared. But he took one small step. Then one more.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p06.png",
+   "text": "The mug opened its eyes. It tried to make warm steam. Puff... puff... Only a tiny cold cloud came out.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p07.png",
+   "text": "A small icy tear rolled down. Ranta's fire turned blue. He knew how it felt to be cold and alone.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p08.png",
+   "text": "Ranta has no hands. So he leaned with his whole body. Push... push... POP! The mug was free.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p09.png",
+   "text": "Then Ranta had an idea. He had a light. And a light is a thing you can share.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p10.png",
+   "text": "He leaned in close. Flame to cup. Ting! One warm spark jumped into the mug.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p11.png",
+   "text": "Now Ranta's own fire was very small. The wind was cold. But he did not mind.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p12.png",
+   "text": "The frost melted away. Warm steam came back. Then... BLOOP! A marshmallow jumped out and landed on Ranta's flame!",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p13.png",
+   "text": "It turned toasty and gold. The mug laughed and laughed. Ranta laughed too, with no sound at all.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p14.png",
+   "text": "Then the warm steam went up, up, up... and drew a big heart in the sky.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p15.png",
+   "text": "The heart came down as one bright light, right into Ranta's fire. His light came back, bigger than before.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  },
+  {
+   "image": "art/p16.png",
+   "text": "A light you share always comes back, bigger. Glow on, little friends.",
+   "box": "bottom",
+   "band": 0.24,
+   "bg": "#1a1830"
+  }
+ ],
+ "back": {
+  "title": "Glow on.",
+  "paras": [
+   "Thank you for reading!",
+   "Can you find the tiny paper lantern hiding on the roof? It is our little secret.",
+   "Play with Ranta and watch his short films:"
+  ],
+  "links": [
+   "ranta46.github.io/paintparade/ranta/?s=book-ranta-A1",
+   "(c) 2026 Lanternfold Studio"
+  ]
+ }
+}
