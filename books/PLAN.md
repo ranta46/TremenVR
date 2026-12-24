@@ -14,5 +14,5 @@ Each book: books/<id>/book.json, art/, dist/ (epub, pdf, cover 1600x2560 + 630x5
 X1. LINE sticker set "Ranta" (40 stickers, 370x320 png, transparent, simple English/no text, LINE Creators Market guidelines) + main/tab images + store text -> TremenVR/goods/line/ranta/ DONE goods-sprint 2026-12-24 (40 + main + tab, STORE.md, launch_kit/line/)
 X2. LINE sticker set "Plink" (40) -> goods/line/plink/ DONE goods-sprint 2026-12-24 (40 + main + tab, STORE.md, launch_kit/line/)
 X3. POD designs (sticker sheet, acrylic stand, T-shirt print 4500x5400 transparent) for each IP -> goods/pod/<ip>/ DONE goods-sprint 2026-12-24 (3 IPs x: T-shirt light+dark 4500x5400, A5 sticker sheet + cut, 12 die-cut stickers, acrylic stand + base 600 dpi; STORE.md, launch_kit/suzuri/ + booth/)
-X4. Wallpaper + phone icon packs (3 IPs) -> goods/digital/<ip>/
+X4. Wallpaper + phone icon packs (3 IPs) -> goods/digital/<ip>/ IN PROGRESS goods-sprint 15:06 JST
 X5. Launch kit upkeep: whenever a book or goods asset is finished, update TremenVR/launch_kit/STATUS.md and put a copy of its store texts in launch_kit/<store>/. Once: write launch_kit/legal/ (privacy policy + terms drafts for the 3 games) and launch_kit/brand/ (Lanternfold Studio icon 1024, banner 1920x480, short/long bio in English and Japanese).
