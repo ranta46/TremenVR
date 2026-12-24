@@ -17,6 +17,8 @@ Characters: Ranta (TremenVR/ranta/CANON.md), Plink (paintparade/ip/PLINK.md), Ro
 | H | Choose-your-path gamebook (nights, choices, endings) | 40-60 sections, 3-5 endings | Gloamrun | EPUB with internal links + PDF |
 Art: always from our own character pipelines (consistent characters): Ranta 2D (TremenVR/ranta build tools), Plink canvas/cairo (paintparade), Gloamrun = stills from the rendered films and posters in ranta-videos (no PC load), new Blender stills only via the PC rule below.
 
+## Updatable products: follow TremenVR/CONTENT_VERSIONING.md (source + builder + quality presets, product.json, CHANGELOG, masters/). Build every book and goods item this way from the start.
+
 ## Pricing: follow TremenVR/PRICING.md (stages 0-2, decision rules).
 
 ## Test plan (cheap, honest)
