@@ -5,7 +5,7 @@
  "subtitle": "16 silent four-panel comics",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.0.0",
+ "version": "1.1.0",
  "description": "Ranta is a little lantern who never says a word. He is a bit shy, he has no hands, and snow on his flame goes fsss. Sixteen short, silent comics about Ranta and his cozy friends on a snowy roof at night.",
  "page": {
   "w": 1400,
@@ -13,10 +13,12 @@
  },
  "spreads": false,
  "cover": {
-  "image": "art/cover.png",
-  "itch_image": "art/itch.png",
+  "image": "art/cover_series.jpg",
+  "itch_image": "art/itch_series.jpg",
   "art_top": 0.3,
-  "title_color": "#fff3c4"
+  "title_color": "#fff3c4",
+  "prebaked": true,
+  "itch_prebaked": true
  },
  "pages": [
   {

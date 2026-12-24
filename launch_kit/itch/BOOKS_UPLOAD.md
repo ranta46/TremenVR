@@ -31,8 +31,8 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | # | id | IP | format | title | classification | itch price | files (MB) |
 |---|---|---|---|---|---|---|---|
 | 1 | ranta-A1 | Ranta | picture book | Ranta and the Cold Little Mug | Book | free, suggested $2.99 | 2 files (6.2) |
-| 2 | ranta-B1 | Ranta | 4-panel comics | Ranta: Tiny Light Comics | Comic | free, suggested $2.99 | 2 files (10.7) |
-| 3 | ranta-E1 | Ranta | short stories | Little Lights | Book | min $2.99 | 2 files (3.4) |
+| 2 | ranta-B1 | Ranta | 4-panel comics | Ranta: Tiny Light Comics | Comic | free, suggested $2.99 | 2 files (11.1) |
+| 3 | ranta-E1 | Ranta | short stories | Little Lights | Book | min $2.99 | 2 files (3.5) |
 | 4 | plink-G1 | Plink | printable activity book | Plink's Colour Parade | Book | free, suggested $2.99 | 2 files (15.0) |
 | 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 2 files (5.2) |
 | 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 2 files (10.4) |

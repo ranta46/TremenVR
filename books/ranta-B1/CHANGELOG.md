@@ -1,2 +1,3 @@
 # Changelog - Ranta: Tiny Light Comics
 - 1.0.0 (2026-12-24) First edition: 16 silent four-panel comics + intro + cover + back; Japanese store text included. / 初版：セリフなし4コマ16本＋紹介ページ＋表紙＋裏表紙（日本語ストアテキスト付き）。
+- 1.1.0 (2026-12-25) Series covers (books/tools/ranta_covers.py): the 3 Ranta covers looked like one book on the itch sheet. Same series look (Poppins title, 'A RANTA ... BOOK' pill with the Lanternfold mark, Lanternfold Studio), own colour + scene per book: A1 icy night blue full scene, B1 comic yellow + 4 real panels, E1 plum + little lights + storybook arch. New cover_1600x2560 + itch_630x500; pages unchanged. / 表紙をシリーズ統一しつつ3冊を色と構図で区別。本文は変更なし。

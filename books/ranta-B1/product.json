@@ -1,4 +1,4 @@
-{"id": "ranta-B1", "kind": "4-panel silent gag comic (format B)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
+{"id": "ranta-B1", "kind": "4-panel silent gag comic (format B)", "version": "1.1.0", "preset": "standard", "date": "2026-12-25",
  "source": ["script.md", "art/make_art.py", "art/cast.py (canon partners from ranta/episodes ep40/42/44/48/55/57)", "book.json (written by make_art.py)", "../tools/ranta_still.py", "../tools/build_book.py"],
  "build": "python3 books/ranta-B1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/ranta-B1",
  "samples": "dist/samples = dist/pages p02 (strip 1), p05 (strip 4), p09 (strip 8) as JPEG q88",

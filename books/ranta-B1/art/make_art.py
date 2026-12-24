@@ -414,11 +414,11 @@ def book_json():
                         "panels": [{"image": f"art/s{n:02d}_p{k + 1}.png", "alt": p["alt"]} for k, p in enumerate(S[n][2])]}} for n in sorted(S)]
     book = {
         "id": "ranta-B1", "kind": "comic", "title": "Ranta: Tiny Light Comics", "subtitle": "16 silent four-panel comics",
-        "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
+        "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
         "description": "Ranta is a little lantern who never says a word. He is a bit shy, he has no hands, and snow on his flame goes fsss. "
                        "Sixteen short, silent comics about Ranta and his cozy friends on a snowy roof at night.",
         "page": {"w": 1400, "h": 2400}, "spreads": False,
-        "cover": {"image": "art/cover.png", "itch_image": "art/itch.png", "art_top": 0.3, "title_color": "#fff3c4"},
+        "cover": {"image": "art/cover_series.jpg", "itch_image": "art/itch_series.jpg", "prebaked": True, "itch_prebaked": True, "art_top": 0.3, "title_color": "#fff3c4"},  # tools/ranta_covers.py
         "pages": [{"image": "art/intro.png", "box": "none",
                    "alt": "This is Ranta. He is a little lantern. He does not talk. He shares his light. Find the little paper lantern in every comic!"}] + pages,
         "back": {"title": "Glow on.", "paras": ["Play with Ranta in the free game Ranta's Lantern House.", "Shared light comes back bigger."],

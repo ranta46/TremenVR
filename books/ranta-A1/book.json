@@ -5,7 +5,7 @@
  "subtitle": "A warm winter picture book",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.0.0",
+ "version": "1.1.0",
  "description": "On a snowy rooftop, a shy little lantern finds a mug stuck in the snow, cold and alone. Ranta has no hands and no words. But he has a light, and a light can be shared.",
  "page": {
   "w": 2048,
@@ -13,12 +13,14 @@
  },
  "spreads": true,
  "cover": {
-  "image": "art/cover.png",
-  "itch_image": "art/itch.png",
+  "image": "art/cover_series.jpg",
+  "itch_image": "art/itch_series.jpg",
   "art_top": 0.3,
   "itch_art_top": 0,
   "title_color": "#ffe2a8",
-  "wide_image": "art/cover_wide.png"
+  "wide_image": "art/cover_wide.png",
+  "prebaked": true,
+  "itch_prebaked": true
  },
  "pages": [
   {

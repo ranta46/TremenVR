@@ -214,7 +214,7 @@ def compose_cover(ctx, W, H, itch=False):
     b = ctx.book; c = b.get("cover", {})
     key = "itch_image" if itch and c.get("itch_image") else ("wide_image" if W > H and c.get("wide_image") else "image")
     art = ctx.img(c[key])
-    if c.get("prebaked") and not itch: return fit_image(art, W, H, "cover")
+    if c.get("prebaked") and not itch and key == "image": return fit_image(art, W, H, "cover")  # a landscape wide_image still gets the composed title
     if itch and c.get("itch_prebaked"): return fit_image(art, W, H, "cover")  # designed itch image (e.g. tools/gloam_covers.py): title already on it
     at = c.get("art_top", 0) if not itch else c.get("itch_art_top", 0)
     if at:  # art fills the lower part; the top band is a soft blurred stretch of the art's top rows (sky) for the title

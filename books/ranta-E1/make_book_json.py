@@ -38,9 +38,9 @@ for no, p in enumerate(parts, 1):
     chapters.append(ch)
 book = {
     "id": "ranta-E1", "kind": "prose", "title": "Little Lights", "subtitle": "Six warm stories about Ranta",
-    "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
+    "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
     "description": "Six cozy bedtime stories about Ranta, a shy little lantern who cannot talk but always shares his light.",
-    "cover": {"image": "art/cover.png", "itch_image": "art/itch.png", "title_color": "#ffe2a8"},
+    "cover": {"image": "art/cover_series.jpg", "itch_image": "art/itch_series.jpg", "prebaked": True, "itch_prebaked": True, "title_color": "#ffe2a8"},  # tools/ranta_covers.py
     "chapters": chapters,
     "back": {"title": "Glow on", "paras": ["Thank you for reading Little Lights.",
                                           "Every friend in this book is from the Ranta short films. You can watch Ranta, and play with him too."],
