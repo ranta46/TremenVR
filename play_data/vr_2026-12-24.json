@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-24",
+ "source": "abacus tremenvr-play (cumulative since 2026-10-30)",
+ "works": {
+  "w06": {"open-yt": 3},
+  "ride": {"page/open": 33, "ride/again": 5, "ride/01-board-pc": 8, "ride/01-board-phone": 4, "ride/02-town-edge": 7, "ride/03-fast-run": 7, "ride/04-needle": 6, "ride/05-bridge-warning": 6, "ride/06-the-gap": 6, "ride/07-tunnel-in": 6, "ride/08-tunnel-out": 6, "ride/09-rail-end": 6, "ride/10-whale-landing": 6, "ride/11-first-morning": 6, "quit/closed-at-03-fast-run": 1, "quit/exit-at-04-needle": 1},
+  "pp": {"new": 7, "day": 8, "instant": 7, "ret-d1": 1, "ret-w1": 1, "run-normal": 8, "src-sv": 3, "src-itch": 1},
+  "gl": {"open": 8, "first-tap": 3, "ret-d1": 1, "night-1-start": 2, "fail-count": 1, "fail-hide": 1, "day": 5, "src-yt": 4},
+  "rl": {"open": 2, "day": 3, "first-tap": 1, "src-ig": 1, "src-th": 1},
+  "w05": {"start-pc": 1, "open-direct": 1, "open-profile": 1, "from-direct": 1, "quit-at-edge": 1}
+ }
+}
