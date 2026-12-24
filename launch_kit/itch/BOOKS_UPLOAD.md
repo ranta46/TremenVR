@@ -37,9 +37,9 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 2 files (5.2) |
 | 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 2 files (10.4) |
 | 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 5 files (9.6) |
-| 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 2 files (3.5) |
+| 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 2 files (3.7) |
 | 9 | gloam-F1 | Gloamrun | lore / field guide | The Last Train Field Guide | Book | min $4.99 | 2 files (10.8) |
-| 10 | gloam-D1 | Gloamrun | illustrated novella | Hold the Bar | Book | min $3.99 | 2 files (2.5) |
+| 10 | gloam-D1 | Gloamrun | illustrated novella | Hold the Bar | Book | min $3.99 | 2 files (2.6) |
 Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "minimum price" book, so the data shows what each audience pays.
 
 ### 1. ranta-A1 - Ranta and the Cold Little Mug (picture book)

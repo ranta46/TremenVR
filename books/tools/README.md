@@ -99,3 +99,11 @@ EPUB dc:title == STORE title, ASCII, STORE fields (short <= 100, tags <= 10, itc
 launch_kit/itch copy == STORE.md, CANON_LINT phrases (EN + JA) and words per sentence. First run found: Gloamrun C1/F1/H1 said
 "the night never ends" (canon has mornings: Film 1 ending, Film 51) - fixed to "the nights last for years"; ranta-E1 product.json
 behind its CHANGELOG; ranta-E1 launch_kit copy stale. Lesson: when a book is fixed, rebuild every bundle zip that contains it.
+
+gloam_covers.py (2026-12-25): one Gloamrun series dress (from gloam-F1's cover) for every Gloamrun book: prebaked cover_series.jpg
++ designed itch_series.jpg (book.json cover.prebaked + cover.itch_prebaked -> build_book uses them as they are). Lessons:
+- On the itch upload sheet the film-still covers with a gradient title read grey and weak; navy + brass frame + Anton title
+  and a contrast-graded still (autocontrast + 10 % contrast + 15 % colour) read at 315x250.
+- Itch image: title above a wide still, not on it; keep the still's subject (Hush eyes, Rook's cap) inside the wide crop.
+- Film frames below the subtitle row (~1380) are usable only at moments with no subtitle bar: look at the frame first.
+- After a cover change, re-run gloam-bundle1/make_kit.py (box art uses dist covers), upload_checklist.py and qa_books.py.

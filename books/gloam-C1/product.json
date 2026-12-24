@@ -1,4 +1,4 @@
-{"id": "gloam-C1", "kind": "webtoon (format C)", "version": "1.0.1", "preset": "standard", "date": "2026-12-25",
+{"id": "gloam-C1", "kind": "webtoon (format C)", "version": "1.1.0", "preset": "standard", "date": "2026-12-25",
  "source": ["script.md", "art/make_art.py (panel list, bubbles, SFX; writes book.json)", "ranta-videos/gloamrun/films/gloamrun_film{43,45,48,52}_9x16.mp4 (frames via ffmpeg, art/frames is gitignored)", "../tools/build_book.py"],
  "build": "python3 books/gloam-C1/art/make_art.py --videos <ranta-videos clone> && python3 books/tools/build_book.py build books/gloam-C1",
  "outputs": {"pdf": "dist/gloam-C1.pdf (cover + 40 panel pages + back, one panel per page)", "epub": "dist/gloam-C1.epub (reflowable, epubcheck VALID)",

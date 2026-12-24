@@ -27,9 +27,9 @@ for l in sorted(labels, key=lambda x: num[x]):
     if v["end"]: ch["ending"] = v["end"]; ch["page_break"] = True
     chapters.append(ch)
 book = {"id": "gloam-H1", "kind": "gamebook", "title": "Survive the Night", "subtitle": "A Gloamrun gamebook. You choose. Rook drives.",
-        "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
+        "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
         "description": "You wake up on the last train in Gloamrun. The Hush is outside. Choose your way to the morning - 42 parts, 5 endings.",
-        "cover": {"image": "art/cover.jpg", "itch_image": "art/itch.jpg", "art_top": 0.2, "itch_art_top": 0.3, "title_color": "#ffe2a8", "focus": [0.5, 0.0]},
+        "cover": {"image": "art/cover_series.jpg", "prebaked": True, "itch_image": "art/itch_series.jpg", "itch_prebaked": True, "title_color": "#ffe2aa"},
         "back": {"title": "Thank you, passenger",
                  "paras": ["You rode the last train with Rook. Did you find all five endings? The best one has the morning in it.",
                            "Rook and the Hush are from the Gloamrun short films by Lanternfold Studio. You can ride the train yourself, too."],

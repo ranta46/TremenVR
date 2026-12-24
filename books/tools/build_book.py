@@ -19,7 +19,7 @@ Input: books/<id>/book.json (paths relative to books/<id>/). Kinds:
              a paras[] item may be {"image", "alt"}: a spot illustration inside the chapter (ranta-E1).
   "gamebook" same as prose; each chapter is a numbered section, choices become internal links.
   "activity" print PDFs (A4 + Letter, 300 dpi, contain-fit with margins). pages[]: {image, title}
-Common: id, title, subtitle, author, lang, description, cover {image, itch_image, wide_image (landscape pages), title_color, fit, focus, prebaked},
+Common: id, title, subtitle, author, lang, description, cover {image, itch_image, wide_image (landscape pages), title_color, fit, focus, prebaked, itch_prebaked},
         back {title, paras[], links[]}, page {w, h} (fixed kinds), spreads (bool, picture/comic).
 Rules enforced: every text is plain ASCII simple English (canon), text never overflows its box (error),
 images exist. Outputs: dist/<id>.pdf, dist/<id>.epub, dist/cover_1600x2560.png, dist/itch_630x500.png,
@@ -215,6 +215,7 @@ def compose_cover(ctx, W, H, itch=False):
     key = "itch_image" if itch and c.get("itch_image") else ("wide_image" if W > H and c.get("wide_image") else "image")
     art = ctx.img(c[key])
     if c.get("prebaked") and not itch: return fit_image(art, W, H, "cover")
+    if itch and c.get("itch_prebaked"): return fit_image(art, W, H, "cover")  # designed itch image (e.g. tools/gloam_covers.py): title already on it
     at = c.get("art_top", 0) if not itch else c.get("itch_art_top", 0)
     if at:  # art fills the lower part; the top band is a soft blurred stretch of the art's top rows (sky) for the title
         y0 = int(H * at); B = 60

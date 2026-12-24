@@ -1,9 +1,9 @@
-{"id": "gloam-F1", "kind": "picture (format F lore/guide book, designed pages)", "version": "1.0.1", "preset": "standard", "date": "2026-12-25",
+{"id": "gloam-F1", "kind": "picture (format F lore/guide book, designed pages)", "version": "1.1.0", "preset": "standard", "date": "2026-12-25",
  "source": ["script.md", "art/make_art.py (all page text + layout + sketches; writes art/p/*.png, art/cover.jpg, art/itch.jpg, book.json)",
             "ranta-videos/gloamrun/films/gloamrun_film{29,30,34,37,42,43,44,46,50,52,53}_9x16.mp4 (frames via ffmpeg, art/frames is gitignored)", "../tools/build_book.py"],
  "build": "python3 books/gloam-F1/art/make_art.py --videos <ranta-videos clone> && python3 books/tools/build_book.py build books/gloam-F1 && python3 books/tools/build_book.py check books/gloam-F1",
  "outputs": {"pdf": "dist/gloam-F1.pdf (24 pages 1400x2000: cover + 22 + back)", "epub": "dist/gloam-F1.epub (fixed layout, page alt text, epubcheck VALID)",
              "covers": "dist/cover_1600x2560.png, dist/itch_630x500.png"},
  "samples": "dist/samples (3 pages, JPEG q88)",
- "upgrade_path": "v1.1: replace the 2 sketch pages (Long Back, First Morning) and add Kesmoor with 3D stills when the PC renders the BOOK STILL REQUESTs (TheHush/film3d/RUNBOOK_3D.md)",
+ "upgrade_path": "v1.2 (1.1.0 = series cover): replace the 2 sketch pages (Long Back, First Morning) and add Kesmoor with 3D stills when the PC renders the BOOK STILL REQUESTs (TheHush/film3d/RUNBOOK_3D.md)",
  "stores": {"itch": "not uploaded", "booth": "not uploaded", "kdp": "not uploaded"}}

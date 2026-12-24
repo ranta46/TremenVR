@@ -144,9 +144,9 @@ def main():
     cov = frame(45, 4.0).crop((0, 380, 1080, 1920)); cov.save(os.path.join(HERE, "cover.jpg"), quality=93)
     frame(52, 12.0).crop((0, 380, 1080, 1240)).save(os.path.join(HERE, "itch.jpg"), quality=93)
     book = {"id": "gloam-C1", "kind": "webtoon", "title": "Gloamrun: Night One",
-            "subtitle": "A webtoon in 3 episodes. Don't blink.", "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
+            "subtitle": "A webtoon in 3 episodes. Don't blink.", "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
             "description": "In Gloamrun the nights last for years. The Hush, a giant with a white face, only moves when the lamp blinks. Rook, the brass conductor of the last train, has to get you home.",
-            "cover": {"image": "art/cover.jpg", "itch_image": "art/itch.jpg", "title_color": "#ffe2aa"},
+            "cover": {"image": "art/cover_series.jpg", "prebaked": True, "itch_image": "art/itch_series.jpg", "itch_prebaked": True, "title_color": "#ffe2aa"},
             "episodes": episodes,
             "back": {"title": "Thank you for riding!", "paras": ["Rook and the Hush star in Gloamrun, a free game and a film series by Lanternfold Studio."],
                      "links": ["Play: ranta46.github.io/TheHush/?s=book-gloam-C1"]}}

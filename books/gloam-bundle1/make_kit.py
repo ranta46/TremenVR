@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BOOKS = os.path.dirname(HERE)
 FONTS = os.path.join(BOOKS, "tools", "fonts")
 DIST = os.path.join(HERE, "dist")
-VERSION = "1.0.1"
+VERSION = "1.1.0"
 PRESET = sys.argv[sys.argv.index("--preset") + 1] if "--preset" in sys.argv else "standard"
 SCALE = {"draft": 0.5, "standard": 1.0, "max": 1.0}[PRESET]
 
@@ -132,9 +132,9 @@ def box_art():
     draw_block(d, (160, y + 45), "A novella, a field guide and a gamebook.\nOne long night with Rook and the Hush.",
                "Poppins-Medium.ttf", 54, W - 320, 150, WHITE, "center")
     covers = {b: cover(b) for b in PAID}
-    paste_card(im, covers["gloam-D1"], 420, 1330, 600, angle=6)
-    paste_card(im, covers["gloam-H1"], 1180, 1330, 600, angle=-6)
-    paste_card(im, covers["gloam-F1"], 800, 1640, 680, angle=0)
+    paste_card(im, covers["gloam-D1"], 420, 1290, 600, angle=6)
+    paste_card(im, covers["gloam-H1"], 1180, 1290, 600, angle=-6)
+    paste_card(im, covers["gloam-F1"], 800, 1790, 640, angle=0)  # below the side cards' titles (series covers: title top-left)
     d = ImageDraw.Draw(im)
     badge(d, 1340, 2250, 160, ["+ FREE", "Night One", "webtoon"], font("Poppins-Bold.ttf", 50))
     d.text((W / 2, 2440), "Lanternfold Studio", font=font("Poppins-Regular.ttf", 50), fill=WHITE, anchor="mm")

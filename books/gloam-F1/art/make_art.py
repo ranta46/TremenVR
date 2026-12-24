@@ -530,11 +530,11 @@ if __name__ == "__main__":
     pages = [{"image": f"art/p/p{i:02d}.png", "box": "none", "alt": a} for i, a in enumerate(alts, 1)]
     book = {"id": "gloam-F1", "kind": "picture", "title": "The Last Train Field Guide",
             "subtitle": "Rook, the Hush, and how to get home",
-            "author": "Lanternfold Studio", "lang": "en", "version": "1.0.0",
+            "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
             "description": "A field guide to Gloamrun, the land of very long nights: Rook the brass conductor, the Hush, "
                            "its one rule, the last train, and the clues nobody has solved yet.",
             "page": {"w": W, "h": H}, "spreads": False,
-            "cover": {"image": "art/cover.jpg", "prebaked": True, "itch_image": "art/itch.jpg", "title_color": "#ffe2aa", "title_pos": "top"},
+            "cover": {"image": "art/cover.jpg", "prebaked": True, "itch_image": "art/itch_series.jpg", "itch_prebaked": True, "title_color": "#ffe2aa"},
             "back": {"title": "Thank you for riding!",
                      "paras": ["Rook and the Hush star in Gloamrun, a free game and a film series by Lanternfold Studio.",
                                "Count its steps. Then come and play."],
