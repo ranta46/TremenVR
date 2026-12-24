@@ -1,0 +1,8 @@
+{"id": "line-ranta-X1", "kind": "LINE sticker set (40 static + main + tab)", "ip": "Ranta", "version": "1.1.0", "preset": "standard", "date": "2026-12-24",
+ "source": ["make_stickers.py (sticker specs = canon states + props + words; v1.1 compact layout)", "TremenVR/ranta/ranta_engine.py (draw_ranta / draw_hoshi - the only Ranta geometry)", "source/build_log.json (layout chosen per sticker)"],
+ "build": "python3 make_stickers.py --preset standard && python3 sheet.py check && python3 sheet.py dark && python3 qa.py",
+ "presets": {"draft": "store PNGs only (layout checks)", "standard": "370x320 store PNGs + masters/standard 740x640 (2x)", "max": "masters/max = native working-canvas crop (~1400 px tall, lossless) for print, a larger future LINE spec or an animated set"},
+ "outputs": ["stickers/01-40.png 370x320", "main.png 240x240", "tab.png 96x74", "masters/<preset>/NN.png"],
+ "qa": {"metric": "qa.py: Ranta glass-body height / sticker height", "v1.0.0": 0.249, "v1.1.0": 0.289},
+ "changelog": "CHANGELOG.md",
+ "stores": {"line": "not uploaded (owner, launch day)"}}

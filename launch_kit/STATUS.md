@@ -13,7 +13,7 @@
 | Book: Plink and the Quiet Drum (picture book, 16 p) | Plink | itch (first), KDP, BOOTH | TremenVR/books/plink-A1/dist | launch_kit/itch/plink-A1_STORE.md | itch minimum $2.99 | yes (2026-12-24) |
 | Book: Survive the Night (gamebook, 42 parts, 5 endings, 47 p) | Gloamrun | itch (first), KDP, BOOTH | TremenVR/books/gloam-H1/dist | launch_kit/itch/gloam-H1_STORE.md | itch free + suggested $3.99 | yes (2026-12-24) |
 | Books (8 formats) | all | itch, BOOTH, KDP | TremenVR/books/<id>/dist | STORE.md | PRICING.md | building |
-| LINE stickers: Ranta (40 + main + tab) | Ranta | LINE | TremenVR/goods/line/ranta | launch_kit/line/ranta_STORE.md | 120 JPY (door) | yes (2026-12-24) |
+| LINE stickers: Ranta v1.1.0 (40 + main + tab; Ranta bigger, 3 repeats replaced, presets/masters/CHANGELOG) | Ranta | LINE | TremenVR/goods/line/ranta | launch_kit/line/ranta_STORE.md | 120 JPY (door) | yes (2026-12-24, v1.1.0) |
 | LINE stickers: Plink (40 + main + tab) | Plink | LINE | TremenVR/goods/line/plink | launch_kit/line/plink_STORE.md | 120 JPY (door) | yes (2026-12-24) |
 | LINE stickers: Gloamrun "Rook & the Hush" (40 + main + tab, white die-cut border for dark themes) | Gloamrun | LINE | TremenVR/goods/line/gloamrun | launch_kit/line/gloamrun_STORE.md | 120 JPY (door) | yes (2026-12-24) |
 | POD designs: Ranta / Plink / Gloamrun (each: 2 T-shirts 4500x5400, A5 sticker sheet + cut, 12 die-cut stickers, acrylic stand + base) | all | SUZURI, BOOTH (pixivFACTORY) | TremenVR/goods/pod/<ip> | launch_kit/suzuri/, launch_kit/booth/ <ip>_POD_STORE.md | creator margin: stickers +100 JPY (door), tee +700-800, sheet +300, acrylic +500 | yes (2026-12-24) |

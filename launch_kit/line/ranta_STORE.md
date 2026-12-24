@@ -1,9 +1,9 @@
 # LINE sticker set "Ranta" (X1) - store kit
 Status: READY (assets only; the OWNER uploads on launch day, see launch_kit/README.md B2). Nothing is uploaded, no account was made.
 Files: stickers/01.png-40.png (370x320, transparent PNG, 10 px margin, < 1 MB each), main.png 240x240, tab.png 96x74.
-Check: contact_sheet_check.jpg (transparency grid) + contact_sheet_dark.jpg (dark chat theme). Rebuild: `python3 make_stickers.py && python3 sheet.py check`.
+Check: contact_sheet_check.jpg (transparency grid) + contact_sheet_dark.jpg (dark chat theme). Rebuild: `python3 make_stickers.py --preset standard && python3 sheet.py check && python3 sheet.py dark && python3 qa.py`. Version: see product.json / CHANGELOG.md (v1.1.0: bigger Ranta, 3 new stickers).
 Upload zip on launch day: `mkdir up && cp stickers/*.png main.png tab.png up/ && cd up && zip ../ranta_line.zip *.png` (LINE wants 01.png..40.png + main.png + tab.png in one zip).
-Canon: Ranta drawn only by ranta_engine.draw_ranta (no geometry change, sc 1.25, silent: words are short sticker labels, not speech), simple English only (check_english), the studio paper lantern hides in #17, THE SHARE spark in #16, "Glow on." in #17.
+Canon: Ranta drawn only by ranta_engine.draw_ranta (no geometry change, sc 1.25, silent: words are short sticker labels, not speech), simple English only (check_english), the studio paper lantern hides in #17, THE SHARE spark in #16 and #39, "Glow on." in #17.
 Re-check the LINE Creators Market guidelines on launch day (sizes, banned content, price list).
 
 ## Title (max 40 chars)
@@ -37,7 +37,7 @@ lantern, cute, shy, light, warm, kind, greeting, thanks, good night, cozy, winte
 - 09 oh_no: Oh no!
 - 10 wow: Wow!
 - 11 question: ?
-- 12 dots: (no text)
+- 12 please: Please?
 - 13 hmm: Hmm
 - 14 cry: Sad...
 - 15 shy: Hehe
@@ -62,9 +62,9 @@ lantern, cute, shy, light, warm, kind, greeting, thanks, good night, cozy, winte
 - 34 no: No...
 - 35 haha: Haha!
 - 36 miss_you: Miss you
-- 37 sleepy: (no text)
+- 37 good_job: Good job!
 - 38 shocked: !!
-- 39 cozy: (no text)
+- 39 take_care: Take care
 - 40 bye: Bye!
 
 ## 日本語ストアテキスト（X7 仕上げ）

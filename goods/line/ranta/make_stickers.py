@@ -152,6 +152,8 @@ def speed_lines(d, x0, x1, ys, w=12):
     for y in ys: d.line((x0, y, x1, y), fill=INK + (255,), width=w)
 
 def text(img, s, x, y, size, col=ORANGE, rot=0, anchor="mm"):
+    """v1.1: draws the word on its own full-canvas layer and returns it (compose() moves it as one item)"""
+    img = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
     E.check_english(s)
     f = fnt(size); sw = max(6, size // 9)
     tmp = Image.new("RGBA", (int(size * len(s) * 1.0 + 200), int(size * 2.2)), (0, 0, 0, 0)); td = ImageDraw.Draw(tmp)
@@ -162,6 +164,7 @@ def text(img, s, x, y, size, col=ORANGE, rot=0, anchor="mm"):
     elif x <= 500: px = 675 - bb[2]
     else: px = x - (bb[0] + bb[2]) / 2
     E.paste(img, tmp, px, y - (bb[1] + bb[3]) / 2)
+    return img
 
 # ------------------------------------------------------------------ sticker specs
 R = lambda **kw: E.ranta(**{"x": FX, "y": FY, **kw})
@@ -193,7 +196,8 @@ SPECS = [
  S("wow", R(mouth="o", flame=1.8, looky=-0.3), front=lambda d, i: (sparkle(d, 480, 560, 70), sparkle(d, 1220, 500, 55), sparkle(d, 1230, 760, 35)),
    words=[W("Wow!", 1350, 1020, 260, GOLD, 8)]),
  S("question", R(mouth="line", lookx=0.3, looky=-0.5, lean=0.12), words=[W("?", 1220, 720, 380, BLUE, 12)]),
- S("dots", R(mouth="line", lookx=-0.2), front=lambda d, i: [d.ellipse((x - 40, 560, x + 40, 640), fill=(200, 190, 230, 255), outline=INK + (255,), width=14) for x in (650, 850, 1050)]),
+ S("please", R(mouth="smile", looky=-0.7, lean=0.2, flame=0.9, squash=0.97), front=lambda d, i: (sparkle(d, 1130, 640, 45), sparkle(d, 560, 700, 35)),
+   words=[W("Please?", 850, 1440, 190, PINK, 0)]),       # v1.1: replaces "dots" (too close to "Hmm"/"?")
  S("hmm", R(mouth="line", lookx=-0.8, looky=-0.4, lean=-0.1), front=lambda d, i: (d.ellipse((430, 700, 470, 740), fill=(255, 255, 255, 255), outline=INK + (255,), width=8), d.ellipse((350, 590, 420, 660), fill=(255, 255, 255, 255), outline=INK + (255,), width=10)),
    words=[W("Hmm", 1330, 820, 210, (170, 140, 220), 0)]),
  S("cry", R(mouth="sad", sad=1.0, flame=0.6, blink=1.0), front=lambda d, i: (drop(d, 720, 1130, 48), drop(d, 980, 1130, 48), drop(d, 650, 1260, 38), drop(d, 1050, 1260, 38)),
@@ -244,10 +248,14 @@ SPECS = [
    back=lambda img, d: E.draw_hoshi(img, 0, dict(x=410, y=560, R=90, lit=0.6, eyes=0.0, rot=0.2)),
    front=lambda d, i: heart(d, 1200, 700, 75, PINK, .25),
    words=[W("Miss you", 850, 1440, 180, PINK, 0)]),
- S("sleepy", R(mouth="o", blink=0.85, flame=0.45, squash=0.96, lean=-0.1), front=lambda d, i: zzz(d, 1120, 760, 120), words=[]),
- S("shocked", R(mouth="o", flame=1.8, squash=0.84, lean=-0.25, y=FY - 60), front=lambda d, i: (lines_burst(d, FX - 40, FY - 470, 400, 500, n=8, a0=190, a1=350, w=16), drop(d, 1100, 860, 50)),
+ S("good_job", R(mouth="grin", flame=1.35, lookx=-0.5, looky=-0.3, lean=-0.1),         # v1.1: replaces "sleepy" (same as "Good night")
+   back=lambda img, d: E.draw_hoshi(img, 0, dict(x=470, y=900, R=120, lit=1.0, eyes=1.0, rot=-0.1)),
+   front=lambda d, i: (sparkle(d, 1180, 700, 50), sparkle(d, 330, 720, 35)),
+   words=[W("Good job!", 850, 1440, 190, GOLD, 0)]),
+ S("shocked", R(mouth="o", flame=1.8, squash=0.84, lean=-0.25, y=FY - 60), front=lambda d, i: (lines_burst(d, FX - 40, FY - 470, 400, 500, n=8, a0=190, a1=350, w=16), drop(d, 640, 880, 50)),
    words=[W("!!", 1340, 820, 300, (240, 90, 90), 10)]),
- S("cozy", R(mouth="smile", blink=1.0, flame=1.0, x=FX - 220), front=lambda d, i: (mug(d, 1250, FY, 210, True, "smile"), heart(d, 1300, 620, 50, PINK, .2)), words=[]),
+ S("take_care", R(mouth="smile", flame=0.75, lean=0.18, lookx=0.6, looky=-0.3), front=lambda d, i: (spark(d, 1150, 720, 60), sparkle(d, 1250, 560, 30)),   # v1.1: replaces "cozy" (same mug as "Tea time"); THE SHARE spark
+   words=[W("Take care", 850, 1440, 180, ORANGE, 0)]),
  S("bye", R(mouth="grin", lean=0.35, lookx=0.4, blink=0.0), front=lambda d, i: (lines_burst(d, FX + 320, FY - 760, 70, 150, n=3, a0=280, a1=350, w=16), sparkle(d, 470, 660, 45)),
    words=[W("Bye!", 470, 900, 260, ORANGE, -8)]),
 ]
@@ -267,32 +275,148 @@ def fit(img, w, h, margin):
     out = Image.new("RGBA", (w, h), (0, 0, 0, 0)); out.alpha_composite(im, ((w - im.width) // 2, (h - im.height) // 2))
     return out
 
-def render(sp):
-    img = Image.new("RGBA", (CW, CH), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
-    if sp["back"]: sp["back"](img, d)
-    E.draw_ranta(img, sp["t"], sp["st"], shadow=False)
-    d = ImageDraw.Draw(img)
-    if sp["front"]: sp["front"](d, img)
-    for w in sp["words"]: text(img, *w)
+# ------------------------------------------------------------------ v1.1 compact layout
+# v1.0 left wide empty gaps (props far left, words far right), so Ranta was only ~45% of the sticker height.
+# compose() keeps every element and the same art, but: each prop / word is an item; items are pulled toward Ranta
+# until they almost touch (never over his body), and side words may move under/over him when that makes him bigger.
+CLEAR = 34          # min gap (working px) between an item and Ranta / other items
+TUCK = 70           # px of Ranta's feet a word under him may cover
+HERO = 1.32         # detached props / words are drawn 1/HERO smaller, so Ranta reads ~HERO x bigger in the sticker
+def _shrink(it, k):
+    h, w = it["m"].shape; nw, nh = max(1, round(w / k)), max(1, round(h / k))
+    im = it["im"].convert("RGBa").resize((nw, nh), Image.LANCZOS).convert("RGBA")
+    return dict(im=im, x=it["x"] + (w - nw) / 2, y=it["y"] + (h - nh) / 2, m=np.array(im.getchannel("A")) > 8)
+def _detached(it, rb):
+    h, w = it["m"].shape
+    return it["x"] > rb[2] or it["x"] + w < rb[0] or it["y"] > rb[3] or it["y"] + h < rb[1]
+def _items(layer, group=26):
+    a = np.array(layer.getchannel("A")) > 8
+    if not a.any(): return []
+    lab, n = ndimage.label(ndimage.binary_dilation(a, iterations=group))
+    out = []
+    for k, sl in enumerate(ndimage.find_objects(lab), 1):
+        m = (lab[sl] == k) & a[sl]
+        crop = layer.crop((sl[1].start, sl[0].start, sl[1].stop, sl[0].stop))
+        al = np.array(crop.getchannel("A")); al[~m] = 0; crop.putalpha(Image.fromarray(al))
+        out.append(dict(im=crop, x=sl[1].start, y=sl[0].start, m=m))
+    return out
+
+def _hits(occ, it, dx, dy, pad):
+    h, w = it["m"].shape; x, y = int(it["x"] + dx), int(it["y"] + dy)
+    if x - pad < 0 or y - pad < 0 or x + w + pad > occ.shape[1] or y + h + pad > occ.shape[0]: return True
+    win = occ[y - pad:y + h + pad, x - pad:x + w + pad]
+    m = np.pad(it["m"], pad)
+    m = ndimage.binary_dilation(m, iterations=pad) if pad else m
+    return bool((win & m).any())
+
+def _stamp(occ, it):
+    h, w = it["m"].shape; x, y = int(it["x"]), int(it["y"]); occ[y:y + h, x:x + w] |= it["m"]
+
+def _bbox_union(boxes):
+    return (min(b[0] for b in boxes), min(b[1] for b in boxes), max(b[2] for b in boxes), max(b[3] for b in boxes))
+
+def _layout(rl, backs, fronts, words, word_mode):
+    """returns (placed items, union bbox). word_mode: 'orig' | 'below' | 'above'"""
+    ra = np.array(rl.getchannel("A")) > 8; rb = rl.getbbox(); rcx = (rb[0] + rb[2]) / 2
+    ra_w = ra.copy(); ra_w[rb[3] - TUCK:, :] = False     # words below him may tuck over his little feet (sticker style)
+    occ = np.zeros_like(ra); placed = []
+    words = [dict(w) for w in words]
+    if word_mode in ("below", "above") and words:
+        tot = sum(w["m"].shape[0] for w in words) + 10 * (len(words) - 1)
+        y = rb[3] + CLEAR if word_mode == "below" else rb[1] - CLEAR - tot
+        for w in words:
+            w["x"] = rcx - w["m"].shape[1] / 2; w["y"] = y; w["fixed"] = True; y += w["m"].shape[0] + 10
+    items = [("b", it) for it in backs] + [("f", it) for it in fronts] + [("w", it) for it in words]
+    def dist(it):
+        h, w = it["m"].shape; x0, y0 = it["x"], it["y"]
+        dx = rb[0] - (x0 + w) if x0 + w < rb[0] else (x0 - rb[2] if x0 > rb[2] else 0)
+        dy = rb[1] - (y0 + h) if y0 + h < rb[1] else (y0 - rb[3] if y0 > rb[3] else 0)
+        return dx, dy, x0 + w < rb[0], y0 + h < rb[1]
+    items.sort(key=lambda t: sum(abs(v) for v in dist(t[1])[:2]))
+    for kind, it in items:
+        it = dict(it)
+        dx, dy, left, up = dist(it)
+        if (dx == 0 and dy == 0) or it.get("fixed"):
+            if it.get("fixed") and _hits(occ, it, 0, 0, CLEAR // 2):
+                pass                                   # words stack: keep, minimal overlap accepted only with props (checked below)
+            placed.append((kind, it)); _stamp(occ, it); continue
+        mx = dx if left else -dx; my = dy if up else -dy
+        best = (0, 0); body = ra_w if kind == "w" else ra
+        if kind == "w" and not up and dy > 0: my = -(dy + TUCK)      # allow the tuck
+        for k in np.linspace(1.0, 0.0, 21):
+            if not _hits(occ, it, mx * k, my * k, CLEAR // 2) and not _hits(body, it, mx * k, my * k, CLEAR):
+                best = (mx * k, my * k); break
+        it["x"] += best[0]; it["y"] += best[1]
+        placed.append((kind, it)); _stamp(occ, it)
+    boxes = [rb] + [(it["x"], it["y"], it["x"] + it["m"].shape[1], it["y"] + it["m"].shape[0]) for _, it in placed]
+    return placed, _bbox_union(boxes)
+
+def render(sp, compact=True):
+    bl = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
+    if sp["back"]: sp["back"](bl, ImageDraw.Draw(bl))
+    rl = Image.new("RGBA", (CW, CH), (0, 0, 0, 0)); E.draw_ranta(rl, sp["t"], sp["st"], shadow=False)
+    fl = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
+    if sp["front"]: sp["front"](ImageDraw.Draw(fl), fl)
+    wls = [text(None, *w) for w in sp["words"]]
+    if not compact or sp.get("crop_bottom"):
+        img = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
+        for l in [bl, rl, fl] + wls: img.alpha_composite(l)
+    else:
+        backs, fronts = _items(bl), _items(fl)
+        words = [it for l in wls for it in _items(l, group=60)]
+        P = 700                                              # roomy canvas: items may move above/below the v1.0 frame
+        big_rl = Image.new("RGBA", (CW + 2 * P, CH + 2 * P), (0, 0, 0, 0)); big_rl.alpha_composite(rl, (P, P)); rl = big_rl
+        for it in backs + fronts + words: it["x"] += P; it["y"] += P
+        rb = rl.getbbox(); rh = rb[3] - rb[1]
+        hero = sp.get("hero", HERO)
+        backs = [_shrink(i, hero) if _detached(i, rb) else i for i in backs]
+        fronts = [_shrink(i, hero) if _detached(i, rb) else i for i in fronts]
+        words = [_shrink(i, hero) for i in words]          # words never sit on Ranta, always scale
+        modes = ["orig"]
+        side = [w for w in words if w["x"] >= rb[2] - 5 or w["x"] + w["m"].shape[1] <= rb[0] + 5]
+        if side: modes += ["below", "above"]
+        best = None
+        for mode in modes:
+            placed, bb = _layout(rl, backs, fronts, words, mode)
+            W_, H_ = bb[2] - bb[0], bb[3] - bb[1]
+            score = rh * min(350 / W_, 300 / H_)                     # Ranta's height in the store PNG
+            if mode != "orig": score /= 1.12                         # keep v1.0 composition unless clearly bigger
+            if best is None or score > best[0]: best = (score, placed, mode)
+        sp["_mode"] = best[2]
+        img = Image.new("RGBA", rl.size, (0, 0, 0, 0))
+        for kind, it in best[1]:
+            if kind == "b": img.alpha_composite(it["im"], (int(it["x"]), int(it["y"])))
+        img.alpha_composite(rl)
+        for kind, it in best[1]:
+            if kind != "b": img.alpha_composite(it["im"], (int(it["x"]), int(it["y"])))
     if sp.get("crop_bottom"):
         img = img.crop((0, 0, CW, sp["crop_bottom"]))
-        a = np.array(img.getchannel("A"))
-        # peek: flat "edge" line where he pops up from below
         dd = ImageDraw.Draw(img); bb = img.getbbox()
         ext = sp.get("bar", 160)
         dd.rounded_rectangle((bb[0] - ext, img.height - 34, bb[2] + ext, img.height - 2), radius=14, fill=(120, 78, 58, 255), outline=INK + (255,), width=8)
     return outline(img)
 
+PRESETS = {"draft": dict(compact=True, masters=None), "standard": dict(compact=True, masters=2), "max": dict(compact=True, masters="native")}
+
 if __name__ == "__main__":
-    os.makedirs(OUT, exist_ok=True)
-    ids = [int(a) for a in sys.argv[1:]] or list(range(1, len(SPECS) + 1))
+    import argparse, json
+    ap = argparse.ArgumentParser(); ap.add_argument("ids", nargs="*", type=int); ap.add_argument("--preset", default="standard", choices=PRESETS)
+    ap.add_argument("--v10", action="store_true", help="v1.0 layout (no compaction) for side-by-side checks")
+    a = ap.parse_args(); pr = PRESETS[a.preset]
+    out = OUT if not a.v10 else os.path.join(HERE, "_v10"); os.makedirs(out, exist_ok=True)
+    ids = a.ids or list(range(1, len(SPECS) + 1)); log = {}
     for i in ids:
-        sp = SPECS[i - 1]; big = render(sp)
-        fit(big, 370, 320, 10).save(os.path.join(OUT, f"{i:02d}.png"), optimize=True)
-        print(i, sp["name"])
-    if not sys.argv[1:]:
+        sp = SPECS[i - 1]; big = render(sp, compact=pr["compact"] and not a.v10)
+        bb = big.getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox(); crop = big.crop(bb)
+        fit(big, 370, 320, 10).save(os.path.join(out, f"{i:02d}.png"), optimize=True)
+        if pr["masters"] and not a.v10:
+            md = os.path.join(HERE, "masters", a.preset); os.makedirs(md, exist_ok=True)
+            (fit(big, 740, 640, 20) if pr["masters"] == 2 else crop).save(os.path.join(md, f"{i:02d}.png"), optimize=True)
+        log[i] = sp.get("_mode", "-"); print(i, sp["name"], log[i])
+    if not a.ids and not a.v10:
         main = S("main", R(mouth="grin", flame=1.3, glassb=1.05), front=lambda d, i: (sparkle(d, 640, 720, 55), sparkle(d, 1070, 650, 42)))
         fit(render(main), 240, 240, 8).save(os.path.join(HERE, "main.png"), optimize=True)
         tab = S("tab", R(mouth="smile", flame=1.1), crop_bottom=1190); tab["bar"] = 10
         fit(render(tab), 96, 74, 2).save(os.path.join(HERE, "tab.png"), optimize=True)
+        json.dump({"preset": a.preset, "word_layout": log}, open(os.path.join(HERE, "source", "build_log.json"), "w"), indent=1)
         print("main.png tab.png")
