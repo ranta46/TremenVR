@@ -22,6 +22,8 @@ ORDER = [
     ('plink-G1', 'Plink'), ('plink-A1', 'Plink'), ('plink-B1', 'Plink'),
     ('gloam-C1', 'Gloamrun'), ('gloam-H1', 'Gloamrun'), ('gloam-F1', 'Gloamrun'), ('gloam-D1', 'Gloamrun'),
 ]
+# Bundles (no new itch project: itch Sales & bundles, rate 0 % + bundle price) - set up after their books are live.
+BUNDLES = ['gloam-bundle1']
 CLASS = {'A': 'Book', 'B': 'Comic', 'C': 'Comic', 'D': 'Book', 'E': 'Book', 'F': 'Book', 'G': 'Book', 'H': 'Book'}
 FORMAT = {'A': 'picture book', 'B': '4-panel comics', 'C': 'webtoon', 'D': 'illustrated novella',
           'E': 'short stories', 'F': 'lore / field guide', 'G': 'printable activity book', 'H': 'gamebook'}
@@ -133,7 +135,11 @@ def write_md(books):
     L.append('## After all books are up (~10 min)')
     L.append('1. Make 3 itch collections: "Ranta books", "Plink books", "Gloamrun books" (each book page -> Add to collection).')
     L.append('2. Tell Claude the 10 URLs (or fill launch_kit/LINKS.md). Claude then adds "More books" links to every description, posts the free samples plan, and starts books/RESULTS.md.')
-    L.append('3. Do not change prices for 14 days (the test needs 14 days live + 300 views per book - FORMATS.md).')
+    for b in BUNDLES:
+        st = open(os.path.join(BOOKS, b, 'STORE.md'), encoding='utf-8').read()
+        title = field(st, r'^- Title: (.+)$') if field(st, r'^- Title: (.+)$') else b
+        L.append('3. Bundle %s "%s": Dashboard -> "Sales & bundles" -> new sale, rate 0 %%, bundle price + steps in books/%s/STORE.md ("How to set it up"). Add dist/start_here.pdf as a bonus file on its 3 book pages.' % (b, title, b))
+    L.append('4. Do not change prices for 14 days (the test needs 14 days live + 300 views per book - FORMATS.md).')
     L.append('')
     L.append('## 日本語まとめ（オーナー用）')
     L.append('- itch.io の「Create new project」で1冊ずつ作成。種類は Downloadable、分類は Book か Comic、AI利用の申告は「はい（文章・画像ともAIの助けで制作）」。')
@@ -141,6 +147,7 @@ def write_md(books):
     L.append('- 順番（各IPの無料の本が先。ランタは冬の本なので最初に）:')
     for i, d in enumerate(books, 1):
         L.append('  %d. %s（%s）- %s' % (i, d['title_ja'] or d['title'], FORMAT_JA[d['fmt']], price_ja(d)))
+    L.append('- 全部そろったら: ゴーラムランの有料2冊セット（$6.99）を「Sales & bundles」で作成（割引率0%＋セット価格、手順は books/gloam-bundle1/STORE.md）。')
     L.append('- 1冊 約10分、全部で1.5〜2時間。公開したらURLを launch_kit/LINKS.md に書くか Claude に伝えてください。14日間は値段を変えないこと。')
     L.append('')
     with open(os.path.join(KIT, 'itch', 'BOOKS_UPLOAD.md'), 'w', encoding='utf-8') as f:
@@ -201,7 +208,7 @@ def main():
         d['ip'] = ip
         books.append(d)
     have = sorted(b for b in os.listdir(BOOKS) if os.path.exists(os.path.join(BOOKS, b, 'STORE.md')))
-    missing = set(have) - {b for b, _ in ORDER}
+    missing = set(have) - {b for b, _ in ORDER} - set(BUNDLES)
     if missing:
         sys.exit('finished books not in ORDER: %s' % ', '.join(sorted(missing)))
     write_md(books)

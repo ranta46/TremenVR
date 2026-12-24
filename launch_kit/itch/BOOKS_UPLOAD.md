@@ -136,7 +136,8 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 ## After all books are up (~10 min)
 1. Make 3 itch collections: "Ranta books", "Plink books", "Gloamrun books" (each book page -> Add to collection).
 2. Tell Claude the 10 URLs (or fill launch_kit/LINKS.md). Claude then adds "More books" links to every description, posts the free samples plan, and starts books/RESULTS.md.
-3. Do not change prices for 14 days (the test needs 14 days live + 300 views per book - FORMATS.md).
+3. Bundle gloam-bundle1 "Gloamrun: The Last Train Collection": Dashboard -> "Sales & bundles" -> new sale, rate 0 %, bundle price + steps in books/gloam-bundle1/STORE.md ("How to set it up"). Add dist/start_here.pdf as a bonus file on its 3 book pages.
+4. Do not change prices for 14 days (the test needs 14 days live + 300 views per book - FORMATS.md).
 
 ## 日本語まとめ（オーナー用）
 - itch.io の「Create new project」で1冊ずつ作成。種類は Downloadable、分類は Book か Comic、AI利用の申告は「はい（文章・画像ともAIの助けで制作）」。
@@ -152,4 +153,5 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
   8. サバイブ・ザ・ナイト（ゲームブック）- 無料＋おすすめ $3.99（$0 or donate）
   9. ラスト・トレイン フィールドガイド（設定資料集）- 最低 $4.99（Paid）
   10. ホールド・ザ・バー（小説）- 最低 $3.99（Paid）
+- 全部そろったら: ゴーラムランの有料2冊セット（$6.99）を「Sales & bundles」で作成（割引率0%＋セット価格、手順は books/gloam-bundle1/STORE.md）。
 - 1冊 約10分、全部で1.5〜2時間。公開したらURLを launch_kit/LINKS.md に書くか Claude に伝えてください。14日間は値段を変えないこと。

@@ -14,6 +14,7 @@
 | Book: Plink and the Quiet Drum (picture book, 16 p) | Plink | itch (first), KDP, BOOTH | TremenVR/books/plink-A1/dist | launch_kit/itch/plink-A1_STORE.md | itch minimum $2.99 | yes (2026-12-24) |
 | Book: Survive the Night (gamebook, 42 parts, 5 endings, 47 p) | Gloamrun | itch (first), KDP, BOOTH | TremenVR/books/gloam-H1/dist | launch_kit/itch/gloam-H1_STORE.md | itch free + suggested $3.99 | yes (2026-12-24) |
 | Book: Hold the Bar (illustrated novella, 9 chapters, 8,100 words, 49 p) | Gloamrun | itch (first), KDP, BOOTH | TremenVR/books/gloam-D1/dist | launch_kit/itch/gloam-D1_STORE.md | itch minimum $3.99 | yes (2026-12-24) |
+| Bundle: Gloamrun: The Last Train Collection (D1+F1+H1 + free C1; box art, Start Here bonus, BOOTH/Gumroad zip) | Gloamrun | itch Sales & bundles, BOOTH, Gumroad | TremenVR/books/gloam-bundle1/dist | launch_kit/itch/gloam-bundle1_STORE.md | itch 2 paid books $6.99; zip $7.99 / 1,200 JPY | yes (2026-12-25) |
 | Books (8 formats) | all | itch, BOOTH, KDP | TremenVR/books/<id>/dist | STORE.md | PRICING.md | building |
 | LINE stickers: Ranta v1.1.0 (40 + main + tab; Ranta bigger, 3 repeats replaced, presets/masters/CHANGELOG) | Ranta | LINE | TremenVR/goods/line/ranta | launch_kit/line/ranta_STORE.md | 120 JPY (door) | yes (2026-12-24, v1.1.0) |
 | LINE stickers: Plink v1.1.0 (40 + main + tab; Plink bigger, 2 repeats replaced (Oops!/Whoa...), presets/masters/CHANGELOG/qa) | Plink | LINE | TremenVR/goods/line/plink | launch_kit/line/plink_STORE.md | 120 JPY (door) | yes (2026-12-24, v1.1.0) |

@@ -1,0 +1,9 @@
+{"id": "gloam-bundle1", "kind": "bundle kit (PRICING ladder: 3-book bundle)", "version": "1.0.0", "preset": "standard", "date": "2026-12-25",
+ "contains": ["gloam-D1", "gloam-F1", "gloam-H1"], "door": "gloam-C1",
+ "source": ["make_kit.py (all text + layout; reads each book's dist/cover_1600x2560.png, pdf, epub)", "../tools/fonts"],
+ "build": "python3 books/gloam-bundle1/make_kit.py [--preset draft|standard|max] [--no-zip]  (re-run after any of the 4 books changes version)",
+ "outputs": {"covers": "dist/cover_1600x2560.png, dist/itch_630x500.png, dist/social_1200x630.png", "bonus": "dist/start_here.pdf (2 pages 1400x2000)",
+             "zip": "dist/gloamrun_last_train_collection_v1.0.0.zip (BOOTH/Gumroad)"},
+ "samples": "dist/samples (3 images, JPEG q88)",
+ "upgrade_path": "when gloam-F1/D1 v1.1 ship (3D stills), rebuild: covers and zip pick them up; bump to 1.1.0. Night Two (C2) joins as the next door.",
+ "stores": {"itch": "not set up", "booth": "not uploaded", "gumroad": "not uploaded"}}
