@@ -37,6 +37,7 @@ FAILURE
 6. **Angry Birds** - 14+ games by 2013, spin-offs, merch and movies diluted the brand; aggressive microtransactions/pay-to-win; little innovation (YourStory, Medium, Philox).
    -> ONE game per IP, deepen it; never pay-to-win; fair monetization; protect the character's charm.
 
+## Launch kit: when a milestone makes a game more sellable, update launch_kit/STATUS.md and keep its store texts in launch_kit/<store>/.
 ## Money: read UNIT_ECONOMICS.md (offer ladder, shared monetization events, fake-door intent tests, ad-spend checklist). Every game must implement it.
 
 ## Common blueprint for every character game
