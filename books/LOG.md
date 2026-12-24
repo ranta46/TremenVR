@@ -1,0 +1,2 @@
+# Books log (one line per run)
+- 2026-12-24 book task: PLAN step 1 DONE - books/tools/build_book.py (picture/comic fixed-layout EPUB3 with spreads + PDF, webtoon 800px strips + 800x1280 slices, prose/gamebook reflowable EPUB + 6x9 PDF with internal links and reachability check, activity A4+Letter 300dpi PDFs, covers 1600x2560 + itch 630x500, check = contact sheets + epubcheck). Demo: 4/4 EPUBs valid. Ranta smoke test OK; lessons in tools/README.md. Next: ranta-A1 (story first, then ranta_still.py hi-res stills).

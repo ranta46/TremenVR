@@ -1,5 +1,5 @@
 # Book production order (slow and steady; one step per run)
-1. Tooling: books/tools/build_book.py - builds fixed-layout EPUB3 (spreads), reflowable EPUB3, PDF and vertical webtoon strips from books/<id>/book.json + images. Validate EPUBs with epubcheck (Java) if installable, else structural checks.
+1. DONE 2026-12-24 (see tools/README.md) Tooling: books/tools/build_book.py - builds fixed-layout EPUB3 (spreads), reflowable EPUB3, PDF and vertical webtoon strips from books/<id>/book.json + images. Validate EPUBs with epubcheck (Java) if installable, else structural checks.
 2. ranta-A1  Picture book "Ranta and the Cold Little Mug" style: cold winter friend story (our best-performing topic).
 3. plink-B1  "Plink! Pop Comics" 4-panel gags (16 strips).
 4. gloam-C1  "Gloamrun: Night One" webtoon episodes 1-3 from film stills.
