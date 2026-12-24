@@ -1,0 +1,111 @@
+{
+ "preset": "draft",
+ "version": "1.1.0",
+ "dpi": 150,
+ "stickers": {
+  "all_aboard": {
+   "px": [
+    386,
+    260
+   ],
+   "dpi": 150,
+   "art_share": 0.561
+  },
+  "shh": {
+   "px": [
+    386,
+    323
+   ],
+   "dpi": 150,
+   "art_share": 0.634
+  },
+  "too_slow": {
+   "px": [
+    386,
+    261
+   ],
+   "dpi": 150,
+   "art_share": 0.534
+  },
+  "not_a_word": {
+   "px": [
+    386,
+    296
+   ],
+   "dpi": 150,
+   "art_share": 0.549
+  },
+  "this_way": {
+   "px": [
+    386,
+    232
+   ],
+   "dpi": 150,
+   "art_share": 0.487
+  },
+  "hush_shh": {
+   "px": [
+    345,
+    376
+   ],
+   "dpi": 150,
+   "art_share": 0.824
+  },
+  "we_made_it": {
+   "px": [
+    386,
+    208
+   ],
+   "dpi": 150,
+   "art_share": 0.465
+  },
+  "lights_on": {
+   "px": [
+    386,
+    217
+   ],
+   "dpi": 150,
+   "art_share": 0.469
+  },
+  "long_back": {
+   "px": [
+    384,
+    199
+   ],
+   "dpi": 150,
+   "art_share": 0.575
+  },
+  "hush_point": {
+   "px": [
+    381,
+    350
+   ],
+   "dpi": 150,
+   "art_share": 0.801
+  },
+  "eek": {
+   "px": [
+    386,
+    351
+   ],
+   "dpi": 150,
+   "art_share": 0.62
+  },
+  "goodnight": {
+   "px": [
+    386,
+    254
+   ],
+   "dpi": 150,
+   "art_share": 0.53
+  }
+ },
+ "sheet": {
+  "px": [
+   874,
+   1240
+  ],
+  "dpi": 150,
+  "sticker_px": 272
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "pod-gloamrun-X3",
+ "kind": "POD goods: T-shirt light + dark (4500x5400), 12 die-cut stickers, A5 kiss-cut sheet, acrylic stand + base",
+ "ip": "Gloamrun: Rook & the Hush",
+ "version": "1.1.0",
+ "preset": "standard + max",
+ "date": "2026-12-24",
+ "source": [
+  "make_pod.py (Rook/Hush/Long Back = TheHush/film_kit/gloamrun_engine.py; needs TheHush cloned next to TremenVR)",
+  "../podlib.py (die-cut contour, print_safe, sheet packing, acrylic kit, presets)",
+  "source/build_log_<preset>.json"
+ ],
+ "build": "cd goods/pod && python3 build.py --all   (or: python3 build.py --preset draft|standard|max gloamrun)",
+ "presets": {
+  "draft": "150 dpi layout check -> masters/draft (git-ignored)",
+  "standard": "store files in this folder (300 dpi; acrylic 600 dpi) = lossless standard masters",
+  "max": "masters/max: die-cuts + A5 sheet at up to 600 dpi, never above the art's native resolution"
+ },
+ "outputs": [
+  "tshirt_4500x5400.png",
+  "tshirt_dark_4500x5400.png",
+  "stickers/die_<name>.png + _cut.png (12)",
+  "sticker_sheet_A5.png + _cut.png",
+  "acrylic_stand_art/_white/_cut.png + acrylic_base(_cut).png",
+  "check_pod.jpg",
+  "masters/max/"
+ ],
+ "qa": {
+  "tool": "../qa.py",
+  "art_share_mean": {
+   "v1.0.0": 0.463,
+   "v1.1.0": 0.583
+  },
+  "tee_semi_transparent": {
+   "v1.0.0": {
+    "tshirt_dark_4500x5400.png": 0.6808
+   },
+   "v1.1.0": {
+    "tshirt_4500x5400.png": 0.0008,
+    "tshirt_dark_4500x5400.png": 0.0
+   }
+  },
+  "max_sheet_dpi": 600,
+  "spec_failures": 0
+ },
+ "changelog": "CHANGELOG.md",
+ "store_text": "STORE.md (copies: launch_kit/suzuri/, launch_kit/booth/ gloamrun_POD_STORE.md)",
+ "stores": {
+  "suzuri": "not uploaded (owner, launch day)",
+  "booth_pixivfactory": "not uploaded (owner, launch day)"
+ }
+}

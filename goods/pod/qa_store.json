@@ -1,0 +1,113 @@
+{
+ "ranta": {
+  "rows": {
+   "tshirt_4500x5400.png": {
+    "semi": 0.0016
+   },
+   "tshirt_dark_4500x5400.png": {
+    "semi": 0.0038
+   },
+   "stickers": {
+    "n": 12,
+    "art_share_mean": 0.533,
+    "art_share": {
+     "glow_on": 0.556,
+     "good_night": 0.465,
+     "hi": 0.6,
+     "hugs": 0.513,
+     "love_it": 0.488,
+     "ok": 0.604,
+     "snack_time": 0.614,
+     "take_care": 0.595,
+     "tea_time": 0.58,
+     "thank_you": 0.514,
+     "yay": 0.389,
+     "you_can_do_it": 0.48
+    }
+   },
+   "sheet": {
+    "dpi": 300,
+    "margin_mm": 12.0,
+    "pieces": 9
+   },
+   "acrylic": {
+    "cut_to_art_mm": 3.0
+   }
+  },
+  "fails": []
+ },
+ "plink": {
+  "rows": {
+   "tshirt_4500x5400.png": {
+    "semi": 0.006
+   },
+   "tshirt_dark_4500x5400.png": {
+    "semi": 0.0041
+   },
+   "stickers": {
+    "n": 12,
+    "art_share_mean": 0.562,
+    "art_share": {
+     "bye": 0.656,
+     "good_night": 0.563,
+     "haha": 0.565,
+     "hi": 0.643,
+     "love_it": 0.602,
+     "on_fire": 0.531,
+     "one_more_parade": 0.571,
+     "pop_it": 0.558,
+     "so_clean": 0.553,
+     "team": 0.484,
+     "thank_you": 0.556,
+     "you_can_do_it": 0.463
+    }
+   },
+   "sheet": {
+    "dpi": 300,
+    "margin_mm": 10.5,
+    "pieces": 9
+   },
+   "acrylic": {
+    "cut_to_art_mm": 3.0
+   }
+  },
+  "fails": []
+ },
+ "gloamrun": {
+  "rows": {
+   "tshirt_4500x5400.png": {
+    "semi": 0.0008
+   },
+   "tshirt_dark_4500x5400.png": {
+    "semi": 0.0
+   },
+   "stickers": {
+    "n": 12,
+    "art_share_mean": 0.583,
+    "art_share": {
+     "all_aboard": 0.555,
+     "eek": 0.615,
+     "goodnight": 0.524,
+     "hush_point": 0.8,
+     "hush_shh": 0.826,
+     "lights_on": 0.465,
+     "long_back": 0.571,
+     "not_a_word": 0.543,
+     "shh": 0.63,
+     "this_way": 0.481,
+     "too_slow": 0.527,
+     "we_made_it": 0.459
+    }
+   },
+   "sheet": {
+    "dpi": 300,
+    "margin_mm": 9.8,
+    "pieces": 9
+   },
+   "acrylic": {
+    "cut_to_art_mm": 3.0
+   }
+  },
+  "fails": []
+ }
+}

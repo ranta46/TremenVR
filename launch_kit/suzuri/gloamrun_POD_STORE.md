@@ -1,5 +1,6 @@
 # Gloamrun POD goods (X3) - store kit
-Files: see ../README.md. Check: check_pod.jpg. Rebuild: `python3 make_pod.py` (needs TheHush cloned next to TremenVR).
+Files: see ../README.md. Check: check_pod.jpg. Rebuild: `cd .. && python3 build.py --all` (presets draft/standard/max, qa.py) (needs TheHush cloned next to TremenVR).
+Version: v1.1.0 "Updated edition" (2026-12-24): stickers cut along the art (character bigger, less empty white), print-safe tee files. CHANGELOG.md / 更新版 v1.1.0：ステッカーを絵に沿ったカットに（キャラが大きく）、Tシャツデータを印刷向けに調整。
 Canon: Rook, the Hush and the Long Back drawn only by gloamrun_engine (draw_rook / draw_hush / draw_longback). Only Rook speaks; his words are his own canon lines ("Hmph. Too slow.", "...Not a word.") or short conductor lines. The Hush never speaks: its designs say only "Shh." (its gesture). On the dark T-shirt the Hush stands behind Rook (poster layout); its hand stays at its lips (no reaching for him).
 
 ## Products (owner picks on launch day)

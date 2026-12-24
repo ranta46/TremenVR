@@ -1,6 +1,6 @@
 """Plink POD designs (X3) - Plink drawn ONLY by the canonical cairo geometry in goods/line/plink/make_stickers.py
 (= paintparade ip/plink_draw.py = index.html plinkDraw). Vector, so print sizes are just a cairo scale.
-Words: simple English, Fredoka Bold (the game's font). Outputs: see ../README.md. Usage: python3 make_pod.py
+Words: simple English, Fredoka Bold (the game's font). Outputs: see ../README.md. Usage: python3 make_pod.py [--preset draft|standard|max]
 """
 import os, sys, math
 import cairocffi as cairo
@@ -48,9 +48,16 @@ def acrylic_art():
 
 STICKERS = ["pop_it", "hi", "thank_you", "love_it", "one_more_parade", "so_clean", "on_fire", "you_can_do_it", "good_night", "team", "haha", "bye"]
 
+def preset_arg():
+    import argparse
+    ap = argparse.ArgumentParser(); ap.add_argument("--preset", default="standard", choices=L.PRESETS)
+    return ap.parse_args().preset
+
 if __name__ == "__main__":
-    tee = tshirt()
-    arts = [(n, scene(n)) for n in STICKERS]
-    acr = L.acrylic_kit(acrylic_art(), "Plink", M.FONT, M.c8(M.YELLOW), M.INK8, (255, 236, 160), M.c8(M.PINK))
-    L.write_all(HERE, tee, M.outline(tee, 34), arts, 9, acr)
-    L.check_sheet(HERE, os.path.join(HERE, "check_pod.jpg"), "Plink POD (X3) - check")
+    pre = preset_arg()
+    tee = tshirt() if L.PRESETS[pre]["tee"] else None
+    K = 2.2 * max(1, L.PRESETS[pre]["dpi"] / 300)          # vector: max preset renders the scenes 2x bigger (true 600 dpi)
+    arts = [(n, scene(n, K)) for n in STICKERS]
+    acr = L.acrylic_kit(acrylic_art(), "Plink", M.FONT, M.c8(M.YELLOW), M.INK8, (255, 236, 160), M.c8(M.PINK)) if pre == "standard" else None
+    L.write_all(HERE, tee, M.outline(tee, 34) if tee else None, arts, 9, acr, pre)
+    if pre == "standard": L.check_sheet(HERE, os.path.join(HERE, "check_pod.jpg"), f"Plink POD v{L.VERSION} - check")

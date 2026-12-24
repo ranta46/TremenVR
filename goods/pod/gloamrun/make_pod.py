@@ -2,7 +2,7 @@
 (draw_rook / draw_hush / draw_longback, the same calls the films use; geometry untouched, soft glows off on transparent goods).
 Needs the TheHush repo cloned next to TremenVR. Words: simple English (check_english), only lines Rook would say
 (CANON: "Hmph. Too slow." / "...Not a word." are his own lines; the Hush never speaks - its stickers have no words except "Shh.").
-Usage: python3 make_pod.py
+Usage: python3 make_pod.py [--preset draft|standard|max]
 """
 import os, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -101,8 +101,15 @@ def acrylic_art():
     rook_on(img, x=1500, y=3200, sc=9.0, face=1, pose="wave", look=0.25, beak=0.4, eye=1.2)
     return img
 
+def preset_arg():
+    import argparse
+    ap = argparse.ArgumentParser(); ap.add_argument("--preset", default="standard", choices=L.PRESETS)
+    return ap.parse_args().preset
+
 if __name__ == "__main__":
+    pre = preset_arg()
     arts = [(n, f()) for n, f in STICKERS]
-    acr = L.acrylic_kit(acrylic_art(), "Rook", FB, BRASS, INK, (60, 66, 110), (77, 255, 173))
-    L.write_all(HERE, tee_light(), tee_dark(), arts, 9, acr)
-    L.check_sheet(HERE, os.path.join(HERE, "check_pod.jpg"), "Gloamrun POD (X3) - check", tee_dark_bg=(20, 20, 28))
+    acr = L.acrylic_kit(acrylic_art(), "Rook", FB, BRASS, INK, (60, 66, 110), (77, 255, 173)) if pre == "standard" else None
+    tee = L.PRESETS[pre]["tee"]
+    L.write_all(HERE, tee_light() if tee else None, tee_dark() if tee else None, arts, 9, acr, pre)
+    if pre == "standard": L.check_sheet(HERE, os.path.join(HERE, "check_pod.jpg"), f"Gloamrun POD v{L.VERSION} - check", tee_dark_bg=(20, 20, 28))

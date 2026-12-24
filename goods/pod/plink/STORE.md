@@ -1,5 +1,6 @@
 # Plink POD goods (X3) - store kit
-Files: see ../README.md. Check: check_pod.jpg. Rebuild: `python3 make_pod.py`.
+Files: see ../README.md. Check: check_pod.jpg. Rebuild: `cd .. && python3 build.py --all` (presets draft/standard/max, qa.py).
+Version: v1.1.0 "Updated edition" (2026-12-24): stickers cut along the art (character bigger, less empty white), print-safe tee files. CHANGELOG.md / 更新版 v1.1.0：ステッカーを絵に沿ったカットに（キャラが大きく）、Tシャツデータを印刷向けに調整。
 Canon: Plink drawn only by the canonical cairo geometry (rainbow drip body, dark hat + pixel plume, paintbrush baton), catchphrase "Pop it!" on the T-shirt, sticker words from the LINE set (Fredoka Bold, simple English).
 
 ## Products (owner picks on launch day)

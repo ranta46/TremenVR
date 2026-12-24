@@ -1,4 +1,4 @@
-# POD designs (X3) - Ranta, Plink, Gloamrun
+# POD designs (X3, v1.1.0 = X10) - Ranta, Plink, Gloamrun
 Status: READY (assets only). Nothing is uploaded, no account was made: the OWNER uploads on launch day (launch_kit/README.md B3 BOOTH, B4 SUZURI).
 Re-check every store's current template on launch day (canvas size, dpi, cut-line rules) - SUZURI/pixivFACTORY change them.
 
@@ -17,3 +17,11 @@ Per IP folder (`ranta/`, `plink/`, `gloamrun/`), all built by `python3 make_pod.
 
 Shared code: podlib.py (die-cut border, one-piece cut paths, cut lines, sheet packing, acrylic kit, check sheet).
 Text on goods: simple English only (each IP's check_english).
+
+## v1.1.0 - updatable products (X10, CONTENT_VERSIONING.md)
+- One command: `python3 build.py --all` (standard store files + masters/max + qa + contact_sheet_pod.jpg). Single preset: `python3 build.py --preset draft|standard|max [ip]`.
+- Presets: draft = 150 dpi layout check (masters/draft, git-ignored); standard = the store files above (lossless = standard masters); max = masters/max/ die-cuts + A5 sheet at up to 600 dpi (Plink/Gloamrun 600, Ranta 336 = native scene resolution, never upsampled).
+- qa.py: tee size/mode + no soft transparency (DTG-safe), die-cut one piece / no neck < 3 mm / art >= 1.5 mm inside the cut / art share, A5 margins, acrylic white layer + 2.5 mm cut + base slot. Exit 1 on any failure. Results: qa_store.json, qa_masters_max.json.
+- Die-cut shape is now the art contour (podlib.contour_mask), not the convex hull: art share 0.28/0.44/0.46 -> 0.53/0.56/0.58 (Ranta/Plink/Gloamrun). compare_v10_v11.jpg.
+- Print-safe tees (podlib.print_safe): Ranta light tee glass flattened onto warm white (26 % -> 0.2 % semi-transparent), Gloamrun dark tee Hush fade halftoned at 30 lpi (68 % -> 0 %).
+- Per IP: product.json, CHANGELOG.md (EN/JA), source/build_log_<preset>.json.

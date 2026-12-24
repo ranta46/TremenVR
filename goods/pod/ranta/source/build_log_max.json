@@ -1,0 +1,111 @@
+{
+ "preset": "max",
+ "version": "1.1.0",
+ "dpi": 600,
+ "stickers": {
+  "hi": {
+   "px": [
+    886,
+    794
+   ],
+   "dpi": 348,
+   "art_share": 0.6
+  },
+  "thank_you": {
+   "px": [
+    813,
+    918
+   ],
+   "dpi": 360,
+   "art_share": 0.514
+  },
+  "ok": {
+   "px": [
+    1011,
+    776
+   ],
+   "dpi": 397,
+   "art_share": 0.605
+  },
+  "yay": {
+   "px": [
+    654,
+    1138
+   ],
+   "dpi": 446,
+   "art_share": 0.385
+  },
+  "love_it": {
+   "px": [
+    749,
+    1019
+   ],
+   "dpi": 399,
+   "art_share": 0.484
+  },
+  "good_night": {
+   "px": [
+    751,
+    998
+   ],
+   "dpi": 391,
+   "art_share": 0.461
+  },
+  "glow_on": {
+   "px": [
+    724,
+    929
+   ],
+   "dpi": 364,
+   "art_share": 0.551
+  },
+  "snack_time": {
+   "px": [
+    853,
+    858
+   ],
+   "dpi": 336,
+   "art_share": 0.614
+  },
+  "tea_time": {
+   "px": [
+    730,
+    860
+   ],
+   "dpi": 337,
+   "art_share": 0.582
+  },
+  "hugs": {
+   "px": [
+    667,
+    966
+   ],
+   "dpi": 379,
+   "art_share": 0.511
+  },
+  "you_can_do_it": {
+   "px": [
+    640,
+    1193
+   ],
+   "dpi": 468,
+   "art_share": 0.475
+  },
+  "take_care": {
+   "px": [
+    737,
+    861
+   ],
+   "dpi": 338,
+   "art_share": 0.595
+  }
+ },
+ "sheet": {
+  "px": [
+   1958,
+   2778
+  ],
+  "dpi": 336,
+  "sticker_px": 556
+ }
+}

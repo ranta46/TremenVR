@@ -8,7 +8,7 @@ Outputs (300 dpi unless noted):
   stickers/die_<name>.png + _cut   single die-cut stickers (~60 mm), e.g. SUZURI sticker / BOOTH
   acrylic_stand_art.png / _white.png / _cut.png / acrylic_base.png / _base_cut.png  (600 dpi, ~110 mm tall)
   check_*.jpg                     visual checks
-Usage: python3 make_pod.py
+Usage: python3 make_pod.py [--preset draft|standard|max]   (or ../build.py for all IPs + qa)
 """
 import os, sys, math, inspect
 import numpy as np
@@ -58,7 +58,7 @@ def tshirt():
     return img
 
 # ------------------------------------------------------------------ sticker scenes (from the LINE set, no outline -> die cut)
-STICKERS = ["hi", "thank_you", "ok", "yay", "love_it", "good_night", "glow_on", "snack_time", "tea_time", "hugs", "you_can_do_it", "cozy"]
+STICKERS = ["hi", "thank_you", "ok", "yay", "love_it", "good_night", "glow_on", "snack_time", "tea_time", "hugs", "you_can_do_it", "take_care"]   # v1.1.0: "cozy" left the LINE set (v1.1.0) -> "Take care"
 def scene(name):
     sp = next(s for s in M.SPECS if s["name"] == name)
     keep = M.outline; M.outline = lambda im, rad=16: im
@@ -75,7 +75,13 @@ def acrylic():
     E.draw_hoshi(art, 0, dict(x=1560, y=1540, R=190, lit=1.0, eyes=1.0, rot=-0.15))
     return L.acrylic_kit(art, "Ranta", M.FB, ORANGE, INK, (255, 214, 140), (255, 170, 80))
 
+def preset_arg():
+    import argparse
+    ap = argparse.ArgumentParser(); ap.add_argument("--preset", default="standard", choices=L.PRESETS)
+    return ap.parse_args().preset
+
 if __name__ == "__main__":
-    t = tshirt()
-    L.write_all(HERE, t, M.outline(t, 34), [(n, scene(n)) for n in STICKERS], 9, acrylic())
-    L.check_sheet(HERE, os.path.join(HERE, "check_pod.jpg"), "Ranta POD (X3) - check")
+    pre = preset_arg()
+    t = tshirt() if L.PRESETS[pre]["tee"] else None
+    L.write_all(HERE, t, M.outline(t, 34) if t else None, [(n, scene(n)) for n in STICKERS], 9, acrylic() if pre == "standard" else None, pre)
+    if pre == "standard": L.check_sheet(HERE, os.path.join(HERE, "check_pod.jpg"), f"Ranta POD v{L.VERSION} - check")

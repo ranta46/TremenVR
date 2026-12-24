@@ -1,0 +1,86 @@
+{
+ "ranta": {
+  "rows": {
+   "stickers": {
+    "n": 12,
+    "art_share_mean": 0.531,
+    "art_share": {
+     "glow_on": 0.551,
+     "good_night": 0.461,
+     "hi": 0.6,
+     "hugs": 0.511,
+     "love_it": 0.484,
+     "ok": 0.605,
+     "snack_time": 0.614,
+     "take_care": 0.595,
+     "tea_time": 0.582,
+     "thank_you": 0.514,
+     "yay": 0.385,
+     "you_can_do_it": 0.475
+    }
+   },
+   "sheet": {
+    "dpi": 336,
+    "margin_mm": 12.0,
+    "pieces": 9
+   }
+  },
+  "fails": []
+ },
+ "plink": {
+  "rows": {
+   "stickers": {
+    "n": 12,
+    "art_share_mean": 0.561,
+    "art_share": {
+     "bye": 0.654,
+     "good_night": 0.573,
+     "haha": 0.564,
+     "hi": 0.641,
+     "love_it": 0.6,
+     "on_fire": 0.53,
+     "one_more_parade": 0.569,
+     "pop_it": 0.556,
+     "so_clean": 0.55,
+     "team": 0.481,
+     "thank_you": 0.555,
+     "you_can_do_it": 0.46
+    }
+   },
+   "sheet": {
+    "dpi": 600,
+    "margin_mm": 10.8,
+    "pieces": 9
+   }
+  },
+  "fails": []
+ },
+ "gloamrun": {
+  "rows": {
+   "stickers": {
+    "n": 12,
+    "art_share_mean": 0.58,
+    "art_share": {
+     "all_aboard": 0.551,
+     "eek": 0.614,
+     "goodnight": 0.521,
+     "hush_point": 0.8,
+     "hush_shh": 0.827,
+     "lights_on": 0.461,
+     "long_back": 0.568,
+     "not_a_word": 0.54,
+     "shh": 0.627,
+     "this_way": 0.476,
+     "too_slow": 0.524,
+     "we_made_it": 0.455
+    }
+   },
+   "sheet": {
+    "dpi": 600,
+    "margin_mm": 10.3,
+    "pieces": 9
+   }
+  },
+  "fails": []
+ }
+}

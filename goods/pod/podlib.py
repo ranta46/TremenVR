@@ -9,9 +9,21 @@ from scipy import ndimage
 DPI = 300
 MM = DPI / 25.4                      # px per mm
 CUT = (236, 0, 140)                  # magenta cut line
+PAPER = (255, 251, 242)              # warm white behind see-through glass on prints
 FONT_BLACK = "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
 
 def mm(v): return int(round(v * MM))
+
+# ---------------------------------------------------------------- v1.1.0: presets
+VERSION = "1.1.0"
+PRESETS = {
+    "draft":    dict(dpi=150, tee=False, masters=None),   # quick layout check only (check_pod_draft.jpg), no store files touched
+    "standard": dict(dpi=300, tee=True,  masters=None),   # store files (300 dpi) in the IP folder = the lossless standard masters
+    "max":      dict(dpi=600, tee=False, masters="max"),  # masters/max/: die-cut stickers + A5 sheet at up to 600 dpi (native source res cap)
+}
+def set_dpi(d):
+    global DPI, MM
+    DPI = d; MM = DPI / 25.4
 
 def trim(img, pad=0):
     bb = img.getchannel("A").point(lambda v: 255 if v > 6 else 0).getbbox()
@@ -24,10 +36,10 @@ def scale_to(img, w=None, h=None):
     k = min((w or 1e9) / img.width, (h or 1e9) / img.height)
     return img.convert("RGBa").resize((max(1, round(img.width * k)), max(1, round(img.height * k))), Image.LANCZOS).convert("RGBA")
 
-def smooth_mask(alpha, offset, smooth=None, single=True):
+def smooth_mask(alpha, offset, smooth=None, single=True, thr=100):
     """binary mask = alpha grown by `offset` px, concave notches closed (smooth cut path). single=True: grow the closing
     radius until every part (words, hearts, sparkles) is joined into ONE piece (a die-cut sticker / acrylic is one piece)."""
-    a = np.array(alpha) > 100
+    a = np.array(alpha) > thr
     smooth = smooth or max(4, int(offset * 1.2))
     while True:
         pad = offset + smooth + 4
@@ -51,12 +63,32 @@ def hull_mask(alpha, offset):
     g = ndimage.distance_transform_edt(~hm) <= offset
     return ndimage.gaussian_filter(g.astype(np.float32), 1.2) > 0.5
 
-def die_cut(img, border=None, bleed=None, shape="hull"):
-    """white die-cut border around the art (default 2.2 mm). Returns (art_with_border, cut_mask (bool), border_px)."""
+def contour_mask(alpha, border):
+    """v1.1.0 die-cut path: hugs the art at `border`, notches closed with a ~4 mm radius so the knife can follow it,
+    all parts joined into one piece (smooth_mask grows the closing until single). Much less empty white than the hull."""
+    smooth = max(4, mm(4.0))
+    for _ in range(12):
+        m = smooth_mask(alpha, border, smooth=smooth, thr=24)        # thr 24: faint fades (the Hush robe) stay inside the white
+        if not has_neck(m): return m
+        smooth = int(smooth * 1.25) + 2                               # thin bridge -> round it off with a bigger radius
+    return m
+
+def has_neck(m, min_mm=3.0):
+    """True if the sticker has a bridge thinner than min_mm (would tear / bend when peeled)"""
+    er = ndimage.binary_erosion(m, iterations=max(1, int(min_mm / 2 * MM)))
+    lab, n = ndimage.label(er)
+    if n <= 1: return False
+    sizes = ndimage.sum(er, lab, range(1, n + 1))
+    return sum(s > 0.03 * m.sum() for s in sizes) > 1
+
+def die_cut(img, border=None, bleed=None, shape="contour"):
+    """white die-cut border around the art (default 2.2 mm). Returns (art_with_border, cut_mask (bool)).
+    shape: "contour" (v1.1.0 default, follows the art) | "hull" (v1.0.0 badge) | "auto" (contour unless it is not one piece)"""
     border = border or mm(2.2)
-    pad = border + mm(3)
+    pad = border + mm(6)
     big = Image.new("RGBA", (img.width + 2 * pad, img.height + 2 * pad), (0, 0, 0, 0)); big.alpha_composite(img, (pad, pad))
-    m = hull_mask(big.getchannel("A"), border) if shape == "hull" else smooth_mask(big.getchannel("A"), border)
+    big.putalpha(big.getchannel("A").point(lambda v: 0 if v < 24 else v))   # drop invisible fade tails (< 10 % on white)
+    m = hull_mask(big.getchannel("A"), border) if shape == "hull" else contour_mask(big.getchannel("A"), border)
     # anti-aliased white plate from the smooth mask
     soft = ndimage.gaussian_filter(m.astype(np.float32), 1.0)
     plate = Image.new("RGBA", big.size, (255, 255, 255, 0)); plate.putalpha(Image.fromarray((soft * 255).astype(np.uint8)))
@@ -85,7 +117,8 @@ def pack(items, W, H, margin, gap):
         out.append((i, x, y)); x += im.width + gap; row_h = max(row_h, im.height)
     return out, y + row_h
 
-def save(img, path, dpi=DPI):
+def save(img, path, dpi=None):
+    dpi = dpi or DPI
     img.save(path, dpi=(dpi, dpi), optimize=True)
 
 def checker(size, s=48):
@@ -191,15 +224,76 @@ def sticker_sheet(arts, W=None, H=None, sizes_mm=(56, 54, 52, 50, 48, 46, 44, 42
             sheet.alpha_composite(items[i], (X, Y)); cut[Y:Y + masks[i].shape[0], X:X + masks[i].shape[1]] |= masks[i]
     return sheet, cut_line(cut), t
 
-def write_all(here, tee, tee_dark, sticker_arts, sheet_n, acr):
-    import os
-    os.makedirs(os.path.join(here, "stickers"), exist_ok=True)
-    save(tee, os.path.join(here, "tshirt_4500x5400.png")); save(tee_dark, os.path.join(here, "tshirt_dark_4500x5400.png"))
+def print_safe(img, cell=10, thresh=0.01, flatten=True):
+    """DTG/UV printers cannot print partial transparency cleanly (soft fades come out as muddy, blotchy underbase).
+    If more than `thresh` of the art is semi-transparent, turn the soft alpha into a clustered round-dot halftone
+    (cell px; 10 px at 300 dpi = 30 lpi, the usual screen-print look): every pixel ends fully opaque or fully clear.
+    Thin anti-aliased edges (< thresh) are left alone. Returns (img, semi_share_before)."""
+    a = np.array(img.getchannel("A")).astype(np.float32) / 255
+    semi = ((a > 0.04) & (a < 0.96)).sum() / max(1, (a > 0.04).sum())
+    if semi <= thresh: return img, float(semi)
+    # 1) see-through areas ENCLOSED by opaque art (Ranta's glass body) -> flatten onto warm paper white, fully opaque
+    solid = ndimage.binary_fill_holes(ndimage.binary_closing(a > 0.5, iterations=6))
+    inner = solid
+    enc = inner & (a < 0.96) & (a >= 0.45) & (ndimage.distance_transform_edt(inner) > 3)
+    if flatten and enc.any():
+        rgb = np.array(img.convert("RGB")).astype(np.float32)
+        paper = np.array(PAPER, np.float32)
+        rgb[enc] = rgb[enc] * a[enc, None] + paper * (1 - a[enc, None])
+        a = a.copy(); a[enc] = 1.0
+        img = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+        img.putalpha(Image.fromarray((a * 255).astype(np.uint8)))
+        if ((a > 0.04) & (a < 0.96)).sum() / max(1, (a > 0.04).sum()) <= thresh: return img, float(semi)
+    # 2) open soft fades (the Hush's robe) -> halftone dots
+    yy, xx = np.indices(a.shape).astype(np.float32)
+    # 45-degree rotated clustered-dot screen: value 0 at dot centres -> 1 at cell corners
+    u = (xx + yy) / (cell * 1.4142); v = (xx - yy) / (cell * 1.4142)
+    du, dv = u - np.floor(u) - .5, v - np.floor(v) - .5
+    screen = np.sqrt(du * du + dv * dv) / .7072
+    keep = np.where(a >= 0.96, True, np.where(a <= 0.04, False, np.sqrt(a) * 1.0 > screen))
+    # bright soft bits (eye glints, rim glows) would turn into a mesh: make them solid where alpha >= 0.35 instead
+    lum = np.array(img.convert("L")).astype(np.float32)
+    bright = (lum > 110) & (a > 0.04) & (a < 0.96)
+    keep = np.where(bright, a >= 0.35, keep)
+    out = img.copy(); out.putalpha(Image.fromarray((keep * 255).astype(np.uint8)))
+    return out, float(semi)
+
+def write_all(here, tee, tee_dark, sticker_arts, sheet_n, acr, preset="standard"):
+    """writes the product for a preset (see PRESETS). Returns a build log dict (sizes, dpi, metrics) for product.json / qa."""
+    import os, json
+    pr = PRESETS[preset]; set_dpi(pr["dpi"]); log = {"preset": preset, "version": VERSION, "dpi": DPI, "stickers": {}}
+    if preset == "draft":
+        out = os.path.join(here, "masters", "draft"); os.makedirs(out, exist_ok=True)
+    elif pr["masters"]:
+        out = os.path.join(here, "masters", pr["masters"]); os.makedirs(os.path.join(out, "stickers"), exist_ok=True)
+    else:
+        out = here
+    os.makedirs(os.path.join(out, "stickers"), exist_ok=True)
+    if pr["tee"]:
+        for im, n, fl in ((tee, "tshirt_4500x5400.png", True), (tee_dark, "tshirt_dark_4500x5400.png", False)):
+            im, semi = print_safe(im, flatten=fl)          # light shirts: glass on paper white; dark shirts: halftone fades; log[n] = {"semi_transparent_share_before": round(semi, 4), "halftoned": semi > 0.01}
+            save(im, os.path.join(out, n), dpi=300)
     for n, a in sticker_arts:
+        native_dpi = max(a.size) / 60 * 25.4                    # never upsample past the art's native resolution
+        d_eff = int(min(DPI, max(300, native_dpi))) if preset == "max" else DPI
+        set_dpi(d_eff)
         dc, m_ = die_cut(scale_to(a, mm(60), mm(60)))
-        save(dc, os.path.join(here, "stickers", f"die_{n}.png")); save(cut_line(m_), os.path.join(here, "stickers", f"die_{n}_cut.png"))
+        save(dc, os.path.join(out, "stickers", f"die_{n}.png")); save(cut_line(m_), os.path.join(out, "stickers", f"die_{n}_cut.png"))
+        al = np.array(dc.getchannel("A")) > 128; rgb = np.array(dc.convert("RGB")).astype(int)
+        art = al & ~((rgb > 246).all(2))
+        log["stickers"][n] = {"px": list(dc.size), "dpi": d_eff, "art_share": round(float(art.sum() / al.sum()), 3)}
+        set_dpi(pr["dpi"])
+    if preset == "max":
+        set_dpi(int(min(log["stickers"][n]["dpi"] for n, _ in sticker_arts[:sheet_n])))
     sh, cut, size = sticker_sheet([a for _, a in sticker_arts[:sheet_n]])
-    save(sh, os.path.join(here, "sticker_sheet_A5.png")); save(cut, os.path.join(here, "sticker_sheet_A5_cut.png"))
-    for im, n in zip(acr, ("acrylic_stand_art", "acrylic_stand_white", "acrylic_stand_cut", "acrylic_base", "acrylic_base_cut")):
-        save(im, os.path.join(here, n + ".png"), dpi=600)
-    print("sheet sticker px", size, "acrylic", acr[0].size)
+    save(sh, os.path.join(out, "sticker_sheet_A5.png")); save(cut, os.path.join(out, "sticker_sheet_A5_cut.png"))
+    log["sheet"] = {"px": list(sh.size), "dpi": DPI, "sticker_px": size}
+    if preset == "standard":
+        for im, n in zip(acr, ("acrylic_stand_art", "acrylic_stand_white", "acrylic_stand_cut", "acrylic_base", "acrylic_base_cut")):
+            save(im, os.path.join(out, n + ".png"), dpi=600)
+        log["acrylic"] = {"px": list(acr[0].size), "dpi": 600}
+    set_dpi(300)
+    os.makedirs(os.path.join(here, "source"), exist_ok=True)
+    json.dump(log, open(os.path.join(here, "source", f"build_log_{preset}.json"), "w"), indent=1)
+    print(preset, "sheet sticker px", size, "mean art share", round(np.mean([v["art_share"] for v in log["stickers"].values()]), 3))
+    return log
