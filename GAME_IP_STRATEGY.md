@@ -102,6 +102,8 @@ FAILURE
    -> TAKE (Plink): short dated events with ONE free event-only cosmetic for finishing (Snow Day Parade -> Snow hat, Dec 24 - Jan 7) give lapsed players a date-bound reason to return and give clips a timely topic; later a paid "deluxe" track can sit beside the free one. DO NOT TAKE: selling the event story itself or making the free reward need money.
 
 
+43. **Unpacking (Witch Beam, 2021) - a character people feel for, yet never seen: the story is told only through her things** - 100,000+ copies on all platforms in its first 10 days (release 2021-11-02), 2 BAFTAs, Metacritic 81-86; "mostly a wordless experience", the "unseen and unnamed protagonist's life story" told through her possessions (en.wikipedia.org/wiki/Unpacking_(video_game)). GDC 2022 talk: "No item? No trait!"; "item progression is character progression"; players get "empathy through detective work" and the team kept ambiguity on purpose ("theories and hunches"); linear and "zen", no FOMO; 14,000+ foley sounds, one per item; a clone (Unpacking Master, SayGames) was pulled after backlash (gamedeveloper.com 2022-03-22). Take for Ranta: a silent lead is fine if the WORLD shows who it is - every rescued friend leaves a thing in the Lantern House that tells a small piece of the story (ambiguous, a "?" fans can guess), and each object has its own small sound.
+
 ## Updatable: games and their assets follow CONTENT_VERSIONING.md (quality presets for art/renders).
 ## Launch kit: when a milestone makes a game more sellable, update launch_kit/STATUS.md and keep its store texts in launch_kit/<store>/.
 ## Money: read UNIT_ECONOMICS.md (offer ladder, shared monetization events, fake-door intent tests, ad-spend checklist). Every game must implement it.
