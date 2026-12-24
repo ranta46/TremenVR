@@ -1495,5 +1495,44 @@
     "youtube"
    ]
   }
+ },
+ {
+  "ep_no": 57,
+  "title": "A Star for the Little Tree",
+  "date": "2026-12-24",
+  "slot": "pm",
+  "partner": "A little Christmas tree (3 tiers, trunk, face on the bottom tier, 13 bulbs); gray-blue and frosty with snow on each tier; SQUASHED under a huge snow lump at frame 0 next to Ranta, face visible, pushing up (CREAK, snow plops)",
+  "gift": "THE SHARE: flame to the lowest branch, a spark jumps (share_ting); it turns green and the bulbs pop on one by one, round and round up the tree",
+  "return": "The top is empty; Hoshi falls from the sky and lands on top as the tree's star; a gold garland spins down; one light floats into Ranta's flame (1.35); both hop. Teaser: a round bauble shadow shivers on the left, '?'",
+  "egg": "folded-paper lantern at (1880, GROUND-2)",
+  "next_teaser": "Ep58 MUST be the little bauble (round Christmas ball with a cap and loop; a game chapter-2 friend 'Bauble' -> G1 caption line). Shadow at (1070, GROUND-60), shown 14.4-18.0 s",
+  "features": {
+   "hook_at_0s": "tree squashed under a big snow lump beside Ranta, face visible; CREAK + snow plop 0.3 s, Ranta hops back",
+   "hook_title": "Too much snow for one little tree",
+   "title_form": "A X for the Y",
+   "hook_form": "amount + object (Too much X for one little Y)",
+   "partner_category": "Christmas decoration (tree) - pays off ep56's teaser",
+   "peak": "Hoshi (series regular) lands on top as the star + gold garland spins down + sky twinkles",
+   "joke": "BOING - the tree springs up and shakes like a wet dog; the snow lump flies up and lands SPLAT on Ranta as a snow hat to his eyes, flame poking out; deadpan blink; fsss, it melts",
+   "refs": [
+    "USE NEXT 1: tiny joke (snow-hat splat + fsss)",
+    "USE NEXT 2: frame 0 readable (tree crushed under snow)",
+    "USE NEXT 4: series thread 2nd (payoff + next teaser)"
+   ],
+   "story_sec": 18.0,
+   "publish_jst": "2026-12-24 18:43 (YouTube 19:13)",
+   "big_change": "Serial payoff: first episode that delivers the partner teased the day before, and the series regular Hoshi becomes part of the peak (lands as the tree's star); teaser chain continues (bauble). YouTube moved to 19:13 JST because the 12:43 slot hit Metricool's daily YouTube upload quota (ep56 short never uploaded)",
+   "moment": "Splat! (2.3-4.6 s)",
+   "youtube_rule_step": "3 (retimed): 19:13 JST same day, ENTERTAINMENT, cold-open cut 8.9-10.3 (Hoshi lands)",
+   "signature_share": true,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "threads",
+    "facebook",
+    "pinterest",
+    "youtube"
+   ]
+  }
  }
 ]

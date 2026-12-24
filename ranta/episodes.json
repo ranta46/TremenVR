@@ -1059,5 +1059,29 @@
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/d548ceff87e1fdcc20c57b2738c3947e8164c763/ranta/ranta_ep56_9x16.mp4",
   "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/d548ceff87e1fdcc20c57b2738c3947e8164c763/ranta/ranta_ep56_9x16_yt.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/d548ceff87e1fdcc20c57b2738c3947e8164c763/ranta/ranta_ep56_moment.mp4"
+ },
+ {
+  "ep_no": 57,
+  "title": "A Star for the Little Tree",
+  "synopsis": "A little Christmas tree is stuck under a big lump of snow. Ranta helps, and the snow lands on him! Then Ranta shares a spark, the lights come on, and a star friend falls from the sky to sit on top.",
+  "duration": 21.5,
+  "video": "ranta_ep57_16x9.mp4",
+  "poster": "ranta_ep57_poster.jpg",
+  "size_mb": 2.9,
+  "date": "2026-12-24",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled 19:13 (cold-open cut)",
+   "threads": "scheduled",
+   "facebook": "scheduled (page token failed on ep56)",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/264a56f34bd788d0400f68153a6121fd5855966a/ranta/ranta_ep57_9x16.mp4",
+  "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/264a56f34bd788d0400f68153a6121fd5855966a/ranta/ranta_ep57_9x16_yt.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/264a56f34bd788d0400f68153a6121fd5855966a/ranta/ranta_ep57_moment.mp4"
  }
 ]
