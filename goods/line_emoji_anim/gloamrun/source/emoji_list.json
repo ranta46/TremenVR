@@ -1,0 +1,221 @@
+{
+ "preset": "standard",
+ "emoji": {
+  "001": {
+   "name": "hi",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "rook_share": 0.76
+  },
+  "002": {
+   "name": "smile",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.872
+  },
+  "003": {
+   "name": "haha",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.764
+  },
+  "004": {
+   "name": "love",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.738
+  },
+  "005": {
+   "name": "wow",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.623
+  },
+  "006": {
+   "name": "shock",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "rook_share": 0.777
+  },
+  "007": {
+   "name": "question",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.763
+  },
+  "008": {
+   "name": "hmm",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.824
+  },
+  "009": {
+   "name": "cry",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.883
+  },
+  "010": {
+   "name": "sleepy",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "rook_share": 0.842
+  },
+  "011": {
+   "name": "shh",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.874
+  },
+  "012": {
+   "name": "ok",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "rook_share": 0.734
+  },
+  "013": {
+   "name": "no",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "rook_share": 0.771
+  },
+  "014": {
+   "name": "thanks",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.844
+  },
+  "015": {
+   "name": "lights_on",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.876
+  },
+  "016": {
+   "name": "nervous_key",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.888
+  },
+  "017": {
+   "name": "not_a_word",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.888
+  },
+  "018": {
+   "name": "run",
+   "kind": "rook",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.856
+  },
+  "019": {
+   "name": "yay",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.826
+  },
+  "020": {
+   "name": "this_way",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.888
+  },
+  "021": {
+   "name": "hush",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.0
+  },
+  "022": {
+   "name": "hush_peek",
+   "kind": "hush",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.0
+  },
+  "023": {
+   "name": "hush_point",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.0
+  },
+  "024": {
+   "name": "hush_stare",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.0
+  },
+  "025": {
+   "name": "hiding",
+   "kind": "hush",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.0
+  },
+  "026": {
+   "name": "honest_key",
+   "kind": "symbol",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.0
+  },
+  "027": {
+   "name": "train",
+   "kind": "symbol",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.0
+  }
+ }
+}

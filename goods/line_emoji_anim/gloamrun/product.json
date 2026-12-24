@@ -1,0 +1,264 @@
+{
+ "id": "line-emoji-anim-gloamrun-X18",
+ "kind": "LINE animated emoji set (27 APNG 180x180 + tab 96x74)",
+ "ip": "Gloamrun (Rook & the Hush)",
+ "version": "1.0.0",
+ "preset": "standard",
+ "date": "2026-12-25",
+ "spec": {
+  "source": "https://creator.line.me/en/guideline/animationemoji/ (checked 2026-12-25 for X16)",
+  "size": "180x180 APNG, transparent",
+  "count": "8-40 (this set: 27)",
+  "frames": "5-20",
+  "playback": "1/2/3/4 whole seconds, time x loops <= 4 s",
+  "still": "frame 1 = the still image, must show the feeling",
+  "file_kb_cap_ours": 300,
+  "tab": "96x74 PNG"
+ },
+ "source": [
+  "build.py (27 motion specs as functions of loop phase p; engine inputs only: t key turn, look/tilt/lean/eye/blink/beak, wing angles between canon poses, Hush lean/sink/smoke time; one fixed window per loop; per-frame die-cut)",
+  "TheHush/film_kit/gloamrun_engine.py draw_rook / draw_hush / draw_train (canon, untouched)",
+  "goods/line/gloamrun/make_stickers.py (Stage + prop library)",
+  "goods/line_emoji/gloamrun/build.py (static set: busts, marks, lamp rays, die-cut constants, tab)",
+  "source/emoji_list.json"
+ ],
+ "build": "python3 build.py --preset standard && python3 qa.py && python3 sheet.py stills && python3 sheet.py frames && python3 sheet.py dark && python3 sheet.py inline && python3 preview.py",
+ "presets": {
+  "draft": "emoji/*.png APNG only",
+  "standard": "+ tab.png + masters/standard/NNN.png (360x360 APNG, 2x)",
+  "max": "masters/max/NNN/ffff.png die-cut working frames (~860 px, lossless) - not committed (size); deterministic, rebuild on demand"
+ },
+ "outputs": [
+  "emoji/001-027.png (APNG 180x180)",
+  "tab.png 96x74",
+  "masters/standard/NNN.png",
+  "preview.gif (store/SNS preview, not an upload file)",
+  "contact_sheet_{stills,frames,dark,inline}.png"
+ ],
+ "qa": {
+  "fails": 0,
+  "max_kb": 300,
+  "rook_emoji": 20,
+  "rook_share_min": 0.623,
+  "rook_share_mean": 0.815
+ },
+ "store": "STORE.md (EN/JA) -> launch_kit/line/gloamrun_anim_emoji_STORE.md",
+ "emoji": {
+  "001": {
+   "name": "hi",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "rook_share": 0.76
+  },
+  "002": {
+   "name": "smile",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.872
+  },
+  "003": {
+   "name": "haha",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.764
+  },
+  "004": {
+   "name": "love",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.738
+  },
+  "005": {
+   "name": "wow",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.623
+  },
+  "006": {
+   "name": "shock",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "rook_share": 0.777
+  },
+  "007": {
+   "name": "question",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.763
+  },
+  "008": {
+   "name": "hmm",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.824
+  },
+  "009": {
+   "name": "cry",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.883
+  },
+  "010": {
+   "name": "sleepy",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 4,
+   "loops": 1,
+   "rook_share": 0.842
+  },
+  "011": {
+   "name": "shh",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.874
+  },
+  "012": {
+   "name": "ok",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "rook_share": 0.734
+  },
+  "013": {
+   "name": "no",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 3,
+   "rook_share": 0.771
+  },
+  "014": {
+   "name": "thanks",
+   "kind": "rook",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.844
+  },
+  "015": {
+   "name": "lights_on",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.876
+  },
+  "016": {
+   "name": "nervous_key",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.888
+  },
+  "017": {
+   "name": "not_a_word",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.888
+  },
+  "018": {
+   "name": "run",
+   "kind": "rook",
+   "frames": 8,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.856
+  },
+  "019": {
+   "name": "yay",
+   "kind": "rook",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.826
+  },
+  "020": {
+   "name": "this_way",
+   "kind": "rook",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.888
+  },
+  "021": {
+   "name": "hush",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.0
+  },
+  "022": {
+   "name": "hush_peek",
+   "kind": "hush",
+   "frames": 16,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.0
+  },
+  "023": {
+   "name": "hush_point",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.0
+  },
+  "024": {
+   "name": "hush_stare",
+   "kind": "hush",
+   "frames": 12,
+   "secs": 2,
+   "loops": 2,
+   "rook_share": 0.0
+  },
+  "025": {
+   "name": "hiding",
+   "kind": "hush",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.0
+  },
+  "026": {
+   "name": "honest_key",
+   "kind": "symbol",
+   "frames": 10,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.0
+  },
+  "027": {
+   "name": "train",
+   "kind": "symbol",
+   "frames": 12,
+   "secs": 1,
+   "loops": 4,
+   "rook_share": 0.0
+  }
+ }
+}
