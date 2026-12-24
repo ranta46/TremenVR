@@ -8,7 +8,7 @@
 | Books (8 formats) | all | itch, BOOTH, KDP | TremenVR/books/<id>/dist | STORE.md | PRICING.md | building |
 | LINE stickers: Ranta (40 + main + tab) | Ranta | LINE | TremenVR/goods/line/ranta | launch_kit/line/ranta_STORE.md | 120 JPY (door) | yes (2026-12-24) |
 | LINE stickers: Plink (40 + main + tab) | Plink | LINE | TremenVR/goods/line/plink | launch_kit/line/plink_STORE.md | 120 JPY (door) | yes (2026-12-24) |
-| POD designs | all | SUZURI, BOOTH | TremenVR/goods/pod | - | - | planned |
+| POD designs: Ranta / Plink / Gloamrun (each: 2 T-shirts 4500x5400, A5 sticker sheet + cut, 12 die-cut stickers, acrylic stand + base) | all | SUZURI, BOOTH (pixivFACTORY) | TremenVR/goods/pod/<ip> | launch_kit/suzuri/, launch_kit/booth/ <ip>_POD_STORE.md | creator margin: stickers +100 JPY (door), tee +700-800, sheet +300, acrylic +500 | yes (2026-12-24) |
 | Wallpaper/icon packs | all | itch, BOOTH | TremenVR/goods/digital | - | - | planned |
 | Legal pages (privacy, terms) | games | all games | launch_kit/legal | - | - | planned |
 | Brand kit (Lanternfold Studio) | all | all stores | launch_kit/brand | - | - | planned |
