@@ -43,9 +43,11 @@ SUCCESS
 16. **Finch: Self-Care Pet (Finch Care, 2021) - the companion goes on adventures when you check in** - ~10M MAU (Sensor Tower est.); D1/D7 54%/37% vs Duolingo 51%/35%, Royal Match 40%/25%; the pet lives on the home-screen widget; finishing daily tasks starts a timer "adventure" (In Progress / Completed); rewards are outfits and room decor; morning check-ins and random friend visits are "anti-nag" hooks (Deconstructor of Fun, "How Wellness App Finch Uses Gamified Widgets to Drive Retention").
    -> TAKE: stars buy cozy house decor (Lantern House star shop, done 12-24); next: Ranta goes on a short "light walk" after the daily gift and comes back with a story line / a shard tomorrow (a reason to return that never nags); later a home-screen/PWA icon state.
    -> DO NOT TAKE: tasks that judge the player; a pet that looks sad when you skip a day.
+17. **Gardenscapes (Playrix) / Lily's Garden (Tactile) - stars from levels buy the story, story is never for sale** - each cleared level gives a star; players "trade in their stars for progress" (story beats, slot-based decor with ~3 style choices); real money buys only coins -> boosts, lives, extra moves, never stars or story, called "the critical reason" it monetises well; the 2015 hidden-object soft launch failed, the match-3 relaunch hit top grossing from Sept 2016 (pocketgamer.biz 2017-05-24, A. Telfer). Lily's Garden: a protagonist players "identify" with, 4 writers on payroll, adult themes; no ads, money from win-streak power-ups lost on a loss (loss aversion); criticised for random line rockets and controversial ads (gamerefinery.com 2020-01-03). Take: Plink chapter scenes unlocked by stars earned on boards; sell boosters/cosmetics, never story progress.
 FAILURE
 6. **Angry Birds** - 14+ games by 2013, spin-offs, merch and movies diluted the brand; aggressive microtransactions/pay-to-win; little innovation (YourStory, Medium, Philox).
    -> ONE game per IP, deepen it; never pay-to-win; fair monetization; protect the character's charm.
+
 
 ## Updatable: games and their assets follow CONTENT_VERSIONING.md (quality presets for art/renders).
 ## Launch kit: when a milestone makes a game more sellable, update launch_kit/STATUS.md and keep its store texts in launch_kit/<store>/.

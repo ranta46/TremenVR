@@ -28,7 +28,8 @@ W={
  # Paint Parade game (ranta46.github.io/paintparade/), counter since 2026-12-13 (not a VR work; read by the Paint Parade daily run)
  "pp": ["new","day","instant","ret-d1","ret-d7","ret-d30","ret-w1","run-normal","run-daily","run-challenge","end","share","share-card","chal-open",
         "tap1","revive-shown","revive-short","revive-use","reroll-short","reroll-use","install-tip","install-click",
-        "story-start","run-story","ch1-done","ch1-board-1","ch1-board-2","ch1-board-3","ch1-board-4","ch1-board-5","ch1-board-6","ch1-fail-1","ch1-fail-2","ch1-fail-3","ch1-fail-4","ch1-fail-5","ch1-fail-6","ch2-want","home-open","member-view","member-want","shop-open","away-collect","visitor-see","member-lvl","member-unlock","double-want"]
+        "story-start","run-story","ch1-done","ch1-board-1","ch1-board-2","ch1-board-3","ch1-board-4","ch1-board-5","ch1-board-6","ch1-fail-1","ch1-fail-2","ch1-fail-3","ch1-fail-4","ch1-fail-5","ch1-fail-6","ch2-want","home-open","member-view","member-want","shop-open","away-collect","visitor-see","member-lvl","member-unlock","double-want","ch2-start","ch2-done","ch3-want"]
+        +["ch2-board-"+i for i in R(1,6)]+["ch2-fail-"+i for i in R(1,6)]
         +["ch1-board-"+i for i in R(1,6)]+["ch1-fail-"+i for i in R(1,6)]
         +[p+"-"+o for p in ("offer-view","offer-tap","buy-intent") for o in ("starter","pass","support")]+["price-"+t+"-tap" for t in ("1","3","5")]
         +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv","itch","crazy","reddit")],
