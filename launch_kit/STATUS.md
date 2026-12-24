@@ -9,6 +9,7 @@
 | Book: Gloamrun: Night One (webtoon, eps 1-3, 40 panels) | Gloamrun | itch (first), Webtoon Canvas, Tapas | TremenVR/books/gloam-C1/dist (+ canvas/ slices) | launch_kit/itch/gloam-C1_STORE.md | itch free + suggested $1.99 | yes (2026-12-24) |
 | Book: The Last Train Field Guide (lore book, 22 p) | Gloamrun | itch (first), BOOTH, KDP | TremenVR/books/gloam-F1/dist | launch_kit/itch/gloam-F1_STORE.md | itch minimum $4.99 | yes (2026-12-24) |
 | Book: Little Lights (6 short stories + 16 illustrations, 30 p) | Ranta | itch (first), KDP, BOOTH | TremenVR/books/ranta-E1/dist | launch_kit/itch/ranta-E1_STORE.md | itch minimum $2.99 | yes (2026-12-24) |
+| Book: Plink's Colour Parade (printable colouring + activity, 23 p) | Plink | itch (first), BOOTH | TremenVR/books/plink-G1/dist (A4 + Letter PDF) | launch_kit/itch/plink-G1_STORE.md | itch free + suggested $2.99 | yes (2026-12-24) |
 | Books (8 formats) | all | itch, BOOTH, KDP | TremenVR/books/<id>/dist | STORE.md | PRICING.md | building |
 | LINE stickers: Ranta (40 + main + tab) | Ranta | LINE | TremenVR/goods/line/ranta | launch_kit/line/ranta_STORE.md | 120 JPY (door) | yes (2026-12-24) |
 | LINE stickers: Plink (40 + main + tab) | Plink | LINE | TremenVR/goods/line/plink | launch_kit/line/plink_STORE.md | 120 JPY (door) | yes (2026-12-24) |

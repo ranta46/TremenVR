@@ -61,3 +61,10 @@ but the frames have a thin moon; the cookie falls on its back, not its face); a 
 render it landscape and set it into a tall sky (cover()); a full-width 3:2 illustration in a 6x9 PDF can push to the next page and leave
 a half-empty page - acceptable in a chapter book, but keep the last chapter's final lines short so the ending page looks intentional.
 Fixed: prose_pdf cleanup no longer tries to delete dist/_check (a directory).
+
+plink-G1 (2026-12-24, activity / colouring): art/make_art.py LineCtx wraps a cairo context so the canon COLOUR drawing code
+(make_stickers.plink, plink-B1 mem/props) draws colouring line art: colour fill -> white + ink outline, dark (lum < .2) -> solid ink,
+thick colour strokes -> hollow tubes, alpha effects (gloss, cheeks, shadows) dropped. Lessons: cairo copy_path(_flat) returns USER
+coordinates (add your translate back); overlapping sub-path circles (clouds) need a union outline (ink circles grown by lw/2, then
+fill circles shrunk by lw/2 on the raw context); very dark accessories (Bun's hat) stay solid black; residents at r 640 fill a page
+and hide their props - r ~470 on a 2100x2800 page; activity pages carry no text in book.json, so the readability report says "no text".

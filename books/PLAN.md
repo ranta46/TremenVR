@@ -5,7 +5,7 @@
 4. DONE 2026-12-24 gloam-C1  "Gloamrun: Night One" webtoon episodes 1-3 (40 panels from Films 43/45/48/52, PDF + EPUB valid + 40 Webtoon Canvas slices, STORE.md; itch free + suggested $1.99). Night Two (eps 4-6) from Film 53+ stills when the format earns a sequel.
 5. DONE 2026-12-24 gloam-F1  "The Last Train Field Guide" (lore book, 22 designed pages + cover + back, PDF + fixed EPUB valid, STORE.md; itch minimum $4.99). v1.1 swaps the 2 sketch pages for 3D stills when the PC renders the BOOK STILL REQUEST.
 6. DONE 2026-12-24 ranta-E1  "Little Lights" short-story collection (intro + 6 stories, 3,896 words, 16 illustrations from canon episodes 42/44/50/51/53 + canon-function scenes; PDF 30 p + reflowable EPUB valid, STORE.md; itch minimum $2.99 = Ranta's minimum-price pilot vs A1 free+suggested).
-7. plink-G1  Plink colouring + activity book.
+7. DONE 2026-12-24 plink-G1  "Plink's Colour Parade" (format G: colour cover + 23 printable pages - 7 colouring, 2 mazes, dot to dot, 2 colour-by-number, spot 6, count, footprints, 2 draw pages, word search, parade scene, the Grey beat page, certificate, answers; A4 + Letter 300 dpi PDFs, STORE.md; itch free + suggested $2.99).
 8. gloam-H1  "Survive the Night" gamebook.
 9. gloam-D1  novella; plink-A1 picture book; ranta-B1 comics (to complete the matrix).
 Each book: books/<id>/book.json, art/, dist/ (epub, pdf, cover 1600x2560 + 630x500 itch cover), STORE.md (title, subtitle, description, tags, suggested price, 3 sample pages), and a line in books/LOG.md.

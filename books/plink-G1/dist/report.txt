@@ -1,0 +1,2 @@
+activity: 24 pages, A4 + Letter at 300 dpi
+text: no text

@@ -1,0 +1,119 @@
+{
+ "id": "plink-G1",
+ "kind": "activity",
+ "title": "Plink's Colour Parade",
+ "subtitle": "A colouring and activity book from Hue Town",
+ "author": "Lanternfold Studio",
+ "lang": "en",
+ "version": "1.0.0",
+ "description": "Hue Town went grey! Help Plink and his paint-blob friends bring the colours back. 23 printable pages: colouring, mazes, dot to dot, colour by number, spot the difference, word search and a Paint Parade certificate. Answers included.",
+ "cover": {
+  "image": "art/cover.png",
+  "itch_image": "art/itch.png",
+  "title_color": "#fff3c4",
+  "art_top": 0.0
+ },
+ "pages": [
+  {
+   "image": "art/p01.png",
+   "title": "Hue Town Went Grey!"
+  },
+  {
+   "image": "art/p02.png",
+   "title": "Colour Plink"
+  },
+  {
+   "image": "art/p03.png",
+   "title": "Bun Joins the Parade!"
+  },
+  {
+   "image": "art/p04.png",
+   "title": "Petal Joins the Parade!"
+  },
+  {
+   "image": "art/p05.png",
+   "title": "Scoop Joins the Parade!"
+  },
+  {
+   "image": "art/p06.png",
+   "title": "Finn Joins the Parade!"
+  },
+  {
+   "image": "art/p07.png",
+   "title": "Dot Joins the Parade!"
+  },
+  {
+   "image": "art/p08.png",
+   "title": "Tock Joins the Parade!"
+  },
+  {
+   "image": "art/p09.png",
+   "title": "Find My Drum!"
+  },
+  {
+   "image": "art/p10.png",
+   "title": "Pixel Plink"
+  },
+  {
+   "image": "art/p11.png",
+   "title": "Who Is It? Connect the Dots"
+  },
+  {
+   "image": "art/p12.png",
+   "title": "Spot 6 Differences"
+  },
+  {
+   "image": "art/p13.png",
+   "title": "Count the Blobs"
+  },
+  {
+   "image": "art/p14.png",
+   "title": "Find the Grey's Footprints"
+  },
+  {
+   "image": "art/p15.png",
+   "title": "The Long Way Home"
+  },
+  {
+   "image": "art/p16.png",
+   "title": "Make a New Friend"
+  },
+  {
+   "image": "art/p17.png",
+   "title": "Draw Plink a Hat"
+  },
+  {
+   "image": "art/p18.png",
+   "title": "Rainbow Heart"
+  },
+  {
+   "image": "art/p19.png",
+   "title": "Word Search"
+  },
+  {
+   "image": "art/p20.png",
+   "title": "The Paint Parade"
+  },
+  {
+   "image": "art/p21.png",
+   "title": "Someone Is Alone"
+  },
+  {
+   "image": "art/p22.png",
+   "title": "You Did It!"
+  },
+  {
+   "image": "art/p23.png",
+   "title": "Answers"
+  }
+ ],
+ "back": {
+  "title": "One more parade?",
+  "paras": [
+   "Play with Plink in the free game Plink! Paint Parade."
+  ],
+  "links": [
+   "ranta46.github.io/paintparade/?s=book-plink-G1"
+  ]
+ }
+}
