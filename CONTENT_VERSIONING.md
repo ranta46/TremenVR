@@ -35,3 +35,13 @@ Rule: we never sell a one-off file. We sell the OUTPUT of a source that can be r
 - 3D re-render (PC film task): works through REMASTER_QUEUE.md with --preset max only when the GPU-safety rules allow (no film render running, stock >= 1); results go to masters/ via the cloud.
 - Weekly remaster (cloud task, Sundays): for every product, rebuild with the best preset available (hardware.json decides 3D; 2D builders/style passes improve over time), compare old vs new side by side, keep only clearly better versions, bump minor version, write CHANGELOG, re-export store files, update launch_kit/STATUS.md.
 - Delivery: web games deploy automatically (instant update for all players). Store files (itch, KDP, BOOTH, LINE, POD) are collected into launch_kit/UPDATE_PACK/<date>/ with a one-line upload list; the owner uploads (Claude never handles store credentials or API keys). If the owner later sets up an official uploader with their own key on their PC, the PC task can run it.
+
+## 6. Proactive improvement - not only GPU (owner 2026-12-24: "if it can be improved, do it on your own initiative")
+Every weekly remaster run actively LOOKS for reasons to improve each product, and acts on the strongest ones:
+- Data: sales, page views -> purchase, ratings/reviews/comments, which sample pages get shared, where readers/players drop.
+- Craft: story pacing, jokes, emotional beat, page layout, typography, colour, cover click-appeal (compare with this month's best sellers in the same format).
+- References: new successful books/goods/games analysed by any task (GAME_IP_STRATEGY.md, references.md, library.md) -> apply what fits.
+- Tools: any improved builder, renderer, style pass, font, compression, accessibility (alt text, contrast, dyslexia-friendly option), new languages (Japanese edition when a format wins).
+- IP canon changes: a logged character update must flow into every product (consistency).
+- Defects: typos, broken links, wrong prices, spec changes on a store.
+Ship only clearly better versions (side-by-side check), bump version, write CHANGELOG, refresh store texts, and log the reason ("why this update") so the effect can be measured later.
