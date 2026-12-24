@@ -38,5 +38,5 @@ S6 Trend jack: at least one episode a week uses a live short-format trend (forma
 S7 Spread score in ip_scorecard.md: (shares + saves) / views and comments / views per post; repeat and escalate the week's best.
 
 ## Game tie-in (2026-12-23, Ranta's Lantern House M1 is playable)
-G1 The game's 10 friends (Mug, Mitten, Cookie, Teacup, Snow Globe, Scarf, Teddy, Rice Cake, Bell, Teapot) are canon partners: when an episode uses one, draw it in the same look as the game (cozy thing with a face) and say in the caption "Ranta's friend <name> lives in the Lantern House."
+G1 The game's 10 friends (Mug, Mitten, Cookie, Teacup, Snow Globe, Scarf, Teddy, Rice Cake, Bell, Teapot; chapter 2 since 12-24: Sock, Bauble, Bun, Slipper, Music Box) are canon partners: when an episode uses one, draw it in the same look as the game (cozy thing with a face) and say in the caption "Ranta's friend <name> lives in the Lantern House."
 G2 Every post's caption ends with the line: "Play: ranta46.github.io/paintparade/ranta" (links with ?s=<network> where a link is clickable: yt, tt, ig, th, bs, fb, pin, x).
