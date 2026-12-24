@@ -12,7 +12,7 @@ Input: books/<id>/book.json (paths relative to books/<id>/). Kinds:
   "comic"    fixed-layout EPUB3 + PDF. pages[] as picture, or {"strip": {title, panels:[{image, caption}]}}
              (4-panel strip composed on one page). Panel "alt": dialogue drawn in the art
              (speech bubbles) -> EPUB alt text + readability report; not drawn by the builder.
-  "webtoon"  episodes[]: {title, panels:[{image, caption, say, gap}]} -> 800px-wide long PNG per episode,
+  "webtoon"  episodes[]: {title, end, panels:[{image, caption, say, speech, alt, gap}]} (speech = bubbles drawn in the art, for the report) -> 800px-wide long PNG per episode,
              800x1280 slices (Webtoon Canvas limit), PDF of slices, reflowable EPUB of slices.
   "prose"    reflowable EPUB3 + 6x9in PDF. chapters[]: {id, title, image, paras[], choices[{text,to}]}
   "gamebook" same as prose; each chapter is a numbered section, choices become internal links.
@@ -365,54 +365,69 @@ def build_fixed(ctx):
 
 
 def build_webtoon(ctx):
-    b = ctx.book; Wt = 800; SL = 1280; slices_all = []; items = []; ctx._imgs = []; nav = []
+    """Long strip per episode (+ 800x1280 Webtoon Canvas slices in dist/canvas/). PDF and EPUB use one page per panel
+    (caption + art + say together), so no panel or bubble is ever cut by a page break."""
+    b = ctx.book; Wt = 800; SL = 1280; pages_all = []; items = []; ctx._imgs = []; nav = []
+    cdir = os.path.join(ctx.dist, "canvas"); os.makedirs(cdir, exist_ok=True)
+    def stack(parts, bg):
+        st = Image.new("RGB", (Wt, sum(p.height for p in parts)), bg); y = 0
+        for p in parts: st.paste(p, (0, y)); y += p.height
+        return st
     for e, ep in enumerate(b["episodes"], 1):
-        parts = []; ink = (245, 242, 250); bg = hexc(ep.get("bg"), (10, 10, 16))
+        ink = (245, 242, 250); bg = hexc(ep.get("bg"), (10, 10, 16))
         title = check_text(ep.get("title", f"Episode {e}"), f"episode {e}")
         t = Image.new("RGB", (Wt, 360), bg); d = ImageDraw.Draw(t)
         f, lines, s = fit_text(d, title, "bold", Wt - 120, 220, 64, 30, lh=1.15); draw_lines(t, lines, f, s, 60, 70, Wt - 120, 220, (255, 226, 170), lh=1.15)
-        parts.append(t)
+        groups = [[t]]
         for i, p in enumerate(ep["panels"], 1):
+            g = []; say = None
             for key in ("caption", "say"):
                 if p.get(key):
-                    txt = check_text(p[key], f"ep {e} panel {i}")
+                    txt = check_text(p[key], f"ep {e} panel {i}"); check_text(p.get("speech", ""), f"ep {e} panel {i} speech")
                     box = Image.new("RGB", (Wt, 10), bg); d = ImageDraw.Draw(box)
-                    fk = "ital" if key == "caption" else "comic"
-                    f, lines, s = fit_text(d, txt, fk, Wt - 200, 600, 34, 22)
+                    f, lines, s = fit_text(d, txt, "ital" if key == "caption" else "comic", Wt - 200, 600, 34, 22)
                     hh = int(len(lines) * s * 1.35 + 60)
                     box = Image.new("RGB", (Wt, hh + 40), bg); d = ImageDraw.Draw(box)
-                    fill = (240, 236, 226) if key == "say" else (34, 30, 52)
-                    d.rounded_rectangle((70, 20, Wt - 70, 20 + hh), radius=26, fill=fill)
+                    d.rounded_rectangle((70, 20, Wt - 70, 20 + hh), radius=26, fill=(240, 236, 226) if key == "say" else (34, 30, 52))
                     draw_lines(box, lines, f, s, 100, 50, Wt - 200, hh - 60, (30, 26, 40) if key == "say" else ink)
-                    if key == "caption" and p.get("say") is None: pass
-                    parts.append(box) if key == "caption" else None
-                    if key == "say": p["_say"] = box
+                    if key == "caption": g.append(box)
+                    else: say = box
             im = ctx.img(p["image"]).convert("RGB"); im = im.resize((Wt, int(im.height * Wt / im.width)), Image.LANCZOS)
             if p.get("crop_h"): im = fit_image(im, Wt, int(p["crop_h"]), "cover", tuple(p.get("focus", (.5, .5))))
-            parts.append(im)
-            if p.get("_say"): parts.append(p.pop("_say"))
-            parts.append(Image.new("RGB", (Wt, int(p.get("gap", 90))), bg))
+            g.append(im)
+            if say: g.append(say)
+            g.append(Image.new("RGB", (Wt, int(p.get("gap", 90))), bg)); groups.append(g)
         end = check_text(ep.get("end", "To be continued"), f"episode {e} end")
         t = Image.new("RGB", (Wt, 420), bg); d = ImageDraw.Draw(t)
         f, lines, s = fit_text(d, end, "bold", Wt - 120, 200, 48, 24); draw_lines(t, lines, f, s, 60, 110, Wt - 120, 200, (255, 226, 170))
-        parts.append(t)
-        Ht = sum(p.height for p in parts); strip = Image.new("RGB", (Wt, Ht), bg); y = 0
-        for p in parts: strip.paste(p, (0, y)); y += p.height
-        strip.save(os.path.join(ctx.dist, f"webtoon_ep{e:02d}.png"))
+        groups.append([t])
+        strip = stack([x for g in groups for x in g], bg); strip.save(os.path.join(ctx.dist, f"webtoon_ep{e:02d}.jpg"), quality=90)
         sl = smart_slices(strip, SL, bg)
+        for j, s_ in enumerate(sl, 1): s_.save(os.path.join(cdir, f"ep{e:02d}_{j:02d}.jpg"), quality=92)
+        # reader pages: title card + first panel together, then one panel per page, end card on the last panel page
+        pgs = [stack(g, bg) for g in groups]
+        pgs = [stack(pgs, bg)] if len(pgs) == 3 else [stack([pgs[0], pgs[1]], bg)] + pgs[2:-2] + [stack([pgs[-2], pgs[-1]], bg)]
         body = []
-        for j, s_ in enumerate(sl, 1):
-            fn = f"ep{e:02d}_{j:02d}.jpg"; s_.save(os.path.join(ctx.dist, "pages", fn.replace(".jpg", ".png")))
-            ctx._imgs.append((fn, jpg_bytes(s_))); body.append(f'<img src="../images/{fn}" alt="{html.escape(title)} part {j}"/>')
+        for j, pg in enumerate(pgs, 1):
+            fn = f"ep{e:02d}_{j:02d}.jpg"; pg.save(os.path.join(ctx.dist, "pages", fn.replace(".jpg", ".png")))
+            alt = ep["panels"][j - 1].get("alt", f"{title} part {j}") if j <= len(ep["panels"]) else title
+            ctx._imgs.append((fn, jpg_bytes(pg))); body.append(f'<img src="../images/{fn}" alt="{html.escape(check_text(alt, "alt"))}"/>')
         items.append({"id": f"ep{e}", "href": f"ep{e:02d}.xhtml", "html": xhtml(title, f'<h2>{html.escape(title)}</h2><div class="strip">{"".join(body)}</div>', "reflow.css")})
-        nav.append((f"ep{e:02d}.xhtml", title)); slices_all += sl
-        ctx.report.append(f"episode {e}: {Ht}px tall, {len(sl)} slices of 800x1280")
+        nav.append((f"ep{e:02d}.xhtml", title)); pages_all += pgs
+        ctx.report.append(f"episode {e}: {strip.height}px tall, {len(pgs)} reader pages, {len(sl)} canvas slices of 800x1280")
+    bk = back_page(ctx, Wt, SL)
+    if bk is not None:  # thank-you / links page (same text as the fixed kinds)
+        bb = ctx.book["back"]; ctx._imgs.append(("back.jpg", jpg_bytes(bk)))
+        body = [f'<h2>{html.escape(bb.get("title", "Thank you"))}</h2>'] + [f"<p>{md_inline(check_text(p_, 'back'))}</p>" for p_ in bb.get("paras", [])]
+        body += [f"<p>{html.escape(check_text(l, 'back'))}</p>" for l in bb.get("links", [])]
+        items.append({"id": "back", "href": "back.xhtml", "html": xhtml("Thank you", "".join(body), "reflow.css")}); nav.append(("back.xhtml", bb.get("title", "Thank you")))
+        pages_all.append(bk); bk.save(os.path.join(ctx.dist, "pages", "back.png"))
     cov = compose_cover(ctx, 1600, 2560); ctx._imgs.insert(0, ("cover.jpg", jpg_bytes(cov.resize((1200, 1920)))))
     items.insert(0, {"id": "cov", "href": "cover.xhtml", "html": xhtml(b["title"], f'<figure><img src="../images/cover.jpg" alt="{html.escape(b["title"])}"/></figure>', "reflow.css")})
     write_epub(ctx, os.path.join(ctx.dist, f"{b['id']}.epub"), items, nav=nav, fonts=True)
     pdf = os.path.join(ctx.dist, f"{b['id']}.pdf")
-    first = cov.resize((800, 1280)); first.save(pdf, "PDF", resolution=150, save_all=True, append_images=slices_all, title=b["title"])
-    return [first] + slices_all
+    first = cov.resize((800, 1280)); first.save(pdf, "PDF", resolution=150, save_all=True, append_images=pages_all, title=b["title"])
+    return [first] + pages_all
 
 
 def smart_slices(strip, SL, bg, look=420):
@@ -570,7 +585,7 @@ def build(root):
     compose_cover(ctx, 1600, 2560).save(os.path.join(ctx.dist, "cover_1600x2560.png"))
     compose_cover(ctx, 630, 500, itch=True).save(os.path.join(ctx.dist, "itch_630x500.png"))
     texts = [p.get("text", "") for p in book.get("pages", [])] + [p for c in book.get("chapters", []) for p in c.get("paras", [])] + \
-            [x.get("caption", "") + " " + x.get("say", "") for e in book.get("episodes", []) for x in e["panels"]] + \
+            [x.get("caption", "") + " " + x.get("say", "") + " " + x.get("speech", "") for e in book.get("episodes", []) for x in e["panels"]] + \
             [x.get("caption", "") or x.get("alt", "") for p in book.get("pages", []) for x in p.get("strip", {}).get("panels", [])]
     ctx.report.append("text: " + readability(texts))
     open(os.path.join(ctx.dist, "report.txt"), "w").write("\n".join(ctx.report) + "\n")

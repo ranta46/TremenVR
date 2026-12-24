@@ -1,0 +1,7 @@
+{"id": "gloam-C1", "kind": "webtoon (format C)", "version": "1.0.0", "preset": "standard", "date": "2026-12-24",
+ "source": ["script.md", "art/make_art.py (panel list, bubbles, SFX; writes book.json)", "ranta-videos/gloamrun/films/gloamrun_film{43,45,48,52}_9x16.mp4 (frames via ffmpeg, art/frames is gitignored)", "../tools/build_book.py"],
+ "build": "python3 books/gloam-C1/art/make_art.py --videos <ranta-videos clone> && python3 books/tools/build_book.py build books/gloam-C1",
+ "outputs": {"pdf": "dist/gloam-C1.pdf (cover + 40 panel pages + back, one panel per page)", "epub": "dist/gloam-C1.epub (reflowable, epubcheck VALID)",
+             "webtoon_canvas": "dist/canvas/epNN_MM.jpg (800x1280 slices per episode, upload order)", "long_strips": "dist/webtoon_ep0N.jpg (800 px wide, for Tapas/socials)"},
+ "samples": "dist/samples (3 panel pages, JPEG q88)",
+ "stores": {"itch": "not uploaded", "webtoon_canvas": "not uploaded", "tapas": "not uploaded", "kdp": "not uploaded"}}

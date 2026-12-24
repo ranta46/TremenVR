@@ -2,7 +2,7 @@
 1. DONE 2026-12-24 (see tools/README.md) Tooling: books/tools/build_book.py - builds fixed-layout EPUB3 (spreads), reflowable EPUB3, PDF and vertical webtoon strips from books/<id>/book.json + images. Validate EPUBs with epubcheck (Java) if installable, else structural checks.
 2. DONE 2026-12-24 ranta-A1  Picture book "Ranta and the Cold Little Mug" (16 pages, PDF + fixed EPUB valid, STORE.md; itch free + suggested $2.99).
 3. DONE 2026-12-24 plink-B1  "Plink! Pop Comics" 4-panel gags (16 strips + intro, PDF + fixed EPUB valid, STORE.md; itch minimum $2.99).
-4. gloam-C1  "Gloamrun: Night One" webtoon episodes 1-3 from film stills.
+4. DONE 2026-12-24 gloam-C1  "Gloamrun: Night One" webtoon episodes 1-3 (40 panels from Films 43/45/48/52, PDF + EPUB valid + 40 Webtoon Canvas slices, STORE.md; itch free + suggested $1.99). Night Two (eps 4-6) from Film 53+ stills when the format earns a sequel.
 5. gloam-F1  "The Last Train Field Guide" - lore book: Rook, the Hush, passengers, clues.
 6. ranta-E1  "Little Lights" short-story collection (6 stories).
 7. plink-G1  Plink colouring + activity book.

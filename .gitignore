@@ -7,3 +7,4 @@ __pycache__/
 # Book build outputs (rebuildable; samples/ is kept)
 books/*/dist/pages/
 books/*/dist/_check/
+books/gloam-C1/art/frames/

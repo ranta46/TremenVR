@@ -1,0 +1,256 @@
+{
+ "id": "gloam-C1",
+ "kind": "webtoon",
+ "title": "Gloamrun: Night One",
+ "subtitle": "A webtoon in 3 episodes. Don't blink.",
+ "author": "Lanternfold Studio",
+ "lang": "en",
+ "version": "1.0.0",
+ "description": "In Gloamrun the night never ends. The Hush, a giant with a white face, only moves when the lamp blinks. Rook, the brass conductor of the last train, has to get you home.",
+ "cover": {
+  "image": "art/cover.jpg",
+  "itch_image": "art/itch.jpg",
+  "title_color": "#ffe2aa"
+ },
+ "episodes": [
+  {
+   "title": "Episode 1: The Window",
+   "end": "To be continued: the train stopped. Did the Hush?",
+   "panels": [
+    {
+     "image": "art/p/e1_01.jpg",
+     "alt": "The last train, its windows lit, in the snow.",
+     "caption": "Gloamrun is a land where the night never ends. One last train still runs, from light to light. You are on it."
+    },
+    {
+     "image": "art/p/e1_02.jpg",
+     "alt": "Rook looks out of the train window. Rook: Tickets, please! Thank you, folks.",
+     "caption": "This is Rook, the conductor. He is a brass bird. The key on his back never stops.",
+     "speech": "Tickets, please! Thank you, folks."
+    },
+    {
+     "image": "art/p/e1_03.jpg",
+     "alt": "A huge white face looks in at the window. Rook: ...Huh?",
+     "caption": "Then the window shakes. It is not the wind.",
+     "speech": "...Huh?"
+    },
+    {
+     "image": "art/p/e1_04.jpg",
+     "alt": "The Hush, finger at its mouth.",
+     "caption": "The Hush. The night has a face. When it comes, every light and every sound goes out."
+    },
+    {
+     "image": "art/p/e1_05.jpg",
+     "alt": "Rook in front of the Hush. Rook: Wait. It moved when my lamp blinked!",
+     "speech": "Wait. It moved when my lamp blinked!"
+    },
+    {
+     "image": "art/p/e1_06.jpg",
+     "alt": "The long passenger car. Rook: Lamps out, folks! Hide with me.",
+     "speech": "Lamps out, folks! Hide with me."
+    },
+    {
+     "image": "art/p/e1_07.jpg",
+     "alt": "Dark.",
+     "caption": "Dark. Then one sound. Its step."
+    },
+    {
+     "image": "art/p/e1_08.jpg",
+     "alt": "Rook's signal eye, very close. Rook: ...Don't move.",
+     "speech": "...Don't move."
+    },
+    {
+     "image": "art/p/e1_09.jpg",
+     "alt": "The Hush's eyes at the window, Rook below.",
+     "caption": "Its eyes look. And look. You hold your breath."
+    },
+    {
+     "image": "art/p/e1_10.jpg",
+     "alt": "The empty window.",
+     "caption": "Then the window is empty."
+    },
+    {
+     "image": "art/p/e1_11.jpg",
+     "alt": "Rook turns his beak up. Rook: Hmph. Too slow.",
+     "speech": "Hmph. Too slow."
+    },
+    {
+     "image": "art/p/e1_12.jpg",
+     "alt": "Rook's key turns fast.",
+     "caption": "But the key on his back turns fast. Very fast."
+    },
+    {
+     "image": "art/p/e1_13.jpg",
+     "alt": "Rook looks at you. Rook: ...Not a word.",
+     "speech": "...Not a word."
+    },
+    {
+     "image": "art/p/e1_14.jpg",
+     "alt": "Rook at the back of the stopped train.",
+     "caption": "Far out in the snow, the train slows down. Then it stops."
+    }
+   ]
+  },
+  {
+   "title": "Episode 2: You Watch It",
+   "end": "To be continued: where is Rook?",
+   "panels": [
+    {
+     "image": "art/p/e2_01.jpg",
+     "alt": "The Hush behind the last car. Rook: Hold still. It's on the tracks.",
+     "caption": "It stands on the line. Right behind the last car.",
+     "speech": "Hold still. It's on the tracks."
+    },
+    {
+     "image": "art/p/e2_02.jpg",
+     "alt": "Rook and the Hush. Rook: It only steps when I blink.",
+     "speech": "It only steps when I blink."
+    },
+    {
+     "image": "art/p/e2_03.jpg",
+     "alt": "Rook, worried. Rook: But my eye blinks. I can't stop it.",
+     "speech": "But my eye blinks. I can't stop it."
+    },
+    {
+     "image": "art/p/e2_04.jpg",
+     "alt": "Rook asks you for help. Rook: So YOU watch it. Don't look away.",
+     "caption": "Rook looks at you. Only at you.",
+     "speech": "So YOU watch it. Don't look away."
+    },
+    {
+     "image": "art/p/e2_05.jpg",
+     "alt": "The Hush stays still. Rook: See? You're holding it still.",
+     "speech": "See? You're holding it still."
+    },
+    {
+     "image": "art/p/e2_06.jpg",
+     "alt": "Rook, very close. Rook: ...Don't move.",
+     "caption": "Your eyes burn. You do not blink.",
+     "speech": "...Don't move."
+    },
+    {
+     "image": "art/p/e2_07.jpg",
+     "alt": "The train starts to move. Rook: Keep watching. We're going!",
+     "speech": "Keep watching. We're going!"
+    },
+    {
+     "image": "art/p/e2_08.jpg",
+     "alt": "The Hush far behind on the tracks.",
+     "caption": "It gets small. Smaller. But the Hush never gives up."
+    },
+    {
+     "image": "art/p/e2_09.jpg",
+     "alt": "The Hush at a high window. Rook: It wants the train. Not tonight.",
+     "caption": "Next station. The train must stop for water. And the Hush is back.",
+     "speech": "It wants the train. Not tonight."
+    },
+    {
+     "image": "art/p/e2_10.jpg",
+     "alt": "Rook at the far end of the walkway. Rook: Hey, big face! Over here!",
+     "caption": "Rook walks away from the train. Alone.",
+     "speech": "Hey, big face! Over here!"
+    },
+    {
+     "image": "art/p/e2_11.jpg",
+     "alt": "The Hush, very close.",
+     "caption": "Blink. Step. Blink. Step. It follows HIS lamp, away from you."
+    },
+    {
+     "image": "art/p/e2_12.jpg",
+     "alt": "The Hush passes the windows. Rook: That's it. Follow my blinks.",
+     "speech": "That's it. Follow my blinks."
+    },
+    {
+     "image": "art/p/e2_13.jpg",
+     "alt": "Dark shapes.",
+     "caption": "Then his lamp goes dark. All dark."
+    }
+   ]
+  },
+  {
+   "title": "Episode 3: The Tunnel",
+   "end": "End of Night One. Night Two is coming.",
+   "panels": [
+    {
+     "image": "art/p/e3_01.jpg",
+     "alt": "Rook runs in the dark.",
+     "caption": "Rook runs back in the dark. No lamp. Not one sound."
+    },
+    {
+     "image": "art/p/e3_02.jpg",
+     "alt": "The Hush stands by the station.",
+     "caption": "Behind him, the Hush stands still. It lost him."
+    },
+    {
+     "image": "art/p/e3_03.jpg",
+     "alt": "Rook, back on the train. Rook: Six steps. Not one on the train.",
+     "speech": "Six steps. Not one on the train."
+    },
+    {
+     "image": "art/p/e3_04.jpg",
+     "alt": "The train runs with steam. Rook: Full steam!",
+     "caption": "The last train runs on, through the snow.",
+     "speech": "Full steam!"
+    },
+    {
+     "image": "art/p/e3_05.jpg",
+     "alt": "The giant Hush beside the train. Rook: It steps when my lamp blinks.",
+     "caption": "But it comes back. Now it is bigger than the hills.",
+     "speech": "It steps when my lamp blinks."
+    },
+    {
+     "image": "art/p/e3_06.jpg",
+     "alt": "Rook at the window. Rook: Hold the bar. Ten more feet.",
+     "caption": "Ahead: a tunnel in the cliff. Small. Very small.",
+     "speech": "Hold the bar. Ten more feet."
+    },
+    {
+     "image": "art/p/e3_07.jpg",
+     "alt": "Rook's dark signal eye. Rook: ...Don't move.",
+     "caption": "Inside the tunnel, Rook puts out his lamp.",
+     "speech": "...Don't move."
+    },
+    {
+     "image": "art/p/e3_08.jpg",
+     "alt": "The Hush at the tunnel mouth. Rook: It's too big for our tunnel.",
+     "speech": "It's too big for our tunnel."
+    },
+    {
+     "image": "art/p/e3_09.jpg",
+     "alt": "The Hush stuck at the tunnel.",
+     "caption": "It steps. Its face hits the stone. It cannot follow."
+    },
+    {
+     "image": "art/p/e3_10.jpg",
+     "alt": "Rook asks you. Rook: Seven steps. Did you get seven?",
+     "speech": "Seven steps. Did you get seven?"
+    },
+    {
+     "image": "art/p/e3_11.jpg",
+     "alt": "Rook turns his beak up. His key turns fast. Rook: Hmph. Too slow.",
+     "speech": "Hmph. Too slow."
+    },
+    {
+     "image": "art/p/e3_12.jpg",
+     "alt": "Rook holds his key with his wing. Rook: ...Not a word.",
+     "speech": "...Not a word."
+    },
+    {
+     "image": "art/p/e3_13.jpg",
+     "alt": "One pale eye at the last door. Rook: ...Tomorrow. It knows our door.",
+     "caption": "The train stops for the night. Then something taps the last door.",
+     "speech": "...Tomorrow. It knows our door."
+    }
+   ]
+  }
+ ],
+ "back": {
+  "title": "Thank you for riding!",
+  "paras": [
+   "Rook and the Hush star in Gloamrun, a free game and a film series by Lanternfold Studio."
+  ],
+  "links": [
+   "Play: ranta46.github.io/TheHush/?s=book-gloam-C1"
+  ]
+ }
+}

@@ -40,3 +40,9 @@ readability report. Lessons: page 1400x2400, panel box 1232x489, draw panels at 
 (~56 px on the page) is the smallest that reads on a phone, so keep each bubble <= ~30 characters. Python default args are bound
 at def time: when a cover/intro draws on another canvas size, pass gy= explicitly (a global GY swap does not move the characters).
 Lying-down poses pivot at the feet: raise gy by ~R so the body is not cut by the ground line.
+
+gloam-C1 (2026-12-24, webtoon): film frames carry burned-in text - hook/ask at y ~170-360 (2-line hooks to ~410) and the
+subtitle bar at y ~1385-1555 of 1080x1920; crop panels to y 370(420)-1375, or 370-1920 when the frame has no subtitle.
+Reader PDF/EPUB now use one page per panel (title card joined to panel 1, end card to the last), so bubbles are never cut;
+Webtoon Canvas slices (800x1280 JPG) go to dist/canvas/. Bubbles drawn in the art: put their text in panel "speech" so the
+readability report counts it. Balance bubble lines (narrowest box with the same line count) or 1-word last lines appear.
