@@ -1,4 +1,6 @@
 # Book production order (slow and steady; one step per run)
+
+> TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
 1. DONE 2026-12-24 (see tools/README.md) Tooling: books/tools/build_book.py - builds fixed-layout EPUB3 (spreads), reflowable EPUB3, PDF and vertical webtoon strips from books/<id>/book.json + images. Validate EPUBs with epubcheck (Java) if installable, else structural checks.
 2. DONE 2026-12-24 ranta-A1  Picture book "Ranta and the Cold Little Mug" (16 pages, PDF + fixed EPUB valid, STORE.md; itch free + suggested $2.99).
 3. DONE 2026-12-24 plink-B1  "Plink! Pop Comics" 4-panel gags (16 strips + intro, PDF + fixed EPUB valid, STORE.md; itch minimum $2.99).

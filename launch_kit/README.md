@@ -1,4 +1,6 @@
 # Launch kit: build the whole sales network in one go (owner order 2026-12-24)
+
+> TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
 Purpose: when the owner decides "now" (e.g. once of age, so contracts/tax/bank are in the owner's own name), every store can be opened in one sitting.
 Claude keeps this kit up to date; the owner only does the steps marked OWNER. Re-check every platform's rules on launch day (they change).
 

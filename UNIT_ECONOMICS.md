@@ -1,4 +1,6 @@
 # Unit economics + in-game purchase funnel (owner order 2026-12-23)
+
+> TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
 Owner: "In future I want a clear reason to pay for game ads. Make each game's own purchase path strong."
 Every game dev task reads this file. Goal: before any ad money is spent, each game can show on its own data:
   predicted LTV per install  >=  CPI / 0.5   (rule of thumb from 2026 benchmarks: CPI should be 30-70% of projected LTV)

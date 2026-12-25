@@ -1,4 +1,6 @@
 # Character books: formats, tests and decision rules (owner order 2026-12-23)
+
+> TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
 Owner: "Books have many types (comics, one complete book, novels...). Which type suits which character can only be known by selling.
 Make several types, test each, judge by the results. Start on the books we will sell. No rush: work when the PC won't fall over."
 Goal: books that make each IP more loved AND earn (3 pillars: numbers, monthly revenue, likeability). Digital first.

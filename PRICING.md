@@ -1,4 +1,6 @@
 # Pricing plan (owner: "pricing is the most important decision") - books AND in-game offers
+
+> TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
 Principle: we never guess a price once. We start from a hypothesis, measure willingness to pay with real data, and pick the price that
 maximises REVENUE PER 1,000 STORE VIEWS (not units sold), with guardrails for ratings and IP lift. Re-test every time the audience grows 3x.
 

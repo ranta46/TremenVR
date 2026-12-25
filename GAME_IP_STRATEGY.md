@@ -1,5 +1,7 @@
 # Character-first game strategy (owner decision 2026-12-22)
 
+> TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
+
 Owner's order: flip the strategy. The CHARACTER is the product; the game is where people spend time with the character.
 Revenue comes from the character's story progressing (chapters, events) through in-app purchases and ads.
 - Gloamrun (Rook & the Hush): keep the existing ride game, add paid elements later.

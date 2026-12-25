@@ -1,4 +1,6 @@
 # Updatable digital products (owner order 2026-12-24)
+
+> TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
 Owner: "Make digital content updatable after sale - e.g. when GPU performance goes up."
 Rule: we never sell a one-off file. We sell the OUTPUT of a source that can be rebuilt at a higher quality preset at any time.
 
@@ -24,7 +26,7 @@ Rule: we never sell a one-off file. We sell the OUTPUT of a source that can be r
 - POD goods (SUZURI etc.): replace the design file; new orders print the new version.
 - Web games: deploy = instant update for everyone.
 
-## 4. "Upgrade day" checklist (e.g. after a GPU upgrade)
+## 4. "Upgrade day" checklist (a GPU upgrade is ONE trigger among many; see CUSTOMER_VALUE.md)
 1. Run all builders with --preset max (3D on the PC only, following GPU safety; 2D in the cloud).
 2. Compare old vs new side by side; ship only if clearly better.
 3. Bump minor versions, write changelogs, re-export store files, update launch_kit/STATUS.md.
@@ -36,7 +38,7 @@ Rule: we never sell a one-off file. We sell the OUTPUT of a source that can be r
 - Weekly remaster (cloud task, Sundays): for every product, rebuild with the best preset available (hardware.json decides 3D; 2D builders/style passes improve over time), compare old vs new side by side, keep only clearly better versions, bump minor version, write CHANGELOG, re-export store files, update launch_kit/STATUS.md.
 - Delivery: web games deploy automatically (instant update for all players). Store files (itch, KDP, BOOTH, LINE, POD) are collected into launch_kit/UPDATE_PACK/<date>/ with a one-line upload list; the owner uploads (Claude never handles store credentials or API keys). If the owner later sets up an official uploader with their own key on their PC, the PC task can run it.
 
-## 6. Proactive improvement - not only GPU (owner 2026-12-24: "if it can be improved, do it on your own initiative")
+## 6. Proactive improvement for customer value - not only GPU (owner 2026-12-24: "if it can be improved, do it on your own initiative")
 Every weekly remaster run actively LOOKS for reasons to improve each product, and acts on the strongest ones:
 - Data: sales, page views -> purchase, ratings/reviews/comments, which sample pages get shared, where readers/players drop.
 - Craft: story pacing, jokes, emotional beat, page layout, typography, colour, cover click-appeal (compare with this month's best sellers in the same format).

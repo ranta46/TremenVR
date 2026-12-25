@@ -1,4 +1,6 @@
 # Revenue streams portfolio (owner 2026-12-24: "I want many revenue sources")
+
+> TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
 All streams sell the same 3 IPs (Ranta, Plink, Rook & the Hush); each stream also feeds the others (cross-links with ?s=<stream>).
 ALL goods and books must be built as updatable products: follow CONTENT_VERSIONING.md (vector/source + builder with --preset draft|standard|max, product.json, CHANGELOG.md, masters/).
 Owner-only steps: accounts, tax/bank details, contracts (guardian until the owner is of age). Claude makes every asset and the store text.
