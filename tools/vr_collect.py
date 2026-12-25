@@ -59,7 +59,8 @@ W={
         +["name-ask","name-set","name-skip","name-greet"]
         +["lost-seen","lost-return","lost-pip","lost-wren","lost-finn","lost-ivy","lost-hobb"]
         +["v22-open","v22-vote","v22-change","v22-follow","v22-lamp","v22-share","v22-link","v22-to-n1","src-vote"]
-        +["src-ytp"],
+        +["src-ytp"]
+        +["night-22-start","night-22-done","fail-follow","fail-follow-seen","s2-n8-done","deep-n22","share-n22","clue-wick","pv-wick"],
  # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
  "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open","clip-tap","clip-made","clip-share","clip-save","clip-fail","clip-nosupport","src-clip"]
         +["puzzle-"+i+"-"+x for i in R(1,10) for x in ("start","done")]
