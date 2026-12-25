@@ -1,0 +1,53 @@
+{
+ "id": "line-msg-ranta-X32",
+ "kind": "LINE message sticker set (メッセージスタンプ: 24 base PNG 370x320 + main 240x240 + tab 96x74 + one text box per sticker)",
+ "ip": "Ranta",
+ "version": "1.0.0",
+ "preset": "max",
+ "date": "2026-12-25",
+ "spec": {
+  "source": "creator.line.me/ja/guideline/messagesticker/ + /detail/ read 2026-12-25",
+  "count": "8/16/24 (this set 24)",
+  "base": "max 370x320 PNG, transparent, RGB, >= 72 dpi, even sizes, <= 1 MB; NO text in the image",
+  "text": "one box per sticker drawn in LINE's style tool, must stay inside the image, 1-100 chars, auto wrap/shrink",
+  "main": "240x240",
+  "tab": "96x74",
+  "margin": "added by LINE; we keep ~10 px",
+  "zip": "<= 60 MB"
+ },
+ "source": [
+  "build.py (sticker table: pose + layout R/L/P/S + card style + props; compose -> text_area (largest clean card rectangle) -> normalize margin)",
+  "TremenVR/ranta/ranta_engine.py draw_ranta (the only Ranta geometry)",
+  "TremenVR/goods/line/ranta/make_stickers.py (shared prop art)"
+ ],
+ "build": "python3 build.py --preset max && for k in check dark guide chat; do python3 sheet.py $k; done && python3 qa.py",
+ "presets": {
+  "draft": "store PNGs + text_areas.json",
+  "standard": "+ masters/standard 740x640",
+  "max": "+ masters/max 1480x1280 (print, future larger spec)"
+ },
+ "outputs": [
+  "stickers/01-24.png 370x320",
+  "main.png",
+  "tab.png",
+  "text_areas.json (box per sticker, px + %)",
+  "contact_sheet_guide.png (red = text box to copy)",
+  "previews/ (sample words, NOT uploaded)",
+  "masters/standard",
+  "masters/max"
+ ],
+ "qa": {
+  "tool": "qa.py",
+  "fails": 0,
+  "ranta_share_mean": 0.596,
+  "smallest_text_box_px": [
+   168,
+   90
+  ],
+  "text_box_dirty_px": 0
+ },
+ "changelog": "CHANGELOG.md",
+ "stores": {
+  "line": "not uploaded (owner, launch day)"
+ }
+}

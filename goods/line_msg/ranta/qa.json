@@ -1,0 +1,470 @@
+{
+ "summary": {
+  "stickers": 24,
+  "fails": [],
+  "ranta_share_mean": 0.596,
+  "ranta_share_min": 0.334,
+  "box_min": [
+   168,
+   90
+  ]
+ },
+ "rows": [
+  {
+   "id": "01",
+   "name": "hi",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 32,
+   "margin": 9,
+   "box": [
+    191,
+    221
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.666,
+   "fail": []
+  },
+  {
+   "id": "02",
+   "name": "thank_you",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 50,
+   "margin": 8,
+   "box": [
+    184,
+    208
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.609,
+   "fail": []
+  },
+  {
+   "id": "03",
+   "name": "ok",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 24,
+   "margin": 8,
+   "box": [
+    194,
+    200
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.672,
+   "fail": []
+  },
+  {
+   "id": "04",
+   "name": "sorry",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 26,
+   "margin": 8,
+   "box": [
+    175,
+    226
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.344,
+   "fail": []
+  },
+  {
+   "id": "05",
+   "name": "good_morning",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 21,
+   "margin": 8,
+   "box": [
+    307,
+    109
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.478,
+   "fail": []
+  },
+  {
+   "id": "06",
+   "name": "good_night",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 37,
+   "margin": 8,
+   "box": [
+    301,
+    100
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.428,
+   "fail": []
+  },
+  {
+   "id": "07",
+   "name": "love_it",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 32,
+   "margin": 8,
+   "box": [
+    178,
+    218
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 3,
+   "ranta_share": 0.678,
+   "fail": []
+  },
+  {
+   "id": "08",
+   "name": "wow",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 24,
+   "margin": 8,
+   "box": [
+    307,
+    97
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.447,
+   "fail": []
+  },
+  {
+   "id": "09",
+   "name": "question",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 28,
+   "margin": 8,
+   "box": [
+    193,
+    221
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.662,
+   "fail": []
+  },
+  {
+   "id": "10",
+   "name": "peek",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 14,
+   "margin": 8,
+   "box": [
+    288,
+    110
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.475,
+   "fail": []
+  },
+  {
+   "id": "11",
+   "name": "yay",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 24,
+   "margin": 8,
+   "box": [
+    276,
+    96
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.438,
+   "fail": []
+  },
+  {
+   "id": "12",
+   "name": "congrats",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 30,
+   "margin": 8,
+   "box": [
+    192,
+    189
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.756,
+   "fail": []
+  },
+  {
+   "id": "13",
+   "name": "sad",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 20,
+   "margin": 8,
+   "box": [
+    196,
+    218
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.334,
+   "fail": []
+  },
+  {
+   "id": "14",
+   "name": "tea_time",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 28,
+   "margin": 8,
+   "box": [
+    168,
+    215
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.734,
+   "fail": []
+  },
+  {
+   "id": "15",
+   "name": "snack_time",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 24,
+   "margin": 8,
+   "box": [
+    200,
+    196
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.766,
+   "fail": []
+  },
+  {
+   "id": "16",
+   "name": "happy_birthday",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 33,
+   "margin": 8,
+   "box": [
+    168,
+    218
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.753,
+   "fail": []
+  },
+  {
+   "id": "17",
+   "name": "merry_christmas",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 27,
+   "margin": 8,
+   "box": [
+    197,
+    183
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.772,
+   "fail": []
+  },
+  {
+   "id": "18",
+   "name": "happy_new_year",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 23,
+   "margin": 8,
+   "box": [
+    276,
+    108
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.462,
+   "fail": []
+  },
+  {
+   "id": "19",
+   "name": "you_can_do_it",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 33,
+   "margin": 8,
+   "box": [
+    197,
+    220
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.772,
+   "fail": []
+  },
+  {
+   "id": "20",
+   "name": "tired",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 18,
+   "margin": 8,
+   "box": [
+    195,
+    196
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.484,
+   "fail": []
+  },
+  {
+   "id": "21",
+   "name": "on_my_way",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 30,
+   "margin": 8,
+   "box": [
+    176,
+    212
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.656,
+   "fail": []
+  },
+  {
+   "id": "22",
+   "name": "cold",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 42,
+   "margin": 8,
+   "box": [
+    278,
+    90
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.422,
+   "fail": []
+  },
+  {
+   "id": "23",
+   "name": "glow_on",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 27,
+   "margin": 8,
+   "box": [
+    200,
+    180
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.853,
+   "fail": []
+  },
+  {
+   "id": "24",
+   "name": "bye",
+   "size": [
+    370,
+    320
+   ],
+   "mode": "RGBA",
+   "kb": 52,
+   "margin": 8,
+   "box": [
+    181,
+    212
+   ],
+   "box_dirty_px": 0,
+   "dark_halo_px": 0,
+   "ranta_share": 0.65,
+   "fail": []
+  }
+ ]
+}
