@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont
 import ranta_chat as RC
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REV = os.environ.get("V10_REV", "HEAD")      # commit that still holds v1.0.0 files
+REV = os.environ.get("V10_REV", "6cbb229~1")   # last commit with the v1.0.0 files
 man = json.load(open(os.path.join(HERE, "ranta", "manifest.json")))
 cut = man.get("chat_cut", [])
 F = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 20)
