@@ -5,7 +5,7 @@
  "subtitle": "A Gloamrun gamebook. You choose. Rook drives.",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.1.2",
+ "version": "1.1.3",
  "description": "You wake up on the last train in Gloamrun. The Hush is outside. Choose your way to the morning - 42 parts, 5 endings.",
  "cover": {
   "image": "art/cover_series.jpg",
@@ -228,7 +228,7 @@
     }
    ],
    "image": "art/key.jpg",
-   "alt": "Rook stands in the train car. The brass key on his back is turning."
+   "alt": "Rook stands with his back to you. He looks out of the train windows at the snowy night."
   },
   {
    "id": "s9",
@@ -357,7 +357,7 @@
    ],
    "choices": [],
    "image": "art/sunrise.jpg",
-   "alt": "Morning. The sun is up, and the Hush sinks into the snow next to the train.",
+   "alt": "Morning light. Only the white face of the Hush is left, low in the snow next to the train.",
    "ending": "THE END. You survived the night - and you saw the morning. This is the best ending. Can you find all five?",
    "page_break": true
   },
@@ -723,7 +723,7 @@
     }
    ],
    "image": "art/snowman.jpg",
-   "alt": "Rook stands next to the snowman. The snowman has stone eyes and a stick nose."
+   "alt": "Rook stands close to the round white snowman. The snowman has a long stick nose."
   },
   {
    "id": "s31",
@@ -822,7 +822,7 @@
     }
    ],
    "image": "art/eye.jpg",
-   "alt": "Close up: Rook's red signal lamp eye glows in the dark."
+   "alt": "Close up: Rook's face glows red and gold. His blue cap and his round eye fill the picture."
   },
   {
    "id": "s36",
@@ -870,7 +870,7 @@
     }
    ],
    "image": "art/town.jpg",
-   "alt": "The Hush stands behind a little town. Its lights go out one by one."
+   "alt": "The Hush stands over a dark little town at night. Far below, little Rook rides the train."
   },
   {
    "id": "s38",
@@ -965,7 +965,7 @@
     }
    ],
    "image": "art/lamp.jpg",
-   "alt": "Rook stands in the doorway of the train with his lamp, ready to go."
+   "alt": "Rook stands at the open train door. Outside, the snow is dark. He is ready to go."
   },
   {
    "id": "s42",

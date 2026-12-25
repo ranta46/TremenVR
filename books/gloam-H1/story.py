@@ -51,7 +51,7 @@ sec("window", [
  "Something is standing behind the town. It is taller than the bell tower. It is black, like smoke. At the top there is a face, white like bone, with dark, slanted eyes. One long finger is at its mouth. *Shhh.*",
  "The last light in the town goes out.",
  ], [("Call Rook. Tell him now.", "tell"), ("Keep watching. Do not look away.", "watch_alone")],
- img="town", alt="The Hush stands behind a little town. Its lights go out one by one.")
+ img="town", alt="The Hush stands over a dark little town at night. Far below, little Rook rides the train.")
 
 sec("tell", [
  "\"Rook! There is something on the hill!\"",
@@ -115,7 +115,7 @@ sec("still", [
  "Rook lets out a long breath. His key is spinning very fast. \"Good. You're a natural.\" Then, a little louder, to the window: \"Hmph. Rude face.\"",
  "His key goes tick-tick-tick.",
  ], [("Go on.", "rule_test")],
- img="eye", alt="Close up: Rook's red signal lamp eye glows in the dark.")
+ img="eye", alt="Close up: Rook's face glows red and gold. His blue cap and his round eye fill the picture.")
 
 sec("seat", [
  "You hold the bar and stay in your seat. Rook runs to the back of the train. \"Stay there! Hold the bar!\"",
@@ -140,7 +140,7 @@ sec("rule_test", [
  "Rook stands between you and the window. His lamp is pointed at the Hush. The Hush is not moving.",
  "\"Quick test,\" Rook says. \"Life or death. No pressure. When does the Hush take a step?\"",
  ], [("When your lamp is bright.", "rule_wrong"), ("When your lamp blinks.", "rule_right")],
- img="key", alt="Rook stands in the train car. The brass key on his back is turning.")
+ img="key", alt="Rook stands with his back to you. He looks out of the train windows at the snowy night.")
 
 sec("rule_wrong", [
  "\"When your lamp is bright?\" you say.",
@@ -183,7 +183,7 @@ sec("snowman", [
  "The Hush does not move.",
  "\"My friend never blinks,\" says Rook, and he pats the snowman. \"Best passenger I ever had. No offense.\"",
  ], [("Go on.", "snowman_watch")],
- img="snowman", alt="Rook stands next to the snowman. The snowman has stone eyes and a stick nose.")
+ img="snowman", alt="Rook stands close to the round white snowman. The snowman has a long stick nose.")
 
 sec("snowman_watch", [
  "Rook runs to the front of the train and starts to push the snow off the track.",
@@ -235,7 +235,7 @@ sec("lure", [
  "His little red light goes far, far away, into the trees. The big black shape goes after it.",
  "Then you cannot see either of them.",
  ], [("Wait on the train, like he said.", "wait_rook"), ("Jump down and go after him.", "after")],
- img="lamp", alt="Rook stands in the doorway of the train with his lamp, ready to go.")
+ img="lamp", alt="Rook stands at the open train door. Outside, the snow is dark. He is ready to go.")
 
 sec("wait_rook", [
  "You wait.",
@@ -397,7 +397,7 @@ sec("end_morning", [
  "\"...Not a word.\"",
  "You don't say a word. You just watch the sun with him.",
  ], end="THE END. You survived the night - and you saw the morning. This is the best ending. Can you find all five?",
- img="sunrise", alt="Morning. The sun is up, and the Hush sinks into the snow next to the train.",
+ img="sunrise", alt="Morning light. Only the white face of the Hush is left, low in the snow next to the train.",
  spots={6: ("longback", "Big shadows swim across the morning snow next to the track."), 9: ("hmph", "Rook lifts his beak: Hmph. Too slow.")})
 
 sec("end_door", [

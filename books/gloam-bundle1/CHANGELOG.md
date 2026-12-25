@@ -5,3 +5,4 @@
 - 1.1.1 (2026-12-25) rebuilt zip with gloam-D1/H1 1.1.1 (simple-English pass). / 中身の2冊を1.1.1に更新。
 - 1.1.2 (2026-12-25) rebuilt zip with the 4 books' accessible EPUBs (C1/F1 1.1.1, D1/H1 1.1.2: accessibility metadata, cover descriptions, full webtoon alt text). / 中の4冊をスクリーンリーダー対応版に更新。
 - 1.1.3 (2026-12-25) rebuilt zip with gloam-F1 1.1.2 (picture descriptions for the 19 photo pages). / F1を写真説明文つき1.1.2に更新。
+- 1.1.4 (2026-12-25) rebuilt zip with gloam-H1 1.1.3 (section 35 picture without film subtitle; 6 picture descriptions fixed). / H1を1.1.3に更新（35場面の字幕なし画像、画像説明の修正）。
