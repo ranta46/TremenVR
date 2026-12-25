@@ -5,7 +5,7 @@
  "subtitle": "A webtoon in 3 episodes. Don't blink.",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.1.1",
+ "version": "1.1.2",
  "description": "In Gloamrun the nights last for years. The Hush, a giant with a white face, only moves when the lamp blinks. Rook, the brass conductor of the last train, has to get you home.",
  "cover": {
   "image": "art/cover_series.jpg",
@@ -21,12 +21,12 @@
    "panels": [
     {
      "image": "art/p/e1_01.jpg",
-     "alt": "The last train, its windows lit, in the snow.",
+     "alt": "The last train, its windows lit, rolls out under a stone gate in the snow.",
      "caption": "Gloamrun is a land of very long nights. One last train still runs, from light to light. You are on it."
     },
     {
      "image": "art/p/e1_02.jpg",
-     "alt": "Rook looks out of the train window. Rook: Tickets, please! Thank you, folks.",
+     "alt": "Rook, seen from behind, looks out of the train window. Rook: Tickets, please! Thank you, folks.",
      "caption": "This is Rook, the conductor. He is a brass bird. The key on his back never stops.",
      "speech": "Tickets, please! Thank you, folks."
     },
@@ -53,12 +53,12 @@
     },
     {
      "image": "art/p/e1_07.jpg",
-     "alt": "Dark.",
+     "alt": "All black. Sound: THUMP.",
      "caption": "Dark. Then one sound. Its step."
     },
     {
      "image": "art/p/e1_08.jpg",
-     "alt": "Rook's signal eye, very close. Rook: ...Don't move.",
+     "alt": "Rook's cap, very close. The Hush's white face is right behind him. Rook: ...Don't move.",
      "speech": "...Don't move."
     },
     {
@@ -68,7 +68,7 @@
     },
     {
      "image": "art/p/e1_10.jpg",
-     "alt": "The empty window.",
+     "alt": "The empty window. Rook stands below it.",
      "caption": "Then the window is empty."
     },
     {
@@ -78,17 +78,17 @@
     },
     {
      "image": "art/p/e1_12.jpg",
-     "alt": "Rook's key turns fast.",
+     "alt": "Rook, close. His key turns fast. Sound: TIK TIK TIK.",
      "caption": "But the key on his back turns fast. Very fast."
     },
     {
      "image": "art/p/e1_13.jpg",
-     "alt": "Rook looks at you. Rook: ...Not a word.",
+     "alt": "Rook looks right at you. Rook: ...Not a word.",
      "speech": "...Not a word."
     },
     {
      "image": "art/p/e1_14.jpg",
-     "alt": "Rook at the back of the stopped train.",
+     "alt": "Rook at the back of the stopped train. The empty track runs far behind.",
      "caption": "Far out in the snow, the train slows down. Then it stops."
     }
    ]
@@ -110,29 +110,29 @@
     },
     {
      "image": "art/p/e2_03.jpg",
-     "alt": "Rook, worried. Rook: But my eye blinks. I can't stop it.",
+     "alt": "Rook, worried, very close. The Hush's face is right behind him. Rook: But my eye blinks. I can't stop it.",
      "speech": "But my eye blinks. I can't stop it."
     },
     {
      "image": "art/p/e2_04.jpg",
-     "alt": "Rook asks you for help. Rook: So YOU watch it. Don't look away.",
+     "alt": "Rook looks at you for help. The Hush's face is right behind him. Rook: So YOU watch it. Don't look away.",
      "caption": "Rook looks at you. Only at you.",
      "speech": "So YOU watch it. Don't look away."
     },
     {
      "image": "art/p/e2_05.jpg",
-     "alt": "The Hush stays still. Rook: See? You're holding it still.",
+     "alt": "The Hush stays still at the window. Rook's cap is at the bottom. Rook: See? You're holding it still.",
      "speech": "See? You're holding it still."
     },
     {
      "image": "art/p/e2_06.jpg",
-     "alt": "Rook, very close. Rook: ...Don't move.",
+     "alt": "Rook's cap, very close, under the Hush's big eye. Rook: ...Don't move.",
      "caption": "Your eyes burn. You do not blink.",
      "speech": "...Don't move."
     },
     {
      "image": "art/p/e2_07.jpg",
-     "alt": "The train starts to move. Rook: Keep watching. We're going!",
+     "alt": "Rook at the back window. The Hush is still right behind the train. Sound: CHUFF. Rook: Keep watching. We're going!",
      "speech": "Keep watching. We're going!"
     },
     {
@@ -142,29 +142,29 @@
     },
     {
      "image": "art/p/e2_09.jpg",
-     "alt": "The Hush at a high window. Rook: It wants the train. Not tonight.",
+     "alt": "The Hush's face fills a high window. Rook is at the edge. Rook: It wants the train. Not tonight.",
      "caption": "Next station. The train must stop for water. And the Hush is back.",
      "speech": "It wants the train. Not tonight."
     },
     {
      "image": "art/p/e2_10.jpg",
-     "alt": "Rook at the far end of the walkway. Rook: Hey, big face! Over here!",
+     "alt": "Rook at the far end of the long station walkway. Rook: Hey, big face! Over here!",
      "caption": "Rook walks away from the train. Alone.",
      "speech": "Hey, big face! Over here!"
     },
     {
      "image": "art/p/e2_11.jpg",
-     "alt": "The Hush, very close.",
+     "alt": "The Hush's face, very close. Sound: THUMP.",
      "caption": "Blink. Step. Blink. Step. It follows HIS lamp, away from you."
     },
     {
      "image": "art/p/e2_12.jpg",
-     "alt": "The Hush passes the windows. Rook: That's it. Follow my blinks.",
+     "alt": "The Hush looks in at a far window of the walkway. Rook: That's it. Follow my blinks.",
      "speech": "That's it. Follow my blinks."
     },
     {
      "image": "art/p/e2_13.jpg",
-     "alt": "Dark shapes.",
+     "alt": "Almost all dark. Rook's shape, and the Hush's eye at a window.",
      "caption": "Then his lamp goes dark. All dark."
     }
    ]
@@ -175,28 +175,28 @@
    "panels": [
     {
      "image": "art/p/e3_01.jpg",
-     "alt": "Rook runs in the dark.",
+     "alt": "Rook runs down the dark walkway. The Hush's face is at the windows.",
      "caption": "Rook runs back in the dark. No lamp. Not one sound."
     },
     {
      "image": "art/p/e3_02.jpg",
-     "alt": "The Hush stands by the station.",
+     "alt": "The Hush stands behind the station. Its face looks over the roof.",
      "caption": "Behind him, the Hush stands still. It lost him."
     },
     {
      "image": "art/p/e3_03.jpg",
-     "alt": "Rook, back on the train. Rook: Six steps. Not one on the train.",
+     "alt": "Rook, back on the train, very close. Rook: Six steps. Not one on the train.",
      "speech": "Six steps. Not one on the train."
     },
     {
      "image": "art/p/e3_04.jpg",
-     "alt": "The train runs with steam. Rook: Full steam!",
+     "alt": "The train runs with steam. Rook rides at the back. Rook: Full steam!",
      "caption": "The last train runs on, through the snow.",
      "speech": "Full steam!"
     },
     {
      "image": "art/p/e3_05.jpg",
-     "alt": "The giant Hush beside the train. Rook: It steps when my lamp blinks.",
+     "alt": "The Hush, giant now, stands beside the small train. Rook: It steps when my lamp blinks.",
      "caption": "But it comes back. Now it is bigger than the hills.",
      "speech": "It steps when my lamp blinks."
     },
@@ -208,33 +208,33 @@
     },
     {
      "image": "art/p/e3_07.jpg",
-     "alt": "Rook's dark signal eye. Rook: ...Don't move.",
+     "alt": "Rook's cap in the dark tunnel, very close. Rook: ...Don't move.",
      "caption": "Inside the tunnel, Rook puts out his lamp.",
      "speech": "...Don't move."
     },
     {
      "image": "art/p/e3_08.jpg",
-     "alt": "The Hush at the tunnel mouth. Rook: It's too big for our tunnel.",
+     "alt": "The Hush's face at the tunnel mouth, very close. Rook: It's too big for our tunnel.",
      "speech": "It's too big for our tunnel."
     },
     {
      "image": "art/p/e3_09.jpg",
-     "alt": "The Hush stuck at the tunnel.",
+     "alt": "The Hush stuck at the tunnel. Sound: THUMP.",
      "caption": "It steps. Its face hits the stone. It cannot follow."
     },
     {
      "image": "art/p/e3_10.jpg",
-     "alt": "Rook asks you. Rook: Seven steps. Did you get seven?",
+     "alt": "Rook turns to you, very close. Rook: Seven steps. Did you get seven?",
      "speech": "Seven steps. Did you get seven?"
     },
     {
      "image": "art/p/e3_11.jpg",
-     "alt": "Rook turns his beak up. His key turns fast. Rook: Hmph. Too slow.",
+     "alt": "Rook turns his beak up. His key turns fast. Sound: TIK TIK TIK. Rook: Hmph. Too slow.",
      "speech": "Hmph. Too slow."
     },
     {
      "image": "art/p/e3_12.jpg",
-     "alt": "Rook holds his key with his wing. Rook: ...Not a word.",
+     "alt": "Rook lifts his wing across his front. Rook: ...Not a word.",
      "speech": "...Not a word."
     },
     {

@@ -7,3 +7,4 @@
 - 1.1.3 (2026-12-25) rebuilt zip with gloam-F1 1.1.2 (picture descriptions for the 19 photo pages). / F1を写真説明文つき1.1.2に更新。
 - 1.1.4 (2026-12-25) rebuilt zip with gloam-H1 1.1.3 (section 35 picture without film subtitle; 6 picture descriptions fixed). / H1を1.1.3に更新（35場面の字幕なし画像、画像説明の修正）。
 - 1.1.5 (2026-12-25) rebuilt zip with gloam-D1 1.1.3 (6 picture descriptions fixed after a picture check). / D1を1.1.3に更新（画像説明の修正）。
+- 1.1.6 (2026-12-25) rebuilt zip with gloam-C1 1.1.2 (27 picture descriptions fixed + sound words read out after a picture check). / C1を1.1.2に更新（画像説明の修正）。

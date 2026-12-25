@@ -4,7 +4,7 @@ Contents: gloam-D1 Hold the Bar + gloam-F1 The Last Train Field Guide + gloam-H1
 Stage-2 single prices (BOOTH / Gumroad / KDP): $3.99 + $4.99 + $3.99 = $12.97. On itch, H1 is free + suggested $3.99 (pilot) and C1 is free,
 so the itch bundle holds only the 2 paid books (see below) - never claim a saving that is not real.
 Files: dist/cover_1600x2560.png (box art), dist/itch_630x500.png, dist/social_1200x630.png (link card),
-dist/start_here.pdf (2-page bonus: Rook's letter + reading order, ride log), dist/gloamrun_last_train_collection_v1.1.5.zip
+dist/start_here.pdf (2-page bonus: Rook's letter + reading order, ride log), dist/gloamrun_last_train_collection_v1.1.6.zip
 (BOOTH/Gumroad: 4 books PDF+EPUB + start_here + README, 19.2 MB), dist/samples/ (3 images). Rebuild: see product.json.
 
 ## Title / subtitle
@@ -45,7 +45,7 @@ bundle, horror, creepy-cute, monster, train, gamebook, novella, lore, gloamrun, 
   Paste the Description above, but change "This collection has three books" to "This bundle has the 2 paid books; Survive the Night is pay what you want: <its itch link>". Cover = dist/itch_630x500.png. Send the sale-page URL to Claude (launch_kit/LINKS.md).
   (itch docs: "If you just want to host a bundle you can set the rate to 0% and provide a bundle price." itch.io/docs/creators/sales)
   start_here.pdf: add it as an extra file on each of the 3 book pages (small, free bonus) so bundle buyers get it too.
-- BOOTH / Gumroad (stage 2): one product, file = dist/gloamrun_last_train_collection_v1.1.5.zip, BOOTH 1,200 JPY
+- BOOTH / Gumroad (stage 2): one product, file = dist/gloamrun_last_train_collection_v1.1.6.zip, BOOTH 1,200 JPY
   (singles 600 + 600 + 500 = 1,700 JPY), Gumroad $7.99.
 - Links: ?s=book-gloam-bundle1 (game link above, start_here page 2).
 

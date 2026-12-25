@@ -6,7 +6,7 @@ burned-in hook text (top, y < ~370-420) and the subtitle bar (y ~1385-1555), or 
 subtitle. Rook's lines are drawn as speech bubbles (whisper = dashed); the Hush never speaks (canon). SFX = its footstep.
 Writes art/p/eN_MM.png and ../book.json.
 
-  python3 books/gloam-C1/art/make_art.py [--videos /path/to/ranta-videos]
+  python3 books/gloam-C1/art/make_art.py [--videos /path/to/ranta-videos] [--json-only]
 """
 import json, os, subprocess, sys, math
 from PIL import Image, ImageDraw, ImageFont
@@ -14,6 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FONTS = os.path.join(ROOT, "..", "tools", "fonts")
 VID = sys.argv[sys.argv.index("--videos") + 1] if "--videos" in sys.argv else os.path.join(ROOT, "..", "..", "..", "ranta-videos")
+JSON_ONLY = "--json-only" in sys.argv  # rewrite book.json (alt text etc.) without re-rendering the panels
 FR = os.path.join(HERE, "frames"); OUT = os.path.join(HERE, "p"); os.makedirs(FR, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 
 def fnt(name, s): return ImageFont.truetype(os.path.join(FONTS, name), s)
@@ -78,49 +79,49 @@ def sfx(im, text, x, y, size=150, rot=-8, color=(236, 240, 250)):
 # (film, time, y0, y1, caption, bubbles[(text, cx, cy, tail, whisper)], sfx[(text, x, y, size, rot)], alt)
 EP = [
  ("Episode 1: The Window", "To be continued: the train stopped. Did the Hush?", [
-  (52, 14.5, 370, 1370, "Gloamrun is a land of very long nights. One last train still runs, from light to light. You are on it.", [], [], "The last train, its windows lit, in the snow."),
-  (43, 15.0, 370, 1920, "This is Rook, the conductor. He is a brass bird. The key on his back never stops.", [("Tickets, please! Thank you, folks.", 680, 300, (330, 820), False)], [], "Rook looks out of the train window."),
+  (52, 14.5, 370, 1370, "Gloamrun is a land of very long nights. One last train still runs, from light to light. You are on it.", [], [], "The last train, its windows lit, rolls out under a stone gate in the snow."),
+  (43, 15.0, 370, 1920, "This is Rook, the conductor. He is a brass bird. The key on his back never stops.", [("Tickets, please! Thank you, folks.", 680, 300, (330, 820), False)], [], "Rook, seen from behind, looks out of the train window."),
   (43, 0.5, 420, 1375, "Then the window shakes. It is not the wind.", [("...Huh?", 190, 560, (260, 760), True)], [], "A huge white face looks in at the window."),
   (43, 8.0, 370, 1375, "The Hush. The night has a face. When it comes, every light and every sound goes out.", [], [], "The Hush, finger at its mouth."),
   (43, 6.5, 370, 1375, None, [("Wait. It moved when my lamp blinked!", 250, 470, (430, 770), False)], [], "Rook in front of the Hush."),
   (43, 4.0, 370, 1375, None, [("Lamps out, folks! Hide with me.", 330, 330, (585, 600), False)], [], "The long passenger car."),
-  (43, 10.0, 370, 1375, "Dark. Then one sound. Its step.", [], [("THUMP.", 250, 330, 190, -6)], "Dark."),
-  (43, 11.5, 370, 1375, None, [("...Don't move.", 800, 360, (700, 640), True)], [], "Rook's signal eye, very close."),
+  (43, 10.0, 370, 1375, "Dark. Then one sound. Its step.", [], [("THUMP.", 250, 330, 190, -6)], "All black."),
+  (43, 11.5, 370, 1375, None, [("...Don't move.", 800, 360, (700, 640), True)], [], "Rook's cap, very close. The Hush's white face is right behind him."),
   (43, 13.6, 370, 1920, "Its eyes look. And look. You hold your breath.", [], [], "The Hush's eyes at the window, Rook below."),
-  (43, 14.6, 370, 1920, "Then the window is empty.", [], [], "The empty window."),
+  (43, 14.6, 370, 1920, "Then the window is empty.", [], [], "The empty window. Rook stands below it."),
   (43, 16.0, 370, 1375, None, [("Hmph. Too slow.", 250, 150, (430, 330), False)], [], "Rook turns his beak up."),
-  (43, 20.5, 370, 1920, "But the key on his back turns fast. Very fast.", [], [("TIK TIK TIK", 20, 690, 110, 10)], "Rook's key turns fast."),
-  (43, 21.0, 370, 1920, None, [("...Not a word.", 270, 160, (470, 520), True)], [], "Rook looks at you."),
-  (45, 0.5, 420, 1375, "Far out in the snow, the train slows down. Then it stops.", [], [], "Rook at the back of the stopped train."),
+  (43, 20.5, 370, 1920, "But the key on his back turns fast. Very fast.", [], [("TIK TIK TIK", 20, 690, 110, 10)], "Rook, close. His key turns fast."),
+  (43, 21.0, 370, 1920, None, [("...Not a word.", 270, 160, (470, 520), True)], [], "Rook looks right at you."),
+  (45, 0.5, 420, 1375, "Far out in the snow, the train slows down. Then it stops.", [], [], "Rook at the back of the stopped train. The empty track runs far behind."),
  ]),
  ("Episode 2: You Watch It", "To be continued: where is Rook?", [
   (45, 4.0, 370, 1920, "It stands on the line. Right behind the last car.", [("Hold still. It's on the tracks.", 270, 330, (310, 720), False)], [], "The Hush behind the last car."),
   (45, 5.5, 370, 1375, None, [("It only steps when I blink.", 830, 560, (640, 800), False)], [], "Rook and the Hush."),
-  (45, 6.5, 370, 1375, None, [("But my eye blinks. I can't stop it.", 830, 400, (720, 790), False)], [], "Rook, worried."),
-  (45, 7.0, 370, 1375, "Rook looks at you. Only at you.", [("So YOU watch it. Don't look away.", 270, 450, (430, 800), False)], [], "Rook asks you for help."),
-  (45, 9.0, 370, 1375, None, [("See? You're holding it still.", 800, 720, (340, 860), False)], [], "The Hush stays still."),
-  (45, 12.5, 370, 1375, "Your eyes burn. You do not blink.", [("...Don't move.", 300, 170, (420, 600), True)], [], "Rook, very close."),
-  (45, 14.0, 370, 1920, None, [("Keep watching. We're going!", 280, 330, (330, 760), False)], [("CHUFF", 640, 1230, 120, -4)], "The train starts to move."),
+  (45, 6.5, 370, 1375, None, [("But my eye blinks. I can't stop it.", 830, 400, (720, 790), False)], [], "Rook, worried, very close. The Hush's face is right behind him."),
+  (45, 7.0, 370, 1375, "Rook looks at you. Only at you.", [("So YOU watch it. Don't look away.", 270, 450, (430, 800), False)], [], "Rook looks at you for help. The Hush's face is right behind him."),
+  (45, 9.0, 370, 1375, None, [("See? You're holding it still.", 800, 720, (340, 860), False)], [], "The Hush stays still at the window. Rook's cap is at the bottom."),
+  (45, 12.5, 370, 1375, "Your eyes burn. You do not blink.", [("...Don't move.", 300, 170, (420, 600), True)], [], "Rook's cap, very close, under the Hush's big eye."),
+  (45, 14.0, 370, 1920, None, [("Keep watching. We're going!", 280, 330, (330, 760), False)], [("CHUFF", 640, 1230, 120, -4)], "Rook at the back window. The Hush is still right behind the train."),
   (45, 16.0, 370, 1920, "It gets small. Smaller. But the Hush never gives up.", [], [], "The Hush far behind on the tracks."),
-  (48, 1.0, 420, 1375, "Next station. The train must stop for water. And the Hush is back.", [("It wants the train. Not tonight.", 760, 800, (180, 840), False)], [], "The Hush at a high window."),
-  (48, 5.0, 370, 1920, "Rook walks away from the train. Alone.", [("Hey, big face! Over here!", 560, 260, (900, 560), False)], [], "Rook at the far end of the walkway."),
-  (48, 6.5, 370, 1375, "Blink. Step. Blink. Step. It follows HIS lamp, away from you.", [], [("THUMP.", 560, 760, 150, -8)], "The Hush, very close."),
-  (48, 8.0, 370, 1920, None, [("That's it. Follow my blinks.", 520, 1250, (1070, 1180), False)], [], "The Hush passes the windows."),
-  (48, 11.0, 370, 1920, "Then his lamp goes dark. All dark.", [], [], "Dark shapes."),
+  (48, 1.0, 420, 1375, "Next station. The train must stop for water. And the Hush is back.", [("It wants the train. Not tonight.", 760, 800, (180, 840), False)], [], "The Hush's face fills a high window. Rook is at the edge."),
+  (48, 5.0, 370, 1920, "Rook walks away from the train. Alone.", [("Hey, big face! Over here!", 560, 260, (900, 560), False)], [], "Rook at the far end of the long station walkway."),
+  (48, 6.5, 370, 1375, "Blink. Step. Blink. Step. It follows HIS lamp, away from you.", [], [("THUMP.", 560, 760, 150, -8)], "The Hush's face, very close."),
+  (48, 8.0, 370, 1920, None, [("That's it. Follow my blinks.", 520, 1250, (1070, 1180), False)], [], "The Hush looks in at a far window of the walkway."),
+  (48, 11.0, 370, 1920, "Then his lamp goes dark. All dark.", [], [], "Almost all dark. Rook's shape, and the Hush's eye at a window."),
  ]),
  ("Episode 3: The Tunnel", "End of Night One. Night Two is coming.", [
-  (48, 14.0, 370, 1920, "Rook runs back in the dark. No lamp. Not one sound.", [], [], "Rook runs in the dark."),
-  (48, 16.0, 370, 1920, "Behind him, the Hush stands still. It lost him.", [], [], "The Hush stands by the station."),
-  (48, 17.0, 370, 1375, None, [("Six steps. Not one on the train.", 840, 220, (720, 360), False)], [], "Rook, back on the train."),
-  (52, 0.5, 420, 1920, "The last train runs on, through the snow.", [("Full steam!", 330, 1130, (560, 700), False)], [], "The train runs with steam."),
-  (52, 5.5, 370, 1920, "But it comes back. Now it is bigger than the hills.", [("It steps when my lamp blinks.", 600, 1290, (760, 940), False)], [], "The giant Hush beside the train."),
+  (48, 14.0, 370, 1920, "Rook runs back in the dark. No lamp. Not one sound.", [], [], "Rook runs down the dark walkway. The Hush's face is at the windows."),
+  (48, 16.0, 370, 1920, "Behind him, the Hush stands still. It lost him.", [], [], "The Hush stands behind the station. Its face looks over the roof."),
+  (48, 17.0, 370, 1375, None, [("Six steps. Not one on the train.", 840, 220, (720, 360), False)], [], "Rook, back on the train, very close."),
+  (52, 0.5, 420, 1920, "The last train runs on, through the snow.", [("Full steam!", 330, 1130, (560, 700), False)], [], "The train runs with steam. Rook rides at the back."),
+  (52, 5.5, 370, 1920, "But it comes back. Now it is bigger than the hills.", [("It steps when my lamp blinks.", 600, 1290, (760, 940), False)], [], "The Hush, giant now, stands beside the small train."),
   (52, 3.0, 420, 1375, "Ahead: a tunnel in the cliff. Small. Very small.", [("Hold the bar. Ten more feet.", 270, 260, (420, 420), False)], [], "Rook at the window."),
-  (52, 8.0, 370, 1375, "Inside the tunnel, Rook puts out his lamp.", [("...Don't move.", 330, 260, (520, 600), True)], [], "Rook's dark signal eye."),
-  (52, 11.0, 370, 1375, None, [("It's too big for our tunnel.", 760, 900, (1060, 990), False)], [], "The Hush at the tunnel mouth."),
+  (52, 8.0, 370, 1375, "Inside the tunnel, Rook puts out his lamp.", [("...Don't move.", 330, 260, (520, 600), True)], [], "Rook's cap in the dark tunnel, very close."),
+  (52, 11.0, 370, 1375, None, [("It's too big for our tunnel.", 760, 900, (1060, 990), False)], [], "The Hush's face at the tunnel mouth, very close."),
   (52, 12.0, 370, 1375, "It steps. Its face hits the stone. It cannot follow.", [], [("THUMP!", 560, 40, 170, 8)], "The Hush stuck at the tunnel."),
-  (52, 16.5, 370, 1375, None, [("Seven steps. Did you get seven?", 250, 860, (430, 690), False)], [], "Rook asks you."),
+  (52, 16.5, 370, 1375, None, [("Seven steps. Did you get seven?", 250, 860, (430, 690), False)], [], "Rook turns to you, very close."),
   (52, 18.5, 370, 1920, None, [("Hmph. Too slow.", 230, 450, (460, 330), False)], [("TIK TIK TIK", 10, 660, 100, 10)], "Rook turns his beak up. His key turns fast."),
-  (52, 20.5, 370, 1920, None, [("...Not a word.", 250, 430, (440, 300), True)], [], "Rook holds his key with his wing."),
+  (52, 20.5, 370, 1920, None, [("...Not a word.", 250, 430, (440, 300), True)], [], "Rook lifts his wing across his front."),
   (52, 23.0, 440, 1380, "The train stops for the night. Then something taps the last door.", [("...Tomorrow. It knows our door.", 540, 880, None, True)], [], "One pale eye at the last door."),
  ]),
 ]
@@ -131,20 +132,23 @@ def main():
     for e, (title, end, panels) in enumerate(EP, 1):
         out = []
         for i, (film, t, y0, y1, cap, bubs, sf, alt) in enumerate(panels, 1):
-            im = frame(film, t).crop((0, y0, 1080, y1))
-            for s in sf: im = sfx(im, s[0], s[1], s[2], s[3], s[4])
-            for b in bubs: bubble(im, b[0], b[1], b[2], b[3], b[4])
-            fn = f"e{e}_{i:02d}.jpg"; im.save(os.path.join(OUT, fn), quality=93)
-            p = {"image": f"art/p/{fn}", "alt": alt + (" Rook: " + " ".join(b[0] for b in bubs) if bubs else "")}
+            fn = f"e{e}_{i:02d}.jpg"
+            if not JSON_ONLY:
+                im = frame(film, t).crop((0, y0, 1080, y1))
+                for s in sf: im = sfx(im, s[0], s[1], s[2], s[3], s[4])
+                for b in bubs: bubble(im, b[0], b[1], b[2], b[3], b[4])
+                im.save(os.path.join(OUT, fn), quality=93)
+            p = {"image": f"art/p/{fn}", "alt": alt + (" Sound: " + " ".join(s[0] for s in sf).rstrip(".!") + "." if sf else "") + (" Rook: " + " ".join(b[0] for b in bubs) if bubs else "")}
             if cap: p["caption"] = cap
             if bubs: p["speech"] = " ".join(b[0] for b in bubs)
             out.append(p)
         episodes.append({"title": title, "end": end, "panels": out})
     # cover art: Rook small, the Hush huge behind the last car (full frame, no burned text in the lower 80%)
-    cov = frame(45, 4.0).crop((0, 380, 1080, 1920)); cov.save(os.path.join(HERE, "cover.jpg"), quality=93)
-    frame(52, 12.0).crop((0, 380, 1080, 1240)).save(os.path.join(HERE, "itch.jpg"), quality=93)
+    if not JSON_ONLY:
+        frame(45, 4.0).crop((0, 380, 1080, 1920)).save(os.path.join(HERE, "cover.jpg"), quality=93)
+        frame(52, 12.0).crop((0, 380, 1080, 1240)).save(os.path.join(HERE, "itch.jpg"), quality=93)
     book = {"id": "gloam-C1", "kind": "webtoon", "title": "Gloamrun: Night One",
-            "subtitle": "A webtoon in 3 episodes. Don't blink.", "author": "Lanternfold Studio", "lang": "en", "version": "1.1.1",
+            "subtitle": "A webtoon in 3 episodes. Don't blink.", "author": "Lanternfold Studio", "lang": "en", "version": "1.1.2",
             "description": "In Gloamrun the nights last for years. The Hush, a giant with a white face, only moves when the lamp blinks. Rook, the brass conductor of the last train, has to get you home.",
             "cover": {"image": "art/cover_series.jpg", "prebaked": True, "itch_image": "art/itch_series.jpg", "itch_prebaked": True, "title_color": "#ffe2aa"},
             "episodes": episodes,

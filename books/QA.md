@@ -4,7 +4,7 @@ Re-run after any book or STORE change. FAIL = fix before the owner uploads.
 
 | book | FAIL | WARN | ok |
 |---|---|---|---|
-| gloam-C1 | 0 | 1 | 4 |
+| gloam-C1 | 0 | 2 | 4 |
 | gloam-D1 | 0 | 0 | 4 |
 | gloam-F1 | 0 | 0 | 4 |
 | gloam-H1 | 0 | 0 | 4 |
@@ -22,7 +22,8 @@ Total FAIL: 0
 - ok [files] gloam-C1.pdf: 42 pages, 2.4 MB
 - ok [a11y] gloam-C1.epub 41 images, all alt text real
 - ok [epub] gloam-C1.epub epubcheck VALID
-- ok [reading] 4.6 words/sentence (limit 9), 1 sentences over 15 words
+- ok [reading] 4.9 words/sentence (limit 9), 2 sentences over 15 words
+- WARN [reading] long sentence (16 w): Picture: The last train, its windows lit, rolls out under a stone gate in the snow....
 - WARN [reading] long sentence (17 w): Rook and the Hush star in Gloamrun, a free game and a film series by Lanternfold Studio....
 
 ## gloam-D1
