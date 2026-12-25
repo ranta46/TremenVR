@@ -34,7 +34,10 @@ BADGES = {
 }
 MARGIN = 0.04          # of the square side, each edge (Discord / Twitch crop nothing, but art must not touch the edge)
 STICKER_MARGIN = 10 / 320
-VERSION = "1.0.0"
+VERSION = "1.1.0"
+# v1.1.0 (X31): Ranta static emoji use the "chat cut" (ranta_chat.py: bust below the face) for the sizes people
+# actually see in chat - Discord 128 (shown 22-48 px) and Twitch 56 / 28. Twitch 112 + masters stay full body.
+CHAT_CUT = {"ranta"}
 
 
 def load_json(p):
@@ -147,17 +150,30 @@ def build_ip(ip, preset, log):
 
     # ---------- static (40) ----------
     dpath = os.path.join(out, "discord", "emoji"); os.makedirs(dpath, exist_ok=True)
+    chat = {}
+    if ip in CHAT_CUT:
+        import ranta_chat
+        cdir = os.path.join(HERE, "masters", "standard", ip + "_chat")
+        if os.path.isdir(cdir):
+            shutil.rmtree(cdir)
+        cut = ranta_chat.chat_masters(cdir, 512, 12)
+        chat = {eid: Image.open(os.path.join(cdir, f"{eid}.png")).convert("RGBA") for eid in cut}
+        rec["chat_cut"] = sorted(cut)
+        log(f"{ip}: chat cut masters -> {os.path.relpath(cdir, HERE)}")
     for eid, name in st.items():
         src = Image.open(os.path.join(GOODS, "line_emoji", ip, "masters", "max", f"{eid}.png")).convert("RGBA")
         box = bbox_alpha([np.array(src)])
+        csrc = chat.get(eid, src)
+        cbox = bbox_alpha([np.array(csrc)])
         dname = f"{pre}_{name}"[:32]
-        clean_alpha(fit_square(src, box, 128, MARGIN)).save(os.path.join(dpath, dname + ".png"), optimize=True)
+        clean_alpha(fit_square(csrc, cbox, 128, MARGIN)).save(os.path.join(dpath, dname + ".png"), optimize=True)
         rec["static"][eid] = {"name": name, "discord": dname, "twitch": camel(name)}
         if preset == "draft":
             continue
         tdir = os.path.join(out, "twitch", "emotes", camel(name)); os.makedirs(tdir, exist_ok=True)
         for s in (112, 56, 28):
-            clean_alpha(fit_square(src, box, s, max(MARGIN, 1.0 / s))).save(os.path.join(tdir, f"{camel(name)}_{s}.png"), optimize=True)
+            im, b = (src, box) if s == 112 else (csrc, cbox)
+            clean_alpha(fit_square(im, b, s, max(MARGIN, 1.0 / s))).save(os.path.join(tdir, f"{camel(name)}_{s}.png"), optimize=True)
         m512 = os.path.join(HERE, "masters", "standard", ip); os.makedirs(m512, exist_ok=True)
         clean_alpha(fit_square(src, box, 512, MARGIN)).save(os.path.join(m512, f"{eid}_{name}.png"), optimize=True)
         if preset == "max":
@@ -209,7 +225,7 @@ WHAT IS INSIDE
 - discord/emoji_anim/   {na} animated emoji 128x128 GIF (Nitro is needed to USE animated emoji; any server can host them)
 - discord/stickers/     {na} animated server stickers 320x320 APNG (under 512 KB each)
 - twitch/emotes/        {ns} emotes, each folder has 112 / 56 / 28 px PNG
-- twitch/emotes_anim/   {na} animated emotes, 112 / 56 / 28 px GIF
+{note_en}- twitch/emotes_anim/   {na} animated emotes, 112 / 56 / 28 px GIF
 - twitch/badges/        6 subscriber badges (1, 2, 3, 6, 9, 12 months), 72 / 36 / 18 px PNG
 
 HOW TO ADD THEM
@@ -236,7 +252,7 @@ Lanternfold Studio オリジナルキャラクター
 - discord/emoji_anim/   アニメ絵文字 {na}種 128x128 GIF（使うには Nitro が必要。サーバーへの登録はどなたでも可）
 - discord/stickers/     サーバー用アニメスタンプ {na}種 320x320 APNG（各 512KB 以下）
 - twitch/emotes/        エモート {ns}種（112 / 56 / 28 px PNG）
-- twitch/emotes_anim/   アニメエモート {na}種（112 / 56 / 28 px GIF）
+{note_ja}- twitch/emotes_anim/   アニメエモート {na}種（112 / 56 / 28 px GIF）
 - twitch/badges/        サブスクバッジ6種（1・2・3・6・9・12か月）72 / 36 / 18 px
 
 登録のしかた
@@ -268,7 +284,9 @@ def package(recs):
         r = recs[ip]
         ex = next(iter(r["static"].values()))["discord"] + ".png"
         z.writestr(prefix + "README_how_to_use.txt",
-                   HOWTO.format(name=NAMES[ip], ver=VERSION, ns=len(r["static"]), na=len(r["animated"]), ex=ex))
+                   HOWTO.format(name=NAMES[ip], ver=VERSION,
+                   note_en=("                        (small sizes = close-up 'chat cut': the 56 / 28 emotes and the Discord emoji show Ranta\n                         from the face up, so his face reads in chat; the 112 file is the full body)\n" if ip in CHAT_CUT else ""),
+                   note_ja=("                        （小さいサイズは顔アップの「チャット用カット」：56 / 28 と Discord 絵文字は顔から上、112 は全身）\n" if ip in CHAT_CUT else ""), ns=len(r["static"]), na=len(r["animated"]), ex=ex))
     for ip in recs:
         with zipfile.ZipFile(os.path.join(dist, f"{ip}_emote_pack_v{VERSION}.zip"), "w", zipfile.ZIP_DEFLATED) as z:
             add(z, ip)

@@ -2,7 +2,7 @@
  "id": "emote-packs-X23",
  "kind": "Discord + Twitch emote packs (3 IPs: static emoji, animated emoji, stickers, emotes, sub badges)",
  "ip": "Ranta / Plink / Gloamrun (Rook & the Hush)",
- "version": "1.0.0",
+ "version": "1.1.0",
  "preset": "standard",
  "date": "2026-12-25",
  "spec": {
@@ -15,7 +15,8 @@
  "source": [
   "goods/line_emoji/<ip>/masters/max (static art, native die-cut from ranta_engine / plinkDraw / gloamrun_engine)",
   "goods/line_emoji_anim/<ip>/masters/standard (360 px APNG loops = the single motion source)",
-  "build.py (fit_square: tight art bbox, one fixed box per loop, premultiplied resize, 1-px clear ring; GIF: shared palette + white-matte 1-bit alpha; APNG: X20 indexed shared-palette saver)"
+  "build.py (fit_square: tight art bbox, one fixed box per loop, premultiplied resize, 1-px clear ring; GIF: shared palette + white-matte 1-bit alpha; APNG: X20 indexed shared-palette saver)",
+  "ranta_chat.py (v1.1.0: Ranta 'chat cut' = same SPECS + canon engine, Ranta layer cut flat below the face, window re-made so props pull in -> masters/standard/ranta_chat 512; used for Discord 128 + Twitch 56/28; Twitch 112 + masters stay full body)"
  ],
  "build": "python3 build.py --preset standard && python3 qa.py && python3 sheet.py",
  "presets": {
@@ -50,10 +51,10 @@
   }
  },
  "dist": [
-  "dist/ranta_emote_pack_v1.0.0.zip",
-  "dist/plink_emote_pack_v1.0.0.zip",
-  "dist/gloamrun_emote_pack_v1.0.0.zip",
-  "dist/lanternfold_emote_bundle_v1.0.0.zip (git-ignored: run build.py)"
+  "dist/ranta_emote_pack_v1.1.0.zip",
+  "dist/plink_emote_pack_v1.1.0.zip",
+  "dist/gloamrun_emote_pack_v1.1.0.zip",
+  "dist/lanternfold_emote_bundle_v1.1.0.zip (git-ignored: run build.py)"
  ],
  "qa": {
   "script": "qa.py (sizes, formats, KB caps, frame caps, name rules, 1-px clear edge ring every frame, specks, dark-edge halo)",
@@ -94,5 +95,12 @@
  },
  "store": "<ip>/STORE.md (EN/JA) -> launch_kit/itch/<ip>_EMOTES_STORE.md + launch_kit/booth/<ip>_EMOTES_STORE.md",
  "price": "itch: Ranta / Gloamrun min $3.99, Plink free + suggested $3 (door), bundle min $8.99; BOOTH 500 JPY / bundle 1,200 JPY",
- "next": "v1.1 candidates: bust-crop variants for Ranta (tall lantern reads small at 28 px); Gloamrun Hush-night extra emotes; animated badges if Twitch adds them"
+ "next": "v1.1 candidates: bust-crop variants for Ranta (tall lantern reads small at 28 px); Gloamrun Hush-night extra emotes; animated badges if Twitch adds them",
+ "history": [
+  {
+   "version": "1.1.0",
+   "date": "2026-12-25",
+   "why": "Ranta's face was ~10 px wide at Twitch 28 / Discord 22 px (tall lantern fitted whole) - chat cut draws it 1.25x bigger (min 1.20) on 27 emoji; compare_v10_v11.jpg"
+  }
+ ]
 }

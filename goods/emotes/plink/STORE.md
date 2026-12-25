@@ -1,6 +1,6 @@
 # Plink! Emote Pack for Discord + Twitch (X23) - store kit
-Version 1.0.0 (see ../CHANGELOG.md). Files: discord/emoji (40 PNG 128), discord/emoji_anim (24 GIF 128), discord/stickers (24 APNG 320), twitch/emotes (40 x 112/56/28 PNG), twitch/emotes_anim (24 x 112/56/28 GIF), twitch/badges (6 x 72/36/18).
-Download zip: ../dist/plink_emote_pack_v1.0.0.zip (README_how_to_use.txt EN/JA: Discord + Twitch upload steps + licence for your own server/channel). Bundle: ../dist/lanternfold_emote_bundle_v1.0.0.zip. Zips are git-ignored: run `cd goods/emotes && python3 build.py` (1 min) before upload.
+Version 1.1.0 (see ../CHANGELOG.md). Files: discord/emoji (40 PNG 128), discord/emoji_anim (24 GIF 128), discord/stickers (24 APNG 320), twitch/emotes (40 x 112/56/28 PNG), twitch/emotes_anim (24 x 112/56/28 GIF), twitch/badges (6 x 72/36/18).
+Download zip: ../dist/plink_emote_pack_v1.1.0.zip (README_how_to_use.txt EN/JA: Discord + Twitch upload steps + licence for your own server/channel). Bundle: ../dist/lanternfold_emote_bundle_v1.1.0.zip. Zips are git-ignored: run `cd goods/emotes && python3 build.py` (1 min) before upload.
 Check: ../contact_sheet_plink.jpg (Discord dark/light, 22 px inline, real 28 px Twitch chat, badges at 18 px). QA: ../qa.py 0 FAILS.
 Status: READY (assets only). Nothing is uploaded, no account was made: the OWNER uploads on launch day (launch_kit/README.md: itch + BOOTH).
 Store images: ../contact_sheet_plink.jpg crops (sticker row = cover 630x500), the GIFs as animated screenshots.

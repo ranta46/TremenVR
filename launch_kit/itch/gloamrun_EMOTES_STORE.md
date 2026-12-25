@@ -1,6 +1,6 @@
 # Gloamrun Emote Pack for Discord + Twitch (Rook & the Hush) (X23) - store kit
-Version 1.0.0 (see goods/emotes/CHANGELOG.md). Files: discord/emoji (40 PNG 128), discord/emoji_anim (27 GIF 128), discord/stickers (27 APNG 320), twitch/emotes (40 x 112/56/28 PNG), twitch/emotes_anim (27 x 112/56/28 GIF), twitch/badges (6 x 72/36/18).
-Download zip: goods/emotes/dist/gloamrun_emote_pack_v1.0.0.zip (README_how_to_use.txt EN/JA: Discord + Twitch upload steps + licence for your own server/channel). Bundle: goods/emotes/dist/lanternfold_emote_bundle_v1.0.0.zip. Zips are git-ignored: run `cd goods/emotes && python3 build.py` (1 min) before upload.
+Version 1.1.0 (see goods/emotes/CHANGELOG.md). Files: discord/emoji (40 PNG 128), discord/emoji_anim (27 GIF 128), discord/stickers (27 APNG 320), twitch/emotes (40 x 112/56/28 PNG), twitch/emotes_anim (27 x 112/56/28 GIF), twitch/badges (6 x 72/36/18).
+Download zip: goods/emotes/dist/gloamrun_emote_pack_v1.1.0.zip (README_how_to_use.txt EN/JA: Discord + Twitch upload steps + licence for your own server/channel). Bundle: goods/emotes/dist/lanternfold_emote_bundle_v1.1.0.zip. Zips are git-ignored: run `cd goods/emotes && python3 build.py` (1 min) before upload.
 Check: goods/emotes/contact_sheet_gloamrun.jpg (Discord dark/light, 22 px inline, real 28 px Twitch chat, badges at 18 px). QA: goods/emotes/qa.py 0 FAILS.
 Status: READY (assets only). Nothing is uploaded, no account was made: the OWNER uploads on launch day (launch_kit/README.md: itch + BOOTH).
 Store images: goods/emotes/contact_sheet_gloamrun.jpg crops (sticker row = cover 630x500), the GIFs as animated screenshots.
