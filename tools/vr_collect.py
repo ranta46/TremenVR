@@ -32,7 +32,7 @@ W={
         +["ch2-board-"+i for i in R(1,6)]+["ch2-fail-"+i for i in R(1,6)]
         +["ch3-board-"+i for i in R(1,6)]+["ch3-fail-"+i for i in R(1,6)]
         +["ch1-board-"+i for i in R(1,6)]+["ch1-fail-"+i for i in R(1,6)]
-        +["keep-open","keep-nudge","keep-copy","keep-shared","keep-load-open","keep-load","keep-bad"]+["help-offer","help-on","help-win"]+["recap-show","recap-go","recap-skip"]+["name-ask","name-edit","name-set","name-change","name-skip"]+["ch5-start","ch5-done","ch6-want"]+["ch5-board-"+i for i in R(1,6)]+["ch5-fail-"+i for i in R(1,6)]
+        +["keep-open","keep-nudge","keep-copy","keep-shared","keep-load-open","keep-load","keep-bad"]+["help-offer","help-on","help-win"]+["recap-show","recap-go","recap-skip"]+["vote-open","vote-hello","vote-cast","vote6-follow","vote6-friends","vote6-hat","vote-res","vote-later","vote-ch5end","vote-invite","home-tile-vote","src-vote"]+["name-ask","name-edit","name-set","name-change","name-skip"]+["ch5-start","ch5-done","ch6-want"]+["ch5-board-"+i for i in R(1,6)]+["ch5-fail-"+i for i in R(1,6)]
         +[p+"-"+o for p in ("offer-view","offer-tap","buy-intent") for o in ("starter","pass","support")]+["price-"+t+"-tap" for t in ("1","3","5")]
         +["board-"+i for i in R(1,10)]+["board-15","board-20","board-25","board-30"]+["src-"+s for s in ("tt","yt","ig","th","bs","pin","sv","itch","crazy","reddit","mcard")]+["deco-open","deco-buy-roof","deco-buy-flag","deco-buy-lamp","member-share","fit-open","fit-buy-hat","fit-buy-cape","fit-buy-baton","fit-pack-want"],
  # Gloamrun character game (ranta46.github.io/TheHush/, 2D nights), counter since 2026-12-22; old ride = "ride" (classic.html)
