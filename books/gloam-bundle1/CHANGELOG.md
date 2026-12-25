@@ -4,3 +4,4 @@
 - 1.1.0 (2026-12-25) rebuilt with the 4 books at 1.1.0 (series covers); box art: centre card lowered so both side titles show; zip v1.1.0. / 4冊の新表紙で再ビルド。
 - 1.1.1 (2026-12-25) rebuilt zip with gloam-D1/H1 1.1.1 (simple-English pass). / 中身の2冊を1.1.1に更新。
 - 1.1.2 (2026-12-25) rebuilt zip with the 4 books' accessible EPUBs (C1/F1 1.1.1, D1/H1 1.1.2: accessibility metadata, cover descriptions, full webtoon alt text). / 中の4冊をスクリーンリーダー対応版に更新。
+- 1.1.3 (2026-12-25) rebuilt zip with gloam-F1 1.1.2 (picture descriptions for the 19 photo pages). / F1を写真説明文つき1.1.2に更新。

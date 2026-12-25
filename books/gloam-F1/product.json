@@ -1,4 +1,4 @@
-{"id": "gloam-F1", "kind": "picture (format F lore/guide book, designed pages)", "version": "1.1.1", "preset": "standard", "date": "2026-12-25",
+{"id": "gloam-F1", "kind": "picture (format F lore/guide book, designed pages)", "version": "1.1.2", "preset": "standard", "date": "2026-12-25",
  "source": ["script.md", "art/make_art.py (all page text + layout + sketches; writes art/p/*.png, art/cover.jpg, art/itch.jpg, book.json)",
             "ranta-videos/gloamrun/films/gloamrun_film{29,30,34,37,42,43,44,46,50,52,53}_9x16.mp4 (frames via ffmpeg, art/frames is gitignored)", "../tools/build_book.py"],
  "build": "python3 books/gloam-F1/art/make_art.py --videos <ranta-videos clone> && python3 books/tools/build_book.py build books/gloam-F1 && python3 books/tools/build_book.py check books/gloam-F1",

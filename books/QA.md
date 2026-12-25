@@ -35,7 +35,7 @@ Total FAIL: 0
 - ok [files] gloam-F1.pdf: 24 pages, 4.9 MB
 - ok [a11y] gloam-F1.epub 24 images, all alt text real
 - ok [epub] gloam-F1.epub epubcheck VALID
-- ok [reading] 5.8 words/sentence (limit 12), 0 sentences over 22 words
+- ok [reading] 6.3 words/sentence (limit 12), 0 sentences over 22 words
 
 ## gloam-H1
 - ok [files] gloam-H1.pdf: 47 pages, 1.9 MB
