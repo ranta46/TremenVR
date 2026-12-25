@@ -139,9 +139,11 @@ def portrait(W, H, variant, story=False):
         img = sky(W, H, rail, "night"); D.stars(img, int(W * H / 3800), 0, rail * .8, seed=12)
         moon(img, W * .78, H * .33, 120 * u)
         far(img, rail, k, "night", needle_x=W * .3)
-        lbx, lby = W * .5 + 165 * u, H * .43
-        put_longback(img, lbx, lby, k, sc=0.34)
-        rook(img, x=lbx - 120 * u, y=lby - 36 * u, sc=.7 * u, face=1, pose="wave", look=0.3, beak=0.4)
+        # v1.2: the Long Back 0.34 -> 0.48, tail off the left edge, head in frame, Rook 0.70 -> 1.0 on its back
+        f = 0.48 / 0.34
+        lbx, lby = W * .5 + 165 * u * f - W * .12, H * .47
+        put_longback(img, lbx, lby, k, sc=0.48)
+        rook(img, x=lbx - 120 * u * f, y=lby - 36 * u * f, sc=1.0 * u, face=1, pose="wave", look=0.3, beak=0.4)
         town(img, rail, k, "night", bell_x=W * .86)
         trestle(img, rail, k, "night")
         D.paper_lantern(img, W * .2, rail - 2 * u, 1.3 * u)

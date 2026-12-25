@@ -84,10 +84,12 @@ def portrait(W, H, variant, ground_f=0.835):
     u = W / 1170; ground = H * ground_f; k = 1.05 * u
     if variant == "glow":            # Ranta + Hoshi, cozy, the classic
         img = world(W, H, ground, k, seed=5, moon_xy=(W * .2, H * .35), tank_x=W * .74, egg=(W * .9, ground - 146 * k, 1.5 * u))
-        hoshi(img, W * .7, H * .5, 95 * u, rot=-0.15)
-        ranta(img, W * .44, ground + 6 * u, 1.55 * u, mouth="smile", lookx=0.55, looky=-0.5, flame=1.15)
+        # v1.2: Ranta 1.55 -> 2.15 (reads big under the lock-screen clock), Hoshi 95 -> 115 and closer to him
+        hy = ground - (H * .835 - H * .45)
+        hoshi(img, W * .74, hy, 115 * u, rot=-0.15)
+        ranta(img, W * .41, ground + 6 * u, 2.15 * u, mouth="smile", lookx=0.55, looky=-0.5, flame=1.15)
         d = ImageDraw.Draw(img)
-        for (x, y, s) in ((.83, .44, 26), (.6, .44, 16), (.84, .56, 14)): M.sparkle(d, W * x, H * y, s * u)
+        for (x, y, s) in ((.88, -.07, 26), (.62, -.08, 16), (.9, .07, 14)): M.sparkle(d, W * x, hy + H * y, s * u)
     elif variant == "wish":          # big sky, Hoshi falling with a trail, small Ranta looking up
         img = world(W, H, ground, k * .9, seed=8, star_n=int(W * H / 2600), egg=(W * .08, ground - 2 * u, 1.4 * u))
         # trail
@@ -97,10 +99,10 @@ def portrait(W, H, variant, ground_f=0.835):
             t = i / 59; x = x0 + (x1 - x0) * t; y = y0 + (y1 - y0) * t + math.sin(t * 3.1) * 30 * u; r = (4 + 20 * t) * u
             td.ellipse((x - r, y - r, x + r, y + r), fill=(255, 214, 120, int(60 + 120 * t)))
         img.alpha_composite(tr.filter(__import__("PIL.ImageFilter", fromlist=["x"]).GaussianBlur(6 * u)))
-        hoshi(img, x1, y1, 80 * u, rot=0.3)
+        hoshi(img, x1, y1, 95 * u, rot=0.3)
         d = ImageDraw.Draw(img)
         for (x, y, s) in ((.86, .36, 22), (.76, .43, 14), (.95, .41, 12), (.55, .47, 12)): M.sparkle(d, W * x, H * y, s * u)
-        ranta(img, W * .36, ground + 6 * u, 1.1 * u, mouth="o", lookx=0.7, looky=-0.8, flame=1.3)
+        ranta(img, W * .34, ground + 6 * u, 1.6 * u, mouth="o", lookx=0.7, looky=-0.8, flame=1.3)
     elif variant == "pattern":
         img = pattern(W, H, cell=300 * u)
     return img

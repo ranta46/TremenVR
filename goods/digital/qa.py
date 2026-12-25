@@ -1,4 +1,4 @@
-"""QA for the digital packs (v1.1.0). Usage: python3 qa.py [ip ...] [--dir masters/max] [--json]
+"""QA for the digital packs (v1.2.0). Usage: python3 qa.py [ip ...] [--dir masters/max] [--json]
 Checks every file of a build: exact pixel size vs preset, RGB (no alpha: OS wallpapers/icons must be opaque),
 no flat/blank image, icon corners free of important content (corner 12 % patches must be low-detail since the OS masks them),
 phone lock-screen clock zone (8-27 %) and bottom 12 % calm (edge density below a limit), no 1-px border lines (crop seams),

@@ -24,7 +24,7 @@ PRESETS = {
 }
 # v1.1.0: standard adds the common Android size 1080x2400 (Pixel / Galaxy class, 20:9).
 # draft + max write to masters/<preset>/<ip>/ (draft is git-ignored); standard writes the store files in <ip>/.
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 def outdir(ip, preset):
     base = os.path.dirname(os.path.abspath(__file__))

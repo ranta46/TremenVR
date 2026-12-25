@@ -1,0 +1,18 @@
+{
+ "ranta_phone_glow": {
+  "v1.1": 0.312,
+  "v1.2": 0.432
+ },
+ "ranta_phone_wish": {
+  "v1.1": 0.221,
+  "v1.2": 0.321
+ },
+ "plink_phone_parade": {
+  "v1.1": 0.213,
+  "v1.2": 0.286
+ },
+ "gloamrun_phone_longback": {
+  "v1.1": 0.105,
+  "v1.2": 0.15
+ }
+}

@@ -1,19 +1,39 @@
 {
  "id": "digital-packs-X4",
  "kind": "wallpaper + phone icon packs (Ranta, Plink, Gloamrun) + 3-IP bundle",
- "version": "1.1.0",
+ "version": "1.2.0",
  "preset": "standard (store files) + max (masters/max)",
- "date": "2026-12-24",
- "source": ["digilib.py (presets, glyphs, helpers)", "ranta/make_digital.py (TremenVR/ranta/ranta_engine.py)", "plink/make_digital.py (goods/line/plink/make_stickers.py drawing)", "gloamrun/make_digital.py (TheHush/film_kit/gloamrun_engine.py, repo next to TremenVR)"],
+ "date": "2026-12-25",
+ "source": [
+  "digilib.py (presets, glyphs, helpers)",
+  "ranta/make_digital.py (TremenVR/ranta/ranta_engine.py)",
+  "plink/make_digital.py (goods/line/plink/make_stickers.py drawing)",
+  "gloamrun/make_digital.py (TheHush/film_kit/gloamrun_engine.py, repo next to TremenVR)"
+ ],
  "build": "cd goods/digital && python3 build.py --all   (or: python3 build.py --preset draft|standard|max [ip ...])",
  "presets": {
   "draft": "half size layout check -> masters/draft (git-ignored)",
   "standard": "store files in <ip>/: iPhone 1170x2532 + Android 1080x2400 (x3 each), story 1080x1920, desktop 1920x1080 (x2), 13 icons + avatar 1024",
   "max": "masters/max/<ip>/: phone 1290x2796 + 1440x3200, story 1440x2560, desktop 2560x1440 + 3840x2160, icons 1024"
  },
- "outputs": ["<ip>/wallpapers/*.png", "<ip>/icons/*.png", "<ip>/check_<ip>.jpg", "contact_sheet_digital.jpg", "dist/<ip>_wallpaper_icon_pack_v1.1.0.zip", "dist/lanternfold_3_pack_bundle_v1.1.0.zip", "masters/max/"],
- "qa": {"tool": "qa.py (size/RGB/flat/border seam/icon corners/clock zone/taskbar)", "standard": "source/qa_standard.json", "max": "source/qa_masters_max.json"},
- "compare": "compare_v10_v11.jpg (compare.py)",
- "why_this_update": "icons were hard to read at real home-screen size (glyph 36-40 % of the icon); Android buyers had to crop iPhone wallpapers; Gloamrun had a 1-px light line at the bottom edge of 4 wallpapers; icon star seeds were random per build (not reproducible)",
- "stores": {"itch": "not uploaded", "booth": "not uploaded"}
+ "outputs": [
+  "<ip>/wallpapers/*.png",
+  "<ip>/icons/*.png",
+  "<ip>/check_<ip>.jpg",
+  "contact_sheet_digital.jpg",
+  "dist/<ip>_wallpaper_icon_pack_v1.2.0.zip",
+  "dist/lanternfold_3_pack_bundle_v1.2.0.zip",
+  "masters/max/"
+ ],
+ "qa": {
+  "tool": "qa.py (size/RGB/flat/border seam/icon corners/clock zone/taskbar)",
+  "standard": "source/qa_standard.json",
+  "max": "source/qa_masters_max.json"
+ },
+ "compare": "compare_v11_v12.jpg (compare_v12.py: v1.1 vs v1.2 phone wallpapers, character height share); older: compare_v10_v11.jpg (compare.py)",
+ "why_this_update": "v1.2.0: on 4 phone designs the hero was small under the lock-screen clock (Ranta glow/wish, Plink parade, Gloamrun Long Back: character only ~10-15 % of the screen height) - the X28 calendar finding (scale the character, not the props) applied to the wallpaper packs. v1.1.0: icons were hard to read at real home-screen size (glyph 36-40 % of the icon); Android buyers had to crop iPhone wallpapers; Gloamrun had a 1-px light line at the bottom edge of 4 wallpapers; icon star seeds were random per build (not reproducible)",
+ "stores": {
+  "itch": "not uploaded",
+  "booth": "not uploaded"
+ }
 }

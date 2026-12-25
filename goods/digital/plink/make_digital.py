@@ -61,7 +61,7 @@ def portrait(W, H, variant, story=False):
         bg(c, W, H, PLUM_IN, PLUM_OUT, cy=.4)
         confetti(c, W, H, int(70 * W * H / 2.9e6), 5, 40 * u, alpha=.35)
         # the parade marches up a wavy road toward the viewer: back members small and high, Plink big in front
-        pts = [(.78, .36, 62), (.34, .42, 70), (.72, .5, 80), (.28, .57, 90), (.7, .645, 100), (.26, .73, 110)]
+        pts = [(.78, .36, 62), (.34, .42, 70), (.72, .5, 80), (.28, .57, 90), (.7, .645, 100), (.15, .71, 110)]   # v1.2: last member .26 -> .15 (clear of the bigger Plink)
         road = cairo.LinearGradient(0, H * .3, 0, H)
         road.add_color_stop_rgba(0, 1, .8, .55, 0); road.add_color_stop_rgba(1, 1, .8, .55, .22)
         c.new_path(); c.move_to(W * .5, H * .3)
@@ -70,7 +70,7 @@ def portrait(W, H, variant, story=False):
         for k, (x, y, r) in enumerate(pts):
             M.member(c, MEMBERS[k], W * x, H * y, r * u, mood="happy" if k % 2 else "smile")
         for (x, y) in ((.53, .4), (.5, .55), (.48, .69)): M.note(c, W * x, H * y, 34 * u, M.RAINBOW[int(x * 10) % 6])
-        plink_at(c, W * .52, H * .79, 190 * u, eyes="open", mouth="grin", baton="up", left="wave", rot=-.05)
+        plink_at(c, W * .54, H * .775, 255 * u, eyes="open", mouth="grin", baton="up", left="wave", rot=-.05)
         img = done(s, (W * .1, H * .465, 1.3 * u))
     elif variant == "pattern":
         img = pattern(W, H, 300 * u)
