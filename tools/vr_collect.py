@@ -82,6 +82,7 @@ W={
         +["puzzle-"+i+"-"+x for i in R(61,65) for x in ("start","done")]+["ch12-start","chapter-12-done","fog-tap","fog-clear","ch13-offer-view","ch13-pass-tap","keep-11-look","keep-12-look"]
         +["puzzle-"+i+"-"+x for i in R(66,70) for x in ("start","done")]+["ch13-start","chapter-13-done","button-press","sew-tap","ch14-offer-view","ch14-pass-tap","keep-13-look"]+["vote-"+v for v in ("pancake","muffin","boot","soup")]
         +["puzzle-"+i+"-"+x for i in R(71,75) for x in ("start","done")]+["ch14-start","chapter-14-done","wheel-turn","ch15-offer-view","ch15-pass-tap","keep-14-look"]+["vote-"+v for v in ("waffle","marsh","lolly","pretzel")]
+        +["puzzle-"+i+"-"+x for i in R(76,80) for x in ("start","done")]+["ch15-start","chapter-15-done","ice-lamp-lit","ch16-offer-view","ch16-pass-tap","keep-15-look","offer-view-daypass","offer-tap-daypass","buy-intent-daypass","price-0-tap"]+["vote-"+v for v in ("croissant","ginger","dumpling","honey")]
         +["vote-open","vote-from-end"]+["vote-"+v for v in ("donut","icecream","candle","kettle","pie","toast","duck","pudding","popsicle","lunchbox","egg","bowl","cupcake","thermos","jelly","riceball")]
         +["box-open"]+["keep-"+str(i)+"-look" for i in range(1,11)]
         +["home-open","home-install","src-home","title-v2","title-share"]
