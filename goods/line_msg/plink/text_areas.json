@@ -1,0 +1,629 @@
+{
+ "spec": "LINE message stickers: one text box per sticker, set in LINE's style tool (box must stay inside the image). box_px = [left, top, right, bottom] on the 370x320 sticker.",
+ "stickers": {
+  "01": {
+   "name": "hi",
+   "layout": "R",
+   "card": "card",
+   "box_px": [
+    211,
+    40,
+    340,
+    254
+   ],
+   "box_pct": [
+    57.0,
+    12.5,
+    91.9,
+    79.4
+   ],
+   "size_px": [
+    129,
+    214
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Hi! Long time no see",
+   "plink_body_share": 0.421,
+   "preview_font_px": 44
+  },
+  "02": {
+   "name": "thank_you",
+   "layout": "L",
+   "card": "cloud",
+   "box_px": [
+    36,
+    41,
+    173,
+    256
+   ],
+   "box_pct": [
+    9.7,
+    12.8,
+    46.8,
+    80.0
+   ],
+   "size_px": [
+    137,
+    215
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Thank you so much!",
+   "plink_body_share": 0.419,
+   "preview_font_px": 46
+  },
+  "03": {
+   "name": "ok",
+   "layout": "R",
+   "card": "card",
+   "box_px": [
+    196,
+    67,
+    339,
+    256
+   ],
+   "box_pct": [
+    53.0,
+    20.9,
+    91.6,
+    80.0
+   ],
+   "size_px": [
+    143,
+    189
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "OK! See you at 7",
+   "plink_body_share": 0.421,
+   "preview_font_px": 40
+  },
+  "04": {
+   "name": "sorry",
+   "layout": "L",
+   "card": "note",
+   "box_px": [
+    30,
+    36,
+    167,
+    258
+   ],
+   "box_pct": [
+    8.1,
+    11.2,
+    45.1,
+    80.6
+   ],
+   "size_px": [
+    137,
+    222
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Sorry I'm late!",
+   "plink_body_share": 0.421,
+   "preview_font_px": 52
+  },
+  "05": {
+   "name": "good_morning",
+   "layout": "P",
+   "card": "card",
+   "box_px": [
+    35,
+    178,
+    336,
+    288
+   ],
+   "box_pct": [
+    9.5,
+    55.6,
+    90.8,
+    90.0
+   ],
+   "size_px": [
+    301,
+    110
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Good morning! Have a nice day",
+   "plink_body_share": 0.457,
+   "preview_font_px": 42
+  },
+  "06": {
+   "name": "good_night",
+   "layout": "P",
+   "card": "cloud",
+   "box_px": [
+    35,
+    180,
+    336,
+    284
+   ],
+   "box_pct": [
+    9.5,
+    56.2,
+    90.8,
+    88.8
+   ],
+   "size_px": [
+    301,
+    104
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Good night, sleep well",
+   "plink_body_share": 0.452,
+   "preview_font_px": 42
+  },
+  "07": {
+   "name": "love_it",
+   "layout": "R",
+   "card": "card",
+   "box_px": [
+    196,
+    69,
+    339,
+    256
+   ],
+   "box_pct": [
+    53.0,
+    21.6,
+    91.6,
+    80.0
+   ],
+   "size_px": [
+    143,
+    187
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "I love it!",
+   "plink_body_share": 0.421,
+   "preview_font_px": 52
+  },
+  "08": {
+   "name": "wow",
+   "layout": "R",
+   "card": "card",
+   "box_px": [
+    198,
+    69,
+    339,
+    254
+   ],
+   "box_pct": [
+    53.5,
+    21.6,
+    91.6,
+    79.4
+   ],
+   "size_px": [
+    141,
+    185
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Wow! Really?",
+   "plink_body_share": 0.412,
+   "preview_font_px": 42
+  },
+  "09": {
+   "name": "question",
+   "layout": "L",
+   "card": "card",
+   "box_px": [
+    32,
+    37,
+    167,
+    256
+   ],
+   "box_pct": [
+    8.6,
+    11.6,
+    45.1,
+    80.0
+   ],
+   "size_px": [
+    135,
+    219
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "What time is it?",
+   "plink_body_share": 0.421,
+   "preview_font_px": 52
+  },
+  "10": {
+   "name": "peek",
+   "layout": "P",
+   "card": "note",
+   "box_px": [
+    30,
+    178,
+    317,
+    289
+   ],
+   "box_pct": [
+    8.1,
+    55.6,
+    85.7,
+    90.3
+   ],
+   "size_px": [
+    287,
+    111
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Are you free today?",
+   "plink_body_share": 0.457,
+   "preview_font_px": 46
+  },
+  "11": {
+   "name": "pop_it",
+   "layout": "S",
+   "card": "paint",
+   "box_px": [
+    34,
+    177,
+    336,
+    272
+   ],
+   "box_pct": [
+    9.2,
+    55.3,
+    90.8,
+    85.0
+   ],
+   "size_px": [
+    302,
+    95
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Pop it! Pop it!",
+   "plink_body_share": 0.361,
+   "preview_font_px": 47
+  },
+  "12": {
+   "name": "congrats",
+   "layout": "R",
+   "card": "ticket",
+   "box_px": [
+    193,
+    48,
+    329,
+    246
+   ],
+   "box_pct": [
+    52.2,
+    15.0,
+    88.9,
+    76.9
+   ],
+   "size_px": [
+    136,
+    198
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Congrats! So proud of you",
+   "plink_body_share": 0.438,
+   "preview_font_px": 30
+  },
+  "13": {
+   "name": "sad",
+   "layout": "L",
+   "card": "card",
+   "box_px": [
+    31,
+    38,
+    162,
+    239
+   ],
+   "box_pct": [
+    8.4,
+    11.9,
+    43.8,
+    74.7
+   ],
+   "size_px": [
+    131,
+    201
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "That's so sad...",
+   "plink_body_share": 0.4,
+   "preview_font_px": 46
+  },
+  "14": {
+   "name": "tea_time",
+   "layout": "R",
+   "card": "card",
+   "box_px": [
+    185,
+    38,
+    339,
+    256
+   ],
+   "box_pct": [
+    50.0,
+    11.9,
+    91.6,
+    80.0
+   ],
+   "size_px": [
+    154,
+    218
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Tea break? Let's talk",
+   "plink_body_share": 0.421,
+   "preview_font_px": 44
+  },
+  "15": {
+   "name": "snack_time",
+   "layout": "L",
+   "card": "note",
+   "box_px": [
+    30,
+    36,
+    167,
+    258
+   ],
+   "box_pct": [
+    8.1,
+    11.2,
+    45.1,
+    80.6
+   ],
+   "size_px": [
+    137,
+    222
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Snack time!",
+   "plink_body_share": 0.421,
+   "preview_font_px": 50
+  },
+  "16": {
+   "name": "happy_birthday",
+   "layout": "R",
+   "card": "ticket",
+   "box_px": [
+    183,
+    50,
+    330,
+    245
+   ],
+   "box_pct": [
+    49.5,
+    15.6,
+    89.2,
+    76.6
+   ],
+   "size_px": [
+    147,
+    195
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Happy Birthday, Mika!",
+   "plink_body_share": 0.413,
+   "preview_font_px": 34
+  },
+  "17": {
+   "name": "merry_christmas",
+   "layout": "L",
+   "card": "ticket",
+   "box_px": [
+    42,
+    53,
+    190,
+    252
+   ],
+   "box_pct": [
+    11.4,
+    16.6,
+    51.4,
+    78.8
+   ],
+   "size_px": [
+    148,
+    199
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Merry Christmas!",
+   "plink_body_share": 0.421,
+   "preview_font_px": 30
+  },
+  "18": {
+   "name": "happy_new_year",
+   "layout": "P",
+   "card": "ticket",
+   "box_px": [
+    42,
+    189,
+    325,
+    277
+   ],
+   "box_pct": [
+    11.4,
+    59.1,
+    87.8,
+    86.6
+   ],
+   "size_px": [
+    283,
+    88
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Happy New Year! 2027",
+   "plink_body_share": 0.457,
+   "preview_font_px": 36
+  },
+  "19": {
+   "name": "you_can_do_it",
+   "layout": "R",
+   "card": "card",
+   "box_px": [
+    215,
+    43,
+    340,
+    252
+   ],
+   "box_pct": [
+    58.1,
+    13.4,
+    91.9,
+    78.8
+   ],
+   "size_px": [
+    125,
+    209
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "You can do it! Good luck",
+   "plink_body_share": 0.412,
+   "preview_font_px": 34
+  },
+  "20": {
+   "name": "tired",
+   "layout": "L",
+   "card": "note",
+   "box_px": [
+    30,
+    36,
+    159,
+    240
+   ],
+   "box_pct": [
+    8.1,
+    11.2,
+    43.0,
+    75.0
+   ],
+   "size_px": [
+    129,
+    204
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "So tired... going home",
+   "plink_body_share": 0.387,
+   "preview_font_px": 42
+  },
+  "21": {
+   "name": "on_my_way",
+   "layout": "R",
+   "card": "card",
+   "box_px": [
+    209,
+    41,
+    339,
+    254
+   ],
+   "box_pct": [
+    56.5,
+    12.8,
+    91.6,
+    79.4
+   ],
+   "size_px": [
+    130,
+    213
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "On my way! 5 min",
+   "plink_body_share": 0.412,
+   "preview_font_px": 44
+  },
+  "22": {
+   "name": "told_you",
+   "layout": "L",
+   "card": "canvas",
+   "box_px": [
+    45,
+    51,
+    185,
+    243
+   ],
+   "box_pct": [
+    12.2,
+    15.9,
+    50.0,
+    75.9
+   ],
+   "size_px": [
+    140,
+    192
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Told you.",
+   "plink_body_share": 0.421,
+   "preview_font_px": 52
+  },
+  "23": {
+   "name": "lets_parade",
+   "layout": "S",
+   "card": "paint",
+   "box_px": [
+    35,
+    178,
+    336,
+    272
+   ],
+   "box_pct": [
+    9.5,
+    55.6,
+    90.8,
+    85.0
+   ],
+   "size_px": [
+    301,
+    94
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Let's parade!",
+   "plink_body_share": 0.361,
+   "preview_font_px": 47
+  },
+  "24": {
+   "name": "bye",
+   "layout": "R",
+   "card": "cloud",
+   "box_px": [
+    208,
+    41,
+    335,
+    252
+   ],
+   "box_pct": [
+    56.2,
+    12.8,
+    90.5,
+    78.8
+   ],
+   "size_px": [
+    127,
+    211
+   ],
+   "rotation": 0,
+   "align": "center",
+   "sample": "Bye! See you tomorrow",
+   "plink_body_share": 0.419,
+   "preview_font_px": 28
+  }
+ }
+}

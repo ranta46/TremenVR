@@ -1,0 +1,5 @@
+# CHANGELOG - LINE message stickers "Plink" (メッセージスタンプ)
+## 1.0.0 (2026-12-25, goods-sprint X33)
+- Why: message stickers (buyer types the words) are one of LINE's most-used formats in Japan; Plink had static/animated/emoji sets but nothing where people say exactly what they mean. Same builder pattern as the Ranta message set (X32) so both IPs update together.
+- EN: 24 base stickers + main + tab. Plink (canonical cairo geometry only) presents a blank pastel card with his baton (R/L), peeks over it (P) or stands on it (S); card styles card / note / cloud / ticket / paint (rainbow drips like Plink's feet) / canvas (rainbow pixel border). Placement auto-fits each pose to the frame. Text box per sticker = largest clean card area (18 px from any line, prop or Plink) -> text_areas.json + contact_sheet_guide.png. qa.py: spec, ~10 px margin, clean box, box >= 120x85 and >= 13,500 px2, sample words fit at >= 22 px (min 28), halo - 0 FAILS. Presets draft/standard/max, masters up to 1480x1280.
+- JA: 好きな言葉を入れられるメッセージスタンプ24種＋メイン＋タブ。プリンクがバトンでカードを見せる・のぞく・カードに乗る構図。カードは6種（虹色の絵の具がたれる「paint」、ピクセル枠の「canvas」など）。文字エリアは自動計測し text_areas.json とガイド画像に出力。qa.py 0件。
