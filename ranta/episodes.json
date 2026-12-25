@@ -1083,5 +1083,29 @@
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/264a56f34bd788d0400f68153a6121fd5855966a/ranta/ranta_ep57_9x16.mp4",
   "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/264a56f34bd788d0400f68153a6121fd5855966a/ranta/ranta_ep57_9x16_yt.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/264a56f34bd788d0400f68153a6121fd5855966a/ranta/ranta_ep57_moment.mp4"
+ },
+ {
+  "ep_no": 58,
+  "title": "Roll, Little Bauble!",
+  "synopsis": "A little Christmas ball is stuck in the ice. Ranta helps, and it rolls right into him! Then Ranta shares a spark, and the ball spins and fills the night with dots of light for all his friends.",
+  "duration": 22.5,
+  "video": "ranta_ep58_16x9.mp4",
+  "poster": "ranta_ep58_poster.jpg",
+  "size_mb": 3.1,
+  "date": "2026-12-25",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "youtube": "scheduled 19:13 (12.8 s micro cut, rule step 4)",
+   "threads": "scheduled",
+   "facebook": "scheduled (page token failed on ep57)",
+   "pinterest": "scheduled",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/7ff938e8de4f99840377ee4beb2f26e1dae3134f/ranta/ranta_ep58_9x16.mp4",
+  "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/7ff938e8de4f99840377ee4beb2f26e1dae3134f/ranta/ranta_ep58_9x16_yt.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/7ff938e8de4f99840377ee4beb2f26e1dae3134f/ranta/ranta_ep58_moment.mp4"
  }
 ]

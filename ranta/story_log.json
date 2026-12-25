@@ -1534,5 +1534,44 @@
     "youtube"
    ]
   }
+ },
+ {
+  "ep_no": 58,
+  "title": "Roll, Little Bauble!",
+  "date": "2026-12-25",
+  "slot": "pm",
+  "partner": "Bauble (game chapter-2 friend): round Christmas ball with cap + loop and a gold band, face on the lower half; gray-blue and frosty; FROZEN INSIDE A CLEAR ICE BLOCK next to Ranta at frame 0, face visible, wiggling (crack + tink)",
+  "gift": "THE SHARE: flame to the cap, a spark jumps (share_ting); red with a gold band and gold cap",
+  "return": "Floats up and spins like a mirror ball: dots of light sweep the roof and sky and find the little tree (ep57, Hoshi on top) with the sock (ep56) hanging on it - both light up; one dot floats into Ranta's flame (1.35); everyone hops. Teaser: a kettle shadow shivers on the left, '?'",
+  "egg": "folded-paper lantern at (1960, GROUND-2)",
+  "next_teaser": "Ep59 MUST be the little kettle (game chapter-12 friend 'Kettle' -> G5 caption line 'Find Kettle in Chapter 12.'). Shadow at (1060, GROUND-58), shown 14.2-18.0 s",
+  "features": {
+   "hook_at_0s": "bauble frozen in a clear ice block beside Ranta, face visible; crack + tink at 0.15 s, Ranta hops back",
+   "hook_title": "Free at last... then BONK!",
+   "title_form": "imperative 'Roll, Little X!'",
+   "hook_form": "relief then reversal (Free at last... then X!)",
+   "partner_category": "Christmas decoration (bauble) - pays off ep57's teaser",
+   "peak": "mirror-ball spin: light dots sweep the whole frame + previous friends (tree with Hoshi, sock) return and light up",
+   "joke": "bauble pops out, lands, rolls into Ranta - BONK - Ranta wobbles like a bowling pin (tonk tonk tonk), dizzy stars, stays up; deadpan blink",
+   "refs": [
+    "USE NEXT 1: tiny joke (bowling-pin wobble)",
+    "USE NEXT 2: frame 0 readable (trapped in clear ice, face visible)",
+    "USE NEXT 4: series thread 3rd (payoff + friends return + next teaser)"
+   ],
+   "story_sec": 18.0,
+   "publish_jst": "2026-12-25 18:43 (YouTube 19:13)",
+   "big_change": "Ensemble: the two previous partners (ep56 sock, ep57 tree with Hoshi) come back in the peak and light up with the new friend - first recurring-cast moment (collectible friends, like the game shelf). YouTube rule step 4: 12.8 s micro cut (0-12.8 s, fade) instead of the full episode",
+   "moment": "Bonk! (2.3-4.7 s)",
+   "youtube_rule_step": "4: 12.8 s micro cut, 19:13 JST, ENTERTAINMENT",
+   "signature_share": true,
+   "networks": [
+    "tiktok",
+    "instagram",
+    "threads",
+    "facebook",
+    "pinterest",
+    "youtube"
+   ]
+  }
  }
 ]
