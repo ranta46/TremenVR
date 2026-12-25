@@ -38,7 +38,6 @@ comic, webcomic, 4-koma, funny, cute, kids, family, english-learning, colorful, 
 - Later stores (stage 2): Kindle $2.99 (keep 70% band; EPUB is ~5.5 MB - check the delivery cost on upload day), BOOTH 400 JPY.
 
 
-
 ## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
 - タイトル: プリンク！ポップ・コミックス
 - サブタイトル: ヒュータウンの 4コマ まんが 16本
@@ -59,6 +58,8 @@ comic, webcomic, 4-koma, funny, cute, kids, family, english-learning, colorful, 
 ・無料ゲーム『Plink! Paint Parade』のプリンクが主人公
 
 Pop it!
+
+【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
 
 ### タグ
 4コマ, 4コマまんが, ギャグ, かわいい, 子ども, 親子, 英語学習, 英語まんが, カラフル, プリンク

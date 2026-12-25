@@ -78,6 +78,8 @@ Post question (likeability test): "Which friend should Ranta meet next?"
 
 Glow on.
 
+【言語】セリフはありません。絵だけで読める4コマです（BOING!、POP! などの音の文字だけ英語）。
+
 ### タグ
 4コマ, セリフなし, サイレントまんが, ほっこり, かわいい, 子ども, 親子, 冬, クリスマス, ランタ
 

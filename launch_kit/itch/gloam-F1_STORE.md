@@ -35,7 +35,6 @@ lore, guide, art-book, horror, creepy-cute, monster, train, gloamrun, english-le
 - Later: BOOTH 600 JPY; KDP fixed-layout ebook $4.99 (AI-content declaration needed).
 
 
-
 ## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
 - タイトル: ラスト・トレイン フィールドガイド
 - サブタイトル: ルークとハッシュ、そして家に帰る方法
@@ -54,6 +53,8 @@ lore, guide, art-book, horror, creepy-cute, monster, train, gloamrun, english-le
 
 短編アニメ『Gloamrun』（Lanternfold Studio）の場面を使った、フルカラー22ページ。やさしい英語。PDF＋EPUB。
 「まだ分からない。でも、作り話はしない。必ず見つけ出す。」 ― ルーク
+
+【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
 
 ### タグ
 設定資料集, ガイドブック, アートブック, ホラー, ちょっとこわい, 怪物, 電車, 英語の本, 英語学習, ゴーラムラン

@@ -1,5 +1,30 @@
-{"id": "ranta-A1", "kind": "picture book (format A)", "version": "1.1.1", "preset": "standard", "date": "2026-12-25",
- "source": ["book.json", "art/make_art.py", "../tools/ranta_still.py", "../../ranta/ranta_engine.py", "../../ranta/episodes/ep40.py"],
- "build": "python3 books/ranta-A1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/ranta-A1",
- "presets": {"draft": "1024 px stills", "standard": "2048 px stills (zoom <= 1.45)", "max": "2560 px stills"},
- "stores": {"itch": "not uploaded", "kdp": "not uploaded", "booth": "not uploaded"}}
+{
+ "id": "ranta-A1",
+ "kind": "picture book (format A)",
+ "version": "1.2.0",
+ "preset": "standard",
+ "date": "2026-12-26",
+ "source": [
+  "book.json",
+  "art/make_art.py",
+  "../tools/ranta_still.py",
+  "../../ranta/ranta_engine.py",
+  "../../ranta/episodes/ep40.py",
+  "ja_guide.json",
+  "../tools/ja_guide.py"
+ ],
+ "build": "python3 books/ranta-A1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/ranta-A1 && python3 books/tools/ja_guide.py books/ranta-A1",
+ "presets": {
+  "draft": "1024 px stills",
+  "standard": "2048 px stills (zoom <= 1.45)",
+  "max": "2560 px stills"
+ },
+ "stores": {
+  "itch": "not uploaded",
+  "kdp": "not uploaded",
+  "booth": "not uploaded"
+ },
+ "bonus": {
+  "dist/ranta-A1_ja_guide.pdf": "Japanese read-aloud sheet (A4, 3 pages): every page thumbnail + English line + Japanese translation, 12-word list"
+ }
+}

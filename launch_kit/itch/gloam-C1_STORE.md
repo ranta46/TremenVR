@@ -39,7 +39,6 @@ webtoon, comic, horror, thriller, creepy-cute, monster, train, kids-friendly-spo
 - Later (stage 2): volume 1 (episodes 1-10) on Kindle/BOOTH $3.99 once Night Two-Four exist.
 
 
-
 ## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
 - タイトル: ゴーラムラン ナイト・ワン
 - サブタイトル: まばたき厳禁のウェブトゥーン 全3話
@@ -60,6 +59,8 @@ webtoon, comic, horror, thriller, creepy-cute, monster, train, kids-friendly-spo
 ・無料ゲーム『Gloamrun』のルークとハッシュが主人公
 
 足音を、数えて。
+
+【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
 
 ### タグ
 ウェブトゥーン, 縦読みまんが, ホラー, ちょっとこわい, かわいい, 怪物, 電車, 英語まんが, 英語学習, ゴーラムラン

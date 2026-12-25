@@ -40,7 +40,6 @@ colouring-book, coloring-book, printable, activity-book, kids, family, mazes, pu
 - Later (stage 2): BOOTH 400 JPY (digital PDF); Etsy-style printable stores only if the owner opens one. No KDP (printable PDF).
 
 
-
 ## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
 - タイトル: プリンクのカラーパレード
 - サブタイトル: ヒュータウンの ぬりえ＆あそびブック
@@ -63,6 +62,8 @@ colouring-book, coloring-book, printable, activity-book, kids, family, mazes, pu
 無料ゲーム『Plink! Paint Parade』のプリンクが主人公。
 
 どの色にも、出番がある。Pop it!
+
+【言語】ページの文字は英語です。ぬりえ・めいろ・点つなぎなどは、文字が読めなくても遊べます。
 
 ### タグ
 ぬりえ, 塗り絵, 印刷できる, プリント教材, 知育, めいろ, パズル, 子ども, かわいい, プリンク

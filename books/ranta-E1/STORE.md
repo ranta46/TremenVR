@@ -41,7 +41,6 @@ short-stories, bedtime-story, children, cozy, kindness, winter, christmas, cute,
 - Later stores (stage 2): Kindle $2.99 (70% band; EPUB 1.5 MB), BOOTH 400 JPY. Bundle with ranta-A1 at ~2x a single later (PRICING ladder).
 
 
-
 ## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
 - タイトル: ちいさな あかり
 - サブタイトル: ランタの あったか おはなし 6つ
@@ -66,6 +65,8 @@ short-stories, bedtime-story, children, cozy, kindness, winter, christmas, cute,
 ・登場する友だちは、みんなランタの短編アニメから
 
 分けた灯りは、大きくなって帰ってくる。Glow on.
+
+【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
 
 ### タグ
 短編集, 英語の本, 読み聞かせ, 寝る前のおはなし, 冬, クリスマス, やさしさ, かわいい, 英語学習, ランタ

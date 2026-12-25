@@ -39,7 +39,6 @@ picture-book, childrens-book, bedtime-story, kids, family, cute, english-learnin
 - Later stores (stage 2): Kindle $2.99 (EPUB 2.3 MB), BOOTH 400 JPY.
 
 
-
 ## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
 - タイトル: プリンクと しずかな たいこ
 - サブタイトル: ペイントパレードの えほん
@@ -64,6 +63,8 @@ picture-book, childrens-book, bedtime-story, kids, family, cute, english-learnin
 ・無料ゲーム『Plink! Paint Parade』の、グレイのなぞにつながる新しい手がかり
 
 Pop it…… そっとね。
+
+【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
 
 ### タグ
 絵本, 英語絵本, 読み聞かせ, おやすみ前, 親子, 友だち, カラフル, かわいい, 英語学習, プリンク

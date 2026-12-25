@@ -117,3 +117,6 @@ The OPF gets schema.org accessMode / accessModeSufficient / accessibilityFeature
 (honest features only, no WCAG conformance claim). qa_books.py FAILs on missing metadata or an empty / "Picture" alt.
 Write descriptions after looking at the page, in the same simple English caps (they count in the reading check).
 Lesson: the webtoon alt used to drop the caption narration (the story text) - a screen-reader user heard only "The last train in the snow".
+
+## ja_guide.py (2026-12-26)
+`python3 books/tools/ja_guide.py books/<id>` -> dist/<id>_ja_guide.pdf: Japanese read-aloud sheet for an English picture book (A4 300 dpi; page thumbnail + English line + Japanese from books/<id>/ja_guide.json; back message + word list) and dist/ja_guide_preview/pN.png. Fonts: Poppins (fonts/) + system Noto Sans CJK JP. Look at every page after building.

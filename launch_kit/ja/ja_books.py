@@ -172,7 +172,15 @@ Pop it!""",
  sns="ゴーラムランのゲームブック『サバイブ・ザ・ナイト』。エンディングは5つ、朝がくるのはひとつだけ。あなたはどれだった？ #ゴーラムラン #ゲームブック"),
 }
 
-def section(d):
+# Honest language line (2026-12-26): the books are in English; a Japanese buyer must know that before paying.
+LANG = {
+ "ranta-A1": "【言語】本文は英語です（やさしい短文）。日本語訳・よみきかせシート（PDF・A4・3ページ、えいご ことば12こ つき）が入っているので、日本語でも読み聞かせできます。",
+ "plink-G1": "【言語】ページの文字は英語です。ぬりえ・めいろ・点つなぎなどは、文字が読めなくても遊べます。",
+}
+LANG_DEFAULT = "【言語】本文は英語です（やさしい英語）。日本語訳はついていません。"
+
+def section(d, bid=""):
+    d = dict(d, desc=d['desc'].rstrip("\n") + "\n\n" + LANG.get(bid, LANG_DEFAULT))
     return (f"{H}\n"
             f"- タイトル: {d['title']}\n- サブタイトル: {d['sub']}\n"
             f"- キャッチ（短い説明・100字以内）: {d['catch']}\n\n"
@@ -194,8 +202,8 @@ if __name__ == "__main__":
         t = p.read_text()
         t = re.sub(r"\n## 日本語ストアテキスト.*?(?=\n## (?!#)|\Z)", "", t, flags=re.S).rstrip("\n") + "\n"
         m = re.search(r"\n## Free sample pages", t)
-        sec = "\n" + section(d)
-        t = t[:m.start()] + "\n" + sec.rstrip("\n") + "\n" + t[m.start():] if m else t + sec
+        sec = "\n" + section(d, bid)
+        t = t[:m.start()].rstrip("\n") + "\n\n" + sec.rstrip("\n") + "\n" + t[m.start():] if m else t + sec
         p.write_text(t)
         shutil.copy(p, ROOT / "launch_kit" / "itch" / f"{bid}_STORE.md")
         print(bid, "ok", len(d['catch']))

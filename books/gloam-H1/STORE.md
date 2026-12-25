@@ -36,7 +36,6 @@ gamebook, choose-your-own-adventure, interactive-fiction, horror, creepy-cute, m
 - Judge after 14 days live AND >= 300 page views (FORMATS.md). Extra gamebook signal: endings found (ask in comments "Which ending did you get?").
 
 
-
 ## 日本語ストアテキスト（BOOTH / Kindle 日本 / 日本語SNS）
 - タイトル: サバイブ・ザ・ナイト
 - サブタイトル: ゴーラムランのゲームブック。選ぶのはあなた、運転はルーク。
@@ -56,6 +55,8 @@ gamebook, choose-your-own-adventure, interactive-fiction, horror, creepy-cute, m
 42パート、エンディング5つ（朝がくるのはひとつだけ）、短編アニメ『Gloamrun』のフルカラー場面17点。
 本当に遊べるミニゲームも2つ：足音を数える、まばたきせずに点を見つめる。
 やさしい英語（8歳から大人まで、英語学習にも）。ちょっとこわくて、かわいい。グロテスクな表現はありません。PDF＋EPUB、タップでページ移動。
+
+【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
 
 ### タグ
 ゲームブック, 選択肢, インタラクティブ, ホラー, ちょっとこわい, 怪物, 電車, 英語の本, 英語学習, ゴーラムラン
