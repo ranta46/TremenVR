@@ -10,7 +10,7 @@ Re-run after any book or STORE change. FAIL = fix before the owner uploads.
 | gloam-H1 | 0 | 0 | 4 |
 | gloam-bundle1 | 0 | 0 | 1 |
 | plink-A1 | 0 | 1 | 4 |
-| plink-B1 | 0 | 1 | 4 |
+| plink-B1 | 0 | 0 | 4 |
 | plink-G1 | 0 | 1 | 3 |
 | ranta-A1 | 0 | 0 | 4 |
 | ranta-B1 | 0 | 0 | 4 |
@@ -57,8 +57,7 @@ Total FAIL: 0
 - ok [files] plink-B1.pdf: 19 pages, 5.1 MB
 - ok [a11y] plink-B1.epub 19 images, all alt text real
 - ok [epub] plink-B1.epub epubcheck VALID
-- ok [reading] 3.4 words/sentence (limit 9), 1 sentences over 15 words
-- WARN [reading] long sentence (16 w): Picture: Plink, a round rainbow hero in a black band hat, waves and lifts his baton....
+- ok [reading] 5.0 words/sentence (limit 9), 0 sentences over 15 words
 
 ## plink-G1
 - ok [files] plink-G1_A4.pdf: 24 pages, 7.8 MB

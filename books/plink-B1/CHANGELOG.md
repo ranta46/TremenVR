@@ -4,3 +4,4 @@
 - 1.0.0 (2026-12-24) First edition: 16 four-panel comics + intro + cover + back. / 初版：4コマ16本＋紹介ページ＋表紙＋裏表紙。
 - store text (2026-12-24, X7): complete Japanese store section added (title, catch, description, tags, JPY price, SNS post). / 日本語ストアテキストを追加。
 - 1.1.1 (2026-12-25) Accessibility (screen readers): EPUB accessibility metadata (schema.org access modes, features, hazards none, summary); a real cover description instead of the bare title; back page read in full; each strip read as 'Panel 1: ...'. PDF pages unchanged (pixel-checked). / スクリーンリーダー対応：EPUBにアクセシビリティ情報を追加、表紙の説明文。PDFは変更なし。
+- 1.1.2 (2026-12-25) Accessibility: every one of the 64 panels now has a short picture description (who is in it, what happens, who speaks, and where the Grey's footprint hides), so screen-reader readers get the visual jokes too - before, only the speech was read. PDF pages unchanged (pixel-checked). / 全64コマに短い絵の説明（登場キャラ・出来事・話し手・グレーの足あとの場所）を追加。音声読み上げでも絵のギャグが伝わるように。PDFは変更なし。
