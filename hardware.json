@@ -1,8 +1,25 @@
 {
-  "last_check": "2026-12-24 15:45 JST",
+  "last_check": "2026-12-25 10:45 JST",
   "devices": [
-    {"name": "Intel Core i7-10510U CPU @ 1.80GHz", "type": "CPU", "vram_mb": null, "cycles_backends": ["CUDA", "OPTIX", "HIP", "ONEAPI"], "note": "only device Cycles lists under every backend"},
-    {"name": "Intel(R) UHD Graphics", "type": "INTEGRATED_GPU", "vram_mb": null, "api": "OPENGL 4.6.0 - Build 27.20.100.9664", "note": "EEVEE display/render GPU; not a Cycles compute device"}
+    {
+      "name": "Intel Core i7-10510U CPU @ 1.80GHz",
+      "type": "CPU",
+      "vram_mb": null,
+      "cycles_backends": [
+        "CUDA",
+        "OPTIX",
+        "HIP",
+        "ONEAPI"
+      ],
+      "note": "only device Cycles lists under every backend"
+    },
+    {
+      "name": "Intel(R) UHD Graphics",
+      "type": "INTEGRATED_GPU",
+      "vram_mb": null,
+      "api": "OPENGL 4.6.0 - Build 27.20.100.9664",
+      "note": "EEVEE display/render GPU; not a Cycles compute device"
+    }
   ],
   "cycles_gpu_devices": [],
   "blender": "5.2.3 LTS",
