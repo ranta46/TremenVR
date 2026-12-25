@@ -1,4 +1,4 @@
-{"id": "plink-A1", "kind": "picture book (format A)", "version": "1.1.0", "preset": "standard", "date": "2026-12-24",
+{"id": "plink-A1", "kind": "picture book (format A)", "version": "1.1.1", "preset": "standard", "date": "2026-12-25",
  "source": ["../tools/plink_covers.py (series cover + itch image)", "script.md", "art/make_art.py", "book.json (written by make_art.py)", "../plink-B1/art/make_art.py (residents, town)", "../../goods/line/plink/make_stickers.py (canon Plink geometry)", "../tools/build_book.py"],
  "build": "python3 books/plink-A1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/plink-A1",
  "samples": "dist/samples = dist/pages p02, p08, p13 as JPEG q88",

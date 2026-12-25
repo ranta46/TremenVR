@@ -103,6 +103,14 @@ def qa(bid, use_ec=True):
         if not meta.get('lang', '').startswith('en'): add('FAIL', 'epub', f'{f} language {meta.get("lang")}')
         bad = sorted({c for c in t if ord(c) > 127 and c not in '\u00a0'})
         if bad: add('FAIL', 'epub', f'{f} non-ASCII: {"".join(bad)[:20]}')
+        # accessibility (CUSTOMER_VALUE "Ease"): discovery metadata + no empty/generic alt text
+        with zipfile.ZipFile(os.path.join(dist, f)) as z_:
+            opf_ = z_.read('OEBPS/content.opf').decode('utf-8')
+            alts_ = [a for n in z_.namelist() if n.endswith('.xhtml') for a in re.findall(r'alt="([^"]*)"', z_.read(n).decode('utf-8'))]
+        miss = [p for p in ('accessMode', 'accessModeSufficient', 'accessibilityFeature', 'accessibilityHazard', 'accessibilitySummary') if f'schema:{p}"' not in opf_]
+        if miss: add('FAIL', 'a11y', f'{f} missing schema:{", ".join(miss)}')
+        weak = [a for a in alts_ if a.strip() in ('', 'Picture')]
+        add('FAIL' if weak else 'ok', 'a11y', f'{f} {len(alts_)} images, ' + (f'{len(weak)} empty/generic alt' if weak else 'all alt text real'))
         if use_ec and shutil.which('epubcheck'):
             r = subprocess.run(['epubcheck', os.path.join(dist, f)], capture_output=True, text=True)
             errs = [l for l in (r.stdout + r.stderr).splitlines() if l.startswith(('ERROR', 'FATAL'))]

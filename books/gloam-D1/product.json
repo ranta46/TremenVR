@@ -1,4 +1,4 @@
-{"id": "gloam-D1", "kind": "illustrated novella (format D)", "version": "1.1.1", "preset": "standard", "date": "2026-12-25",
+{"id": "gloam-D1", "kind": "illustrated novella (format D)", "version": "1.1.2", "preset": "standard", "date": "2026-12-25",
  "source": ["story.md", "make_book_json.py", "art/make_art.py", "../../../ranta-videos/gloamrun/films/gloamrun_film{42,43,45,48,49,50,51,52,44}_9x16.mp4"],
  "build": "python3 books/gloam-D1/art/make_art.py --preset standard && python3 books/gloam-D1/make_book_json.py && python3 books/tools/build_book.py build books/gloam-D1",
  "presets": {"draft": "600 px stills", "standard": "1080 px stills (film native width)", "max": "1080 px (v1.1: 3D stills from the PC via BOOK STILL REQUEST)"},

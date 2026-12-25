@@ -141,6 +141,17 @@ class Ctx:
     def __init__(self, root, book):
         self.root = root; self.book = book; self.report = []
         self.dist = os.path.join(root, "dist"); os.makedirs(os.path.join(self.dist, "pages"), exist_ok=True)
+        ap = os.path.join(root, "a11y.json")    # picture descriptions for screen readers (never overwritten by make_art.py)
+        self.a11y = json.load(open(ap)) if os.path.exists(ap) else {}
+        for k, v in self.a11y.items():
+            for t in (v.values() if isinstance(v, dict) else [v]): check_text(t, f"a11y {k}") if isinstance(t, str) else None
+
+    def cover_alt(self):
+        b = self.book; return self.a11y.get("cover") or f"Book cover: {b['title']}. {b.get('subtitle', '')}".strip()
+
+    def back_alt(self):
+        bb = self.book.get("back") or {}; xs = [x.strip() for x in [bb.get("title", "")] + bb.get("paras", []) + bb.get("links", []) if x.strip()]
+        return " ".join(x if x[-1] in ".!?" else x + "." for x in xs)
 
     def img(self, rel):
         p = os.path.join(self.root, rel)
@@ -282,6 +293,30 @@ def xhtml(title, body, css, lang="en", head_extra=""):
             f'<link rel="stylesheet" type="text/css" href="../css/{css}"/></head>\n<body>{body}</body></html>')
 
 
+A11Y_SUMMARY = {
+    "picture": "Fixed-layout picture book. The words are part of each page picture. Every page image has alt text with all the words on the page{d}.",
+    "comic": "Fixed-layout comic book. The words are part of each page picture. Every page image has alt text with the comic title and, panel by panel, the words and sounds{d}.",
+    "webtoon": "Comic in scrolling panels. Every panel image has alt text with the caption, the speech and a short picture description.",
+    "prose": "Text book with headings and a table of contents. The text can be resized and restyled. Every picture has a short description.",
+    "gamebook": "Choose-your-path book. Each numbered section is a heading with links to the next sections, so it works with a screen reader. Every picture has a short description."}
+
+
+def a11y_meta(ctx, fixed):
+    """EPUB Accessibility 1.1 discovery metadata (schema.org). We describe features honestly and claim no WCAG conformance."""
+    b = ctx.book; kind = b["kind"]; A = ctx.a11y
+    d = ", plus a short picture description" if A.get("panels") or (kind != "comic" and A.get("pages")) else ""
+    m = ['<meta property="schema:accessMode">visual</meta>', '<meta property="schema:accessMode">textual</meta>' if not fixed else "",
+         '<meta property="schema:accessModeSufficient">textual</meta>' if not fixed or d or A.get("text_alone") else "",
+         '<meta property="schema:accessModeSufficient">visual</meta>' if fixed else '<meta property="schema:accessModeSufficient">textual,visual</meta>',
+         '<meta property="schema:accessibilityFeature">alternativeText</meta>', '<meta property="schema:accessibilityFeature">readingOrder</meta>',
+         '<meta property="schema:accessibilityFeature">tableOfContents</meta>' if not fixed else "",
+         '<meta property="schema:accessibilityFeature">structuralNavigation</meta>' if not fixed else "",
+         '<meta property="schema:accessibilityFeature">displayTransformability</meta>' if kind in ("prose", "gamebook") else "",
+         '<meta property="schema:accessibilityHazard">none</meta>',
+         f'<meta property="schema:accessibilitySummary">{html.escape(A.get("summary") or A11Y_SUMMARY.get(kind, "").format(d=d))}</meta>']
+    return "".join(x for x in m if x)
+
+
 def write_epub(ctx, path, items, fixed=None, nav=None, fonts=False):
     """items: list of dict(id, href (in OEBPS/text/), html, props, spread, title), images in ctx._imgs."""
     b = ctx.book; uid = b.get("uuid") or str(uuid.uuid5(uuid.NAMESPACE_URL, "lanternfold/" + b["id"]))
@@ -308,6 +343,7 @@ def write_epub(ctx, path, items, fixed=None, nav=None, fonts=False):
                       f'<meta property="rendition:spread">{"landscape" if fixed.get("spreads") else "none"}</meta>'
                       '<meta property="rendition:orientation">auto</meta>')
     desc = html.escape(b.get("description", b.get("subtitle", "")))
+    meta_fixed += a11y_meta(ctx, fixed)
     opf = f'''<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="{b.get('lang','en')}" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
@@ -339,6 +375,25 @@ def jpg_bytes(img, q=88):
 
 
 # ------------------------------------------------------------------ builders
+def fixed_alt(ctx, k, name, texts):
+    """Alt text for one fixed-layout page: all words drawn on the page + a picture description from a11y.json."""
+    b = ctx.book; A = ctx.a11y
+    if name == "cover": return ctx.cover_alt()
+    if name == "back": return ctx.back_alt() or "The end."
+    pg = b["pages"][k - 1]; desc = A.get("pages", {}).get(str(k), "")
+    if "strip" in pg:
+        st = pg["strip"]; t_ = st.get("title", "").strip(); parts = ["Comic: " + t_ + ("" if t_[-1:] in ".!?" else ".") if t_ else ""]
+        for i, p in enumerate(st.get("panels", []), 1):
+            pd = A.get("panels", {}).get(f"{k}.{i}", "")
+            words = " ".join(x for x in (p.get("caption", ""), p.get("alt", "")) if x)
+            parts.append(f"Panel {i}: " + " ".join(x for x in (pd, words) if x))
+        return " ".join(x for x in parts if x).strip()
+    txt = texts[k] if k < len(texts) else ""
+    if desc and not txt and "Picture:" in desc: return desc     # designed page: a11y gives words + picture together
+    if desc: return f"{txt} Picture: {desc}".strip()
+    return txt or "Picture"
+
+
 def build_fixed(ctx):
     b = ctx.book; W, H = b.get("page", {}).get("w", 2048), b.get("page", {}).get("h", 2048)
     pages = [("cover", compose_cover(ctx, W, H))]
@@ -357,7 +412,7 @@ def build_fixed(ctx):
     for k, (name, im) in enumerate(pages):
         fn = "cover.jpg" if name == "cover" else f"{name}.jpg"
         ctx._imgs.append((fn, jpg_bytes(im.resize((min(W, 1600), int(H * min(W, 1600) / W)), Image.LANCZOS))))
-        alt = html.escape(texts[k] if k < len(texts) and texts[k] else (b["title"] if name == "cover" else "Picture"))
+        alt = html.escape(fixed_alt(ctx, k, name, texts))
         body = f'<img src="../images/{fn}" alt="{alt}"/>'
         head = f'<meta name="viewport" content="width={W}, height={H}"/>'
         spread = None
@@ -414,7 +469,7 @@ def build_webtoon(ctx):
         body = []
         for j, pg in enumerate(pgs, 1):
             fn = f"ep{e:02d}_{j:02d}.jpg"; pg.save(os.path.join(ctx.dist, "pages", fn.replace(".jpg", ".png")))
-            alt = ep["panels"][j - 1].get("alt", f"{title} part {j}") if j <= len(ep["panels"]) else title
+            alt = webtoon_alt(ep, j, len(pgs), title, end)
             ctx._imgs.append((fn, jpg_bytes(pg))); body.append(f'<img src="../images/{fn}" alt="{html.escape(check_text(alt, "alt"))}"/>')
         items.append({"id": f"ep{e}", "href": f"ep{e:02d}.xhtml", "html": xhtml(title, f'<h2>{html.escape(title)}</h2><div class="strip">{"".join(body)}</div>', "reflow.css")})
         nav.append((f"ep{e:02d}.xhtml", title)); pages_all += pgs
@@ -427,11 +482,21 @@ def build_webtoon(ctx):
         items.append({"id": "back", "href": "back.xhtml", "html": xhtml("Thank you", "".join(body), "reflow.css")}); nav.append(("back.xhtml", bb.get("title", "Thank you")))
         pages_all.append(bk); bk.save(os.path.join(ctx.dist, "pages", "back.png"))
     cov = compose_cover(ctx, 1600, 2560); ctx._imgs.insert(0, ("cover.jpg", jpg_bytes(cov.resize((1200, 1920)))))
-    items.insert(0, {"id": "cov", "href": "cover.xhtml", "html": xhtml(b["title"], f'<figure><img src="../images/cover.jpg" alt="{html.escape(b["title"])}"/></figure>', "reflow.css")})
+    items.insert(0, {"id": "cov", "href": "cover.xhtml", "html": xhtml(b["title"], f'<figure><img src="../images/cover.jpg" alt="{html.escape(ctx.cover_alt())}"/></figure>', "reflow.css")})
     write_epub(ctx, os.path.join(ctx.dist, f"{b['id']}.epub"), items, nav=nav, fonts=True)
     pdf = os.path.join(ctx.dist, f"{b['id']}.pdf")
     first = cov.resize((800, 1280)); first.save(pdf, "PDF", resolution=150, save_all=True, append_images=pages_all, title=b["title"])
     return [first] + pages_all
+
+
+def webtoon_alt(ep, j, n, title, end):
+    """Reader page j of n: every word drawn on it (title card, caption, bubbles, end card) + the picture description."""
+    p = ep["panels"][j - 1] if j <= len(ep["panels"]) else {}
+    parts = [title + "." if j == 1 else "", p.get("caption", "")]
+    if p.get("alt"): parts.append("Picture: " + p["alt"])
+    if p.get("say") and p["say"] not in p.get("alt", ""): parts.append(p["say"])
+    if j == n: parts.append(end)
+    return " ".join(x for x in parts if x).strip() or title
 
 
 def smart_slices(strip, SL, bg, look=420):
@@ -458,7 +523,7 @@ def md_inline(t):
 def build_prose(ctx):
     b = ctx.book; gb = b["kind"] == "gamebook"; ctx._imgs = []; items = []; nav = []
     cov = compose_cover(ctx, 1600, 2560); ctx._imgs.append(("cover.jpg", jpg_bytes(cov.resize((1200, 1920)))))
-    items.append({"id": "cov", "href": "cover.xhtml", "html": xhtml(b["title"], f'<figure><img src="../images/cover.jpg" alt="{html.escape(b["title"])}"/></figure>', "reflow.css")})
+    items.append({"id": "cov", "href": "cover.xhtml", "html": xhtml(b["title"], f'<figure><img src="../images/cover.jpg" alt="{html.escape(ctx.cover_alt())}"/></figure>', "reflow.css")})
     ids = {c["id"]: f"c{i:03d}.xhtml" for i, c in enumerate(b["chapters"], 1)}
     words = 0
     for i, c in enumerate(b["chapters"], 1):

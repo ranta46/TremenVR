@@ -107,3 +107,13 @@ gloam_covers.py (2026-12-25): one Gloamrun series dress (from gloam-F1's cover) 
 - Itch image: title above a wide still, not on it; keep the still's subject (Hush eyes, Rook's cap) inside the wide crop.
 - Film frames below the subtitle row (~1380) are usable only at moments with no subtitle bar: look at the frame first.
 - After a cover change, re-run gloam-bundle1/make_kit.py (box art uses dist covers), upload_checklist.py and qa_books.py.
+
+Accessibility (2026-12-25, all EPUB kinds): optional books/<id>/a11y.json (never written by make_art.py, so re-runs keep it):
+{"cover": "Book cover: <title>. <every word on the cover> + what the picture shows", "pages": {"<n>": "picture description"},
+"panels": {"<page>.<panel>": "panel description"}, "text_alone": true (alts carry the whole story), "summary": "override"}.
+Fixed pages: alt = page words + " Picture: " + description (a designed page with no "text" may give both in one string);
+strips: "Comic: <title>. Panel 1: ..."; webtoon: title card + caption + "Picture: " alt + say + end card; back page read in full.
+The OPF gets schema.org accessMode / accessModeSufficient / accessibilityFeature / accessibilityHazard none / accessibilitySummary
+(honest features only, no WCAG conformance claim). qa_books.py FAILs on missing metadata or an empty / "Picture" alt.
+Write descriptions after looking at the page, in the same simple English caps (they count in the reading check).
+Lesson: the webtoon alt used to drop the caption narration (the story text) - a screen-reader user heard only "The last train in the snow".

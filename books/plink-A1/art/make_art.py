@@ -366,7 +366,7 @@ def write_book():
     pages = [{"image": f"art/p{i:02d}.png", "text": TEXT[i - 1], "box": "bottom", "band": 0.24, "bg": BG[i - 1]} for i in range(1, 17)]
     book = {
         "id": "plink-A1", "kind": "picture", "title": "Plink and the Quiet Drum", "subtitle": "A Paint Parade picture book",
-        "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
+        "author": "Lanternfold Studio", "lang": "en", "version": "1.1.1",
         "description": "Plink is loud. Plink is proud. When Hue Town goes grey, he plays the loudest parade ever - and nothing comes back. Then, one night, he hears a small, slow drum far away...",
         "page": {"w": 2048, "h": 1536}, "spreads": True,
         "cover": {"image": "art/cover_series.jpg", "itch_image": "art/itch_series.jpg", "prebaked": True, "itch_prebaked": True, "wide_image": "art/cover_wide.png", "art_top": 0.3, "itch_art_top": 0,

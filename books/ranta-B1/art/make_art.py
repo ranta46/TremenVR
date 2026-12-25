@@ -414,7 +414,7 @@ def book_json():
                         "panels": [{"image": f"art/s{n:02d}_p{k + 1}.png", "alt": p["alt"]} for k, p in enumerate(S[n][2])]}} for n in sorted(S)]
     book = {
         "id": "ranta-B1", "kind": "comic", "title": "Ranta: Tiny Light Comics", "subtitle": "16 silent four-panel comics",
-        "author": "Lanternfold Studio", "lang": "en", "version": "1.1.0",
+        "author": "Lanternfold Studio", "lang": "en", "version": "1.1.1",
         "description": "Ranta is a little lantern who never says a word. He is a bit shy, he has no hands, and snow on his flame goes fsss. "
                        "Sixteen short, silent comics about Ranta and his cozy friends on a snowy roof at night.",
         "page": {"w": 1400, "h": 2400}, "spreads": False,
