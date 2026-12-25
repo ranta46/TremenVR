@@ -83,7 +83,7 @@ W={
         +["vote-open","vote-from-end"]+["vote-"+v for v in ("donut","icecream","candle","kettle","pie","toast","duck","pudding","popsicle","lunchbox","egg","bowl","cupcake","thermos","jelly","riceball")]
         +["box-open"]+["keep-"+str(i)+"-look" for i in range(1,11)]
         +["home-open","home-install","src-home","title-v2","title-share"]
-        +["ev1-view","ev1-view-house","ev1-view-auto","ev1-start","ev1-home","ev1-sooner-view","ev1-sooner-want","ev1-sooner-no","buy-intent-evsooner","offer-view-evsooner","offer-tap-evsooner"]+["ev1-start-"+str(i) for i in (1,2,3)]+["ev1-done-"+str(i) for i in (1,2,3)]
+        +["wish-view","wish-view-auto","wish-view-house","wish-view-link","wish-give","wish-give-first","wish-give-3","wish-light","wish-m1","wish-m2","wish-m3","wish-m4","wish-ask","wish-ask-done","wish-ask-copy","src-wish"]+["ev1-view","ev1-view-house","ev1-view-auto","ev1-start","ev1-home","ev1-sooner-view","ev1-sooner-want","ev1-sooner-no","buy-intent-evsooner","offer-view-evsooner","offer-tap-evsooner"]+["ev1-start-"+str(i) for i in (1,2,3)]+["ev1-done-"+str(i) for i in (1,2,3)]
         +["hug","hug-first","plush-view","plush-view-hug","plush-view-shop","plush-want","plush-no","buy-intent-plush"]+[f"plush-price-{p}-view" for p in (15,24,35)]+[f"plush-want-{p}" for p in (15,24,35)]+[f"plush-next-{i}" for i in ("mug","cookie","mitten","teacup","hoshi","none")]
         +["visit-open","visit-light","visit-play","visit-home","visit-send-tap","visit-send-done","visit-send-copy","visit-back","src-visit"]
         +["save-open","save-nudge","save-copy","save-shared","save-copied","save-load-open","save-load","save-new","save-bad"],
