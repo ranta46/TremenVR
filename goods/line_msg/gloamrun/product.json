@@ -1,0 +1,52 @@
+{
+ "id": "line-msg-gloamrun-X34",
+ "kind": "LINE message sticker set (メッセージスタンプ: 24 base PNG 370x320 + main 240x240 + tab 96x74 + one text box per sticker)",
+ "ip": "Gloamrun (Rook & the Hush)",
+ "version": "1.0.0",
+ "preset": "max",
+ "date": "2026-12-25",
+ "spec": {
+  "source": "creator.line.me/ja/guideline/messagesticker/ + /detail/ (read 2026-12-25 for X32)",
+  "count": "8/16/24 (this set 24)",
+  "base": "max 370x320 PNG, transparent, RGB, >= 72 dpi, even sizes, <= 1 MB; NO text in the image",
+  "text": "one box per sticker drawn in LINE's style tool, inside the image, 1-100 chars, auto wrap/shrink",
+  "main": "240x240",
+  "tab": "96x74",
+  "margin": "added by LINE; we keep ~10 px"
+ },
+ "source": [
+  "build.py (sticker table: Rook pose + layout R/L/P/W + card style ticket/sign/timetable/lantern/night/note + props; compose (padded) -> die-cut -> text_area -> normalize margin)",
+  "TremenVR/goods/line/gloamrun/make_stickers.py (X6: Stage, bust, props, hush_img, die-cut look)",
+  "TheHush/film_kit/gloamrun_engine.py draw_rook / draw_hush (canonical)"
+ ],
+ "build": "python3 build.py --preset max && python3 qa.py && for k in check dark guide chat; do python3 sheet.py $k; done && python3 docs.py",
+ "presets": {
+  "draft": "store PNGs + text_areas.json + previews",
+  "standard": "+ masters/standard 740x640",
+  "max": "+ masters/max 1480x1280 (Rook re-rendered from the engine at 2x)"
+ },
+ "outputs": [
+  "stickers/01-24.png 370x320",
+  "main.png",
+  "tab.png",
+  "text_areas.json (box per sticker, px + %)",
+  "contact_sheet_guide.png (red = text box to copy)",
+  "previews/ (sample words, NOT uploaded)",
+  "masters/standard",
+  "masters/max"
+ ],
+ "qa": {
+  "tool": "qa.py",
+  "fails": 0,
+  "smallest_text_box_px": [
+   127,
+   89
+  ],
+  "min_sample_words_px": 26,
+  "text_box_dirty_px": 0
+ },
+ "changelog": "CHANGELOG.md",
+ "stores": {
+  "line": "not uploaded (owner, launch day)"
+ }
+}
