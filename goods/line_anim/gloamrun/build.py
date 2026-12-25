@@ -48,14 +48,28 @@ WORDS = {
  "sleepy": ("So tired...", NIGHTBLUE, 190, True), "shh": ("Shh.", PALE, 240, True), "ok": ("OK!", BRASS, 270, False),
  "no": ("Nope.", SIGNAL, 240, False), "thanks": ("Thank you!", TIE, 200, False), "lights_on": ("Lights on.", SIGNAL, 210, False),
  "nervous_key": ("Not scary!", BRASS, 200, False), "not_a_word": ("...Not a word.", WHISPER, 180, True),
- "run": ("Run!", SIGNAL, 260, False), "yay": ("We made it!", BRASS, 200, False), "this_way": ("This way!", BRASS, 210, False),
+ "run": ("Run!", SIGNAL, 260, False), "yay": ("Made it!", BRASS, 200, False), "this_way": ("This way!", BRASS, 210, False),
  "hush": ("", None, 0, True), "hush_peek": ("", None, 0, True), "hush_point": ("", None, 0, True), "hiding": ("", None, 0, True),
 }
-# sticker-size prop pull-in (like X19/X20 PULL 0.8): same pose/motion, the "wow" burst stays nearer the head so Rook
-# is not shrunk by the burst's widest frame (v1.0 QA: Rook share 0.51 -> see product.json)
+# sticker-size prop pull-in (like X19/X20 PULL 0.8): same pose/motion, props nearer Rook so he is not shrunk by a prop's widest
+# frame. v1.0: wow burst pulled in. v1.1 (X29, 2026-12-25): the four smallest-Rook stickers re-framed (Rook share in ()):
+#   wow    burst only over the hat (surprise lines), hop 10 -> 5            (0.608 -> 0.639)
+#   shock  hop 14 -> 7, "!!" a little nearer the head                        (0.676 -> 0.706)
+#   sleepy z's rise less far from the head                                   (0.666 -> 0.680)
+#   yay    hop 28 -> 10, wings 1.0-1.5 (was 1.3-1.8), sparkles in; line "We made it!" -> "Made it!" (same meaning,
+#          Rook's short fast voice) so the words sit beside him instead of a full-width line under him  (0.652 -> 0.752)
+TAU = 2 * math.pi
 OVERRIDE = {
- "wow": lambda p: A.bust(p, look=0.1, beak=0.9, eye=1.5, dy=-10 * A.bump(p, .5, .8),
-                         props=lambda s: M.lines_burst(s, 0, -262, 92, 110 + 14 * A.tri(p * 2), a0=-170, a1=-10)),
+ "wow": lambda p: A.bust(p, look=0.1, beak=0.9, eye=1.5, dy=-5 * A.bump(p, .5, .8),
+                         props=lambda s: M.lines_burst(s, 0, -262, 88, 100 + 12 * A.tri(p * 2), a0=-140, a1=-40)),
+ "shock": lambda p: A.bust(p, look=-0.2, beak=0.9, eye=1.6, dy=-7 * max(0.0, 1 - p / .45), tilt=.08 * math.sin(p * TAU * 3) * (1 - p),
+                           props=lambda s: E.mark(s, "!!", 125, -310 - 6 * (1 - p), 58 + 12 * (1 - p), SIGNAL)),
+ "sleepy": lambda p: A.bust(p, blink=1.0, eye=0.35, tilt=.12 * A.bump((p * 2) % 1, .2, .9),
+                            props=lambda s: [M.words_on(s.img, "z", s.P(90 + 22 * A.rise(p * 2, 3, j), -290 - 40 * A.rise(p * 2, 3, j)),
+                                                        (22 + 20 * A.rise(p * 2, 3, j)) * s.sc, NIGHTBLUE) for j in range(3)]),
+ "yay": lambda p: A.full(p, t=A.keyt(p, 1), pose=A.wings(1.0 + .5 * A.tri(p * 2), 1.0 + .5 * A.tri(p * 2)), look=0.2, beak=0.8,
+                         dy=-10 * A.bump(p, .05, .7),
+                         props=lambda s: (M.sparkle(s, -100, -300, 22 * A.pop(A.tri(p))), M.sparkle(s, 100, -325, 17 * A.pop(A.tri(p + .5))))),
 }
 SET = [dict(s, fn=OVERRIDE.get(s["name"], s["fn"])) for s in A.SPECS if s["name"] in WORDS]
 assert len(SET) == 24, len(SET)

@@ -52,9 +52,9 @@
    "secs": 2,
    "loops": 2,
    "word": "Wow!",
-   "scale": 0.2254,
-   "rook_share": 0.608,
-   "word_px": 50
+   "scale": 0.2183,
+   "rook_share": 0.639,
+   "word_px": 49
   },
   "006": {
    "name": "shock",
@@ -63,8 +63,8 @@
    "secs": 1,
    "loops": 3,
    "word": "No way!",
-   "scale": 0.2427,
-   "rook_share": 0.676,
+   "scale": 0.2404,
+   "rook_share": 0.706,
    "word_px": 39
   },
   "007": {
@@ -107,8 +107,8 @@
    "secs": 4,
    "loops": 1,
    "word": "So tired...",
-   "scale": 0.2203,
-   "rook_share": 0.666,
+   "scale": 0.221,
+   "rook_share": 0.68,
    "word_px": 42
   },
   "011": {
@@ -205,10 +205,10 @@
    "frames": 10,
    "secs": 1,
    "loops": 4,
-   "word": "We made it!",
-   "scale": 0.2201,
-   "rook_share": 0.652,
-   "word_px": 44
+   "word": "Made it!",
+   "scale": 0.2425,
+   "rook_share": 0.752,
+   "word_px": 36
   },
   "020": {
    "name": "this_way",

@@ -2,7 +2,7 @@
  "id": "line-anim-stickers-gloamrun-X21",
  "kind": "LINE animated sticker set (24 APNG 320x270 + main 240x240 APNG + tab 96x74)",
  "ip": "Gloamrun (Rook & the Hush)",
- "version": "1.0.0",
+ "version": "1.1.0",
  "preset": "standard",
  "date": "2026-12-25",
  "spec": {
@@ -22,7 +22,7 @@
   "goods/line_emoji/gloamrun/build.py + goods/line/gloamrun/make_stickers.py (Stage, props, text_img lettering, tab)",
   "TheHush/film_kit/gloamrun_engine.py (draw_rook / draw_hush, untouched)"
  ],
- "build": "python3 build.py --preset standard && python3 qa.py && for m in stills frames dark chat; do python3 sheet.py $m; done && python3 preview.py",
+ "build": "python3 build.py --preset standard && python3 qa.py && for m in stills frames dark chat; do python3 sheet.py $m; done && python3 preview.py && python3 compare.py <v1.0 stickers dir>",
  "presets": {
   "draft": "stickers/*.png only",
   "standard": "+ main.png + tab.png + masters/standard/NNN.png (640x540 APNG, 2x, lossless)",
@@ -34,19 +34,20 @@
   "tab.png 96x74",
   "masters/standard/NNN.png",
   "preview.gif (SNS/store preview, not an upload file)",
-  "contact_sheet_{stills,frames,dark,chat}.png"
+  "contact_sheet_{stills,frames,dark,chat}.png",
+  "compare_v10_v11.jpg (v1.0 vs v1.1, changed stickers)"
  ],
  "qa": {
   "script": "qa.py (APNG, 5-20 frames, whole 1-4 s, total <= 4 s, no duplicate consecutive frames, <= 300 KB, margin >= 8 px every frame, specks/halo every frame, 8/16/24 file list, main 240 APNG, tab)",
   "fails": 0,
   "max_kb": 143,
-  "rook_share_min": 0.608,
-  "rook_share_mean": 0.758,
+  "rook_share_min": 0.639,
+  "rook_share_mean": 0.767,
   "word_px_min": 36
  },
  "store": "STORE.md (EN/JA) -> launch_kit/line/gloamrun_anim_STORE.md",
  "price": "250 JPY (animated-sticker tier, verify)",
- "next": "v1.1 candidates: Rook smallest in 005 wow (diagonal word) / 019 yay (full body + hop + wings) / 006 shock - try a lower hop or bust framing for stickers; a Hush-night bonus set (Night 2) with Hush-only quiet loops",
+ "next": "v1.2 candidates: 003 haha (0.66; moving sparkles left/up made it worse - try a 2-line 'Ha / ha!'), full-body key stickers 016/017 face size (bust + key-whirl framing?), a Hush-night bonus set (Night 2) with Hush-only quiet loops",
  "stickers": {
   "001": {
    "name": "hi",
@@ -99,9 +100,9 @@
    "secs": 2,
    "loops": 2,
    "word": "Wow!",
-   "scale": 0.2254,
-   "rook_share": 0.608,
-   "word_px": 50
+   "scale": 0.2183,
+   "rook_share": 0.639,
+   "word_px": 49
   },
   "006": {
    "name": "shock",
@@ -110,8 +111,8 @@
    "secs": 1,
    "loops": 3,
    "word": "No way!",
-   "scale": 0.2427,
-   "rook_share": 0.676,
+   "scale": 0.2404,
+   "rook_share": 0.706,
    "word_px": 39
   },
   "007": {
@@ -154,8 +155,8 @@
    "secs": 4,
    "loops": 1,
    "word": "So tired...",
-   "scale": 0.2203,
-   "rook_share": 0.666,
+   "scale": 0.221,
+   "rook_share": 0.68,
    "word_px": 42
   },
   "011": {
@@ -252,10 +253,10 @@
    "frames": 10,
    "secs": 1,
    "loops": 4,
-   "word": "We made it!",
-   "scale": 0.2201,
-   "rook_share": 0.652,
-   "word_px": 44
+   "word": "Made it!",
+   "scale": 0.2425,
+   "rook_share": 0.752,
+   "word_px": 36
   },
   "020": {
    "name": "this_way",
@@ -304,5 +305,6 @@
    "word": "",
    "scale": 0.3333
   }
- }
+ },
+ "why_1_1": "customer value: the 4 smallest-Rook stickers read tiny in chat; v1.1 makes Rook bigger in them with the same motion/canon. Signal to check: per-sticker send counts in LINE stats (005/006/010/019 vs set mean) after launch."
 }

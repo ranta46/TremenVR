@@ -47,7 +47,7 @@
 "frames": 12,
 "secs": 2.0,
 "loops": 2,
-"kb": 83,
+"kb": 68,
 "margin": 10,
 "bad": []
 },
@@ -97,7 +97,7 @@
 "frames": 16,
 "secs": 4.0,
 "loops": 1,
-"kb": 78,
+"kb": 76,
 "margin": 10,
 "bad": []
 },
@@ -187,7 +187,7 @@
 "frames": 10,
 "secs": 1.0,
 "loops": 4,
-"kb": 94,
+"kb": 87,
 "margin": 10,
 "bad": []
 },
