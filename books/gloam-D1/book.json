@@ -5,7 +5,7 @@
  "subtitle": "A Gloamrun novella about Rook, the last train and the Hush",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.1.2",
+ "version": "1.1.3",
  "description": "One long night on the last train in Gloamrun. Rook the brass crow must bring 41 passengers to the morning - with the Hush one step behind.",
  "cover": {
   "image": "art/cover_series.jpg",
@@ -69,7 +69,7 @@
     "\"...Here we go,\" he said."
    ],
    "image": "art/c1_lamps.jpg",
-   "alt": "Rook the brass crow conductor stands on the platform next to a box of small lamps."
+   "alt": "Rook the brass crow conductor stands on the platform by an open box. He holds a small white lamp. Lights hang over the town behind him."
   },
   {
    "id": "c2",
@@ -120,7 +120,7 @@
     "THUMP. Seven.",
     {
      "image": "art/c2_glass.jpg",
-     "alt": "The Hush's huge white face fills the whole window."
+     "alt": "The Hush's huge white face fills the whole window. Its long white finger is at its mouth."
     },
     "The Hush was not at the window any more. It was above the window. It had bent down over the train, and its great white face filled the whole glass, from top to bottom. Its finger was still at its mouth. Its green eyes were very close.",
     "The wheels made no sound. The train made no sound. The world made no sound.",
@@ -178,7 +178,7 @@
     "\"There,\" he said. \"You watch it now. You don't blink. You can't blink. You're a snowman.\"",
     {
      "image": "art/c3_snowman.jpg",
-     "alt": "Rook and the snowman stand in the snow. The tall Hush stands very still behind them."
+     "alt": "Rook and a snowman in a top hat stand in the snow by a crossing sign. The huge Hush leans in close beside them, its finger at its mouth."
     },
     "The snowman's lamp shone down the line. The light touched the white mask.",
     "The Hush stood still.",
@@ -364,7 +364,7 @@
     "\"Too slow,\" he said. Very quietly. Just to himself."
    ],
    "image": "art/c6_above.jpg",
-   "alt": "The giant Hush bends over a small red train car alone on the line in the dark."
+   "alt": "The giant Hush bends low over a little red engine in the snow. Rook stands small next to it, under a line of lamps."
   },
   {
    "id": "c7",
@@ -526,7 +526,7 @@
     "\"But it's close,\" said Rook.",
     {
      "image": "art/c9_morning.jpg",
-     "alt": "A small station by a frozen lake in the morning. A long blue shadow lies on the snow."
+     "alt": "A small station hut by the line on a wide white plain in the morning. Mountains are far away. Dark blue shadows lie on the snow."
     },
     "That night, the last train left the morning station again, as it always did. Its whistle sang out over the lake, long and low. It had a new car at the end, borrowed from the station, a little too big and painted green. Rook did not like the color. He would get used to it.",
     "In the windows, there were new passengers, with new small lamps.",
@@ -535,7 +535,7 @@
     "And it remembered every face."
    ],
    "image": "art/c9_hmph.jpg",
-   "alt": "Rook lifts his beak and looks away. Hmph.",
+   "alt": "Rook lifts his beak and looks away. Hmph. Behind him is the edge of the white Hush.",
    "ending": "\"Hold the bar.\""
   }
  ],
