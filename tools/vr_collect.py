@@ -51,7 +51,7 @@ W={
         +["style-open","stars-short","ad-want-stars"]+["style-"+a+"-"+i for a in ("buy","use") for i in ("f-gold","f-blue","f-rose","f-moon","w-wood","w-blue","w-moss","w-brass","s-red","s-plum","s-teal")]
         +["wall-open","draw-open","draw-save","draw-share","draw-card-save","src-fan"]+["draw-n"+str(i) for i in R(1,4)]
         +["clue-"+p for p in ("pip","tam","wren","gus","ivy","bo","finn","kit","sola","hobb","moss","juno","dot","mira","bram","nell","lumi","puff","hazel","fern")]+["watch-story","deep-lock"]+["deep-n"+str(i) for i in R(1,20)]
-        +["notap-5s"]+["left-notap-"+x for x in ("3","10","30","long")]+["soft-"+b for b in ("count","hide","hide-air","lights")]+["soft2-"+b for b in ("count","hide","hide-air","lights")]+["n1-assist-"+b for b in ("count","hide","hide-air","lights")]+["title-v2"]
+        +["notap-5s","auto-intro","auto-start"]+["left-notap-"+x for x in ("3","10","30","long")]+["soft-"+b for b in ("count","hide","hide-air","lights")]+["soft2-"+b for b in ("count","hide","hide-air","lights")]+["n1-assist-"+b for b in ("count","hide","hide-air","lights")]+["title-v2"]
         +["maker-open","my-play","my-start","my-done","my-share","my-open","my-bad","my-to-n1","src-my"]+["mk-"+b for b in ("count","hide","lights","hush","signal","find","hum","call","return","lure","shuffle","dawn","door","hang","ticket","snow","bells","beam")]
         +["pv-open","pv-vote","pv-change","pv-rook","pv-hush"]+["pv-"+p for p in ("pip","tam","wren","gus","ivy","bo","finn","kit","sola","hobb","moss","juno","dot","mira","bram","nell","lumi","puff","hazel","fern")]
         +["keep-"+x for x in ("open","copy","copy-prompt","share","nudge","open-link","load","load-no","bad")]+["src-keep"]
