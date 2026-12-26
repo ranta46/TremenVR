@@ -1573,5 +1573,34 @@
     "youtube"
    ]
   }
+ },
+ {
+  "ep_no": 59,
+  "title": "The Kettle Who Could Not Whistle",
+  "date": "2026-12-26",
+  "slot": "pm",
+  "partner": "Kettle (game chapter-12 friend): round dome body, lid + knob, arched handle, spout pointing at Ranta, face on the body; gray-blue and frosty with icicles under the spout; its BOTTOM FROZEN INTO AN ICE PUDDLE next to Ranta at frame 0, tugging up (stretches tall, snaps back, CREAK)",
+  "gift": "THE SHARE: flame to the lid knob, a spark jumps (share_ting); it turns red-orange with a gold lid; the ice puddle melts and it hops free",
+  "return": "First whistle (joke), then it points its spout up: three steam rings rise, each higher and bigger, each lights up (gold, pink, blue); the top one pops into falling star lights; one floats into Ranta's flame (1.35); both hop. Teaser: TWO shadows A (donut) and B (duck), 'Who is next? Comment A or B'",
+  "synopsis": "A little kettle is stuck in the ice and too cold to whistle. Ranta shares a spark, and it whistles so hard that Ranta slides away! Then its warm steam rings light up the night.",
+  "egg": "folded-paper lantern at (1930, GROUND-2)",
+  "next_teaser": "Ep60 = the comment winner of A (Donut, ch12 friend) vs B (Rubber Duck, ch12 friend); if no comments by the next run, use the one with more likes/views signal or Donut (food = IG winner). Caption 'You chose, Ranta came!'",
+  "features": {
+   "hook_at_0s": "kettle's bottom frozen in an ice puddle beside Ranta, face visible, tugging up; CREAK at 0.15 s, Ranta hops back",
+   "hook_title": "Its first whistle blew him away",
+   "title_form": "The X Who Could Not Y",
+   "hook_form": "past-tense punchline (Its first X blew him away)",
+   "partner_category": "kitchen thing (kettle) - pays off ep58's teaser",
+   "peak": "three rising steam rings light up one by one, top one pops into falling lights",
+   "joke": "first whistle: the steam jet hits Ranta and he slides back on the ice like a sled, still standing; deadpan blink; kettle 'oops'",
+   "refs": [
+    1,
+    2,
+    4
+   ],
+   "story_sec": 18.0,
+   "publish_jst": "2026-12-26 18:43 (YouTube 19:13 micro cut)",
+   "big_change": "A/B CHOICE TEASER: two shadows labelled A and B, end card 'Who is next? Comment A or B', caption + IG first comment ask for A or B (viewers pick the next partner; first interactive episode). Judge by comments/100 views and follows vs ep56-58."
+  }
  }
 ]

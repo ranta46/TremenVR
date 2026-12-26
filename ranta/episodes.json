@@ -1107,5 +1107,29 @@
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/7ff938e8de4f99840377ee4beb2f26e1dae3134f/ranta/ranta_ep58_9x16.mp4",
   "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/7ff938e8de4f99840377ee4beb2f26e1dae3134f/ranta/ranta_ep58_9x16_yt.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/7ff938e8de4f99840377ee4beb2f26e1dae3134f/ranta/ranta_ep58_moment.mp4"
+ },
+ {
+  "ep_no": 59,
+  "title": "The Kettle Who Could Not Whistle",
+  "synopsis": "A little kettle is stuck in the ice and too cold to whistle. Ranta shares a spark, and it whistles so hard that Ranta slides away! Then its warm steam rings light up the night.",
+  "duration": 22.5,
+  "video": "ranta_ep59_16x9.mp4",
+  "poster": "ranta_ep59_poster.jpg",
+  "size_mb": 5.0,
+  "date": "2026-12-26",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "facebook": "scheduled (page token failed on ep57-58)",
+   "threads": "scheduled (failed on ep58)",
+   "pinterest": "scheduled",
+   "youtube": "scheduled 19:13 (12.7 s micro cut, rule step 4 repeat)",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/f24686c083d778e1f6f08e831dc70c5cf302b3be/ranta/ranta_ep59_9x16.mp4",
+  "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/00467a53f319abc92b0cf661d8c1c3969957c908/ranta/ranta_ep59_9x16_yt.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/f24686c083d778e1f6f08e831dc70c5cf302b3be/ranta/ranta_ep59_moment.mp4"
  }
 ]
