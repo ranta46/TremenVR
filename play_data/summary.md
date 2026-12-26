@@ -1,5 +1,21 @@
 # VR play summary (daily, newest first)
 
+## 2026-12-26（前日 vr_2026-12-25.json との差分）
+| 作品 | 開始 | finish | 完走率 | 一番抜けた所 |
+|---|---|---|---|---|
+| w01 | 0 | 0 | – | – |
+| w02 | 0 | 0 | – | – |
+| w03 | 0 | 0 | – | – |
+| w04 | 0 | 0 | – | – |
+| w05 | 0 | 0 | – | –（open-profile 3・開始 1 のまま） |
+| w06 | 0 | 0 | – | –（open-yt 3 のまま） |
+| ride | 0 | 0 | – | –（page/open 33・乗車 12 のまま） |
+| gl | open +1（title-v2 +1＝新しいタイトル画面で 1人） | – | – | 最初のタップ前（first-tap +0・night-1-start +0＝開いた 1人がタップせず抜けた）。day +1 |
+| pp（対象外・記録のみ） | new +1・story-start +1 → run-story +1・tap1 +1（初記録） | – | – | 抜けなし（ストーリー開始 1人がそのまま走った）。cold-start +1・clip-hello +1・src-bs +1（初）・day +1 |
+| rl | open +1（title-v2 +1） | – | – | 最初のタップ前（first-tap +0＝開いた 1人がタップせず抜けた）。src-th +1・day +1 |
+
+メモ: 新しく遊んだのは gl（1人）、pp（新規 1・ストーリーで走った 1）、rl（1人）。gl と rl は新しいタイトル画面（title-v2）が初めて記録されたが、どちらも最初のタップまで進まなかった。VR作品 w01〜w06・ride は前日と同じ。failed_keys なし。収集は約40分で完了、Blender 経由で中身を読んで写した。VR作品は新しい開始 0 のため改良なし。ride / gl / pp / rl のファイルは変更していない。
+
 ## 2026-12-25（前日 vr_2026-12-24.json との差分）
 | 作品 | 開始 | finish | 完走率 | 一番抜けた所 |
 |---|---|---|---|---|
@@ -661,10 +677,10 @@
 
 メモ: 最初の収集は abacus のレート制限（30回/10秒）で 429 を受け全キーが 0 になっていたため、間隔 0.4 秒＋429 リトライで取り直した（tools/vr_collect.py も同様に修正）。
 
-## 改善メモ（累計で見た一番の抜け所・2026-12-25 時点）
+## 改善メモ（累計で見た一番の抜け所・2026-12-26 時点）
 - ride: ページ 33 → 乗車 12（pc 8・phone 4／ページを開いて乗らなかった 64%）／乗車 12 → 02 が 7 → 03 が 7 → 04 が 6 → 11 が 6（完走 50%）。一番抜けているのは乗る前の画面（21人）、乗車後は 01→02（5人）。quit 記録は 03-fast-run で閉じた 1・04-needle で exit 1。12-17 にボタンを大きくした（変更後の新しい乗車 2）。判定は変更後の新しい乗車が10たまってから。
-- gl: open 13 → night-1-start 7 → deep-n1 5／first-tap 3（fail-count 1・fail-hide 1・ret-d1 1）。一番抜けているのは開いてから最初のタップまで（first-tap 3/13）：notap-5s 4・left-notap-long 2（タップせずに長く留まって去った）。open→night-1-start でも 6人抜け。流入は src-yt 8・src-th 2。
-- rl: open 2 → first-tap 1。一番抜けているのは最初のタップ前（1人）。流入は src-ig 1・src-th 1。まだ少数。
-- pp: new 9・run-normal 8・story-start 3 → run-story 1（ストーリー開始後に走る前で 2人抜け）・ret-d1 1・ret-w1 1（1日後に戻ったのは 1人）。流入 src-sv 4・src-th 2・src-itch 1。
+- gl: open 14 → night-1-start 7 → deep-n1 5／first-tap 3（fail-count 1・fail-hide 1・ret-d1 1）。一番抜けているのは開いてから最初のタップまで（first-tap 3/14）：notap-5s 4・left-notap-long 2。新タイトル画面 title-v2 は 1（その 1人も最初のタップ前に抜けた）。流入は src-yt 8・src-th 2。
+- rl: open 3 → first-tap 1。一番抜けているのは最初のタップ前（2人）。新タイトル画面 title-v2 1（タップせず）。流入は src-ig 1・src-th 2。まだ少数。
+- pp: new 10・run-normal 8・story-start 4 → run-story 2（ストーリー開始後に走る前で 2人抜け）・tap1 1・ret-d1 1・ret-w1 1（1日後に戻ったのは 1人）。流入 src-sv 4・src-th 2・src-itch 1・src-bs 1。
 - w05: open-profile 3・open-direct 1 → 開始 1 → finish 0（完走 0%）。一番抜けているのは最初の画面（開いて始めなかった 3人）、開始後は最初の段階 edge（1人）。開始 10 未満なので変更なし。
 - w01〜w04: 開始 0（データなし）。w06: open-yt 3・開始 0（ページは開かれたが始めていない）。いずれも変更なし。
