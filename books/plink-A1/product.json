@@ -1,6 +1,32 @@
-{"id": "plink-A1", "kind": "picture book (format A)", "version": "1.1.1", "preset": "standard", "date": "2026-12-25",
- "source": ["../tools/plink_covers.py (series cover + itch image)", "script.md", "art/make_art.py", "book.json (written by make_art.py)", "../plink-B1/art/make_art.py (residents, town)", "../../goods/line/plink/make_stickers.py (canon Plink geometry)", "../tools/build_book.py"],
- "build": "python3 books/plink-A1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/plink-A1",
+{
+ "id": "plink-A1",
+ "kind": "picture book (format A)",
+ "version": "1.2.0",
+ "preset": "standard",
+ "date": "2026-12-26",
+ "source": [
+  "../tools/plink_covers.py (series cover + itch image)",
+  "script.md",
+  "art/make_art.py",
+  "book.json (written by make_art.py)",
+  "../plink-B1/art/make_art.py (residents, town)",
+  "../../goods/line/plink/make_stickers.py (canon Plink geometry)",
+  "../tools/build_book.py",
+  "ja_guide.json",
+  "../tools/ja_guide.py"
+ ],
+ "build": "python3 books/plink-A1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/plink-A1 && python3 books/tools/ja_guide.py books/plink-A1",
  "samples": "dist/samples = dist/pages p02, p08, p13 as JPEG q88",
- "presets": {"draft": "1024x584 art", "standard": "2048x1168 art (page 2048x1536, 24% text band)"},
- "stores": {"itch": "not uploaded", "kdp": "not uploaded", "booth": "not uploaded"}}
+ "presets": {
+  "draft": "1024x584 art",
+  "standard": "2048x1168 art (page 2048x1536, 24% text band)"
+ },
+ "stores": {
+  "itch": "not uploaded",
+  "kdp": "not uploaded",
+  "booth": "not uploaded"
+ },
+ "bonus": {
+  "dist/plink-A1_ja_guide.pdf": "Japanese read-aloud sheet (A4, 3 pages): every page thumbnail + English line + Japanese translation, back-page clues + game link, 12-word list"
+ }
+}

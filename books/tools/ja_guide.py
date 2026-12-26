@@ -6,6 +6,7 @@ can now read the story aloud in Japanese, page by page, with the English line be
 Input : books/<id>/book.json (page images + English text) + books/<id>/ja_guide.json (translation)
 Output: books/<id>/dist/<id>_ja_guide.pdf (A4 portrait, 300 dpi) + dist/ja_guide_preview/pN.png (for checks)
 Run   : python3 books/tools/ja_guide.py books/ranta-A1
+Colours: optional "accent" / "night" [r,g,b] in ja_guide.json (default Ranta orange / night blue).
 Fonts : Poppins (books/tools/fonts, OFL) + Noto Sans CJK JP (system: fonts-noto-cjk, OFL).
 """
 import json, os, sys
@@ -22,11 +23,28 @@ def jf(weight, px): return ImageFont.truetype(CJK.format(weight), px, index=0)  
 def lf(name, px): return ImageFont.truetype(os.path.join(FONTS, name), px)
 
 
+BREAK_AFTER = "、。！？」）…"  # Japanese: a line may also break right after these (no space needed), never before them
+
+
+def tokens(text):
+    """(separator, token) pairs: split on spaces (wakachigaki / English) and after Japanese punctuation"""
+    out = []
+    for i, word in enumerate(text.split(" ")):
+        sep, cur = (" " if i else ""), ""
+        for k, ch in enumerate(word):
+            cur += ch
+            nxt = word[k + 1] if k + 1 < len(word) else ""
+            if ch in BREAK_AFTER and nxt and nxt not in BREAK_AFTER:
+                out.append((sep, cur)); sep, cur = "", ""
+        if cur: out.append((sep, cur))
+    return out
+
+
 def wrap(d, text, font, maxw):
-    """word wrap on spaces (wakachigaki Japanese + English); char-break a token only if it is wider than a line"""
+    """word wrap on spaces + after JA punctuation; char-break a token only if it is wider than a line"""
     lines, cur = [], ""
-    for tok in text.split(" "):
-        test = (cur + " " + tok) if cur else tok
+    for sep, tok in tokens(text):
+        test = (cur + sep + tok) if cur else tok
         if d.textlength(test, font=font) <= maxw:
             cur = test; continue
         if cur: lines.append(cur)
@@ -62,6 +80,7 @@ def build(book_dir):
     ja = json.load(open(os.path.join(book_dir, "ja_guide.json"), encoding="utf-8"))
     assert len(ja["pages"]) == len(book["pages"]), "one translation per page"
     bid = book["id"]
+    accent = tuple(ja.get("accent", ACCENT)); night = tuple(ja.get("night", NIGHT))  # optional per-book colours
     f_title, f_sub, f_body = jf("Bold", 82), jf("Medium", 46), jf("Regular", 40)
     f_ja, f_en, f_num = jf("Medium", 50), lf("Poppins-Regular.ttf", 38), lf("Poppins-Bold.ttf", 40)
     f_foot, f_word_en, f_word_ja = jf("Regular", 30), lf("Poppins-Medium.ttf", 44), jf("Regular", 42)
@@ -85,7 +104,7 @@ def build(book_dir):
     new_page()
     # header band (night blue, the book's own colour) with the cover on the left
     band_h = 430
-    d.rounded_rectangle((M, y, W - M, y + band_h), radius=40, fill=NIGHT)
+    d.rounded_rectangle((M, y, W - M, y + band_h), radius=40, fill=night)
     cov = book["cover"].get("image")
     cx = M + 40
     if cov and os.path.exists(os.path.join(book_dir, cov)):
@@ -94,7 +113,7 @@ def build(book_dir):
         page.paste(c.resize((cw, ch), Image.LANCZOS), (cx, y + 40)); cx += cw + 50
     d.text((cx, y + 70), ja["title_ja"], font=f_title, fill=(255, 226, 168))
     d.text((cx, y + 185), book["title"], font=lf("Poppins-Medium.ttf", 44), fill=(220, 214, 240))
-    d.rounded_rectangle((cx, y + 270, cx + d.textlength(ja["sheet_name"], font=f_sub) + 60, y + 350), radius=40, fill=ACCENT)
+    d.rounded_rectangle((cx, y + 270, cx + d.textlength(ja["sheet_name"], font=f_sub) + 60, y + 350), radius=40, fill=accent)
     d.text((cx + 30, y + 280), ja["sheet_name"], font=f_sub, fill="white")
     y += band_h + 50
     for ln in ja["intro"]:
@@ -110,7 +129,7 @@ def build(book_dir):
         if y + row_h > bottom: new_page()
         page.paste(th, (M, y), mk)
         # page-number badge on the thumbnail
-        d.ellipse((M + 18, y + 18, M + 96, y + 96), fill=ACCENT)
+        d.ellipse((M + 18, y + 18, M + 96, y + 96), fill=accent)
         s = str(i); d.text((M + 57 - d.textlength(s, font=f_num) / 2, y + 30), s, font=f_num, fill="white")
         yy = text_block(d, (TX, y), p["text"], f_en, TXW, SOFT, 52)
         text_block(d, (TX, yy + 22), t, f_ja, TXW, INK, 76)
@@ -133,12 +152,12 @@ def build(book_dir):
         yy = text_block(d, (M + 50, yy), ln, f_ja, W - 2 * M - 100, INK, 76)
     y = y + bh + 90 + 70
     if words:
-        d.text((M, y), ja["words_title"], font=f_sub, fill=NIGHT); y += 90
+        d.text((M, y), ja["words_title"], font=f_sub, fill=night); y += 90
         colw = (W - 2 * M) // 3
         for k, (en, jj) in enumerate(words):
             x = M + (k % 3) * colw; yy = y + (k // 3) * 120
             d.rounded_rectangle((x, yy, x + colw - 30, yy + 100), radius=50, fill=(240, 237, 250))
-            d.text((x + 36, yy + 20), en, font=f_word_en, fill=NIGHT)
+            d.text((x + 36, yy + 20), en, font=f_word_en, fill=night)
             d.text((x + 60 + d.textlength(en, font=f_word_en), yy + 19), jj, font=f_word_ja, fill=INK)
         y += rows * 120
     assert y <= bottom + 1, "word list overflow"

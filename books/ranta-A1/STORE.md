@@ -2,7 +2,7 @@
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/ranta-A1.pdf (18 pages, 2048x1536), dist/ranta-A1.epub (fixed layout, spreads, epubcheck VALID),
 dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages),
-dist/ranta-A1_ja_guide.pdf (bonus: Japanese read-aloud sheet, A4, 3 pages; 1.2.0).
+dist/ranta-A1_ja_guide.pdf (bonus: Japanese read-aloud sheet, A4, 3 pages; 1.2.1).
 Rebuild: `python3 books/ranta-A1/art/make_art.py && python3 books/tools/build_book.py build books/ranta-A1 && python3 books/tools/ja_guide.py books/ranta-A1` (see product.json).
 
 ## Title / subtitle

@@ -1,7 +1,8 @@
 # plink-A1 "Plink and the Quiet Drum" - store kit (format A: picture book, pilot)
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/plink-A1.pdf (18 pages: cover, 16 story pages, back; 2048x1536 landscape), dist/plink-A1.epub (fixed layout with spreads, epubcheck VALID),
-dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages).
+dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages),
+dist/plink-A1_ja_guide.pdf (bonus: Japanese read-aloud sheet, A4, 3 pages; 1.2.0).
 Rebuild: see product.json.
 
 ## Title / subtitle
@@ -26,6 +27,7 @@ A warm bedtime story about being loud, being quiet, and making room for someone 
 - PDF (any screen or print) + EPUB (fixed layout for tablets and e-readers)
 - Find the Grey's footprint hiding on every page!
 - A new clue about the mystery of the Grey - from the free game Plink! Paint Parade
+- Bonus for bilingual families: a Japanese read-aloud sheet (A4 PDF) with every page's English line and its Japanese translation
 
 Pop it... softly.
 
@@ -64,7 +66,7 @@ picture-book, childrens-book, bedtime-story, kids, family, cute, english-learnin
 
 Pop it…… そっとね。
 
-【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
+【言語】本文は英語です（やさしい英語）。日本語訳・よみきかせシート（PDF・A4・3ページ、えいご ことば12こ つき）が入っているので、日本語でも読み聞かせできます。
 
 ### タグ
 絵本, 英語絵本, 読み聞かせ, おやすみ前, 親子, 友だち, カラフル, かわいい, 英語学習, プリンク
@@ -90,6 +92,6 @@ Post question (likeability test): "Who do you think the Grey is?"
 ## Upload checklist (owner, itch.io first)
 1. itch.io -> Upload new project -> Kind: "Downloadable", Classification: "Book".
 2. Pricing: "Paid" -> minimum $2.99 (buyers can pay more).
-3. Upload dist/plink-A1.pdf and dist/plink-A1.epub; cover image dist/itch_630x500.png; screenshots: the 3 samples.
+3. Upload dist/plink-A1.pdf, dist/plink-A1.epub and dist/plink-A1_ja_guide.pdf (name it "Japanese read-aloud sheet / 日本語訳"); cover image dist/itch_630x500.png; screenshots: the 3 samples.
 4. Paste title, short description, description and tags above. Visibility: Public. Tell Claude the page URL (LOG it).
 5. KDP later: needs the AI-generated content declaration (art made with our own code pipeline; text written with AI help).

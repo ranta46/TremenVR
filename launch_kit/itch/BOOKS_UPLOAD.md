@@ -34,7 +34,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 2 | ranta-B1 | Ranta | 4-panel comics | Ranta: Tiny Light Comics | Comic | free, suggested $2.99 | 2 files (11.1) |
 | 3 | ranta-E1 | Ranta | short stories | Little Lights | Book | min $2.99 | 2 files (3.5) |
 | 4 | plink-G1 | Plink | printable activity book | Plink's Colour Parade | Book | free, suggested $2.99 | 2 files (15.2) |
-| 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 2 files (5.2) |
+| 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 3 files (7.6) |
 | 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 2 files (10.8) |
 | 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 5 files (9.6) |
 | 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 2 files (3.7) |
@@ -82,7 +82,7 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 - Title: Plink and the Quiet Drum
 - Short: Plink is loud. Plink is proud. But to bring the colour back, he must learn to listen.
 - Classification: Book | Pricing: "Paid" - minimum $2.99 (keep "let people pay more" on)
-- Upload: dist/plink-A1.epub, dist/plink-A1.pdf
+- Upload: dist/plink-A1.epub, dist/plink-A1.pdf, dist/plink-A1_ja_guide.pdf
 - Cover: dist/itch_630x500.png | Screenshots: dist/samples/sample1_p02_go-first.jpg, dist/samples/sample2_p08_someone-grey.jpg, dist/samples/sample3_p13_together.jpg
 - Tags: picture-book, childrens-book, bedtime-story, kids, family, cute, english-learning, colorful, friendship, plink
 - Description: books/plink-A1/STORE.md "Description" section (ends with the game link https://ranta46.github.io/paintparade/?s=book-plink-A1)
