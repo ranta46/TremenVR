@@ -1,7 +1,8 @@
 # ranta-B1 "Ranta: Tiny Light Comics" - store kit (format B: 4-panel gag comics, pilot)
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/ranta-B1.pdf (19 pages: cover, intro, 16 strips, back; 1400x2400), dist/ranta-B1.epub (fixed layout, epubcheck VALID),
-dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample strips).
+dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample strips),
+dist/ranta-B1_ja_guide.pdf (bonus: Japanese guide - sound-word dictionary + every panel in one hiragana line, A4, 4 pages; 1.2.0).
 Rebuild: `python3 books/ranta-B1/art/make_art.py && python3 books/tools/build_book.py build books/ranta-B1` (see product.json).
 
 ## Title / subtitle
@@ -26,6 +27,7 @@ No words needed - funny and warm for any age, in any language.
 - PDF (any screen or print) + EPUB (fixed layout for tablets and e-readers)
 - Find the little paper lantern hiding in every comic!
 - Starring Ranta from the weekly short films and the free game Ranta's Lantern House
+- Bonus for Japanese families: a Japanese guide (A4 PDF) - what each English sound word means, and every panel in one short line
 
 Glow on.
 
@@ -54,7 +56,7 @@ Post question (likeability test): "Which friend should Ranta meet next?"
 ## Upload checklist (owner, itch.io first)
 1. itch.io -> Upload new project -> Kind: "Downloadable", Classification: "Comic".
 2. Pricing: "No payments" is NOT it - choose "Donate"/pay-what-you-want: minimum $0, suggested $2.99.
-3. Upload dist/ranta-B1.pdf and dist/ranta-B1.epub; cover image dist/itch_630x500.png; screenshots: the 3 samples.
+3. Upload dist/ranta-B1.pdf, dist/ranta-B1.epub and dist/ranta-B1_ja_guide.pdf (name it "Japanese guide / 日本語ガイド"); cover image dist/itch_630x500.png; screenshots: the 3 samples.
 4. Paste title, short description, description and tags above. Visibility: Public. Tell Claude the page URL (LOG it).
 5. KDP later: needs the AI-generated content declaration (art made with our own code pipeline; text written with AI help).
 
@@ -71,14 +73,14 @@ Post question (likeability test): "Which friend should Ranta meet next?"
 湯気を出しすぎるおまんじゅう、ピーッと歌うティーポット、雪をかぶりすぎた小さなツリー。
 セリフなしで、どの国の人でも、何歳でも笑えて、ほっこりする16本。
 
-・フルカラー、セリフなしの4コマまんが16本＋紹介ページ（音の文字だけ：しゅう、ボイン、チン！）
+・フルカラー、セリフなしの4コマまんが16本＋紹介ページ（音の文字だけ：しゅう、ピョーン、チン！）
 ・PDF（画面でも印刷でも）＋ EPUB（固定レイアウト）
 ・どのまんがにも、ちいさな紙のランタンがかくれています
 ・毎週のショート動画と無料ゲーム『Ranta's Lantern House』のランタが主人公
 
 Glow on.
 
-【言語】セリフはありません。絵だけで読める4コマです（BOING!、POP! などの音の文字だけ英語）。
+【言語】セリフはありません。絵だけで読める4コマです（BOING!、POP! などの音の文字だけ英語）。音の文字の意味と、1コマずつのおはなしがわかる「にほんご ガイド」（PDF・A4・4ページ）つき。
 
 ### タグ
 4コマ, セリフなし, サイレントまんが, ほっこり, かわいい, 子ども, 親子, 冬, クリスマス, ランタ

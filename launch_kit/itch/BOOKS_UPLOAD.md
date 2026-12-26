@@ -31,7 +31,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | # | id | IP | format | title | classification | itch price | files (MB) |
 |---|---|---|---|---|---|---|---|
 | 1 | ranta-A1 | Ranta | picture book | Ranta and the Cold Little Mug | Book | free, suggested $2.99 | 3 files (8.6) |
-| 2 | ranta-B1 | Ranta | 4-panel comics | Ranta: Tiny Light Comics | Comic | free, suggested $2.99 | 2 files (11.1) |
+| 2 | ranta-B1 | Ranta | 4-panel comics | Ranta: Tiny Light Comics | Comic | free, suggested $2.99 | 3 files (14.7) |
 | 3 | ranta-E1 | Ranta | short stories | Little Lights | Book | min $2.99 | 2 files (3.5) |
 | 4 | plink-G1 | Plink | printable activity book | Plink's Colour Parade | Book | free, suggested $2.99 | 2 files (15.2) |
 | 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 3 files (7.6) |
@@ -55,7 +55,7 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 - Title: Ranta: Tiny Light Comics
 - Short: A little lantern who never says a word. 16 silent, cozy, funny four-panel comics.
 - Classification: Comic | Pricing: "$0 or donate" - suggested $2.99
-- Upload: dist/ranta-B1.epub, dist/ranta-B1.pdf
+- Upload: dist/ranta-B1.epub, dist/ranta-B1.pdf, dist/ranta-B1_ja_guide.pdf
 - Cover: dist/itch_630x500.png | Screenshots: dist/samples/sample1_strip01.jpg, dist/samples/sample2_strip04.jpg, dist/samples/sample3_strip08.jpg
 - Tags: comic, silent-comic, 4-koma, cozy, cute, wholesome, kids, family, winter, ranta
 - Description: books/ranta-B1/STORE.md "Description" section (ends with the game link https://ranta46.github.io/paintparade/ranta/?s=book-ranta-B1)
