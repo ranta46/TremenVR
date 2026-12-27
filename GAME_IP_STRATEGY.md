@@ -1,6 +1,7 @@
 # Character-first game strategy (owner decision 2026-12-22)
 
 > TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
+> ACQUISITION (2026-12-27): every game task also builds the BUILD items of ACQUISITION.md for its game (one per run when the milestone step is small).
 
 Owner's order: flip the strategy. The CHARACTER is the product; the game is where people spend time with the character.
 Revenue comes from the character's story progressing (chapters, events) through in-app purchases and ads.
