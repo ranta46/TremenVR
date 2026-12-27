@@ -120,6 +120,7 @@ def build(book_dir):
     bh = 0
     for ln in ja["back"]:
         bh = text_block(d, (0, bh), ln, f_body, W - 2 * M - 100, INK, 62, draw=False)
+    print("back needs", y + bh + 90 - bottom, "px more" if y + bh + 90 > bottom else "fits")
     if y + bh + 90 > bottom:
         new_page(); d, page = st["d"], st["page"]; y = M
     d.rounded_rectangle((M, y, W - M, y + bh + 80), radius=36, fill=(253, 246, 232))

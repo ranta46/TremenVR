@@ -1,7 +1,8 @@
 # plink-B1 "Plink! Pop Comics" - store kit (format B: 4-panel gag comics, pilot)
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/plink-B1.pdf (19 pages: cover, intro, 16 strips, back; 1400x2400), dist/plink-B1.epub (fixed layout, epubcheck VALID),
-dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample strips).
+dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample strips),
+dist/plink-B1_ja_guide.pdf (bonus: Japanese guide - 18 of Plink's words + every speech bubble translated, one hiragana line per panel, A4, 4 pages; 1.2.0).
 Rebuild: `python3 books/plink-B1/art/make_art.py && python3 books/tools/build_book.py build books/plink-B1` (see product.json).
 
 ## Title / subtitle
@@ -25,6 +26,7 @@ Funny, kind and quick to read - and a little bit sweet.
 - PDF (any screen or print) + EPUB (fixed layout for tablets and e-readers)
 - Find the Grey's footprint hiding in every comic!
 - Starring Plink from the free game Plink! Paint Parade
+- Bonus for Japanese families: a Japanese guide (A4 PDF) - every speech bubble translated, panel by panel
 
 Pop it!
 
@@ -59,7 +61,7 @@ comic, webcomic, 4-koma, funny, cute, kids, family, english-learning, colorful, 
 
 Pop it!
 
-【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
+【言語】本文（ふきだしのセリフ）は英語です（やさしい英語）。全64コマのセリフの日本語訳と1コマずつのおはなしがわかる「にほんご ガイド」（PDF・A4・4ページ、プリンクのことば じてん つき）が入っています。
 
 ### タグ
 4コマ, 4コマまんが, ギャグ, かわいい, 子ども, 親子, 英語学習, 英語まんが, カラフル, プリンク
@@ -85,6 +87,6 @@ Post question (likeability test): "Which friend is your favourite: Bun, Petal, S
 ## Upload checklist (owner, itch.io first)
 1. itch.io -> Upload new project -> Kind: "Downloadable", Classification: "Comic".
 2. Pricing: "Paid" -> minimum $2.99 (buyers can pay more).
-3. Upload dist/plink-B1.pdf and dist/plink-B1.epub; cover image dist/itch_630x500.png; screenshots: the 3 samples.
+3. Upload dist/plink-B1.pdf, dist/plink-B1.epub and dist/plink-B1_ja_guide.pdf (name it "Japanese guide / 日本語ガイド"); cover image dist/itch_630x500.png; screenshots: the 3 samples.
 4. Paste title, short description, description and tags above. Visibility: Public. Tell Claude the page URL (LOG it).
 5. KDP later: needs the AI-generated content declaration (art made with our own code pipeline; text written with AI help).

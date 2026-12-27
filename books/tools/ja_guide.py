@@ -34,7 +34,7 @@ def tokens(text):
         for k, ch in enumerate(word):
             cur += ch
             nxt = word[k + 1] if k + 1 < len(word) else ""
-            if ch in BREAK_AFTER and nxt and nxt not in BREAK_AFTER:
+            if ch in BREAK_AFTER and nxt and nxt not in BREAK_AFTER and cur.strip("「（『…"):  # never leave 「… alone at a line end
                 out.append((sep, cur)); sep, cur = "", ""
         if cur: out.append((sep, cur))
     return out

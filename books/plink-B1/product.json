@@ -1,6 +1,7 @@
-{"id": "plink-B1", "kind": "4-panel gag comic (format B)", "version": "1.1.2", "preset": "standard", "date": "2026-12-25",
+{"id": "plink-B1", "kind": "4-panel gag comic (format B)", "version": "1.2.0", "preset": "standard", "date": "2026-12-27",
  "source": ["../tools/plink_covers.py (series cover + itch image)", "script.md", "art/make_art.py", "book.json (written by make_art.py)", "../../goods/line/plink/make_stickers.py (canon Plink geometry)", "../tools/build_book.py"],
  "build": "python3 books/plink-B1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/plink-B1",
+ "bonus": "dist/plink-B1_ja_guide.pdf = python3 books/tools/ja_comic_guide.py books/plink-B1 (source ja_comic_guide.json)",
  "samples": "dist/samples = PDF pages 4 (strip 2), 9 (strip 7), 15 (strip 13) (pdftoppm 1400 px wide, JPEG q90; strip N = PDF page N+2)",
  "presets": {"draft": "924x367 panels", "standard": "1848x734 panels (1.5x the 1232x489 panel box)"},
  "stores": {"itch": "not uploaded", "kdp": "not uploaded", "booth": "not uploaded"}}

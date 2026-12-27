@@ -35,7 +35,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 3 | ranta-E1 | Ranta | short stories | Little Lights | Book | min $2.99 | 2 files (3.5) |
 | 4 | plink-G1 | Plink | printable activity book | Plink's Colour Parade | Book | free, suggested $2.99 | 2 files (15.2) |
 | 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 3 files (7.6) |
-| 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 2 files (10.8) |
+| 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 3 files (14.3) |
 | 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 5 files (9.6) |
 | 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 2 files (3.7) |
 | 9 | gloam-F1 | Gloamrun | lore / field guide | The Last Train Field Guide | Book | min $4.99 | 2 files (10.8) |
@@ -91,7 +91,7 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 - Title: Plink! Pop Comics
 - Short: Plink leads the Paint Parade. He never loses. (He loses a lot.) 16 short, funny four-panel comics.
 - Classification: Comic | Pricing: "Paid" - minimum $2.99 (keep "let people pay more" on)
-- Upload: dist/plink-B1.epub, dist/plink-B1.pdf
+- Upload: dist/plink-B1.epub, dist/plink-B1.pdf, dist/plink-B1_ja_guide.pdf
 - Cover: dist/itch_630x500.png | Screenshots: dist/samples/sample1_strip02.jpg, dist/samples/sample2_strip07.jpg, dist/samples/sample3_strip13.jpg
 - Tags: comic, webcomic, 4-koma, funny, cute, kids, family, english-learning, colorful, plink
 - Description: books/plink-B1/STORE.md "Description" section (ends with the game link https://ranta46.github.io/paintparade/?s=book-plink-B1)

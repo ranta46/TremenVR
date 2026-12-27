@@ -1,4 +1,5 @@
 # Changelog - Plink! Pop Comics
+- 1.2.0 (2026-12-27) Bonus: Japanese guide dist/plink-B1_ja_guide.pdf (A4, 4 pages) - a dictionary of 18 of Plink's words (Pop it!, One more parade!, COME ON!!...) and every one of the 64 panels with one short hiragana line that translates each speech bubble in Plink's own loud, proud voice; Plink talks to the reader ('ねえ！ きみ！'), plus a footprint answer key. Book pages unchanged (PDF pixel-checked). / 日本語ガイド（A4・4ページ）を追加：プリンクのことば18こ＋全64コマのセリフをプリンクらしい口調でひらがな訳＋あしあとのこたえ。本文は変更なし。
 - 1.1.0 (2026-12-25) Series cover: new cover + itch image from tools/plink_covers.py (Plink series pill + Lanternfold mark; comic trade dress: candy pink halftone, rainbow ribbon, 2x2 real panels, "Find the Grey's footprint in every comic!"). Book pages unchanged. / シリーズ表紙に変更（Plinkシリーズ帯＋コミック風：実際のコマ4つ）。本文は変更なし。
 - 1.0.1 (2026-12-25) Sample images fixed: the 3 free samples showed strips 3/8/14 instead of 2/7/13 named in STORE.md (off by one). Book files unchanged. / 無料サンプル画像の取り違え（1本ずれ）を修正。本のファイルは変更なし。
 - 1.0.0 (2026-12-24) First edition: 16 four-panel comics + intro + cover + back. / 初版：4コマ16本＋紹介ページ＋表紙＋裏表紙。
