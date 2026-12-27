@@ -2,6 +2,7 @@
 
 > TOP RULE: read CUSTOMER_VALUE.md first. The purpose of everything here is to maximise the customer's experience value; the items below are means, not the goal.
 > ACQUISITION (2026-12-27): every game task also builds the BUILD items of ACQUISITION.md for its game (one per run when the milestone step is small).
+> FRESH-EYES AI PLAYTEST (2026-12-27): bots never fake real-player data (tracking stays off under webdriver; no bot traffic to portals/YouTube - that is fraud and gets games banned). But every game run ALSO does one fresh-eyes playtest: play from a cold start using ONLY screenshots (no code knowledge), as 3 personas in turn (a 9-year-old on a phone, a casual adult on a train with sound off, a horror/cozy fan from a short). At each screenshot write: what I think this screen wants, what I would tap, would I leave now and why. Log in the game's DEVLOG under "Fresh eyes", fix the biggest confusion first. Real-player data still decides; this finds the obvious problems before players hit them.
 
 Owner's order: flip the strategy. The CHARACTER is the product; the game is where people spend time with the character.
 Revenue comes from the character's story progressing (chapters, events) through in-app purchases and ads.
