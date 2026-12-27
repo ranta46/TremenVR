@@ -1131,5 +1131,35 @@
   "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/f24686c083d778e1f6f08e831dc70c5cf302b3be/ranta/ranta_ep59_9x16.mp4",
   "youtube_video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/00467a53f319abc92b0cf661d8c1c3969957c908/ranta/ranta_ep59_9x16_yt.mp4",
   "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/f24686c083d778e1f6f08e831dc70c5cf302b3be/ranta/ranta_ep59_moment.mp4"
+ },
+ {
+  "ep_no": 60,
+  "title": "Donut on a Pole",
+  "synopsis": "A little donut is frozen on a pole. Ranta shares a spark, and it pops off and lands right on his head! Then its sprinkles fly up and become stars.",
+  "duration": 22.5,
+  "video": "ranta_ep60_16x9.mp4",
+  "poster": "ranta_ep60_poster.jpg",
+  "size_mb": 2.6,
+  "date": "2026-12-27",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "facebook": "scheduled (page token failed on ep57-59)",
+   "threads": "scheduled",
+   "pinterest": "scheduled",
+   "youtube": "scheduled 19:13 (full short)",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/29b6fec3a5997e2581ce43548b842e7401c80a69/ranta/ranta_ep60_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/29b6fec3a5997e2581ce43548b842e7401c80a69/ranta/ranta_ep60_moment.mp4",
+  "compilation": {
+   "youtube_video": "2026-12-28 18:43 JST",
+   "title": "Cozy Ranta: 9 little lights (cute animation compilation)",
+   "episodes": "ep52-60",
+   "sec": 208.9,
+   "url": "https://raw.githubusercontent.com/ranta46/ranta-videos/63461c149a3f52d2b26dbc7fef4bc3b5440a6f3a/ranta/compilation_2026-12-27.mp4"
+  }
  }
 ]

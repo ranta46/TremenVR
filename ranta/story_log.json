@@ -1602,5 +1602,30 @@
    "publish_jst": "2026-12-26 18:43 (YouTube 19:13 micro cut)",
    "big_change": "A/B CHOICE TEASER: two shadows labelled A and B, end card 'Who is next? Comment A or B', caption + IG first comment ask for A or B (viewers pick the next partner; first interactive episode). Judge by comments/100 views and follows vs ep56-58."
   }
+ },
+ {
+  "ep_no": 60,
+  "title": "Donut on a Pole",
+  "date": "2026-12-27",
+  "slot": "pm",
+  "partner": "Donut (game chapter-12 friend, pays off ep59's A/B teaser 'A'): ring seen from 3/4 above with thickness, icing top, face on the front; gray-blue and frosty with an ice collar; FROZEN HALFWAY DOWN A ROOF POLE next to Ranta at frame 0, face visible, tugging up (CLINK)",
+  "gift": "THE SHARE: flame to the donut, a spark jumps (share_ting); brown dough, pink icing, sprinkles pop on; the ice collar melts",
+  "return": "Sprinkles fly up and turn into colored twinkling stars; one star floats into Ranta's flame (1.35); both hop. Teaser: A duck shadow + B cupcake shadow on the empty pole, 'Who is next? Comment A or B'",
+  "egg": "folded-paper lantern on the roof at x=1760 (right of the donut, visible in the wide peak)",
+  "features": {
+   "hook_at_0s": "donut frozen on a pole, tugging, face visible + on-screen text 'Can Ranta get it down?'",
+   "hook_title": "Wait until it lands on his head",
+   "partner_category": "cozy food (game friend)",
+   "peak": "sprinkles become stars",
+   "joke": "donut pops off and lands on Ranta's head, flame through the hole like a birthday candle; deadpan blink",
+   "refs": [
+    1,
+    2,
+    4
+   ],
+   "story_sec": 18.0,
+   "publish_jst": "2026-12-27 18:43 (YouTube 19:13)",
+   "big_change": "first on-screen text hook question in frame 0 (CAPTION)"
+  }
  }
 ]
