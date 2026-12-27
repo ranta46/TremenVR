@@ -18,8 +18,8 @@ Link to the films (YouTube/TikTok) and the web game Gloamrun: Rook and the Hush.
 - JA: ゴーラムラン ルークとハッシュ「Shh.」
 
 ## Description
-- EN: In Gloamrun the night never ends. Rook, the brave clockwork conductor, runs the last train from light to light - and the Hush follows. Shh. From the Gloamrun films and web game by Lanternfold Studio.
-- JA: 夜が終わらない土地、ゴーラムラン。勇敢なぜんまい仕掛けのカラスの車掌ルークは、明かりから明かりへ最後の列車を走らせる。そのあとを、夜の巨人ハッシュがついてくる。Shh. Lanternfold Studio の短編アニメとWebゲームのキャラクターです。
+- EN: In Gloamrun the nights last for years. Rook, the brave clockwork conductor, runs the last train from light to light - and the Hush follows. Shh. From the Gloamrun films and web game by Lanternfold Studio.
+- JA: 夜がとても長い土地、ゴーラムラン。勇敢なぜんまい仕掛けのカラスの車掌ルークは、明かりから明かりへ最後の列車を走らせる。そのあとを、夜の巨人ハッシュがついてくる。Shh. Lanternfold Studio の短編アニメとWebゲームのキャラクターです。
 
 ## Tags
 Gloamrun, Rook, the Hush, last train, conductor, night, spooky cute, creepy cute, clockwork, Lanternfold Studio, ルーク, ハッシュ, ゴーラムラン, 車掌, 夜, 列車, ちょっとこわい, かわいい, ステッカー, アクスタ, Tシャツ

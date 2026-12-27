@@ -1,4 +1,9 @@
 # CHANGELOG - LINE stickers "Gloamrun: Rook & the Hush"
+## 1.1.1 - 2026-12-27 (weekly remaster: canon fix in store text only; art files unchanged)
+- Store text said the Gloamrun night never ends (EN "the night never ends" / JA 終わらない夜), but canon has mornings (Film 1 ending, Film 51 First Light); the books were fixed 12-25 -> now "the nights last for years" / とても長い夜. Same fix in the launch_kit copies and ja_goods.py.
+- JA: ストア説明の「終わらない夜」を正典どおり「とても長い夜」に修正（朝は来る世界）。画像ファイルは変更なし。
+- Why: one consistent world across books, goods and films; a buyer who later reads Film 51 / the books should not find a contradiction.
+
 ## 1.0.0 (2026-12-24)
 - EN: First set: 40 stickers (33 Rook, 4 the Hush, 1 Rook + the Hush, 1 the Long Back, ...), main + tab, white die-cut border for dark chat themes.
 - JA: 初版：40種（Rook 中心、Hush 4種、Long Back 1種）＋メイン・タブ画像。ダークモードでも見える白フチ付き。

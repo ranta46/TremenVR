@@ -61,23 +61,37 @@ def variants(s):
     out = [s]
     if " " in s and len(s) >= 8:
         for k, ch in enumerate(s):
-            if ch == " " and min(k, len(s) - k - 1) >= 4: out.append(s[:k] + "\n" + s[k + 1:])   # no 2-letter lines
+            if ch == " " and min(k, len(s) - k - 1) >= 3: out.append(s[:k] + "\n" + s[k + 1:])   # no 2-letter lines (v1.1: 3-letter ok -> "NO NO / NO!")
     return out
 
 PULL = 0.8
+# v1.1 (weekly remaster 2026-12-27, weakest-item pass like Ranta X22 / Gloamrun X29): props that held Plink small are
+# pulled in harder, and the two widest hops are lower at sticker size (sticker-only; the X17 emoji motion is untouched)
+PULLS = {"shock": 0.66, "party": 0.62, "pop_it": 0.66, "love": 0.68, "good_night": 0.66, "dizzy": 0.7, "yay": 0.72,
+         "sleepy": 0.7, "wow": 0.7}   # "no" 0.72 tried: no gain -> kept as v1.0
+HOPS = {"shock": 0.45, "party": 0.4, "yay": 0.55, "wow": 0.6}   # hop height factor (Plink still hops, the loop keeps its beat)
 def _pad(im):
     o = Image.new("RGBA", (CW, CH), (0, 0, 0, 0)); o.alpha_composite(im, (PADX, PADY)); return o
-def _pull(im, c):
-    w, h = round(im.width * PULL), round(im.height * PULL)
+def _pull(im, c, pull=PULL):
+    w, h = round(im.width * pull), round(im.height * pull)
     sm = im.resize((w, h), Image.LANCZOS); o = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    o.alpha_composite(sm, (round(c[0] - c[0] * PULL), round(c[1] - c[1] * PULL))); return o
+    o.alpha_composite(sm, (round(c[0] - c[0] * pull), round(c[1] - c[1] * pull))); return o
+
+def _spec(sp):
+    """sticker-size motion override: lower hop (y offset scaled) for HOPS stickers"""
+    h = HOPS.get(sp["name"])
+    if not h: return sp
+    def fn(p, _f=sp["fn"]):
+        f = _f(p); pl = dict(f["pl"]); pl["y"] = A.Y0 + (pl.get("y", A.Y0) - A.Y0) * h; f["pl"] = pl; return f
+    return dict(sp, fn=fn)
 
 def raw_frames(sp):
     c = (A.X0 + PADX, A.Y0 + PADY - 60)                 # middle of Plink's drip body
+    sp = _spec(sp); pl = PULLS.get(sp["name"], PULL)
     out = []
     for k in range(sp["n"]):
         back, hero, front = (_pad(l) for l in A.layers(sp, k / sp["n"]))
-        img = _pull(back, c); img.alpha_composite(hero); img.alpha_composite(_pull(front, c)); out.append(img)
+        img = _pull(back, c, pl); img.alpha_composite(hero); img.alpha_composite(_pull(front, c, pl)); out.append(img)
     return out
 
 def _fitk(box): return min((W_ - 2 * MARGIN) / (box[2] - box[0] + 2 * BORDER), (H_ - 2 * MARGIN) / (box[3] - box[1] + 2 * BORDER))

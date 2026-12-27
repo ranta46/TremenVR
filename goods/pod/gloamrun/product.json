@@ -2,9 +2,9 @@
  "id": "pod-gloamrun-X3",
  "kind": "POD goods: T-shirt light + dark (4500x5400), 12 die-cut stickers, A5 kiss-cut sheet, acrylic stand + base",
  "ip": "Gloamrun: Rook & the Hush",
- "version": "1.1.0",
+ "version": "1.1.1",
  "preset": "standard + max",
- "date": "2026-12-24",
+ "date": "2026-12-27",
  "source": [
   "make_pod.py (Rook/Hush/Long Back = TheHush/film_kit/gloamrun_engine.py; needs TheHush cloned next to TremenVR)",
   "../podlib.py (die-cut contour, print_safe, sheet packing, acrylic kit, presets)",

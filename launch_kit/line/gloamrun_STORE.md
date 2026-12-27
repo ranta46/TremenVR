@@ -12,7 +12,7 @@ Re-check the LINE Creators Market guidelines on launch day (sizes, banned conten
 
 ## Description (max 160 chars)
 - EN: Rook, the brave clockwork crow who drives the last train through endless night. 40 stickers: All aboard!, Shh., Good night, Run! and more. Hold the bar!
-- JA: 終わらない夜を走る最後の列車の車掌、ぜんまい仕掛けのカラス「ルーク」。All aboard! / Shh. / おやすみ / Run! など毎日使える40種。夜の巨人ハッシュも登場。
+- JA: とても長い夜を走る最後の列車の車掌、ぜんまい仕掛けのカラス「ルーク」。All aboard! / Shh. / おやすみ / Run! など毎日使える40種。夜の巨人ハッシュも登場。
 
 ## Creator / copyright
 - Creator name: Lanternfold Studio

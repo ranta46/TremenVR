@@ -16,8 +16,8 @@
    "secs": 1,
    "loops": 4,
    "word": "YES!",
-   "scale": 0.2317,
-   "body_share": 0.553
+   "scale": 0.2551,
+   "body_share": 0.609
   },
   "003": {
    "name": "haha",
@@ -33,9 +33,9 @@
    "frames": 16,
    "secs": 2,
    "loops": 2,
-   "word": "Love it!",
-   "scale": 0.2276,
-   "body_share": 0.544
+   "word": "Love / it!",
+   "scale": 0.2611,
+   "body_share": 0.624
   },
   "005": {
    "name": "cry",
@@ -52,17 +52,17 @@
    "secs": 2,
    "loops": 2,
    "word": "Wow!",
-   "scale": 0.2364,
-   "body_share": 0.565
+   "scale": 0.2435,
+   "body_share": 0.582
   },
   "007": {
    "name": "shock",
    "frames": 10,
    "secs": 1,
    "loops": 3,
-   "word": "NO NO NO!",
-   "scale": 0.2144,
-   "body_share": 0.512
+   "word": "NO NO / NO!",
+   "scale": 0.2433,
+   "body_share": 0.581
   },
   "008": {
    "name": "question",
@@ -88,8 +88,8 @@
    "secs": 4,
    "loops": 1,
    "word": "So tired",
-   "scale": 0.2376,
-   "body_share": 0.568
+   "scale": 0.251,
+   "body_share": 0.6
   },
   "011": {
    "name": "smug",
@@ -169,8 +169,8 @@
    "secs": 1,
    "loops": 4,
    "word": "Pop it!",
-   "scale": 0.2211,
-   "body_share": 0.528
+   "scale": 0.2362,
+   "body_share": 0.564
   },
   "020": {
    "name": "party",
@@ -178,8 +178,8 @@
    "secs": 2,
    "loops": 2,
    "word": "Congrats!",
-   "scale": 0.2135,
-   "body_share": 0.51
+   "scale": 0.2388,
+   "body_share": 0.57
   },
   "021": {
    "name": "dizzy",
@@ -187,8 +187,8 @@
    "secs": 2,
    "loops": 2,
    "word": "Whoa...",
-   "scale": 0.2301,
-   "body_share": 0.55
+   "scale": 0.2399,
+   "body_share": 0.573
   },
   "022": {
    "name": "hurry",
@@ -213,9 +213,9 @@
    "frames": 16,
    "secs": 4,
    "loops": 1,
-   "word": "Good night",
-   "scale": 0.2306,
-   "body_share": 0.551
+   "word": "Good / night",
+   "scale": 0.2504,
+   "body_share": 0.598
   }
  }
 }
