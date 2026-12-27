@@ -36,7 +36,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 4 | plink-G1 | Plink | printable activity book | Plink's Colour Parade | Book | free, suggested $2.99 | 2 files (15.2) |
 | 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 3 files (7.6) |
 | 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 3 files (14.3) |
-| 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 5 files (9.6) |
+| 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 6 files (13.4) |
 | 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 2 files (3.7) |
 | 9 | gloam-F1 | Gloamrun | lore / field guide | The Last Train Field Guide | Book | min $4.99 | 2 files (10.8) |
 | 10 | gloam-D1 | Gloamrun | illustrated novella | Hold the Bar | Book | min $3.99 | 2 files (2.6) |
@@ -100,7 +100,7 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 - Title: Gloamrun: Night One
 - Short: A giant that only moves when the lamp blinks. A brass conductor. One last train. Don't blink.
 - Classification: Comic | Pricing: "$0 or donate" - suggested $1.99
-- Upload: dist/gloam-C1.epub, dist/gloam-C1.pdf, dist/webtoon_ep01.jpg, dist/webtoon_ep02.jpg, dist/webtoon_ep03.jpg
+- Upload: dist/gloam-C1.epub, dist/gloam-C1.pdf, dist/gloam-C1_ja_guide.pdf, dist/webtoon_ep01.jpg, dist/webtoon_ep02.jpg, dist/webtoon_ep03.jpg
 - Cover: dist/itch_630x500.png | Screenshots: dist/samples/sample1_ep1_window.jpg, dist/samples/sample2_ep2_you_watch_it.jpg, dist/samples/sample3_ep3_thump.jpg
 - Tags: webtoon, comic, horror, thriller, creepy-cute, monster, train, kids-friendly-spooky, english-learning, gloamrun
 - Description: books/gloam-C1/STORE.md "Description" section (ends with the game link https://ranta46.github.io/TheHush/?s=book-gloam-C1)

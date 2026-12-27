@@ -2,7 +2,8 @@
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/gloam-C1.pdf (42 pages: cover, 40 panel pages, back), dist/gloam-C1.epub (reflowable, epubcheck VALID),
 dist/canvas/ (40 slices 800x1280 = Webtoon Canvas upload format: ep01_01..14, ep02_01..13, ep03_01..13),
-dist/webtoon_ep01-03.jpg (long strips), dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample panels).
+dist/webtoon_ep01-03.jpg (long strips), dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample panels),
+dist/gloam-C1_ja_guide.pdf (bonus: Japanese guide - every caption and line of all 40 panels in natural Japanese + Rook's word dictionary, A4, 6 pages; 1.2.0).
 Rebuild: see product.json.
 
 ## Title / subtitle
@@ -26,6 +27,7 @@ So tonight, he needs you.
 - PDF + EPUB, plus the vertical-scroll strips
 - Episode 1 cliffhanger -> episode 3 sting: Night Two is coming
 - Starring Rook and the Hush from the free game Gloamrun
+- Bonus for Japanese readers: a Japanese guide (A4 PDF) - all 40 panels translated
 
 Count its steps.
 
@@ -45,7 +47,7 @@ webtoon, comic, horror, thriller, creepy-cute, monster, train, kids-friendly-spo
 - キャッチ（短い説明・100字以内）: 明かりがまたたいた時だけ動く巨人。真ちゅうの車掌。最後の列車。まばたきしないで。
 
 ### 説明文
-ゴーラムランでは、夜が終わりません。明かりから明かりへ、最後の列車だけがまだ走っています。あなたも、その乗客です。
+ゴーラムランは、夜がとても長い国。明かりから明かりへ、最後の列車だけがまだ走っています。あなたも、その乗客です。
 
 窓がゆれる。風じゃない。
 ハッシュは、白い顔の巨人。決して話さない。明かりがまたたいた時だけ、動く。
@@ -60,7 +62,7 @@ webtoon, comic, horror, thriller, creepy-cute, monster, train, kids-friendly-spo
 
 足音を、数えて。
 
-【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
+【言語】本文（ナレーションとセリフ）は英語です（やさしい英語）。全40コマのナレーションとセリフの日本語訳がわかる「日本語ガイド」（PDF・A4・6ページ、ルークのことば じてん つき）が入っています。
 
 ### タグ
 ウェブトゥーン, 縦読みまんが, ホラー, ちょっとこわい, かわいい, 怪物, 電車, 英語まんが, 英語学習, ゴーラムラン
@@ -86,7 +88,7 @@ Post question (likeability test): "Could you watch it without blinking?"  (viewe
 ## Upload checklist (owner, itch.io first)
 1. itch.io -> Upload new project -> Kind "Downloadable", Classification "Comic".
 2. Pricing: "No payments" is NOT right - choose "Donate / pay what you want": $0 minimum, suggested $1.99.
-3. Upload dist/gloam-C1.pdf, dist/gloam-C1.epub and the 3 long strips; cover dist/itch_630x500.png; screenshots: the 3 samples.
+3. Upload dist/gloam-C1.pdf, dist/gloam-C1.epub, dist/gloam-C1_ja_guide.pdf (name it "Japanese guide / 日本語ガイド") and the 3 long strips; cover dist/itch_630x500.png; screenshots: the 3 samples.
 4. Paste title, short description, description, tags. Visibility Public. Tell Claude the URL (LOG it).
 5. Webtoon Canvas (optional, same day): new series "Gloamrun: Night One", genre Thriller; each episode = upload dist/canvas/epNN_* in order; thumbnail from cover.
 6. KDP later: needs the AI-generated content declaration (stills from our own 3D films; text written with AI help).

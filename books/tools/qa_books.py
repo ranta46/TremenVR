@@ -25,7 +25,7 @@ CANON_LINT = {
               (r'(kill|defeat|destroy)(s|ed)? the hush', 'the Hush cannot be beaten (CANON)'),
               (r'the hush (says|said|speaks|spoke|whispers)', 'the Hush never speaks (CANON)'),
               (r'the hush (flies|flew)', 'the Hush cannot fly (CANON)'),
-              (r'夜が終わらない|終わらない(種類の)?夜|夜が明けない国|太陽がない', 'JA: canon has mornings - say 夜がとても長い / 何年も明けない')],
+              (r'夜が終わら(ない|ず)|夜が終わりません|終わらない(種類の)?夜|夜が明けない国|太陽がない', 'JA: canon has mornings - say 夜がとても長い / 何年も明けない')],
     'ranta': [(r'ranta (says|said|speaks|spoke)\b', 'check: Ranta does not talk in words (CANON) - narration only')],
     'plink': [],
 }

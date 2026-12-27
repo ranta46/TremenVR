@@ -4,7 +4,7 @@ Re-run after any book or STORE change. FAIL = fix before the owner uploads.
 
 | book | FAIL | WARN | ok |
 |---|---|---|---|
-| gloam-C1 | 0 | 2 | 4 |
+| gloam-C1 | 0 | 2 | 5 |
 | gloam-D1 | 0 | 0 | 4 |
 | gloam-F1 | 0 | 0 | 4 |
 | gloam-H1 | 0 | 0 | 4 |
@@ -19,6 +19,7 @@ Re-run after any book or STORE change. FAIL = fix before the owner uploads.
 Total FAIL: 0
 
 ## gloam-C1
+- ok [files] gloam-C1_ja_guide.pdf: 6 pages, 3.9 MB
 - ok [files] gloam-C1.pdf: 42 pages, 2.4 MB
 - ok [a11y] gloam-C1.epub 41 images, all alt text real
 - ok [epub] gloam-C1.epub epubcheck VALID
