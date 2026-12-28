@@ -1161,5 +1161,42 @@
    "sec": 208.9,
    "url": "https://raw.githubusercontent.com/ranta46/ranta-videos/63461c149a3f52d2b26dbc7fef4bc3b5440a6f3a/ranta/compilation_2026-12-27.mp4"
   }
+ },
+ {
+  "ep_no": 61,
+  "title": "The Cupcake Sneeze",
+  "synopsis": "A little cupcake is stuck in a cage of ice. Ranta shares a spark, the ice melts, and ACHOO! Then its cherry flies up and becomes a big firework.",
+  "duration": 17.5,
+  "video": "ranta_ep61_16x9.mp4",
+  "poster": "ranta_ep61_poster.jpg",
+  "date": "2026-12-28",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "facebook": "scheduled (page token failed on ep57-60)",
+   "threads": "scheduled",
+   "pinterest": "scheduled",
+   "youtube": "scheduled 19:13 (full short)",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/8b25f2e6c5629d452f0bf6300b8af30ac94b0a9b/ranta/ranta_ep61_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/8b25f2e6c5629d452f0bf6300b8af30ac94b0a9b/ranta/ranta_ep61_moment.mp4",
+  "features": {
+   "hook_at_0s": "cupcake trapped in a cage of ice bars next to Ranta, face visible, pushing the bars (CLINK) + on-screen text 'Can Ranta get it out?'",
+   "hook_title": "Never stand next to a cold cupcake",
+   "partner_category": "cozy food (game friend Cupcake, ch13)",
+   "peak": "cherry shoots up like a rocket -> big pink-and-gold firework + 2 small ones",
+   "joke": "sugar sneeze: ACHOO covers Ranta in white sugar dots, deadpan blink, shakes it off like a wet puppy",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "story_sec": 13.0,
+   "publish_jst": "2026-12-28 18:43 (YouTube 19:13)",
+   "big_change": "shorter + faster: story 13 s instead of 18 s (build.py min lowered to 12 s)"
+  }
  }
 ]

@@ -1627,5 +1627,31 @@
    "publish_jst": "2026-12-27 18:43 (YouTube 19:13)",
    "big_change": "first on-screen text hook question in frame 0 (CAPTION)"
   }
+ },
+ {
+  "ep_no": 61,
+  "title": "The Cupcake Sneeze",
+  "date": "2026-12-28",
+  "slot": "pm",
+  "partner": "Cupcake (game chapter-13 friend, pays off ep60's A/B teaser 'B'): blue paper cup with ridges, 3-puff pink frosting, red cherry, face on the cup; gray and frosty; TRAPPED IN A CAGE OF ICE BARS next to Ranta at frame 0",
+  "gift": "THE SHARE: flame to the cage, a spark jumps (share_ting); bars melt, pink frosting, red cherry",
+  "return": "Cherry rocket -> firework flower; one spark floats into Ranta's flame (1.35); both hop. Teaser: A thermos + B rice ball shadows, 'Who is next? Comment A or B'",
+  "egg": "folded-paper lantern on the roof at x=1720",
+  "next_teaser": "Ep62 should pay off A (thermos) or B (rice ball) - use comments if visible",
+  "features": {
+   "hook_at_0s": "cupcake trapped in a cage of ice bars next to Ranta, face visible, pushing the bars (CLINK) + on-screen text 'Can Ranta get it out?'",
+   "hook_title": "Never stand next to a cold cupcake",
+   "partner_category": "cozy food (game friend Cupcake, ch13)",
+   "peak": "cherry shoots up like a rocket -> big pink-and-gold firework + 2 small ones",
+   "joke": "sugar sneeze: ACHOO covers Ranta in white sugar dots, deadpan blink, shakes it off like a wet puppy",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "story_sec": 13.0,
+   "publish_jst": "2026-12-28 18:43 (YouTube 19:13)",
+   "big_change": "shorter + faster: story 13 s instead of 18 s (build.py min lowered to 12 s)"
+  }
  }
 ]

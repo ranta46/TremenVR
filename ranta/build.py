@@ -23,7 +23,7 @@ def canon_check(ep):
     for k in ("EP_NO", "EP_TITLE", "SYNOPSIS", "DUR"):
         if not hasattr(ep, k): errs.append(f"missing {k}")
     story = ep.DUR - E.TITLE_LEN
-    if not (18 <= story <= 35): errs.append(f"story length is {story:.1f}s; must be 18-35s (plus {E.TITLE_LEN}s end card). Short videos keep viewers.")
+    if not (12 <= story <= 35): errs.append(f"story length is {story:.1f}s; must be 12-35s (plus {E.TITLE_LEN}s end card). Length test since 2026-12-28 (owner 12-22: length may change by data).")
     # Hook rule (2026-09-29): Ranta is on screen from the first frame. No empty establishing shot.
     for i in range(0, 13):
         t = i / 12; st0 = ep.ranta_state(t)
