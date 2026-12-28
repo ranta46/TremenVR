@@ -1,5 +1,21 @@
 # VR play summary (daily, newest first)
 
+## 2026-12-28（前日 vr_2026-12-27.json との差分）
+| 作品 | 開始 | finish | 完走率 | 一番抜けた所 |
+|---|---|---|---|---|
+| w01 | 0 | 0 | – | – |
+| w02 | 0 | 0 | – | – |
+| w03 | 0 | 0 | – | – |
+| w04 | 0 | 0 | – | 最初の画面（open-bs +5 初記録＝Bluesky から 5人が開いて始めなかった） |
+| w05 | 0 | 0 | – | –（open-profile 3・開始 1 のまま） |
+| w06 | 0 | 0 | – | 最初の画面（open-bs +5 初記録＝Bluesky から 5人が開いて始めなかった。open-yt 3 のまま） |
+| ride | 0 | 0 | – | –（page/open 33・乗車 12 のまま） |
+| gl | open +12（title-v2 +7・auto-title +3 初）→ night-1-start +4 → deep-n1 +1／night-4-start +3・deep-n4 +4（初記録）／auto-intro +4・auto-start +3（初） | – | – | 最初のタップ前（first-tap +0＝開いた 12人が一度もタップしなかった）。notap-5s +6・left-notap-3 +2（初）・left-notap-10 +4・left-notap-30 +1。src-yt +4・day +11 |
+| pp（対象外・記録のみ） | new +2・story-start +3 → run-story +3 | – | – | 走った後に操作せず抜けた（notap-7s +2・left-notap +1、tap1 +0）。auto-demo +1（初）・guide-plink +3・cold-start +3・clip-hello +2・src-sv +2・src-ig +1（初）・day +3 |
+| rl | open +2（title-v2 +2） | – | – | 最初のタップ前（first-tap +0、left-notap +3 初記録）。land-f +2・land-f-cupcake +2（初）・src-ig +2・src-th +1・day +3 |
+
+メモ: 新しく遊んだのは gl（12人が開いた。自動で始まる流れ auto-intro/auto-start が初記録、夜4まで自動で進んだ記録 deep-n4 4 もあるが、最初のタップは 0）、pp（新規 2・ストーリー 3人が走ったがタップせず）、rl（2人、タップせず去った 3）。w04・w06 は Bluesky からの流入 open-bs が初めて 5ずつ記録されたが開始 0。failed_keys なし。収集は約45分で完了、Blender 経由で中身を読んで写した。VR作品は新しい開始 0 のため改良なし。ride / gl / pp / rl のファイルは変更していない。
+
 ## 2026-12-27（前日 vr_2026-12-26.json との差分）
 | 作品 | 開始 | finish | 完走率 | 一番抜けた所 |
 |---|---|---|---|---|
@@ -693,10 +709,10 @@
 
 メモ: 最初の収集は abacus のレート制限（30回/10秒）で 429 を受け全キーが 0 になっていたため、間隔 0.4 秒＋429 リトライで取り直した（tools/vr_collect.py も同様に修正）。
 
-## 改善メモ（累計で見た一番の抜け所・2026-12-27 時点）
+## 改善メモ（累計で見た一番の抜け所・2026-12-28 時点）
 - ride: ページ 33 → 乗車 12（pc 8・phone 4／ページを開いて乗らなかった 64%）／乗車 12 → 02 が 7 → 03 が 7 → 04 が 6 → 11 が 6（完走 50%）。一番抜けているのは乗る前の画面（21人）、乗車後は 01→02（5人）。quit 記録は 03-fast-run で閉じた 1・04-needle で exit 1。12-17 にボタンを大きくした（変更後の新しい乗車 2）。判定は変更後の新しい乗車が10たまってから。
-- gl: open 16 → night-1-start 7 → deep-n1 5／first-tap 3（fail-count 1・fail-hide 1・ret-d1 1）。一番抜けているのは開いてから最初のタップまで（first-tap 3/16）：notap-5s 4・left-notap-10 1・left-notap-30 1・left-notap-long 2。新タイトル画面 title-v2 は 2（2人とも最初のタップ前に抜けた）。流入は src-yt 8・src-th 2。
-- rl: open 3 → first-tap 1。一番抜けているのは最初のタップ前（2人）。新タイトル画面 title-v2 1（タップせず）。流入は src-ig 1・src-th 2。まだ少数。
-- pp: new 11・run-normal 8・story-start 5 → run-story 3（ストーリー開始後に走る前で 2人抜け）・tap1 1（走った後に一度もタップせず去った left-notap 1）・ret-d1 1・ret-w1 1（1日後に戻ったのは 1人）。流入 src-sv 4・src-th 2・src-itch 1・src-bs 1。
+- gl: open 28 → night-1-start 11 → deep-n1 6／night-4-start 3・deep-n4 4（自動進行 auto-start 3）／first-tap 3（fail-count 1・fail-hide 1・ret-d1 1）。一番抜けているのは開いてから最初のタップまで（first-tap 3/28＝25人がタップせず）：notap-5s 10・left-notap-3 2・left-notap-10 5・left-notap-30 2・left-notap-long 2。新タイトル画面 title-v2 は 9（全員が最初のタップ前に抜けた）。流入は src-yt 12・src-th 2。
+- rl: open 5 → first-tap 1。一番抜けているのは最初のタップ前（4人、left-notap 3）。title-v2 3（タップせず）。land-f 2・land-f-cupcake 2。流入は src-ig 3・src-th 3。
+- pp: new 13・run-normal 8・story-start 8 → run-story 6（ストーリー開始後に走る前で 2人抜け）・tap1 1（走った後に一度もタップせず去った left-notap 2・notap-7s 3）・ret-d1 1・ret-w1 1。auto-demo 1。流入 src-sv 6・src-th 2・src-ig 1・src-itch 1・src-bs 1。
 - w05: open-profile 3・open-direct 1 → 開始 1 → finish 0（完走 0%）。一番抜けているのは最初の画面（開いて始めなかった 3人）、開始後は最初の段階 edge（1人）。開始 10 未満なので変更なし。
-- w01〜w04: 開始 0（データなし）。w06: open-yt 3・開始 0（ページは開かれたが始めていない）。いずれも変更なし。
+- w04: open-bs 5・開始 0（Bluesky から開かれたが始めていない＝最初の画面）。w06: open-yt 3・open-bs 5・開始 0（最初の画面）。w01〜w03: データなし。いずれも開始 10 未満なので変更なし。

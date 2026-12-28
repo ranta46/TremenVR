@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-28",
+ "source": "abacus tremenvr-play (cumulative since 2026-10-30)",
+ "works": {
+  "w04": {
+   "open-bs": 5
+  },
+  "w06": {
+   "open-yt": 3,
+   "open-bs": 5
+  },
+  "ride": {
+   "page/open": 33,
+   "ride/again": 5,
+   "ride/01-board-pc": 8,
+   "ride/01-board-phone": 4,
+   "ride/02-town-edge": 7,
+   "ride/03-fast-run": 7,
+   "ride/04-needle": 6,
+   "ride/05-bridge-warning": 6,
+   "ride/06-the-gap": 6,
+   "ride/07-tunnel-in": 6,
+   "ride/08-tunnel-out": 6,
+   "ride/09-rail-end": 6,
+   "ride/10-whale-landing": 6,
+   "ride/11-first-morning": 6,
+   "quit/closed-at-03-fast-run": 1,
+   "quit/exit-at-04-needle": 1
+  },
+  "pp": {
+   "auto-demo": 1,
+   "new": 13,
+   "day": 16,
+   "instant": 13,
+   "ret-d1": 1,
+   "ret-w1": 1,
+   "run-normal": 8,
+   "tap1": 1,
+   "guide-plink": 4,
+   "notap-7s": 3,
+   "left-notap": 2,
+   "story-start": 8,
+   "cold-start": 6,
+   "run-story": 6,
+   "clip-hello": 5,
+   "src-ig": 1,
+   "src-th": 2,
+   "src-bs": 1,
+   "src-sv": 6,
+   "src-itch": 1
+  },
+  "gl": {
+   "open": 28,
+   "first-tap": 3,
+   "ret-d1": 1,
+   "night-1-start": 11,
+   "night-4-start": 3,
+   "fail-count": 1,
+   "fail-hide": 1,
+   "day": 24,
+   "src-yt": 12,
+   "src-th": 2,
+   "deep-n1": 6,
+   "deep-n4": 4,
+   "notap-5s": 10,
+   "auto-intro": 4,
+   "auto-start": 3,
+   "left-notap-3": 2,
+   "left-notap-10": 5,
+   "left-notap-30": 2,
+   "left-notap-long": 2,
+   "title-v2": 9,
+   "auto-title": 3
+  },
+  "rl": {
+   "open": 5,
+   "day": 7,
+   "first-tap": 1,
+   "src-ig": 3,
+   "src-th": 3,
+   "title-v2": 3,
+   "left-notap": 3,
+   "land-f": 2,
+   "land-f-cupcake": 2
+  },
+  "w05": {
+   "start-pc": 1,
+   "open-direct": 1,
+   "open-profile": 3,
+   "from-direct": 1,
+   "quit-at-edge": 1
+  }
+ }
+}
