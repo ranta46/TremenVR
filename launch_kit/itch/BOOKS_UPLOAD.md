@@ -37,7 +37,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 3 files (7.6) |
 | 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 3 files (14.3) |
 | 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 6 files (13.4) |
-| 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 2 files (3.7) |
+| 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 3 files (13.5) |
 | 9 | gloam-F1 | Gloamrun | lore / field guide | The Last Train Field Guide | Book | min $4.99 | 3 files (16.1) |
 | 10 | gloam-D1 | Gloamrun | illustrated novella | Hold the Bar | Book | min $3.99 | 2 files (2.6) |
 Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "minimum price" book, so the data shows what each audience pays.
@@ -110,7 +110,7 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 - Title: Survive the Night
 - Short: You wake on the last train. The Hush is outside. 42 parts, 5 endings - can you reach the morning?
 - Classification: Book | Pricing: "$0 or donate" - suggested $3.99
-- Upload: dist/gloam-H1.epub, dist/gloam-H1.pdf
+- Upload: dist/gloam-H1.epub, dist/gloam-H1.pdf, dist/gloam-H1_ja_guide.pdf
 - Cover: dist/itch_630x500.png | Screenshots: dist/samples/sample1_wake_up_on_the_last_train.jpg, dist/samples/sample2_how_many_steps.jpg, dist/samples/sample3_were_you_scared.jpg
 - Tags: gamebook, choose-your-own-adventure, interactive-fiction, horror, creepy-cute, monster, train, gloamrun, english-learning, kids-friendly-spooky
 - Description: books/gloam-H1/STORE.md "Description" section (ends with the game link https://ranta46.github.io/TheHush/?s=book-gloam-H1)

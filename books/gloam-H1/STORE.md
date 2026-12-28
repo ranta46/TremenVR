@@ -1,7 +1,8 @@
 # gloam-H1 "Survive the Night" - store kit (format H: choose-your-path gamebook, pilot)
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/gloam-H1.pdf (47 pages, 6x9 in, every choice is a tap link), dist/gloam-H1.epub (reflowable, links, epubcheck VALID),
-dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample images). Rebuild: see product.json.
+dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample images),
+dist/gloam-H1_ja_guide.pdf (bonus: Japanese play sheet - all 42 parts + 5 endings in natural Japanese with every choice number, how to play, word dictionary, play memo; A4, 11 pages; 1.2.0). Rebuild: see product.json.
 
 ## Title / subtitle
 - Title: Survive the Night
@@ -25,6 +26,7 @@ In this gamebook YOU choose:
 42 parts, 5 endings (only one has the morning), 17 full-color stills from the Gloamrun films, and two little games
 you play for real: count its steps, and look at the dot without blinking.
 Simple English (great for English learners, ages 8+ and grown-ups). Creepy-cute, never gory. PDF + EPUB, tap to turn.
+Bonus for Japanese readers: a Japanese play sheet (A4 PDF) - all 42 parts and 5 endings translated, with the same numbers, so you can play in Japanese too.
 
 ## Tags (itch allows 10)
 gamebook, choose-your-own-adventure, interactive-fiction, horror, creepy-cute, monster, train, gloamrun, english-learning, kids-friendly-spooky
@@ -56,7 +58,7 @@ gamebook, choose-your-own-adventure, interactive-fiction, horror, creepy-cute, m
 本当に遊べるミニゲームも2つ：足音を数える、まばたきせずに点を見つめる。
 やさしい英語（8歳から大人まで、英語学習にも）。ちょっとこわくて、かわいい。グロテスクな表現はありません。PDF＋EPUB、タップでページ移動。
 
-【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
+【言語】本文は英語です（やさしい英語）。全42パートと5つのエンディングの日本語訳がわかる「日本語プレイシート」（PDF・A4・11ページ、選択肢の番号・あそびかた・ことば じてん・プレイメモつき）が入っているので、日本語だけでも遊べます。
 
 ### タグ
 ゲームブック, 選択肢, インタラクティブ, ホラー, ちょっとこわい, 怪物, 電車, 英語の本, 英語学習, ゴーラムラン

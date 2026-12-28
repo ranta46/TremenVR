@@ -7,7 +7,7 @@ Re-run after any book or STORE change. FAIL = fix before the owner uploads.
 | gloam-C1 | 0 | 2 | 5 |
 | gloam-D1 | 0 | 0 | 4 |
 | gloam-F1 | 0 | 0 | 5 |
-| gloam-H1 | 0 | 0 | 4 |
+| gloam-H1 | 0 | 0 | 5 |
 | gloam-bundle1 | 0 | 0 | 1 |
 | plink-A1 | 0 | 1 | 5 |
 | plink-B1 | 0 | 0 | 5 |
@@ -42,6 +42,7 @@ Total FAIL: 0
 
 ## gloam-H1
 - ok [files] gloam-H1.pdf: 47 pages, 1.9 MB
+- ok [files] gloam-H1_ja_guide.pdf: 11 pages, 9.9 MB
 - ok [a11y] gloam-H1.epub 18 images, all alt text real
 - ok [epub] gloam-H1.epub epubcheck VALID
 - ok [reading] 4.9 words/sentence (limit 12), 0 sentences over 22 words
