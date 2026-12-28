@@ -38,7 +38,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 3 files (14.3) |
 | 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 6 files (13.4) |
 | 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 2 files (3.7) |
-| 9 | gloam-F1 | Gloamrun | lore / field guide | The Last Train Field Guide | Book | min $4.99 | 2 files (10.8) |
+| 9 | gloam-F1 | Gloamrun | lore / field guide | The Last Train Field Guide | Book | min $4.99 | 3 files (16.1) |
 | 10 | gloam-D1 | Gloamrun | illustrated novella | Hold the Bar | Book | min $3.99 | 2 files (2.6) |
 Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "minimum price" book, so the data shows what each audience pays.
 
@@ -119,7 +119,7 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 - Title: The Last Train Field Guide
 - Short: Rook's guide to Gloamrun: the Hush, its one rule, the last train, and the clues nobody has solved.
 - Classification: Book | Pricing: "Paid" - minimum $4.99 (keep "let people pay more" on)
-- Upload: dist/gloam-F1.epub, dist/gloam-F1.pdf
+- Upload: dist/gloam-F1.epub, dist/gloam-F1.pdf, dist/gloam-F1_ja_guide.pdf
 - Cover: dist/itch_630x500.png | Screenshots: dist/samples/sample1_gloamrun.jpg, dist/samples/sample2_the_one_rule.jpg, dist/samples/sample3_nobody_knows_yet.jpg
 - Tags: lore, guide, art-book, horror, creepy-cute, monster, train, gloamrun, english-learning, kids-friendly-spooky
 - Description: books/gloam-F1/STORE.md "Description" section (ends with the game link https://ranta46.github.io/TheHush/?s=book-gloam-F1)

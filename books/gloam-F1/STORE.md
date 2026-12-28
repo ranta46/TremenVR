@@ -1,7 +1,8 @@
 # gloam-F1 "The Last Train Field Guide" - store kit (format F: lore / guide book, pilot)
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/gloam-F1.pdf (24 pages: cover, 22 guide pages, back), dist/gloam-F1.epub (fixed layout, epubcheck VALID),
-dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample pages). Rebuild: see product.json.
+dist/cover_1600x2560.png, dist/itch_630x500.png, dist/samples/ (3 free sample pages),
+dist/gloam-F1_ja_guide.pdf (bonus: Japanese guide - all 22 pages translated in natural Japanese, with page thumbnails + a names dictionary, A4, 8 pages; 1.2.0). Rebuild: see product.json.
 
 ## Title / subtitle
 - Title: The Last Train Field Guide
@@ -21,6 +22,7 @@ Inside:
 - Get Home in 7 Steps, and field notes on Night One
 - Nobody Knows Yet: the big open questions of Gloamrun
 - Your Ticket: a page to fill in for your next ride
+- Bonus for Japanese readers: a Japanese guide (A4 PDF) - all 22 pages translated
 
 22 full-color pages with stills from the Gloamrun films (Lanternfold Studio). Simple English. PDF + EPUB.
 "I don't know yet. I won't make it up. But I will find out." - Rook
@@ -54,7 +56,7 @@ lore, guide, art-book, horror, creepy-cute, monster, train, gloamrun, english-le
 短編アニメ『Gloamrun』（Lanternfold Studio）の場面を使った、フルカラー22ページ。やさしい英語。PDF＋EPUB。
 「まだ分からない。でも、作り話はしない。必ず見つけ出す。」 ― ルーク
 
-【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
+【言語】本文は英語です（やさしい英語）。全22ページの文章の日本語訳がわかる「日本語ガイド」（PDF・A4・8ページ、ページの縮小画像と「名前と ことば じてん」つき）が入っています。
 
 ### タグ
 設定資料集, ガイドブック, アートブック, ホラー, ちょっとこわい, 怪物, 電車, 英語の本, 英語学習, ゴーラムラン
