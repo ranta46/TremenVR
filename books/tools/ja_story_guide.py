@@ -10,6 +10,9 @@ Input : books/<id>/book.json (chapters[].paras: str or {"image", "alt"}; chapter
         + books/<id>/ja_story_guide.json (chapters[] = {title_ja, p: [one JA para per EN para, "IMG" where the
           EN para is a picture], key: [EN line that must appear in the chapter, JA], no_image})
 Output: books/<id>/dist/<id>_ja_guide.pdf (A4 portrait, 300 dpi) + dist/ja_guide_preview/pN.png
+        Draft: with "draft": true and fewer JA chapters than the book, only those chapters are built, into
+        books/<id>/work/ (never dist/, never shipped) - for long books translated over several runs (gloam-D1).
+        A chapter whose EN title starts with "N." gets the number badge N.
 Run   : python3 books/tools/ja_story_guide.py books/ranta-E1
 """
 import json, os, re, sys
@@ -25,6 +28,9 @@ def build(book_dir):
     book = json.load(open(os.path.join(book_dir, "book.json"), encoding="utf-8"))
     ja = json.load(open(os.path.join(book_dir, "ja_story_guide.json"), encoding="utf-8"))
     chs = book["chapters"]
+    draft = len(ja["chapters"]) < len(chs) and ja.get("draft")    # a long book is translated over several runs
+    if draft:
+        chs = chs[:len(ja["chapters"])]
     assert len(chs) == len(ja["chapters"]), f"one JA entry per chapter ({len(chs)} vs {len(ja['chapters'])})"
     for c, j in zip(chs, ja["chapters"]):
         assert len(c["paras"]) == len(j["p"]), f"{c['id']}: {len(c['paras'])} EN paras vs {len(j['p'])} JA"
@@ -142,7 +148,9 @@ def build(book_dir):
     def items_for(n, c, j):
         """list of (height, draw(x, y), keep_with_next)"""
         out = []
-        story = c["id"].startswith("s")
+        mnum = re.match(r"^(\d+)\.", c["title"])
+        story = c["id"].startswith("s") or bool(mnum)
+        if mnum: n = int(mnum.group(1))
         en_title = re.sub(r"^\d+\.\s*", "", c["title"])
         hx = 150 if story else 0
         hl = wrap_ja(st["d"], j["title_ja"], f_head, CW - hx)
@@ -263,7 +271,7 @@ def build(book_dir):
         dd.text((M, H - M + 52), s_, font=f_foot, fill=SOFT)
         c_ = "(c) 2026 Lanternfold Studio"
         dd.text((W - M - dd.textlength(c_, font=f_foot), H - M + 52), c_, font=f_foot, fill=SOFT)
-    dist = os.path.join(book_dir, "dist"); prev = os.path.join(dist, "ja_guide_preview")
+    dist = os.path.join(book_dir, "work" if draft else "dist"); prev = os.path.join(dist, "ja_guide_preview")
     os.makedirs(prev, exist_ok=True)
     for f in os.listdir(prev): os.remove(os.path.join(prev, f))
     for k, pg in enumerate(pages, 1): pg.resize((W // 4, H // 4), Image.LANCZOS).save(os.path.join(prev, f"p{k}.png"))

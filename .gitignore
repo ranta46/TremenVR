@@ -30,3 +30,4 @@ goods/social/masters/
 # X27 shorts: draft/max masters rebuilt by goods/shorts/build.py --preset max (~3 min)
 goods/shorts/masters/
 goods/shorts/source/stills/
+books/*/work/*.pdf
