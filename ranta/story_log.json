@@ -1653,5 +1653,31 @@
    "publish_jst": "2026-12-28 18:43 (YouTube 19:13)",
    "big_change": "shorter + faster: story 13 s instead of 18 s (build.py min lowered to 12 s)"
   }
+ },
+ {
+  "ep_no": 62,
+  "title": "Who Is in the Snowball?",
+  "date": "2026-12-29",
+  "slot": "pm",
+  "partner": "Rice Ball (game chapter-13 friend, pays off ep61's B): rounded onigiri triangle, nori belt, face above the nori; gray-blue and frosty; INSIDE A BIG SNOWBALL that crashes down next to Ranta at frame 0, face peeking out of a hole",
+  "gift": "THE SHARE: flame to the snowball, a spark jumps (share_ting); the snow melts, white rice, pink cheeks",
+  "return": "Three hops with gold rings; grains burst into a snowfall of lights; one light floats into Ranta's flame (1.35); both hop. Loop/teaser: a 2nd snowball with a red thermos cap THUDs in like frame 0, '?'",
+  "egg": "folded-paper lantern on the roof at x=1760",
+  "next_teaser": "Ep63 should be the thermos (in a snowball, frame 0 same family but must differ from ep62's crash - e.g. it starts already half-buried with the cap rattling)",
+  "features": {
+   "hook_at_0s": "big snowball CRASHES down next to Ranta (THUD, snow puffs), a rice ball's face peeks out of a hole, wiggling + on-screen text 'Who is in the snowball?'",
+   "hook_title": "Someone tiny is stuck in this snowball",
+   "partner_category": "cozy food (game friend Rice Ball, ch13; pays off ep61's B)",
+   "peak": "three hops, each leaves a gold ring of light on the roof; 3rd pops high, rice grains burst into a slow snowfall of tiny lights",
+   "joke": "nori belt pops off and SLAPs onto Ranta's face, only his flame sticks out; it slides down -> deadpan blink; hop, nori flies back",
+   "refs": [
+    1,
+    2,
+    4
+   ],
+   "story_sec": 15.5,
+   "publish_jst": "2026-12-29 18:43 (YouTube 19:13)",
+   "big_change": "A/B vote teaser dropped -> stand-alone episode with a LOOP ending that is also the next teaser (a 2nd snowball with a red thermos cap THUDs in like frame 0, '?'); story 15.5 s (13 s ep61 raised IG skip to 49.5%)"
+  }
  }
 ]
