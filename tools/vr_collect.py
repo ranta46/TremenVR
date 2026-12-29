@@ -64,6 +64,7 @@ W={
         +["night-23-start","night-23-done","fail-lamp","fail-lamp-seen","s2-n9-done","deep-n23","share-n23","clue-otto","pv-otto","mk-lamp"]
         +["night-24-start","night-24-done","fail-small","fail-small-seen","s2-n10-done","deep-n24","share-n24","clue-dew","pv-dew","mk-small","auto-title"]
         +["night-25-start","night-25-done","fail-wish","fail-wish-seen","s2-n11-done","deep-n25","share-n25","clue-tilly","pv-tilly","mk-wish"]
+        +["night-26-start","night-26-done","fail-wind","fail-wind-heard","fail-wind-seen","s2-n12-done","deep-n26","share-n26","clue-pim","pv-pim","mk-wind"]
         +["st-open","st-named","st-win","st-fail","src-cr","press-open","press-copy"]
         +["n1-ask","demo-hand"],
  # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
