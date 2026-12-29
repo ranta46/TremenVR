@@ -14,7 +14,7 @@ Re-run after any book or STORE change. FAIL = fix before the owner uploads.
 | plink-G1 | 0 | 1 | 3 |
 | ranta-A1 | 0 | 0 | 5 |
 | ranta-B1 | 0 | 0 | 5 |
-| ranta-E1 | 0 | 0 | 4 |
+| ranta-E1 | 0 | 0 | 5 |
 
 Total FAIL: 0
 
@@ -87,6 +87,7 @@ Total FAIL: 0
 
 ## ranta-E1
 - ok [files] ranta-E1.pdf: 29 pages, 1.9 MB
+- ok [files] ranta-E1_ja_guide.pdf: 10 pages, 10.0 MB
 - ok [a11y] ranta-E1.epub 14 images, all alt text real
 - ok [epub] ranta-E1.epub epubcheck VALID
 - ok [reading] 7.4 words/sentence (limit 12), 0 sentences over 20 words

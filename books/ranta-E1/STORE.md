@@ -1,7 +1,8 @@
 # ranta-E1 "Little Lights" - store kit (format E: short-story collection, pilot)
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/ranta-E1.pdf (29 pages, 6x9 in), dist/ranta-E1.epub (reflowable EPUB3, epubcheck VALID, works on every e-reader / phone),
-dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages).
+dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages),
+dist/ranta-E1_ja_guide.pdf (bonus: Japanese read-aloud edition - all 6 stories + Meet Ranta in natural Japanese, paragraph by paragraph, with the pictures, read-aloud tips, sound dictionary; A4, 10 pages; 1.2.0).
 Rebuild: see product.json (stories.md is the source of truth for the text).
 
 ## Title / subtitle
@@ -28,6 +29,7 @@ Six nights on Ranta's roof:
 - Simple English (short sentences): good for bedtime reading, early readers and English learners
 - PDF (print or read anywhere) + EPUB (any e-reader, phone or tablet)
 - Every friend in the book is from the Ranta short films
+- Bonus for Japanese families: a Japanese read-aloud edition (A4 PDF) - every story translated, paragraph by paragraph, with the pictures
 
 The light you share comes back bigger. Glow on.
 
@@ -66,7 +68,7 @@ short-stories, bedtime-story, children, cozy, kindness, winter, christmas, cute,
 
 分けた灯りは、大きくなって帰ってくる。Glow on.
 
-【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
+【言語】本文は英語です（やさしい英語）。6つのおはなしと「ランタってどんな子？」の全文を自然な日本語に訳した「日本語版（よみきかせ用）」（PDF・A4・10ページ、さし絵・よみきかせのコツ・おとと ことば じてん つき）が入っているので、日本語で読み聞かせもできます。
 
 ### タグ
 短編集, 英語の本, 読み聞かせ, 寝る前のおはなし, 冬, クリスマス, やさしさ, かわいい, 英語学習, ランタ
