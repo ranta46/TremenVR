@@ -1,4 +1,10 @@
 # CHANGELOG - LINE stickers "Gloamrun: Rook & the Hush"
+## 1.2.0 - 2026-12-30 (remaster: canon change "Dew" flows into the set)
+- EN: Dew joins (CANON 2026-12-27: the tiny duckling in an eggshell hat that Rook looks after; same shapes/colours as game night 24, plus the set's ink outline). #21 "Yes!" (same celebrate pose as #14; "OK!" covers yes) -> Dew alone, big, "Peep!" (its one sound; Dew never talks). #24 "Here!" (third wave pose after #01/#25/#40) -> Rook looks down at Dew at his feet: "Hmph. Stay close." (game night 24 end line). main.png: Dew peeks out of Rook's coat pocket (canon: Rook is never alone on screen). qa.py FAILS 0; compare_v11_v12.jpg.
+- EN store text: "through endless night" -> "through the long nights" (the 12-27 canon fix had missed the English description; canon has mornings) + Dew named; tags + duckling / ひよこ / デュー.
+- JA: ルークが世話をするひよこ「デュー」（正典 2026-12-27）が仲間入り。21番「Yes!」→「Peep!」（デュー）、24番「Here!」→「Hmph. Stay close.（そばにいろ）」、メイン画像のポケットにデュー。英語説明の「endless night」も修正。
+- Why: the canon itself names Dew as the answer to 4 weeks of flat likeability (cute small companion + bond, refs Punch the Monkey / Unloved 2 / Chiikawa); a sticker set is the product people send every day, so the companion should be in it. The two replaced stickers were the clearest duplicates. Measure on launch: sends of #21/#24 vs set median (LINE stats).
+
 ## 1.1.1 - 2026-12-27 (weekly remaster: canon fix in store text only; art files unchanged)
 - Store text said the Gloamrun night never ends (EN "the night never ends" / JA 終わらない夜), but canon has mornings (Film 1 ending, Film 51 First Light); the books were fixed 12-25 -> now "the nights last for years" / とても長い夜. Same fix in the launch_kit copies and ja_goods.py.
 - JA: ストア説明の「終わらない夜」を正典どおり「とても長い夜」に修正（朝は来る世界）。画像ファイルは変更なし。

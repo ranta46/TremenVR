@@ -121,9 +121,9 @@
  },
  {
   "no": 21,
-  "id": "yes",
-  "theme": "yes",
-  "word": "Yes!"
+  "id": "dew_peep",
+  "theme": "Dew",
+  "word": "Peep!"
  },
  {
   "no": 22,
@@ -139,9 +139,9 @@
  },
  {
   "no": 24,
-  "id": "here",
-  "theme": "here",
-  "word": "Here!"
+  "id": "stay_close",
+  "theme": "care",
+  "word": "Hmph. Stay close."
  },
  {
   "no": 25,

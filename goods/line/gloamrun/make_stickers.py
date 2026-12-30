@@ -266,6 +266,62 @@ def export(img, w=SW, h=SH, margin=MARGIN):
             if v < 30: a[lab == k] = 0
     return Image.fromarray(a)
 
+
+# ------------------------------------------------------------------ Dew (CANON 2026-12-27, TheHush film_kit/CANON.md "DEW")
+DEW_Y = (242, 208, 74); DEW_YL = (246, 220, 92); DEW_YD = (230, 192, 58); DEW_OR = (240, 138, 42); DEW_LEG = (232, 160, 48)
+SHELL = (246, 240, 226); CHEEK = (240, 168, 160)
+def dew(st, x, y, s=2.0, face=1, scared=False, sleep=False, look_up=0.0):
+    """Dew: palm-sized duckling in its own eggshell hat, about 1/4 of Rook's height. Same shapes and colours as the game's
+    drawDew (TheHush index.html, night 24) + the sticker set's INK outline. x,y = feet (Rook-local units); 1 Dew unit = s."""
+    d = st.d; w = st.lw(3.2); thin = st.lw(2)
+    def Q(u, v):
+        if look_up and v < -1:                       # head tilts up (looking at Rook) around the neck
+            a = -look_up * 0.45; cu, cv = u - 3, v + 2; u, v = 3 + cu * math.cos(a) - cv * math.sin(a), -2 + cu * math.sin(a) + cv * math.cos(a)
+        return st.P(x + face * u * s, y + (v - 15) * s)
+    def ell(cx, cy, rx, ry, fill, ow=w):
+        pts = [Q(cx + rx * math.cos(k / 24 * math.pi), cy + ry * math.sin(k / 24 * math.pi)) for k in range(48)]
+        d.polygon(pts, fill=fill + (255,))
+        if ow: d.line(pts + [pts[0]], fill=INK + (255,), width=ow, joint="curve")
+    for lx in (-4.5, 4.5):                               # legs + feet
+        d.line((*Q(lx, 8), *Q(lx, 14.5)), fill=DEW_LEG + (255,), width=st.lw(4.5))
+        d.line((*Q(lx, 14.5), *Q(lx + 4, 15)), fill=DEW_LEG + (255,), width=st.lw(4))
+    ell(0, 4, 13, 11, DEW_Y)                             # body
+    for lx in (-4.5, 4.5): d.line((*Q(lx, 14.6), *Q(lx + 4.5, 15.2)), fill=DEW_LEG + (255,), width=st.lw(4))   # feet in front
+    ell(-5, 5, 6, 4, DEW_YD, 0)                          # little wing
+    d.arc((*Q(-11, 1), *Q(1, 9)) if face > 0 else (*Q(1, 1), *Q(-11, 9)), 20, 160, fill=INK + (255,), width=thin)
+    ell(5, -9, 9, 9, DEW_YL)                             # head
+    bk = [Q(12.5, -10), Q(20, -7.5), Q(12.5, -4.5)]          # beak
+    d.polygon(bk, fill=DEW_OR + (255,), outline=INK + (255,), width=thin)
+    if sleep: d.arc((*Q(5, -12), *Q(9, -8)) if face > 0 else (*Q(9, -12), *Q(5, -8)), 20, 160, fill=INK + (255,), width=thin)
+    else:
+        r = 2.7 if scared else 2.2
+        ell(7, -10, r, r * 1.1, (17, 17, 17), 0); ell(7.7, -11, .85, .85, (255, 255, 255), 0)
+    ell(3, -4.6, 2, 1.6, CHEEK, 0)
+    hat = [Q(-3.5, -14), Q(-1.5, -21), Q(1.5, -16.5), Q(5, -22), Q(8, -16.5), Q(11, -21), Q(13.5, -14)]
+    hat += [Q(9, -12.4), Q(5, -11.8), Q(1, -12.4)]       # soft lower rim on the head
+    d.polygon(hat, fill=SHELL + (255,)); d.line(hat + [hat[0]], fill=INK + (255,), width=thin, joint="curve")
+    if scared: ell(-6, -13, 1.4, 2.2, (200, 230, 255), 0)
+
+def rook_dew(face=1, pose="down", rook_kw=None, dew_kw=None, props=None, dx=150):
+    """Rook with Dew at his feet (Rook always keeps himself between Dew and the dark)"""
+    st = Stage(sc=3.0); st.rook(face=face, pose=pose, **(rook_kw or {}))
+    dew(st, face * dx, 0, **dict(dict(s=2.1, face=-face), **(dew_kw or {})))
+    if props: props(st)
+    return trim(st.img)
+
+def dew_alone(props=None, **kw):
+    st = Stage(sc=3.0); dew(st, 0, 0, **dict(dict(s=6.0), **kw))
+    if props: props(st)
+    return trim(st.img)
+
+def pocket_dew(st, face=1):
+    """Dew peeking out of Rook's coat (game DEWPOCKET look): head + hat above a coat pocket flap on the chest"""
+    px = face * 42
+    dew(st, px - face * 3, -92, s=2.3, face=face)
+    d = st.d
+    d.rounded_rectangle((*st.P(px - 25, -106), *st.P(px + 25, -74)), radius=int(7 * st.sc), fill=COAT + (255,), outline=INK + (255,), width=st.lw(4))
+    d.line((*st.P(px - 21, -98), *st.P(px + 21, -98)), fill=G.COAT_D + (255,), width=st.lw(3))
+
 # ------------------------------------------------------------------ the 40 stickers
 def R(pose="idle", face=1, props=None, sc=3.0, **kw):
     st = Stage(sc=sc); st.rook(face=face, pose=pose, **kw)
@@ -294,6 +350,7 @@ def longback():
 
 def main_img():
     st = Stage(sc=4.0); st.rook(face=1, pose="wave", look=0.25, beak=0.4, eye=1.2)
+    pocket_dew(st, 1)                 # v1.2: Dew rides in his coat (CANON 2026-12-27: Rook is never alone on screen)
     return trim(st.img)
 
 # (id, theme, word, builder)  words: Rook's own voice (CANON: short, fast, commands, jokes; whisper at the peak)
@@ -318,10 +375,13 @@ STICKERS = [
     ("question", "question", "?", lambda: layout(bust("idle", look=-0.3, tilt=-0.25), "?", BRASS, size=130)),
     ("wow", "wow", "Wow!", lambda: layout(bust("idle", look=0.1, beak=0.9, eye=1.5, props=lambda s: lines_burst(s, 0, -262, 100, 140, a0=-170, a1=-10)), "Wow!", BRASS)),
     ("no_way", "no", "No\nway!", lambda: layout(R("flinch", look=-0.6, beak=0.8, eye=1.4), "No\nway!", SIGNAL)),
-    ("yes", "yes", "Yes!", lambda: layout(R("celebrate", look=0.3, beak=0.8), "Yes!", BRASS)),
+    # v1.2: Dew joins (CANON 2026-12-27). Replaces "Yes!" (same celebrate pose as 14; "OK!" 05 covers yes). Dew never talks:
+    # one small "Peep!" is its only sound (canon), so the word is the sound itself.
+    ("dew_peep", "Dew", "Peep!", lambda: layout(dew_alone(props=lambda s: (sparkle(s, -110, -150, 18), sparkle(s, 110, -170, 14))), "Peep!", DEW_YL)),
     ("haha", "laugh", "Haha!", lambda: layout(bust("idle", look=0.2, beak=1.0, blink=1.0, props=lambda s: (sparkle(s, -110, -330, 20), sparkle(s, 110, -320, 16))), "Haha!", BRASS, where="top")),
     ("ticket_please", "joke", "Ticket,\nplease.", lambda: layout(R("point", look=0.3, beak=0.4, props=lambda s: ticket(s, 170, -230, 0.9)), "Ticket,\nplease.", BRASS, size=54)),
-    ("here", "here", "Here!", lambda: layout(R("wave", look=0.1, beak=0.6, eye=1.2), "Here!", BRASS)),
+    # v1.2: replaces "Here!" (third wave pose after 01/25/40). Game night 24 end line; Rook keeps himself between Dew and the dark.
+    ("stay_close", "care", "Hmph.\nStay close.", lambda: layout(rook_dew(1, "down", dict(look=0.9, beak=0.3), dict(s=2.6, look_up=1.0), dx=118), "Hmph.\nStay\nclose.", BRASS, size=56, where="right")),
     ("see_you", "see you", "See\nyou!", lambda: layout(R("wave", face=-1, look=-0.2, beak=0.4), "See\nyou!", BRASS, where="left")),
     ("wait", "wait", "Wait!", lambda: layout(R("spread", look=0.6, beak=0.9, eye=1.3), "Wait!", SIGNAL, where="top")),
     ("not_scary", "brave", "Not\nscary!", lambda: layout(R("idle", look=0.4, beak=0.6, eye=1.3, props=lambda s: (key_whirl(s), drops(s, 90, -335, 0.8))), "Not\nscary!", BRASS)),
