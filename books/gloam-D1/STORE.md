@@ -1,7 +1,8 @@
 # gloam-D1 "Hold the Bar" - store kit (format D: illustrated novella, pilot)
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/gloam-D1.pdf (49 pages, 6x9 in), dist/gloam-D1.epub (reflowable EPUB3, epubcheck VALID, any e-reader / phone),
-dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages).
+dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages),
+dist/gloam-D1_ja_guide.pdf (bonus: Japanese edition - Before You Board + all 9 chapters in natural Japanese, paragraph by paragraph, with the 11 pictures at the same places, reading tips, name/word dictionary; A4, 16 pages; 1.2.0).
 Rebuild: see product.json (story.md is the source of truth for the text).
 
 ## Title / subtitle
@@ -26,6 +27,7 @@ that blinks three times - the signal Rook has waited for, every night, for years
 - Simple English (short sentences): good for ages 9 to adult and for English learners
 - A little scary, mostly thrilling, and warm at the end. No gore.
 - PDF (print or read anywhere) + EPUB (any e-reader, phone or tablet)
+- Bonus for Japanese readers: a full Japanese edition (A4 PDF) - every chapter translated, paragraph by paragraph, with the pictures
 
 Hold the bar.
 
@@ -63,9 +65,9 @@ Post text: "One night. 41 passengers. One rule. A Gloamrun novella: <itch link>?
 
 またたく森のランプ、線路をふさぐ雪の壁と勇敢な雪だるま、暗い町ケスムーア。そして遠い丘で3回またたく光――ルークが毎晩待ちつづけてきた合図。車掌にしかできない選択とは。
 
-全9章・約8,100語、短編アニメ『Gloamrun』のフルカラー場面11点。やさしい英語（9歳から大人まで、英語学習にも）。ちょっとこわくて、最後はあたたかい。PDF＋EPUB。
+全9章・約8,100語、短編アニメ『Gloamrun』のフルカラー場面11点。やさしい英語（9歳から大人まで、英語学習にも）。ちょっとこわくて、最後はあたたかい。PDF＋EPUB＋日本語版PDF。
 
-【言語】本文は英語です（やさしい英語）。日本語訳はついていません。
+【言語】本文は英語です（やさしい英語）。「乗る前に」と全9章を段落ごとに自然な日本語に訳した「日本語版（全文の訳）」（PDF・A4・16ページ、挿絵・読み方のヒント・名前と ことば じてん つき）が入っているので、日本語でも最後まで読めます。英語の本と見くらべながら読むこともできます。
 
 ### タグ
 中編小説, 英語の本, 英語学習, ちょっとこわい, 怪物, 電車, 冒険, 挿絵入り, ゴーラムラン

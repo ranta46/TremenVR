@@ -39,7 +39,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 6 files (13.4) |
 | 8 | gloam-H1 | Gloamrun | gamebook | Survive the Night | Book | free, suggested $3.99 | 3 files (13.5) |
 | 9 | gloam-F1 | Gloamrun | lore / field guide | The Last Train Field Guide | Book | min $4.99 | 3 files (16.1) |
-| 10 | gloam-D1 | Gloamrun | illustrated novella | Hold the Bar | Book | min $3.99 | 2 files (2.6) |
+| 10 | gloam-D1 | Gloamrun | illustrated novella | Hold the Bar | Book | min $3.99 | 3 files (19.1) |
 Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "minimum price" book, so the data shows what each audience pays.
 
 ### 1. ranta-A1 - Ranta and the Cold Little Mug (picture book)
@@ -128,7 +128,7 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 - Title: Hold the Bar
 - Short: One long night on the last train. Forty-one passengers. One brass crow. The Hush is one step behind.
 - Classification: Book | Pricing: "Paid" - minimum $3.99 (keep "let people pay more" on)
-- Upload: dist/gloam-D1.epub, dist/gloam-D1.pdf
+- Upload: dist/gloam-D1.epub, dist/gloam-D1.pdf, dist/gloam-D1_ja_guide.pdf
 - Cover: dist/itch_630x500.png | Screenshots: dist/samples/sample1_the_last_train.jpg, dist/samples/sample2_dont_move.jpg, dist/samples/sample3_i_wont_make_it_up.jpg
 - Tags: novella, short-novel, spooky, cozy-horror, monster, train, adventure, english-learning, illustrated, gloamrun
 - Description: books/gloam-D1/STORE.md "Description" section (ends with the game link https://ranta46.github.io/TheHush/?s=book-gloam-D1)
