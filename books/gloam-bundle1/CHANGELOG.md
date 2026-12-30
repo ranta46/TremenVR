@@ -8,3 +8,4 @@
 - 1.1.4 (2026-12-25) rebuilt zip with gloam-H1 1.1.3 (section 35 picture without film subtitle; 6 picture descriptions fixed). / H1を1.1.3に更新（35場面の字幕なし画像、画像説明の修正）。
 - 1.1.5 (2026-12-25) rebuilt zip with gloam-D1 1.1.3 (6 picture descriptions fixed after a picture check). / D1を1.1.3に更新（画像説明の修正）。
 - 1.1.6 (2026-12-25) rebuilt zip with gloam-C1 1.1.2 (27 picture descriptions fixed + sound words read out after a picture check). / C1を1.1.2に更新（画像説明の修正）。
+- 1.2.0 (2026-12-31) zip now holds the Japanese guide PDF of all 4 books (C1 6 p, D1 full translation 16 p, H1 play sheet 11 p, F1 8 p) as <folder>_Japanese_guide.pdf; README adds a Japanese section; Start Here page 2 gets a small '日本語ガイドつき' badge; JA store 【言語】 updated. Box art/covers unchanged. / zip に4冊すべての日本語ガイドPDFを追加、README に日本語の説明、Start Here に「日本語ガイドつき」表示。

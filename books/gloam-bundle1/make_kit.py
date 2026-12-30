@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BOOKS = os.path.dirname(HERE)
 FONTS = os.path.join(BOOKS, "tools", "fonts")
 DIST = os.path.join(HERE, "dist")
-VERSION = "1.1.6"
+VERSION = "1.2.0"
 PRESET = sys.argv[sys.argv.index("--preset") + 1] if "--preset" in sys.argv else "standard"
 SCALE = {"draft": 0.5, "standard": 1.0, "max": 1.0}[PRESET]
 
@@ -31,6 +31,13 @@ INFO = {  # title, format line, price (from each STORE.md)
     "gloam-H1": ("Survive the Night", "gamebook, 5 endings", "$3.99"),
 }
 BUNDLE_PRICE = "$7.99"
+
+
+CJK = "/usr/share/fonts/opentype/noto/NotoSansCJK-{}.ttc"
+
+
+def jfont(weight, size):
+    return ImageFont.truetype(CJK.format(weight), size, index=0)  # index 0 = JP
 
 
 def font(name, size):
@@ -241,6 +248,12 @@ def start_page2():
     d.text((150, y), "How many THUMPs did you count tonight?", font=font("Poppins-Bold.ttf", 40), fill=CREAM)
     y += 80
     d.rectangle([150, y, 700, y + 100], outline=CREAM, width=4)
+    # 1.2.0: Japanese readers - every book has a Japanese guide (BOOTH zip: in each folder; itch: extra file)
+    jx0, jx1 = 770, W - 150
+    d.rounded_rectangle([jx0, y, jx1, y + 100], radius=14, fill=NAVY, outline=BRASS, width=3)
+    for txt, fnt, cy in (("日本語ガイドつき", jfont("Bold", 36), y + 32), ("4冊とも 日本語訳PDF あり", jfont("Regular", 28), y + 72)):
+        assert d.textlength(txt, font=fnt) <= jx1 - jx0 - 30, txt
+        d.text(((jx0 + jx1) / 2, cy), txt, font=fnt, fill=CREAM, anchor="mm")
     y += 170
     d.line([(130, y), (W - 130, y)], fill=BRASS, width=3)
     y += 40
@@ -259,7 +272,15 @@ Inside:
   4_The_Last_Train_Field_Guide/ - lore book (PDF + EPUB)
 PDF: any device. EPUB: Apple Books, Google Play Books, Kobo, Calibre (fixed layout for the webtoon and the guide).
 Updates: when we remaster the books (better stills), download this file again from the store page.
+Japanese guides (new in 1.2.0): each folder also has <name>_Japanese_guide.pdf.
 Play the free game: https://ranta46.github.io/TheHush/?s=book-gloam-bundle1
+
+日本語ガイド（1.2.0 から）：各フォルダに「<名前>_Japanese_guide.pdf」が入っています。
+  1_Night_One                  - 全40コマのナレーションとセリフの日本語訳（6ページ）
+  2_Hold_the_Bar               - 「乗る前に」と全9章の日本語版・全文の訳（16ページ）
+  3_Survive_the_Night          - 全42パート＋5エンディングの日本語プレイシート。日本語だけでも遊べます（11ページ）
+  4_The_Last_Train_Field_Guide - 全22ページの文章の日本語訳（8ページ）
+おすすめ：英語の本と日本語ガイドを並べて、見くらべながら読んでください。
 """
 ZIPDIRS = {"gloam-C1": "1_Night_One", "gloam-D1": "2_Hold_the_Bar", "gloam-H1": "3_Survive_the_Night",
            "gloam-F1": "4_The_Last_Train_Field_Guide"}
@@ -290,6 +311,10 @@ def main():
                     if not os.path.exists(src):
                         raise SystemExit("missing " + src)
                     z.write(src, "%s/%s.%s" % (folder, folder, ext))
+                ja = os.path.join(BOOKS, bid, "dist", "%s_ja_guide.pdf" % bid)
+                if not os.path.exists(ja):
+                    raise SystemExit("missing " + ja)
+                z.write(ja, "%s/%s_Japanese_guide.pdf" % (folder, folder))
         print("zip", zp, os.path.getsize(zp) // 1024, "KB")
     print("ok preset", PRESET)
 

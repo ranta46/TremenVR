@@ -4,8 +4,8 @@ Contents: gloam-D1 Hold the Bar + gloam-F1 The Last Train Field Guide + gloam-H1
 Stage-2 single prices (BOOTH / Gumroad / KDP): $3.99 + $4.99 + $3.99 = $12.97. On itch, H1 is free + suggested $3.99 (pilot) and C1 is free,
 so the itch bundle holds only the 2 paid books (see below) - never claim a saving that is not real.
 Files: dist/cover_1600x2560.png (box art), dist/itch_630x500.png, dist/social_1200x630.png (link card),
-dist/start_here.pdf (2-page bonus: Rook's letter + reading order, ride log), dist/gloamrun_last_train_collection_v1.1.6.zip
-(BOOTH/Gumroad: 4 books PDF+EPUB + start_here + README, 19.2 MB), dist/samples/ (3 images). Rebuild: see product.json.
+dist/start_here.pdf (2-page bonus: Rook's letter + reading order, ride log), dist/gloamrun_last_train_collection_v1.2.0.zip
+(BOOTH/Gumroad: 4 books PDF+EPUB + each book's Japanese guide PDF + start_here + README EN/JA, 48.2 MB), dist/samples/ (3 images). Rebuild: see product.json.
 
 ## Title / subtitle
 - Title: Gloamrun: The Last Train Collection
@@ -25,6 +25,7 @@ This collection has three books:
 Start with the free webtoon, Gloamrun: Night One. Then ride the rest in any order. (Rook's order is on the "Start Here" page.)
 
 Simple English. PDF + EPUB. Stills from the Gloamrun films (Lanternfold Studio).
+Bonus for Japanese readers (BOOTH/Gumroad zip): every book comes with a Japanese guide PDF - the novella fully translated, the gamebook playable in Japanese.
 "No time to lose. Hold the bar." - Rook
 
 Play the free game: https://ranta46.github.io/TheHush/?s=book-gloam-bundle1
@@ -45,7 +46,7 @@ bundle, horror, creepy-cute, monster, train, gamebook, novella, lore, gloamrun, 
   Paste the Description above, but change "This collection has three books" to "This bundle has the 2 paid books; Survive the Night is pay what you want: <its itch link>". Cover = dist/itch_630x500.png. Send the sale-page URL to Claude (launch_kit/LINKS.md).
   (itch docs: "If you just want to host a bundle you can set the rate to 0% and provide a bundle price." itch.io/docs/creators/sales)
   start_here.pdf: add it as an extra file on each of the 3 book pages (small, free bonus) so bundle buyers get it too.
-- BOOTH / Gumroad (stage 2): one product, file = dist/gloamrun_last_train_collection_v1.1.6.zip, BOOTH 1,200 JPY
+- BOOTH / Gumroad (stage 2): one product, file = dist/gloamrun_last_train_collection_v1.2.0.zip, BOOTH 1,200 JPY
   (singles 600 + 600 + 500 = 1,700 JPY), Gumroad $7.99.
 - Links: ?s=book-gloam-bundle1 (game link above, start_here page 2).
 
@@ -67,13 +68,13 @@ bundle, horror, creepy-cute, monster, train, gamebook, novella, lore, gloamrun, 
 ・『サバイブ・ザ・ナイト』― ゲームブック。今度はあなたが乗る番（42の場面、5つのエンディング）
 
 まずは無料のウェブトゥーン『ゴーラムラン：ナイト・ワン』から。あとは好きな順番で（ルークのおすすめ順は「Start Here」ページに）。
-やさしい英語。PDF＋EPUB。短編アニメ『Gloamrun』（Lanternfold Studio）の場面を使用。
+やさしい英語。4冊とも日本語ガイドつき。PDF＋EPUB。短編アニメ『Gloamrun』（Lanternfold Studio）の場面を使用。
 「急げ。手すりにつかまって。」― ルーク
 
 ### 価格
 BOOTH 1,200円（4冊＋特典の zip、単品合計 1,700円）／ itch.io は有料の2冊（ホールド・ザ・バー＋フィールドガイド、計 $8.98）を「Sales & bundles」でセット価格 $6.99（サバイブ・ザ・ナイトは itch では無料＋おすすめ価格なのでセット外、説明文でリンク）
 
-【言語】4冊とも本文は英語です（やさしい英語）。日本語訳はついていません。
+【言語】4冊とも本文は英語です（やさしい英語）。zip には4冊すべての「日本語ガイド」PDF（A4）が入っています：ナイト・ワン＝全40コマの訳（6ページ）、ホールド・ザ・バー＝全9章の全文訳（16ページ）、サバイブ・ザ・ナイト＝日本語だけでも遊べるプレイシート（11ページ）、フィールドガイド＝全22ページの訳（8ページ）。英語の本と見くらべながら読めます。
 
 ### タグ
 セット, ホラー, ちょっとこわい, 怪物, 電車, ゲームブック, 小説, 設定資料集, 英語の本, ゴーラムラン
