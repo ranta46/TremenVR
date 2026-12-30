@@ -67,7 +67,8 @@ W={
         +["night-26-start","night-26-done","fail-wind","fail-wind-heard","fail-wind-seen","s2-n12-done","deep-n26","share-n26","clue-pim","pv-pim","mk-wind"]
         +["st-open","st-named","st-win","st-fail","src-cr","press-open","press-copy"]
         +["n1-ask","demo-hand"]
-        +["night-27-start","night-27-done","fail-march","fail-march-heard","fail-march-seen","s2-n13-done","deep-n27","share-n27","clue-tock","pv-tock","mk-march"],
+        +["night-27-start","night-27-done","fail-march","fail-march-heard","fail-march-seen","s2-n13-done","deep-n27","share-n27","clue-tock","pv-tock","mk-march"]
+        +["night-28-start","night-28-done","fail-fire","fail-fire-seen","s2-n14-done","deep-n28","share-n28","clue-pom","pv-pom","mk-fire"],
  # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
  "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open","clip-tap","clip-made","clip-share","clip-save","clip-fail","clip-nosupport","src-clip"]
         +["puzzle-"+i+"-"+x for i in R(1,10) for x in ("start","done")]
