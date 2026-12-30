@@ -1,5 +1,21 @@
 # VR play summary (daily, newest first)
 
+## 2026-12-30（前日 vr_2026-12-29.json との差分）
+| 作品 | 開始 | finish | 完走率 | 一番抜けた所 |
+|---|---|---|---|---|
+| w01 | 0 | 0 | – | – |
+| w02 | 0 | 0 | – | – |
+| w03 | 0 | 0 | – | – |
+| w04 | 0 | 0 | – | –（open-bs 5 のまま） |
+| w05 | 0 | 0 | – | –（open-profile 3・開始 1 のまま） |
+| w06 | 0 | 0 | – | –（open-yt 3・open-bs 5 のまま） |
+| ride | 0 | 0 | – | –（page/open 33・乗車 12 のまま） |
+| gl | 0 | – | – | –（open 28・first-tap 3 のまま） |
+| pp（対象外・記録のみ） | new +1・story-start +1 → run-story +1 | – | – | 走った後に操作せず抜けた（left-notap +1・left-notap-v3 +1、tap1 +0）。paint-btn +1（初）・seen-new +1・ua-bot +1（bot の可能性）・cold-start +1・guide-plink +1・instant +1・day +1 |
+| rl | 0 | – | – | –（open 6・first-tap 1 のまま） |
+
+メモ: 新しく遊んだのは pp だけ（新規 1・ストーリーで走ったがタップせず去った。ua-bot も +1 なので bot の可能性あり。新しい計測 paint-btn が初記録）。VR作品 w01〜w06・ride・gl・rl は前日と同じ。収集は約45分で完了、Blender 経由で中身を読んで写した。VR作品は新しい開始 0 のため改良なし。ride / gl / pp / rl のファイルは変更していない。
+
 ## 2026-12-29（前日 vr_2026-12-28.json との差分）
 | 作品 | 開始 | finish | 完走率 | 一番抜けた所 |
 |---|---|---|---|---|
@@ -725,10 +741,10 @@
 
 メモ: 最初の収集は abacus のレート制限（30回/10秒）で 429 を受け全キーが 0 になっていたため、間隔 0.4 秒＋429 リトライで取り直した（tools/vr_collect.py も同様に修正）。
 
-## 改善メモ（累計で見た一番の抜け所・2026-12-29 時点）
+## 改善メモ（累計で見た一番の抜け所・2026-12-30 時点）
 - ride: ページ 33 → 乗車 12（pc 8・phone 4／ページを開いて乗らなかった 64%）／乗車 12 → 02 が 7 → 03 が 7 → 04 が 6 → 11 が 6（完走 50%）。一番抜けているのは乗る前の画面（21人）、乗車後は 01→02（5人）。quit 記録は 03-fast-run で閉じた 1・04-needle で exit 1。12-17 にボタンを大きくした（変更後の新しい乗車 2）。判定は変更後の新しい乗車が10たまってから。
 - gl: open 28 → night-1-start 11 → deep-n1 6／night-4-start 3・deep-n4 4（自動進行 auto-start 3）／first-tap 3（fail-count 1・fail-hide 1・ret-d1 1）。一番抜けているのは開いてから最初のタップまで（first-tap 3/28＝25人がタップせず）：notap-5s 10・left-notap-3 2・left-notap-10 5・left-notap-30 2・left-notap-long 2。新タイトル画面 title-v2 は 9（全員が最初のタップ前に抜けた）。流入は src-yt 12・src-th 2。
 - rl: open 6 → first-tap 1。一番抜けているのは最初のタップ前（5人、left-notap 3・left-notap-s10 2・left-notap-s30 1・left-notap-auto 1）。title-v2 4・title-auto 2・title-nudge 1（いずれもタップせず）。land-f 2・land-f-cupcake 2。流入は src-th 5・src-ig 3。
-- pp: new 15・run-normal 8・story-start 10 → run-story 8（ストーリー開始後に走る前で 2人抜け）・tap1 1。一番抜けているのは走った後に一度もタップせず去る所（left-notap 4・left-notap-v3 1・notap-7s 3）。ret-d1 1・ret-w1 1・seen-new 2・auto-demo 1・ua-bot 1。流入 src-sv 6・src-th 2・src-ig 1・src-itch 1・src-bs 1。
+- pp: new 16・run-normal 8・story-start 11 → run-story 9（ストーリー開始後に走る前で 2人抜け）・tap1 1。一番抜けているのは走った後に一度もタップせず去る所（left-notap 5・left-notap-v3 2・notap-7s 3）。paint-btn 1・ret-d1 1・ret-w1 1・seen-new 3・auto-demo 1・ua-bot 2。流入 src-sv 6・src-th 2・src-ig 1・src-itch 1・src-bs 1。
 - w05: open-profile 3・open-direct 1 → 開始 1 → finish 0（完走 0%）。一番抜けているのは最初の画面（開いて始めなかった 3人）、開始後は最初の段階 edge（1人）。開始 10 未満なので変更なし。
 - w04: open-bs 5・開始 0（Bluesky から開かれたが始めていない＝最初の画面）。w06: open-yt 3・open-bs 5・開始 0（最初の画面）。w01〜w03: データなし。いずれも開始 10 未満なので変更なし。
