@@ -1679,5 +1679,31 @@
    "publish_jst": "2026-12-29 18:43 (YouTube 19:13)",
    "big_change": "A/B vote teaser dropped -> stand-alone episode with a LOOP ending that is also the next teaser (a 2nd snowball with a red thermos cap THUDs in like frame 0, '?'); story 15.5 s (13 s ep61 raised IG skip to 49.5%)"
   }
+ },
+ {
+  "ep_no": 63,
+  "title": "The Thermos Up High",
+  "date": "2026-12-30",
+  "slot": "pm",
+  "partner": "Thermos (game chapter-13 friend, pays off ep62's red-cap teaser): rounded body, silver band + neck, red cap that is also a cup, face on the body; gray-blue and frosty; HANGING BY ITS STRAP from a frozen antenna arm next to Ranta at frame 0, swinging",
+  "gift": "THE SHARE: a spark jumps up to the ice lump on the strap; ice melts, thermos turns warm red, drops TONK onto its feet",
+  "return": "Steam heart in the sky -> heart lights fall; one heart floats into Ranta's flame (1.35); both hop. Loop/teaser: a sleepy blue wool hat drops on a string from the same arm and dangles, '?'",
+  "egg": "folded-paper lantern on the roof at x=1760 (visible in the wide heart shot)",
+  "next_teaser": "Ep64 can be Wool Hat (game friend) - but frame 0 must not be hanging again; e.g. the hat frozen flat to the roof / stuck over a chimney",
+  "features": {
+   "hook_at_0s": "thermos HANGS by its frozen strap from an antenna arm right next to Ranta, swinging into the pole (CLONK), face visible + on-screen text 'It cannot get down!'",
+   "hook_title": "Why is this thermos hanging up there?",
+   "partner_category": "cozy object (game friend Thermos, ch13; pays off ep62's loop teaser)",
+   "peak": "the thermos puffs a long steam ribbon that draws a big heart in the sky; it glows gold and pops into falling heart lights",
+   "joke": "cocoa steam fogs up Ranta's glass completely; blind wobble, BONK into the thermos; fog clears from the top -> deadpan blink",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "story_sec": 15.5,
+   "publish_jst": "2026-12-30 18:43 (YouTube 19:13)",
+   "big_change": "CLOSE-UP FRAMING on 9:16: camera zoom 1.3-1.8 (was 1.05-1.35), faces fill the phone; wide only for the steam heart"
+  }
  }
 ]
