@@ -2,8 +2,9 @@
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/plink-G1_A4.pdf + dist/plink-G1_Letter.pdf (24 pages each: colour cover + 23 printable pages, 300 dpi),
 dist/cover_1600x2560.png (BOOTH/KDP-style cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages).
-No EPUB on purpose: format G is for printing (FORMATS.md). Upload BOTH PDFs on the same itch page (buyers pick their paper size).
-Rebuild: `python3 books/plink-G1/art/make_art.py && python3 books/tools/build_book.py build books/plink-G1` (see product.json).
+dist/plink-G1_ja_guide.pdf (bonus: Japanese play guide, A4, 6 pages: what to do on every page + Plink's lines in Japanese + parents' note + 16-word list; 1.2.0).
+No EPUB on purpose: format G is for printing (FORMATS.md). Upload BOTH PDFs on the same itch page (buyers pick their paper size), plus dist/plink-G1_ja_guide.pdf (name it "Japanese play guide / 日本語あそびかたガイド").
+Rebuild: `python3 books/plink-G1/art/make_art.py && python3 books/tools/build_book.py build books/plink-G1 && python3 books/tools/ja_activity_guide.py books/plink-G1` (see product.json).
 
 ## Title / subtitle
 - Title: Plink's Colour Parade
@@ -63,7 +64,7 @@ colouring-book, coloring-book, printable, activity-book, kids, family, mazes, pu
 
 どの色にも、出番がある。Pop it!
 
-【言語】ページの文字は英語です。ぬりえ・めいろ・点つなぎなどは、文字が読めなくても遊べます。
+【言語】ページの文字は英語です。ぬりえ・めいろ・点つなぎなどは、文字が読めなくても遊べます。日本語の「あそびかたガイド」（PDF・A4・6ページ：全ページのあそびかた、プリンクのセリフの日本語、色とことばさがしの えいご ことば16こ）つき。
 
 ### タグ
 ぬりえ, 塗り絵, 印刷できる, プリント教材, 知育, めいろ, パズル, 子ども, かわいい, プリンク

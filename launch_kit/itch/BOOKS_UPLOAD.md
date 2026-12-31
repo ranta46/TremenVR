@@ -33,7 +33,7 @@ Then copy the page URL and put it in launch_kit/LINKS.md (or just tell Claude) -
 | 1 | ranta-A1 | Ranta | picture book | Ranta and the Cold Little Mug | Book | free, suggested $2.99 | 3 files (8.6) |
 | 2 | ranta-B1 | Ranta | 4-panel comics | Ranta: Tiny Light Comics | Comic | free, suggested $2.99 | 3 files (14.7) |
 | 3 | ranta-E1 | Ranta | short stories | Little Lights | Book | min $2.99 | 3 files (13.5) |
-| 4 | plink-G1 | Plink | printable activity book | Plink's Colour Parade | Book | free, suggested $2.99 | 2 files (15.2) |
+| 4 | plink-G1 | Plink | printable activity book | Plink's Colour Parade | Book | free, suggested $2.99 | 3 files (18.5) |
 | 5 | plink-A1 | Plink | picture book | Plink and the Quiet Drum | Book | min $2.99 | 3 files (7.6) |
 | 6 | plink-B1 | Plink | 4-panel comics | Plink! Pop Comics | Comic | min $2.99 | 3 files (14.3) |
 | 7 | gloam-C1 | Gloamrun | webtoon | Gloamrun: Night One | Comic | free, suggested $1.99 | 6 files (13.4) |
@@ -73,7 +73,7 @@ Price mix (PRICING.md stage 1): every IP has both a "free + suggested" and a "mi
 - Title: Plink's Colour Parade
 - Short: Hue Town went grey! Colour it back with Plink. 23 printable pages: colouring, mazes, puzzles.
 - Classification: Book | Pricing: "$0 or donate" - suggested $2.99
-- Upload: dist/plink-G1_A4.pdf, dist/plink-G1_Letter.pdf
+- Upload: dist/plink-G1_A4.pdf, dist/plink-G1_Letter.pdf, dist/plink-G1_ja_guide.pdf
 - Cover: dist/itch_630x500.png | Screenshots: dist/samples/sample1_colour_plink.jpg, dist/samples/sample2_spot_differences.jpg, dist/samples/sample3_someone_is_alone.jpg
 - Tags: colouring-book, coloring-book, printable, activity-book, kids, family, mazes, puzzles, cute, plink
 - Description: books/plink-G1/STORE.md "Description" section (ends with the game link https://ranta46.github.io/paintparade/?s=book-plink-G1)
