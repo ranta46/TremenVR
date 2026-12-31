@@ -2,6 +2,10 @@
 
 ## 2026-12-31 - first run with real data (YouTube Studio + public pages + frame sheets)
 
+### UPDATE 2026-12-31 16:50 - likely cause of the Hush drop FOUND
+The PC Blender GPU broke mid-render on 12-25 15:44 (film 54, frames 228-544 empty) and has stayed broken (every PC run since logs "GPU still broken, waiting for Blender reopen"). No new film since film 53 (posted 12-25). From 12-26 the posting task could only re-cut footage from films already posted -> YouTube saw near-duplicate uploads -> 0 impressions. Timeline matches exactly (good until 12-25, collapse from 12-26).
+Fix: owner restarts Blender (pending). Rule added to RUNBOOK: never post a re-cut of already-posted footage to YouTube Shorts.
+
 ### Biggest finding: YouTube Shorts distribution collapsed on all three channels
 YouTube is not even testing most new Shorts (0 impressions, not "swiped away").
 - Rook/Hush (Studio, read 2026-12-31): Dec 14-25 Shorts got 180-1,130 views each (typical ~670).
