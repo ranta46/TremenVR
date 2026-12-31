@@ -22,6 +22,8 @@ def _mcp_go():
         return 5.0  # retry
     return None
 bpy.app.timers.register(_mcp_go, first_interval=4.0)
+import subprocess
+subprocess.run(["schtasks","/Delete","/F","/TN","TremenBlenderRelaunch"],capture_output=True)
 '''
 
 def restart(open_blend=None):
@@ -32,14 +34,25 @@ def restart(open_blend=None):
     open(sp, "w", encoding="utf-8").write(STARTUP)
     exe = bpy.app.binary_path
     pid = os.getpid()
-    args = ["'%s'" % open_blend] if open_blend else []
-    args += ["'--python'", "'%s'" % sp]
-    ps = ("Wait-Process -Id %d -ErrorAction SilentlyContinue; Start-Sleep -Seconds 2; "
-          "Start-Process -FilePath '%s' -ArgumentList %s") % (pid, exe, ",".join(args))
-    flags = 0x00000008 | 0x00000200  # DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP
-    subprocess.Popen(["powershell", "-NoProfile", "-WindowStyle", "Hidden", "-Command", ps],
-                     creationflags=flags, close_fds=True)
+    cmdline = '"%s" %s--python "%s"' % (exe, ('"%s" ' % open_blend) if open_blend else "", sp)
+    bat = os.path.join(d, "blender_relaunch.bat")
+    open(bat, "w", encoding="utf-8").write('@echo off\r\ntimeout /t 6 /nobreak >nul\r\nstart "" %s\r\n' % cmdline)
+    out = []
+    # 1) Task Scheduler: runs outside Blender's process tree/job, survives Blender exiting.
+    import datetime
+    t = (datetime.datetime.now() + datetime.timedelta(minutes=2)).strftime("%H:%M")
+    r = subprocess.run(["schtasks", "/Create", "/F", "/TN", "TremenBlenderRelaunch", "/SC", "ONCE", "/ST", t,
+                        "/TR", 'cmd /c "%s"' % bat], capture_output=True, text=True)
+    out.append("schtasks rc=%s %s" % (r.returncode, (r.stdout or r.stderr).strip()[:120]))
+    # 2) Backup: detached process that breaks away from any job object.
+    try:
+        flags = 0x00000008 | 0x00000200 | 0x01000000  # DETACHED | NEW_GROUP | BREAKAWAY_FROM_JOB
+        subprocess.Popen(["cmd", "/c", bat], creationflags=flags, close_fds=True)
+        out.append("popen ok")
+    except Exception as e:
+        out.append("popen fail %s" % e)
+    # avoid double launch: the bat started by Popen runs first; schtasks one is removed by the startup script
     def _quit():
         os._exit(0)
     bpy.app.timers.register(_quit, first_interval=1.5)
-    return "restarting Blender (pid %d); MCP auto-start script: %s" % (pid, sp)
+    return "restarting Blender (pid %d): %s" % (pid, "; ".join(out))
