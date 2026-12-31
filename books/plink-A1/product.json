@@ -1,9 +1,9 @@
 {
  "id": "plink-A1",
  "kind": "picture book (format A)",
- "version": "1.2.0",
+ "version": "1.2.1",
  "preset": "standard",
- "date": "2026-12-26",
+ "date": "2026-12-31",
  "source": [
   "../tools/plink_covers.py (series cover + itch image)",
   "script.md",

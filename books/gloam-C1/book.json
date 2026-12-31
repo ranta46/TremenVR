@@ -5,7 +5,7 @@
  "subtitle": "A webtoon in 3 episodes. Don't blink.",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.2.0",
+ "version": "1.2.1",
  "description": "In Gloamrun the nights last for years. The Hush, a giant with a white face, only moves when the lamp blinks. Rook, the brass conductor of the last train, has to get you home.",
  "cover": {
   "image": "art/cover_series.jpg",
@@ -21,7 +21,7 @@
    "panels": [
     {
      "image": "art/p/e1_01.jpg",
-     "alt": "The last train, its windows lit, rolls out under a stone gate in the snow.",
+     "alt": "The last train rolls out under a stone gate in the snow. Its windows are lit.",
      "caption": "Gloamrun is a land of very long nights. One last train still runs, from light to light. You are on it."
     },
     {
@@ -249,7 +249,7 @@
  "back": {
   "title": "Thank you for riding!",
   "paras": [
-   "Rook and the Hush star in Gloamrun, a free game and a film series by Lanternfold Studio."
+   "Rook and the Hush star in Gloamrun. It is a free game and a film series by Lanternfold Studio."
   ],
   "links": [
    "Play: ranta46.github.io/TheHush/?s=book-gloam-C1"

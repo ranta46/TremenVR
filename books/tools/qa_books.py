@@ -117,7 +117,7 @@ def qa(bid, use_ec=True):
             add('FAIL' if (r.returncode or errs) else 'ok', 'epub', f'{f} epubcheck ' + ('VALID' if not (r.returncode or errs) else '; '.join(errs[:3])))
     if not text:   # activity / bundle: fall back to book.json text
         bj = os.path.join(root, 'book.json')
-        if os.path.exists(bj): text = ' '.join(re.findall(r'"(?:text|alt|caption|say|speech|title)": "([^"]*)"', open(bj, encoding='utf-8').read()))
+        if os.path.exists(bj): text = '\n'.join(re.findall(r'"(?:text|alt|caption|say|speech|title)": "([^"]*)"', open(bj, encoding='utf-8').read()))
     # store
     for key in ('Title', 'Subtitle'):
         if not re.search(rf'^- {key}: .+$', store, re.M): add('FAIL', 'store', f'no "- {key}:" line')
