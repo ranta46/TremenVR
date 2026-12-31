@@ -72,7 +72,7 @@ W={
         +["night-29-start","night-29-done","fail-knock","fail-knock-open","s2-n15-done","deep-n29","share-n29","clue-bea","pv-bea","mk-knock","c-knock"]
         +["c-open","c-start","c-done","c-bad","c-to-n1","src-typed"]+["c-"+b for b in ("count","hide","lights","hush","signal","find","hum","call","return","lure","shuffle","dawn","door","hang","ticket","snow","bells","beam","sway","follow","lamp","small","wish","wind","march","fire")],
  # Ranta's Lantern House (ranta46.github.io/paintparade/ranta/), counter since 2026-12-23 (open = first visit per device, day = daily active)
- "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open","clip-tap","clip-made","clip-share","clip-save","clip-fail","clip-nosupport","src-clip"]
+ "rl": ["open","day","first-tap","core-done","chapter-1-done","ch1-done","ret-d1","ret-w1","ret-m1","hint-want","ad-want-hint","extra-want","shop-open","clip-tap","clip-made","clip-share","clip-save","clip-fail","clip-nosupport","src-clip","friend-tap","friend-tap-5","friend-tap-15"]
         +["puzzle-"+i+"-"+x for i in R(1,10) for x in ("start","done")]
         +[p+"-"+o for p in ("offer-view","offer-tap","buy-intent") for o in ("starter","pass","support")]+["price-"+t+"-tap" for t in ("1","3","5")]
         +["src-"+s for s in ("yt","tt","ig","th","bs","fb","pin","x","share")]
