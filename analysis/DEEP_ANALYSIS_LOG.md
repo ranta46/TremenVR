@@ -18,7 +18,7 @@ Method note: the built-in browser pane was HIDDEN, so games/videos in it run thr
 5. Books/stickers: none live yet (owner upload pending per launch_kit) - nothing to look at as a buyer; no dashboards.
 
 ### Shipped to live works
-- Ranta's Lantern House (paintparade/ranta): Play button from 1.5 s on the title; early tap starts the story at once; demo/tap-Ranta paths unchanged; new events title-play-early-view/-tap (added to tools/vr_collect.py). Tested headless (4 paths), saves untouched.
+- Ranta's Lantern House (paintparade/ranta): Play button from 1.5 s on the title; early tap starts the story at once; demo/tap-Ranta paths unchanged; new events title-play-early-view/-tap (added to tools/vr_collect.py). Tested headless (4 paths), saves untouched. Deployed page checked in the built-in browser: new code live, 0 console errors (pane hidden -> rAF ran at ~1/10 speed, sceneT 0.59 after 7 s, so the timed button was judged from the headless run of the same file).
 
 ### Rules added (future production)
 - TremenVR ranta/RUNBOOK.md: R1 no RANTA/episode cards (story to the end, keep the 1.0 s ident), R2 frame 0 in motion + sound hit <= 0.3 s, first 3 s differ per episode; note on IG bimodality (gag-on-Ranta disproved by ep60).
