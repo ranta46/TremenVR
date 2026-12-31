@@ -4,6 +4,8 @@ DO NOT change character geometry, colors or proportions here: they are the canon
 
 Episode module contract (see episodes/ep01.py):
   EP_NO:int, EP_TITLE:str, DUR:float (story + TITLE_LEN=3.5s end card), CAPTION:str|None
+  END_CARD = False (RUNBOOK R1, 2026-12-31): DUR = story only, no static card / fade; END_TEXT = ("line", ...) shows
+  small over the last 2 s of moving footage.
   All on-screen text (EP_TITLE, CAPTION, anything drawn) must be SIMPLE ENGLISH — enforced by check_english().
   stars()                        -> list of star dicts (use base_stars() + extras)
   ranta_state(t)                 -> dict for draw_ranta
@@ -355,8 +357,10 @@ class Renderer:
         self.bg = build_background(getattr(ep, "BG_SEED", 3)); draw_egg(self.bg, ep)
         self.vig = build_vignette(self.ow, self.oh)
         self.stars = ep.stars()
-        self.story_end = ep.DUR - TITLE_LEN
+        self.card = getattr(ep, "END_CARD", True)      # R1 2026-12-31: END_CARD = False -> no static end card
+        self.story_end = ep.DUR - (TITLE_LEN if self.card else 0.0)
         self.f_cap = font(FONT_MED, 56 if orient == "v" else 34)
+        self.f_end = font(FONT_MED, 50 if orient == "v" else 30)
 
     def frame(self, t):
         ep = self.ep; ow, oh = self.ow, self.oh
@@ -388,6 +392,13 @@ class Renderer:
         if cap:
             ca = ease(seg(t, 0.2, 0.6)) * (1 - ease(seg(t, 2.4, 3.0)))
             text_center(out, int(oh * (0.70 if self.orient == "v" else 0.83)), cap, self.f_cap, (245, 240, 255), ca, spacing=4)
+        end_txt = getattr(ep, "END_TEXT", None)    # R1: small text over the last 2 s of MOVING footage (no card)
+        if end_txt and not self.card:
+            ea = ease(seg(t, ep.DUR - 2.0, ep.DUR - 1.6))
+            for i, line in enumerate(end_txt):
+                text_center(out, int(oh * (0.80 if self.orient == "v" else 0.84)) + i * (70 if self.orient == "v" else 40),
+                            line, self.f_end, (255, 226, 160) if i == 0 else (240, 236, 255), ea, spacing=3)
+        if not self.card: return out.convert("RGB")
         fa = ease(seg(t, self.story_end - 0.5, self.story_end))   # no fade-in: frame 0 must already show the story
         if fa > 0.005: out.alpha_composite(Image.new("RGBA", (ow, oh), (0, 0, 0, int(255 * clamp(fa)))))
         return out.convert("RGB")

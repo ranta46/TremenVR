@@ -22,7 +22,8 @@ def canon_check(ep):
     errs = []
     for k in ("EP_NO", "EP_TITLE", "SYNOPSIS", "DUR"):
         if not hasattr(ep, k): errs.append(f"missing {k}")
-    story = ep.DUR - E.TITLE_LEN
+    card = E.TITLE_LEN if getattr(ep, "END_CARD", True) else 0.0   # R1 2026-12-31: no-card episodes
+    story = ep.DUR - card
     if not (12 <= story <= 35): errs.append(f"story length is {story:.1f}s; must be 12-35s (plus {E.TITLE_LEN}s end card). Length test since 2026-12-28 (owner 12-22: length may change by data).")
     # Hook rule (2026-09-29): Ranta is on screen from the first frame. No empty establishing shot.
     for i in range(0, 13):
@@ -40,7 +41,7 @@ def canon_check(ep):
             except ValueError as e: errs.append(f"{k}: {e}")
     if len(str(getattr(ep, "EP_TITLE", ""))) > 32: errs.append("EP_TITLE too long (max 32 chars, keep it short and simple)")
     blinks = 0; last_blink = 0
-    for i in range(int((ep.DUR - E.TITLE_LEN) * 12)):
+    for i in range(int(story * 12)):
         t = i / 12; st = ep.ranta_state(t)
         if st.get("sc") != 1.25 and not st.get("allow_scale"): errs.append(f"t={t:.1f}: sc must stay 1.25"); break
         if st.get("mouth") not in E.MOUTHS: errs.append(f"t={t:.1f}: mouth '{st.get('mouth')}' not canon {E.MOUTHS}"); break
@@ -49,7 +50,11 @@ def canon_check(ep):
         extra = set(st) - set(E.RANTA_DEFAULT) - {"allow_scale"}
         if extra: errs.append(f"unknown ranta keys {extra} (no new body parts)"); break
         if st.get("blink", 0) > 0.5 and t - last_blink > 0.5: blinks += 1; last_blink = t
-    if blinks < (ep.DUR - E.TITLE_LEN) / 6: errs.append(f"too few blinks ({blinks}); canon is every 3-4s")
+    for k in ("END_TEXT",):
+        for v in (getattr(ep, k, None) or ()):
+            try: E.check_english(v)
+            except ValueError as e: errs.append(f"{k}: {e}")
+    if blinks < story / 6: errs.append(f"too few blinks ({blinks}); canon is every 3-4s")
     if errs: raise SystemExit("CANON CHECK FAILED:\n  " + "\n  ".join(errs))
     print("canon check: OK")
 
@@ -77,7 +82,7 @@ def main():
                         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", dst], check=True)
         import lanternfold; lanternfold.safe_brand(dst)   # LANTERNFOLD STUDIO watermark + 1 s ident (2026-12-07)
     poster = os.path.join(out, f"{tag}_poster.jpg")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(getattr(ep, "POSTER_T", ep.DUR - E.TITLE_LEN - 2)), "-i", h, "-frames:v", "1", "-q:v", "3", poster], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(getattr(ep, "POSTER_T", ep.DUR - (E.TITLE_LEN if getattr(ep, "END_CARD", True) else 0) - 2)), "-i", h, "-frames:v", "1", "-q:v", "3", poster], check=True)
     meta = dict(ep_no=ep.EP_NO, title=ep.EP_TITLE, synopsis=ep.SYNOPSIS, duration=ep.DUR + 1.0,
                 files=dict(h=os.path.basename(h), v=os.path.basename(v), poster=os.path.basename(poster)),
                 size_mb=dict(h=round(os.path.getsize(h) / 1e6, 1), v=round(os.path.getsize(v) / 1e6, 1)))

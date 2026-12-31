@@ -1272,5 +1272,43 @@
    "publish_jst": "2026-12-30 18:43 (YouTube 19:13)",
    "big_change": "CLOSE-UP FRAMING on 9:16: camera zoom 1.3-1.8 (was 1.05-1.35), faces fill the phone; wide only for the steam heart"
   }
+ },
+ {
+  "ep_no": 64,
+  "title": "A Hat Fell on Ranta",
+  "synopsis": "A frozen wool hat falls right on Ranta and covers his light. Ranta shares a spark, and the hat gets soft and warm. Then it shakes off the water... all over Ranta!",
+  "duration": 16.5,
+  "video": "ranta_ep64_16x9.mp4",
+  "poster": "ranta_ep64_poster.jpg",
+  "date": "2026-12-31",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "facebook": "scheduled (page token failed ep57-63)",
+   "threads": "scheduled",
+   "pinterest": "scheduled",
+   "youtube": "scheduled 19:13 (full short)",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/82a429a5f178bbeed2e68d04fb48ccfddc8edc7d/ranta/ranta_ep64_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/82a429a5f178bbeed2e68d04fb48ccfddc8edc7d/ranta/ranta_ep64_moment.mp4",
+  "features": {
+   "hook_at_0s": "frozen wool hat already dropping ONTO Ranta's head (PLOMP at 0.05 s, -9.6 dB peak in 0.3 s, no fade-in), smothering his light; no on-screen text",
+   "hook_title": "A frozen hat just fell on his flame",
+   "partner_category": "cozy winter clothing (game friend Wool Hat; pays off ep63's teaser)",
+   "peak": "New Year's Eve: the hat's pom-pom shoots a glowing ball up - BOOM gold firework, then pink and blue; one spark floats into Ranta's flame",
+   "joke": "warm hat shakes off melt water like a wet puppy - all drops hit Ranta; drips on his glass, tiny flame goes fsss with a smoke puff, deadpan blink",
+   "refs": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "story_sec": 15.5,
+   "publish_jst": "2026-12-31 18:43 (YouTube 19:13)",
+   "big_change": "RUNBOOK R1: NO STATIC END CARD - story runs to the last frame (16.5 s total incl. 1 s ident, was 20 s with 3.5 s card); 'Who is next?' small over the last 2 s of moving footage; R2 frame-0 hit + global audio fade-in removed (ranta_sound.write 1.0 s -> 0.01 s)"
+  }
  }
 ]

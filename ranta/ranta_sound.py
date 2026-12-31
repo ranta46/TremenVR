@@ -113,7 +113,8 @@ class Score:
         L2 = L + 0.3 * reverb(R) + reverb(L) * 0.3
         R2 = R + 0.3 * reverb(L) + reverb(R) * 0.3
         t = np.arange(self.N) / SR
-        fade = np.minimum(1, t / 1.0) * np.clip((self.dur - t) / 1.2, 0, 1)
+        # R2 (2026-12-31): no fade-in - the frame-0 hit must be loud (was a 1.0 s fade-in)
+        fade = np.minimum(1, t / 0.01) * np.clip((self.dur - t) / 1.2, 0, 1)
         st = np.stack([L2 * fade, R2 * fade], 1)
         st = np.tanh(st / np.max(np.abs(st)) * 1.3) * 0.85
         with wave.open(path, "wb") as w:
