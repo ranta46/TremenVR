@@ -1,5 +1,36 @@
 # Deep analysis log (newest on top)
 
+## 2027-01-01 11:40 JST - deep analysis 3 (Metricool 3 brands x TT/IG/YT + YouTube Studio Hush + public YT pages + cloud frame/audio sheets + 1 top Short in the browser + games headless)
+Method: frame sheets (same 18 timestamps, 9 columns) and 100 ms RMS made in the cloud with ffmpeg from the posted mp4s in ranta-videos (zero PC GPU load). Browser pane (hidden) used only for YouTube Studio (Hush), the public Shorts pages of Ranta and Paint Parade, and one top Short (canvas removed after). Studio for Ranta/Paint Parade = 403 on this account (second Google account not switched). Games played headless (Playwright) from the repos = the deployed main branch (github.io is not reachable from the cloud). Part C: only one top Short this run (Plink niche); Hush/Ranta top works left to the daily research runs.
+
+### Scorecard (numbers / monthly revenue signals / liking)
+| IP | Numbers (12-24..01-01) | Revenue signals | Liking |
+|---|---|---|---|
+| Gloamrun | YT Studio: re-cuts 12-28..12-31 = 0-2 views (Night 3/4 re-cuts 0); TT 65-92 flat (incl. new Film 54 = 70 in <16 h); IG 26-145, skip 37-46 % (was 28-30 % on 12-26/27) | game: cumulative open 28 / first-tap 3; 12-31 +2 opens, +1 tap; no store live | IG likes 0-1, TT 1-6 |
+| Ranta | YT public page: ep59-64 = 0-3 views (dead since Halloween); TT ep63 thermos 417 (26 likes) = best since 12-24, others 71-180; IG ep64 374 at <1 day, ep59 1,151 still the Dec high | rl: 1 open/day, 0 taps (left-notap-s3); no store live | TT likes/view up to 6 % (best of 3 IPs) |
+| Plink | YT public: 45-291 on Talk/NY Shorts (only IP whose YT still distributes); TT 44-158; IG skip 64.9-91.8 %, avg watch 1.5-3.5 s | pp: 2 new/day, 1 tap1, left mid-board 1; no store live | IG likes ~0, TT 0-5, 0 comments on open asks |
+
+### Findings
+1. Plink - WHY viewers leave in 3 s: DEAD AIR + A STILL SCREEN. 100 ms RMS: TALK nye (12-31, IG skip 80 %, 1.6 s avg watch) and BLOB (01-01) drop to digital silence (-120 dB) at ~1.9 s and ~2.3 s, right between the first two lines, while the game window stays grey and still for 0-7.4 s and Plink holds one pose 2-8 s (only the bubble text changes). Best reel of the period, plink_story_b ("49 grey pixels", skip 64.9 %): board popping, score climbing from frame 0, audio never below -20 dB in 0-5 s. Worst, plink_flash_reveal (91.8 %): washed-out finished board at 0 s, then a dark "10 SECONDS EARLIER" card at 1.5 s. Cause in code: plinktalk's music = sparse beat ticks (cut.soundtrack), nothing sustained, and grey beats have no pops.
+2. Plink top work (Part C): "Hungry Blob's Matcha Feast" (YouTube Short, 9.5M, 10 s): the blob fills ~80 % of the frame, lifts the cake to camera at 1.5 s, crisp eating hits every 1-2.5 s, no text, no talk, last frame = first frame (loop). In the same search, "Meet <name>! the little blob" intro Shorts got 1-29 views -> an intro/message premise is not a hook; an action is. (Idea only; nothing copied.)
+3. Ranta: ep64 is the first episode with R1 (no end cards) + R2 (no fade-in, opens at -16 dB) - IG 374 in <1 day vs ep63 145 (old template, 4 s of cards); early, judge 01-03. ep63 still won TikTok (417 / 26 likes) with a warm gag ON Ranta (steam fogs his glass). YouTube Ranta is dead at channel level (0-3 per Short for ~2 months); the YouTube AI-content flag is ruled out as the cause (Gloamrun has the same flag and got 700-1,000 per Short in December).
+4. Gloamrun: the 12-31 re-cut rules are working as written (Night 5 re-cut kept off YouTube/TikTok on 01-01). Re-cuts are now fading on Instagram too (skip 37-46 % vs 28-30 %, avg watch 6.8-8.6 s vs 13 s). Film 54 (first new film since 12-25, GPU back 12-31 17:08) = the test of the GPU-outage cause on YouTube 01-01 17:01. Frame sheet: Hush fills the frame by 0.5 s (passes), frame 0 tiny far Hush, 0.7 s brand card at the end.
+5. Games (fresh eyes, headless, 390x844): Gloamrun title -> auto Night 1 at 1.4 s -> "How many steps? Tap 3!" with hand by ~8 s (the dark frames at 5-7 s are the mechanic: it only steps in the dark); Plink "TAP TO PAINT!" at 1 s, first reward (combo + score) within 2-3 taps, board cleared in ~10 s, reward screen with Next / Share / Save; Ranta title + "Tap Ranta" hand at 1 s, Play button at 1.5 s. 0 console errors on all three. No confusion point or dead end found in the first minute; the bottleneck is traffic (1-2 visitors/day), so no game change this run.
+6. Books / stickers / goods: still not live (launch_kit STATUS: owner upload pending) - nothing to view as a buyer, no dashboards.
+
+### Shipped
+- Production (affects every future Plink Talk/Blob clip, incl. already-written variants): paintparade marketing/plinktalk.py - soft sustained chord bed (~-32 dB, same chords/tempo as the soundtrack, ducked under the voice, faded by "hush" beats, 30 ms crossfades = no clicks). Tested numerically (bed alone -34.5..-28.8 dB per 100 ms, max sample step 0.004); a full test render could not run in the cloud (voice engine/model not installed here), py_compile OK.
+- Live works: none this run (see finding 5).
+
+### Rules added (future production)
+- paintparade GOALS.md DATA RULE 01-01: (1) no dead air, a sound event every <= 1.0 s in 0-5 s; (2) the game window is popping by 1.0 s, Plink changes pose every <= 1.5 s in 0-6 s; (3) no text/time-jump card in the first 3 s. Test IG skip <= 70 % on 3 of the next 6. + marketing/RUNBOOK.md note.
+- TremenVR ranta/RUNBOOK.md R3: keep R1/R2, judge on IG + TikTok (not YouTube), one warm gag on Ranta per episode; owner to open Ranta's YouTube Studio for the next run.
+- TheHush RUNBOOK_3D DATA RULE 3: re-cuts max 1/day and IG-side only; Film 54 YouTube test with a 48 h threshold (>= 300 = GPU-outage cause confirmed).
+- No character look/personality change (no data for one).
+
+### Next run checks
+Film 54 YouTube views/impressions (Studio); ep64-66 IG skip vs 40 %; first Plink clip rendered with the chord bed (RMS must show no -120 dB in 0-5 s) and its IG skip; BLOB 01-01 21:40 result for the frame-0 rule.
+
 ## 2026-12-31 17:40 JST - deep analysis 2 (Metricool all 3 brands x IG/TT/YT + local frame/audio sheets + games)
 Method note: the built-in browser pane was HIDDEN, so games/videos in it run throttled (timers froze mid-tutorial = false bugs). Frame + audio sheets were made in the cloud with ffmpeg from the posted mp4s in ranta-videos (same 18 timestamps, 9 columns, 100 ms RMS), games played headless (Playwright) from the repos. Zero load on the PC GPU. YouTube Studio not re-read (read this morning). Part C (top works) skipped this run; the daily research runs cover it.
 
