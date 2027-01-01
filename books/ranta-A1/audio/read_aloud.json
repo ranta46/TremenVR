@@ -1,0 +1,140 @@
+{
+ "book": "ranta-A1",
+ "version": "1.2.1",
+ "narrator": {
+  "speaker": 172,
+  "length_scale": 1.12,
+  "noise_scale": 0.55,
+  "noise_w_scale": 0.75,
+  "why": "libritts-high 172: warm, calm female voice (median F0 223 Hz, 3.0 semitone spread, cleanest noise floor of 68 auditioned speakers, 2027-01-01); slowed 12 % for bedtime"
+ },
+ "files": [
+  {
+   "name": "p00",
+   "label": "Title",
+   "file": "audio/p00.mp3",
+   "seconds": 9.3,
+   "text": "Ranta and the Cold Little Mug. A Ranta picture book, by Lanternfold Studio."
+  },
+  {
+   "name": "p01",
+   "label": "Page 1",
+   "file": "audio/p01.mp3",
+   "seconds": 9.509,
+   "text": "It was a snowy night. On a quiet rooftop sat a little lantern. His name was Ranta."
+  },
+  {
+   "name": "p02",
+   "label": "Page 2",
+   "file": "audio/p02.mp3",
+   "seconds": 8.359,
+   "text": "Ranta liked to watch the city. Every window down below was warm and bright."
+  },
+  {
+   "name": "p03",
+   "label": "Page 3",
+   "file": "audio/p03.mp3",
+   "seconds": 11.05,
+   "text": "Then... Fwump! Something fell into the snow, right next to him. Ranta jumped!"
+  },
+  {
+   "name": "p04",
+   "label": "Page 4",
+   "file": "audio/p04.mp3",
+   "seconds": 11.259,
+   "text": "It was a little mug, stuck in the snow. It was cold. It was covered in frost. It did not move."
+  },
+  {
+   "name": "p05",
+   "label": "Page 5",
+   "file": "audio/p05.mp3",
+   "seconds": 8.725,
+   "text": "Ranta was a little scared. But he took one small step. Then one more."
+  },
+  {
+   "name": "p06",
+   "label": "Page 6",
+   "file": "audio/p06.mp3",
+   "seconds": 12.33,
+   "text": "The mug opened its eyes. It tried to make warm steam. Puff... puff... Only a tiny cold cloud came out."
+  },
+  {
+   "name": "p07",
+   "label": "Page 7",
+   "file": "audio/p07.mp3",
+   "seconds": 10.815,
+   "text": "A small icy tear rolled down. Ranta's fire turned blue. He knew how it felt to be cold and alone."
+  },
+  {
+   "name": "p08",
+   "label": "Page 8",
+   "file": "audio/p08.mp3",
+   "seconds": 12.225,
+   "text": "Ranta has no hands. So he leaned with his whole body. Push... push... Pop! The mug was free."
+  },
+  {
+   "name": "p09",
+   "label": "Page 9",
+   "file": "audio/p09.mp3",
+   "seconds": 8.882,
+   "text": "Then Ranta had an idea. He had a light. And a light is a thing you can share."
+  },
+  {
+   "name": "p10",
+   "label": "Page 10",
+   "file": "audio/p10.mp3",
+   "seconds": 12.069,
+   "text": "He leaned in close. Flame to cup. Ting! One warm spark jumped into the mug."
+  },
+  {
+   "name": "p11",
+   "label": "Page 11",
+   "file": "audio/p11.mp3",
+   "seconds": 9.378,
+   "text": "Now Ranta's own fire was very small. The wind was cold. But he did not mind."
+  },
+  {
+   "name": "p12",
+   "label": "Page 12",
+   "file": "audio/p12.mp3",
+   "seconds": 13.009,
+   "text": "The frost melted away. Warm steam came back. Then... Bloop! A marshmallow jumped out and landed on Ranta's flame!"
+  },
+  {
+   "name": "p13",
+   "label": "Page 13",
+   "file": "audio/p13.mp3",
+   "seconds": 10.188,
+   "text": "It turned toasty and gold. The mug laughed and laughed. Ranta laughed too, with no sound at all."
+  },
+  {
+   "name": "p14",
+   "label": "Page 14",
+   "file": "audio/p14.mp3",
+   "seconds": 10.71,
+   "text": "Then the warm steam went up, up, up... and drew a big heart in the sky."
+  },
+  {
+   "name": "p15",
+   "label": "Page 15",
+   "file": "audio/p15.mp3",
+   "seconds": 10.449,
+   "text": "The heart came down as one bright light, right into Ranta's fire. His light came back, bigger than before."
+  },
+  {
+   "name": "p16",
+   "label": "Page 16",
+   "file": "audio/p16.mp3",
+   "seconds": 8.202,
+   "text": "A light you share always comes back, bigger. Glow on, little friends."
+  },
+  {
+   "name": "back",
+   "label": "The end",
+   "file": "audio/back.mp3",
+   "seconds": 7.549,
+   "text": "The end. Glow on."
+  }
+ ],
+ "full_seconds": 183.38
+}

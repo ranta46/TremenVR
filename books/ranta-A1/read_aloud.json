@@ -1,0 +1,15 @@
+{
+ "_doc": "Read-aloud audio script for books/tools/read_aloud.py. A page without an entry is read from book.json text (spoken fixes applied). A list = segments in order: a string is spoken, {\"sfx\": name} plays a canon Ranta sound, {\"pause\": s} waits. Ranta never speaks (CANON): only the narrator talks.",
+ "narrator": {"speaker": 172, "length_scale": 1.12, "noise_scale": 0.55, "noise_w_scale": 0.75, "why": "libritts-high 172: warm, calm female voice (median F0 223 Hz, 3.0 semitone spread, cleanest noise floor of 68 auditioned speakers, 2027-01-01); slowed 12 % for bedtime"},
+ "spoken": {"FWUMP": "Fwump", "POP": "Pop", "BLOOP": "Bloop"},
+ "title": ["Ranta and the Cold Little Mug.", {"pause": 0.5}, "A Ranta picture book, by Lanternfold Studio."],
+ "turn_chime": true,
+ "pages": {
+  "3": ["Then...", {"sfx": "thump"}, "Fwump! Something fell into the snow, right next to him.", {"sfx": "boing"}, "Ranta jumped!"],
+  "8": ["Ranta has no hands. So he leaned with his whole body. Push... push...", {"sfx": "pop"}, "Pop! The mug was free."],
+  "10": ["He leaned in close. Flame to cup.", {"sfx": "share_ting"}, {"pause": 0.3}, "Ting! One warm spark jumped into the mug."],
+  "12": ["The frost melted away. Warm steam came back. Then...", {"sfx": "bloop"}, "Bloop! A marshmallow jumped out and landed on Ranta's flame!"],
+  "14": ["Then the warm steam went up,", {"sfx": "rise"}, "up, up... and drew a big heart in the sky."]
+ },
+ "end": [{"pause": 0.6}, "The end.", {"pause": 0.4}, "Glow on.", {"sfx": "ending"}]
+}

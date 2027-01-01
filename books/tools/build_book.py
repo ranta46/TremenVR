@@ -327,6 +327,14 @@ def write_epub(ctx, path, items, fixed=None, nav=None, fonts=False):
         man.append(f'<item id="{it["id"]}" href="text/{it["href"]}" media-type="application/xhtml+xml"{" properties=%s" % chr(34) + props + chr(34) if props else ""}/>')
         sp = f' properties="{it["spread"]}"' if it.get("spread") else ""
         spine.append(f'<itemref idref="{it["id"]}"{sp}/>')
+    mo = getattr(ctx, "_mo", None) or {}     # Media Overlays: page href -> (smil name, mp3 name, seconds)
+    for it in items:
+        if it["href"] in mo:
+            sm, au, sec = mo[it["href"]]
+            k = next(i for i, m in enumerate(man) if f'id="{it["id"]}"' in m)
+            man[k] = man[k].replace("/>", f' media-overlay="mo_{it["id"]}"/>')
+            man.append(f'<item id="mo_{it["id"]}" href="smil/{sm}" media-type="application/smil+xml"/>')
+            man.append(f'<item id="au_{it["id"]}" href="audio/{au}" media-type="audio/mpeg"/>')
     for i, (name, _) in enumerate(ctx._imgs):
         props = ' properties="cover-image"' if name == "cover.jpg" else ""
         mt = "image/jpeg" if name.endswith(".jpg") else "image/png"
@@ -344,6 +352,12 @@ def write_epub(ctx, path, items, fixed=None, nav=None, fonts=False):
                       '<meta property="rendition:orientation">auto</meta>')
     desc = html.escape(b.get("description", b.get("subtitle", "")))
     meta_fixed += a11y_meta(ctx, fixed)
+    if mo:
+        clk = lambda x: f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:06.3f}"
+        meta_fixed += f'<meta property="media:duration">{clk(sum(v[2] for v in mo.values()))}</meta>'
+        meta_fixed += "".join(f'<meta property="media:duration" refines="#mo_{it["id"]}">{clk(mo[it["href"]][2])}</meta>' for it in items if it["href"] in mo)
+        meta_fixed += '<meta property="media:narrator">Lanternfold Studio (synthetic voice)</meta><meta property="media:active-class">-epub-media-overlay-active</meta>'
+        meta_fixed += '<meta property="schema:accessMode">auditory</meta>'
     opf = f'''<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="{b.get('lang','en')}" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
@@ -368,6 +382,11 @@ def write_epub(ctx, path, items, fixed=None, nav=None, fonts=False):
         for fn in fl: z.write(os.path.join(FONTS, fn), "OEBPS/fonts/" + fn, **zc)
         for it in items: z.writestr("OEBPS/text/" + it["href"], it["html"], **zc)
         for name, data in ctx._imgs: z.writestr("OEBPS/images/" + name, data, compress_type=zipfile.ZIP_STORED)
+        for href, (sm, au, sec) in mo.items():
+            z.writestr("OEBPS/smil/" + sm, ('<?xml version="1.0" encoding="utf-8"?>\n<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">'
+                       f'<body><seq id="s1" epub:textref="../text/{href}"><par id="p1"><text src="../text/{href}#page"/>'
+                       f'<audio src="../audio/{au}" clipBegin="0s" clipEnd="{sec:.3f}s"/></par></seq></body></smil>'), **zc)
+            z.write(os.path.join(ctx.root, "audio", au), "OEBPS/audio/" + au, compress_type=zipfile.ZIP_STORED)
 
 
 def jpg_bytes(img, q=88):
@@ -409,16 +428,27 @@ def build_fixed(ctx):
     # EPUB fixed layout
     ctx._imgs = []; items = []; texts = [""] + [pg.get("text", "") or pg.get("alt", "") or " ".join(p.get("caption", "") or p.get("alt", "") for p in pg.get("strip", {}).get("panels", [])) for pg in b["pages"]] + [""]
     spreads = b.get("spreads", b["kind"] == "picture")
+    ctx._mo = {}
+    ap = os.path.join(ctx.root, "audio", "read_aloud.json")   # made by books/tools/read_aloud.py (narration per page)
+    if os.path.exists(ap):
+        am = {f["name"]: f for f in json.load(open(ap))["files"]}
+        for name, _ in pages:
+            f = am.get({"cover": "p00"}.get(name, name))
+            if f: ctx._mo[f"{name}.xhtml"] = (f"{name}.smil", os.path.basename(f["file"]), float(f["seconds"]))
+        ctx.report.append(f"read-aloud: {len(ctx._mo)} pages with narration (EPUB3 Media Overlays)")
     for k, (name, im) in enumerate(pages):
         fn = "cover.jpg" if name == "cover" else f"{name}.jpg"
         ctx._imgs.append((fn, jpg_bytes(im.resize((min(W, 1600), int(H * min(W, 1600) / W)), Image.LANCZOS))))
         alt = html.escape(fixed_alt(ctx, k, name, texts))
-        body = f'<img src="../images/{fn}" alt="{alt}"/>'
+        body = f'<img id="page" src="../images/{fn}" alt="{alt}"/>'
         head = f'<meta name="viewport" content="width={W}, height={H}"/>'
         spread = None
         if spreads: spread = "page-spread-right" if k % 2 == 0 else "page-spread-left"
         items.append({"id": f"pg{k}", "href": f"{name}.xhtml", "html": xhtml(b["title"], body, "fixed.css", b.get("lang", "en"), head), "spread": spread})
     write_epub(ctx, os.path.join(ctx.dist, f"{b['id']}.epub"), items, fixed={"spreads": spreads})
+    if ctx._mo:   # small twin without narration for stores that charge delivery per MB or drop audio (Kindle, BOOTH light)
+        ctx._mo = {}; write_epub(ctx, os.path.join(ctx.dist, f"{b['id']}_no_audio.epub"), items, fixed={"spreads": spreads})
+        ctx.report.append(f"also {b['id']}_no_audio.epub (same pages, no narration: Kindle upload)")
     ctx.report.append(f"fixed layout: {len(pages)} pages at {W}x{H} (cover + {len(b['pages'])} + back)")
     return [p for _, p in pages]
 

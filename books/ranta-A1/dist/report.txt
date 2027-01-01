@@ -1,2 +1,4 @@
+read-aloud: 18 pages with narration (EPUB3 Media Overlays)
+also ranta-A1_no_audio.epub (same pages, no narration: Kindle upload)
 fixed layout: 18 pages at 2048x1536 (cover + 16 + back)
 text: 270 words, 54 sentences, 5.0 words/sentence, long words: marshmallow

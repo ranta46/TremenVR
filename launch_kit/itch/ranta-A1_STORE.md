@@ -2,8 +2,10 @@
 Status: READY 2026-12-24 (files only; the OWNER uploads - nothing was uploaded, no account was made).
 Files: dist/ranta-A1.pdf (18 pages, 2048x1536), dist/ranta-A1.epub (fixed layout, spreads, epubcheck VALID),
 dist/cover_1600x2560.png (Kindle/BOOTH cover), dist/itch_630x500.png (itch cover), dist/samples/ (3 free sample pages),
-dist/ranta-A1_ja_guide.pdf (bonus: Japanese read-aloud sheet, A4, 3 pages; 1.2.1).
-Rebuild: `python3 books/ranta-A1/art/make_art.py && python3 books/tools/build_book.py build books/ranta-A1 && python3 books/tools/ja_guide.py books/ranta-A1` (see product.json).
+dist/ranta-A1_ja_guide.pdf (bonus: Japanese read-aloud sheet, A4, 3 pages; 1.2.1),
+dist/ranta-A1_read_aloud.mp3 + dist/ranta-A1_read_aloud_pages.zip (bonus: narrated audio, 3 min 4 s; 1.3.0; the EPUB carries the same narration as Read to Me),
+dist/ranta-A1_no_audio.epub (Kindle: same pages without audio, 2.9 MB).
+Rebuild: see product.json "build" (art -> read_aloud.py -> build_book.py -> ja_guide.py).
 
 ## Title / subtitle
 - Title: Ranta and the Cold Little Mug
@@ -23,6 +25,7 @@ A gentle picture book about kindness, for little readers and big ones.
 - PDF (print or read on any screen) + EPUB (fixed layout for e-readers and tablets)
 - Starring Ranta and the Little Mug from the Ranta short films
 - Find the tiny paper lantern hiding on the roof!
+- Read-aloud audio: a warm narrator voice (computer-made, AI voice) reads the whole story (3 minutes), with Ranta's little sounds. The EPUB reads itself aloud (Read to Me), and MP3 files work with the PDF
 - Bonus for bilingual families: a Japanese read-aloud sheet (A4 PDF) with every page's English line and its Japanese translation
 
 Glow on.
@@ -33,7 +36,7 @@ picture-book, children, bedtime-story, winter, christmas, cozy, kindness, cute, 
 ## Price (PRICING.md stage 1)
 - itch.io: FREE + suggested price $2.99 (pay what you want). Reason: first pilot of the Ranta IP = the "door" book;
   PRICING.md alternates pilots between "free + suggested" and "minimum price", and this one measures willingness to pay.
-- Later stores (stage 2): Kindle $2.99 (inside the 70% band; EPUB is 2.9 MB - check the delivery cost on upload day),
+- Later stores (stage 2): Kindle $2.99 (inside the 70% band; Kindle file = ranta-A1_no_audio.epub, 2.9 MB - check the delivery cost on upload day),
   BOOTH 400 JPY. Never below $2.99 on Kindle.
 
 
@@ -53,10 +56,11 @@ picture-book, children, bedtime-story, winter, christmas, cozy, kindness, cute, 
 ・PDF（画面でも印刷でも）＋ EPUB（固定レイアウト、タブレット・電子書籍リーダー向け）
 ・ランタの短編アニメでおなじみの、ランタとマグカップが主人公
 ・屋根のどこかにかくれている、ちいさな紙ちょうちんをさがしてね
+・英語の読み聞かせ音声つき（約3分）。やさしい英語ナレーション（AI合成音声）と、ランタの効果音。EPUBは読み上げ機能つき、PDFにはページごとのMP3
 
 Glow on.（灯りを、ともしつづけよう）
 
-【言語】本文は英語です（やさしい短文）。日本語訳・よみきかせシート（PDF・A4・3ページ、えいご ことば12こ つき）が入っているので、日本語でも読み聞かせできます。
+【言語】本文は英語です（やさしい短文）。日本語訳・よみきかせシート（PDF・A4・3ページ、えいご ことば12こ つき）が入っているので、日本語でも読み聞かせできます。英語の音声（MP3）を聞きながら、英語のまま楽しむこともできます。
 
 ### タグ
 絵本, 英語絵本, 読み聞かせ, 冬, クリスマス, やさしさ, かわいい, 子ども, 英語学習, ランタ
@@ -81,6 +85,6 @@ Post text: "Ranta's first picture book is here! Read it free (or pay what you wa
 ## Upload checklist (owner, itch.io first)
 1. itch.io -> Upload new project -> Kind: "Downloadable" (not HTML), Classification: "Book" (Comic/Book).
 2. Pricing: "No payments" is NOT it -> choose "Donate"/"$0 or donate" with suggested $2.99.
-3. Upload dist/ranta-A1.pdf, dist/ranta-A1.epub and dist/ranta-A1_ja_guide.pdf (name it "Japanese read-aloud sheet / 日本語訳"); cover image dist/itch_630x500.png; screenshots: the 3 samples.
+3. Upload dist/ranta-A1.pdf, dist/ranta-A1.epub (with Read to Me narration), dist/ranta-A1_read_aloud.mp3 (name it "Read-aloud audio (MP3)"), dist/ranta-A1_read_aloud_pages.zip ("Audio, one track per page") and dist/ranta-A1_ja_guide.pdf (name it "Japanese read-aloud sheet / 日本語訳"); cover image dist/itch_630x500.png; screenshots: the 3 samples.
 4. Paste title, short description, description and tags above. Visibility: Public. Tell Claude the page URL (LOG it).
-5. KDP later: needs the AI-generated content declaration (art made with our own code pipeline; text written with AI help).
+5. KDP later: upload dist/ranta-A1_no_audio.epub (Kindle drops audio and charges delivery per MB); needs the AI-generated content declaration (narration = AI voice; art made with our own code pipeline; text written with AI help).

@@ -52,7 +52,7 @@ def parse(bid):
     d['price'] = price
     d['mode'] = 'min' if re.search(r'minimum', line, re.I) and not re.search(r'free', line[:30], re.I) else 'free'
     dist = os.path.join(BOOKS, bid, 'dist')
-    files = sorted(f for f in os.listdir(dist) if f.endswith(('.pdf', '.epub')))
+    files = sorted(f for f in os.listdir(dist) if f.endswith(('.pdf', '.epub', '_read_aloud.mp3', '_read_aloud_pages.zip')) and not f.endswith('_no_audio.epub'))   # _no_audio.epub = Kindle only
     files += sorted(f for f in os.listdir(dist) if f.startswith('webtoon_ep') and f.endswith('.jpg'))
     d['files'] = files
     d['mb'] = sum(os.path.getsize(os.path.join(dist, f)) for f in files) / 1e6
