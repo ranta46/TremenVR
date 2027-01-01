@@ -1310,5 +1310,42 @@
    "publish_jst": "2026-12-31 18:43 (YouTube 19:13)",
    "big_change": "RUNBOOK R1: NO STATIC END CARD - story runs to the last frame (16.5 s total incl. 1 s ident, was 20 s with 3.5 s card); 'Who is next?' small over the last 2 s of moving footage; R2 frame-0 hit + global audio fade-in removed (ranta_sound.write 1.0 s -> 0.01 s)"
   }
+ },
+ {
+  "ep_no": 65,
+  "title": "Pull, Little Boot!",
+  "synopsis": "A little snow boot is stuck on a frozen lace. Ranta shares a spark, the ice melts, and the boot is free. It stomps with joy, and the whole city lights up!",
+  "duration": 16.5,
+  "video": "ranta_ep65_16x9.mp4",
+  "poster": "ranta_ep65_poster.jpg",
+  "date": "2027-01-01",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "facebook": "scheduled (page token failed ep57-64)",
+   "threads": "scheduled",
+   "pinterest": "scheduled",
+   "youtube": "scheduled 19:13 (full short)",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/b13da60347e4642489771afc488e78ec67f26fa9/ranta/ranta_ep65_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/b13da60347e4642489771afc488e78ec67f26fa9/ranta/ranta_ep65_moment.mp4",
+  "features": {
+   "hook_at_0s": "snow boot already straining away from the rail, its frozen lace to a rail post pulled tight and humming (sound from 0.0 s, -9.0 dB peak in 0.3 s); TWANG at 0.28 s yanks it back - BONK into the post; no on-screen text",
+   "hook_title": "Pull harder! The little boot is stuck",
+   "partner_category": "cozy winter clothing (game friend Snow Boot; pays off ep64's teaser)",
+   "peak": "RUNBOOK R4: the boot stomps 3 times; each stomp sends a warm ring across the roof and the rail string lights + the windows of the whole city light up in a wave, roof and sky turn amber; warm city held ~4 s (9.2-13.5 s); one warm spark floats back into Ranta (1.35)",
+   "joke": "freed boot lets out a big happy sigh - a green wobbly boot-smell cloud floats into Ranta; eyes shut, flame ducks, leans back; deadpan blink at us; the boot blushes",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "story_sec": 15.5,
+   "publish_jst": "2027-01-01 18:43 (YouTube 19:13)",
+   "big_change": "RUNBOOK R4 first use: the payoff lights the WORLD, not only Ranta (cold blue city -> warm amber city with lit windows and string lights, held >= 4 s before 'Who is next?'); judge on IG views of ep65-68 vs ep61-64 median 143 and IG skip vs 48%"
+  }
  }
 ]
