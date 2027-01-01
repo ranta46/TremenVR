@@ -1,5 +1,35 @@
 # Deep analysis log (newest on top)
 
+## 2027-01-01 17:40 JST - deep analysis 4 (Metricool 3 brands x TT/IG/YT + public YT pages + 3 top Shorts FRAME + AUDIO in the browser + own films/episodes from ranta-videos in the cloud + games in the browser and headless)
+Method: built-in browser (pane hidden -> game timers throttled; games judged by JS state + headless Playwright of the same files), one tab, canvases removed after each sheet. Own videos: 18-frame sheets + 100 ms RMS with ffmpeg in the cloud (Films 45/54/55/56, Ranta ep63/64) and a new pairwise template check (audio envelope + 2 fps picture corr, Films 43-56). Metricool has not synced any 01-01 post yet (rows end 12-31), so the numbers are those of run 3; this run spent its budget on Part C + content-level checks. YouTube Studio not reopened (read 6 h ago). Note: at the start of this run a localStorage.clear() ran on the ranta46.github.io origin in the browser pane (meant to give a fresh-player view) - it reset any game saves kept in that pane for Gloamrun / Plink / Ranta; later tests only removed the Plink test save.
+
+### Scorecard (numbers / monthly revenue signals / liking)
+| IP | Numbers | Revenue signals | Liking |
+|---|---|---|---|
+| Gloamrun | YT public: re-cuts 0-2 (Night 1-5 + Five Steps N2 = 0-1); Film 54 not on YouTube yet at 17:40 (queued 17:01); TT 65-92; IG 26-145 | game open 30 / first-tap 4 (cumulative), no store live | IG likes 0-1, TT 1-6 |
+| Ranta | unchanged since run 3 (ep64 IG 374, TT ep63 417/26 likes); YT channel still 0-3 | rl open 7 / first-tap 1 | TT likes/view best of 3 IPs |
+| Plink | YT public decays 513 -> 291 -> 201 -> 84 -> 46/67, 01-01 Short 'no views' yet; IG 5-118, skip 73.5-90.7 %; TT 44-141 | pp new 18 -> tap1 2 (11 %), the one 12-31 tapper left mid board 1 | IG likes 0-1, TT 0-5 |
+
+### Findings
+1. Plink game - DEAD TAPS (cause found at the content level): the tutorial says 'Tap anywhere to send a blob' and TAP TO PAINT sits on the picture, but after the first tap only the blob columns take taps; a naive picture-tapper (headless, 390x844) sent 1 blob and then 60 taps did nothing, with no hint pointing to the blobs. Matches the only new tapper of 12-31 (b1-tap3 -> b1-half -> left-b1). FIXED (see Shipped).
+2. Gloamrun - TEMPLATE REPEAT in the stock: Films 55 (Red Mitten) and 56 (Thin Ice) are one template with a new prop - same shot list and cut times, audio envelope corr 0.87 / picture 0.62 = the closest pair of Films 43-56 (others <= 0.71 audio; 48->49 0.71 = Film 49 the weakest PC film of its week; 50/51 0.61/0.61 still 720/771 on YouTube). Both are queued for YouTube on consecutive days (01-02, 01-03) right after YouTube buried near-duplicate re-cuts. Risk, not proven -> a check + rule, not a block.
+3. Gloamrun top works (Part C): 'Ovophobia: The Yolk Is Watching You' (35K in 1 day, 8 s) and a toothy-monster loop (1.1M, 10 s): creature face >= 60 % of frame 0 with eye contact, zero text, sustained low drone never below -22 dB, a new escalation every 1.5-2.5 s, loop. Ours: 25-28 s, wide still + 2-line burned hook at 0-1.5 s, Hush face at 2.0 s, a dip to -44..-48 dB at 1.6-1.7 s (Films 55/56). (Ideas only, nothing copied.)
+4. Ranta top work (Part C): 'A Red Scarf, A Heart Full of Kindness' (264K, 16 s): the whole problem + helper in frame 0, no text, soft bed from 0.0 s, one warm colour enters a cold world at 8 s, ends on a warm lit house. Same search: dozens of 'cozy kindness story' Shorts at 0-300 views -> the genre look does not carry; the visible cold->warm change does. ep64 frame sheet: problem on screen at 0 s (good), payoff = Ranta's flame grows but the blue background never changes; ~1 s Lanternfold ident at the end (allowed).
+5. Games (fresh eyes): Gloamrun title clear (PLAY big, Hush + 'STEP 1'), PLAY -> a second 'COUNT / TAP TO BEGIN' card (everyone who tapped reached night-1-start, so not a leak); Ranta title shows 'Mug is cold! Tap Ranta' + hand at 1 s + Play at 1.5 s (verified via sceneT/TN.pb in the live page); 0 console errors. Share meta (og:image/title/description) present on all three pages.
+6. Books / stickers / goods: still not live (owner upload pending) - nothing to view as a buyer, no dashboards.
+
+### Shipped to live works
+- Plink! Paint Parade (paintparade index.html, commits e5c497c + devlog): on the tutorial board a tap above the blobs that hits nothing sends the most useful blob (front colour with the most exposed pixels, else a slot, else the best column) + Plink 'Yes! Or tap a blob below!' once after 3 taps; on later story boards a dead tap on the picture makes Plink say 'Tap a blob below!' once per board. New events tap-any2 / dead-tap (added to tools/vr_collect.py). Saves untouched (flags S.ta2 / S.dt1 only). Tested headless (naive tapper clears board 1 in ~4.5 s instead of sticking at 1 blob; board 2 pointer + column play; returning reload; 0 page errors) and on the DEPLOYED page in the browser (picture taps sent 3 blobs, the bubble showed, only a benign navigator.vibrate notice).
+
+### Rules added (future production)
+- TheHush RUNBOOK_3D DATA RULE 4: (a) `film3d/similarity.py NEW LAST_POSTED` before every YouTube post; exit 1 (audio >= 0.75 or picture >= 0.65) = never on consecutive YouTube days - applies now to Films 55/56; Film 57 must change opener shot, camera order and score bed. (b) test in 1 of the next 4 films: frame 0 = Hush face close into the lens, hook to the caption, no dip below -30 dB in 0-3 s; judge IG skip vs 33.6-49.5 %, TT vs 250.
+- TremenVR ranta/RUNBOOK.md R4: the payoff changes the background from cold to warm (windows/snow/house light up) and holds >= 1.5 s; keep R2 frame 0. Test IG views of the next 4 episodes vs median 143.
+- paintparade ip/PLINK_GAME_DESIGN.md: NO DEAD TAPS on boards 1-2 of any chapter/mode.
+- No character look/personality change (no data for one).
+
+### Next run checks
+Film 54 YouTube views at 48 h (>= 300 = GPU-outage cause); whether Films 55/56 went out on consecutive YouTube days and their views; pp tap-any2 / dead-tap / ch1-board-1 vs tap1 and left-b1; ep65+ IG (R3/R4); first Plink clip with the chord bed (RMS no -120 dB in 0-5 s).
+
 ## 2027-01-01 11:40 JST - deep analysis 3 (Metricool 3 brands x TT/IG/YT + YouTube Studio Hush + public YT pages + cloud frame/audio sheets + 1 top Short in the browser + games headless)
 Method: frame sheets (same 18 timestamps, 9 columns) and 100 ms RMS made in the cloud with ffmpeg from the posted mp4s in ranta-videos (zero PC GPU load). Browser pane (hidden) used only for YouTube Studio (Hush), the public Shorts pages of Ranta and Paint Parade, and one top Short (canvas removed after). Studio for Ranta/Paint Parade = 403 on this account (second Google account not switched). Games played headless (Playwright) from the repos = the deployed main branch (github.io is not reachable from the cloud). Part C: only one top Short this run (Plink niche); Hush/Ranta top works left to the daily research runs.
 
