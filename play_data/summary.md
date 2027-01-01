@@ -1,5 +1,21 @@
 # VR play summary (daily, newest first)
 
+## 2027-01-01（前日 vr_2026-12-31.json との差分）
+| 作品 | 開始 | finish | 完走率 | 一番抜けた所 |
+|---|---|---|---|---|
+| w01 | 0 | 0 | – | – |
+| w02 | 0 | 0 | – | – |
+| w03 | 0 | 0 | – | – |
+| w04 | 0 | 0 | – | –（open-bs 5 のまま） |
+| w05 | 0 | 0 | – | –（open-profile 3・開始 1 のまま） |
+| w06 | 0 | 0 | – | –（open-yt 3・open-bs 5 のまま） |
+| ride | 0 | 0 | – | –（page/open 33・乗車 12 のまま） |
+| gl | open +4（title-v2 +1）→ first-tap +1・night-1-start +1／c-open +1・c-start +2・c-hush +2（初記録） | – | – | 最初のタップ前（4人中3人がタップせず：notap-5s +2・left-notap-30 +1・left-notap-long +1）。ret-d1 +1・src-tt +1（初）・src-th +1・day +2 |
+| pp（対象外・記録のみ） | new +2・story-start +2 → run-story +2・tap1 +1 | – | – | b1 の途中（タップした1人が b1-tap3 の後 idle-b1 +1・left-b1 +1 で抜けた）。もう1人は走った後タップせず（left-notap +1・left-notap-v30 +1 初・notap-7s +1）。初記録: tap-any +1・tap-any2 +1。auto-demo +2・auto-demo5 +2・demo-tap1 +1・demo-tap5 +1・input-new +1・paint-btn +1・seen-new +2・guide-plink +2・cold-start +2・instant +2・day +2 |
+| rl | open +3（title-v2 +2・title-auto +3・title-nudge +2） | – | – | 最初のタップ前（first-tap +0、3人ともタップせず：left-notap-auto +3・left-notap-s10 +3・left-notap-s3 +1）。title-play-view +2・title-play-early-view +3（初記録）・title-seen +2・open-hid +2・land-f +1・land-f-boot +1（初）・iab-none +3・iab-fb +1・src-th +2・src-ig +1・day +3 |
+
+メモ: 新しく遊んだのは gl（4人が開き1人がタップ、c-hush が初記録）、pp（新規 2・1人がタップして b1 の途中で抜けた）、rl（3人が開いて誰もタップせず）。VR作品 w01〜w06・ride は前日と同じ。収集は約35分で完了、Blender 経由で中身を読んで写した。VR作品は新しい開始 0 のため改良なし。ride / gl / pp / rl のファイルは変更していない。
+
 ## 2026-12-31（前日 vr_2026-12-30.json との差分）
 | 作品 | 開始 | finish | 完走率 | 一番抜けた所 |
 |---|---|---|---|---|
@@ -757,10 +773,10 @@
 
 メモ: 最初の収集は abacus のレート制限（30回/10秒）で 429 を受け全キーが 0 になっていたため、間隔 0.4 秒＋429 リトライで取り直した（tools/vr_collect.py も同様に修正）。
 
-## 改善メモ（累計で見た一番の抜け所・2026-12-31 時点）
+## 改善メモ（累計で見た一番の抜け所・2027-01-01 時点）
 - ride: ページ 33 → 乗車 12（pc 8・phone 4／ページを開いて乗らなかった 64%）／乗車 12 → 02 が 7 → 03 が 7 → 04 が 6 → 11 が 6（完走 50%）。一番抜けているのは乗る前の画面（21人）、乗車後は 01→02（5人）。quit 記録は 03-fast-run で閉じた 1・04-needle で exit 1。12-17 にボタンを大きくした（変更後の新しい乗車 2）。判定は変更後の新しい乗車が10たまってから。
-- gl: open 30 → night-1-start 12 → deep-n1 6／night-4-start 3・deep-n4 4（自動進行 auto-start 3）／first-tap 4（fail-count 1・fail-hide 1・ret-d1 1）。新計測 c-open 1・c-start 1・c-count 1。一番抜けているのは開いてから最初のタップまで（first-tap 4/30＝26人がタップせず）：notap-5s 11・left-notap-3 2・left-notap-10 5・left-notap-30 2・left-notap-long 3。新タイトル画面 title-v2 は 10・auto-title 4。流入は src-yt 12・src-th 3。
-- rl: open 7 → first-tap 1。一番抜けているのは最初のタップ前（6人、left-notap 4・left-notap-s3 1・left-notap-s10 2・left-notap-s30 1・left-notap-auto 1）。title-v2 5・title-auto 2・title-nudge 1・title-seen 2（いずれもタップせず）。land-f 2・land-f-cupcake 2。流入は src-th 5・src-ig 3。
-- pp: new 18・run-normal 8・story-start 13 → run-story 11（ストーリー開始後に走る前で 2人抜け）・tap1 2 → b1-tap3 1・b1-half 1・left-b1 1。一番抜けているのは走った後に一度もタップせず去る所（left-notap 6・left-notap-v3 2・left-notap-v10 1・notap-7s 5）。auto-demo 3・auto-demo5 2・demo-tap1 1・demo-tap5 1・input-new 1・paint-btn 3・ret-d1 1・ret-w1 1・seen-new 5・ua-bot 2。流入 src-sv 7・src-th 2・src-ig 1・src-itch 1・src-bs 1。
+- gl: open 34 → night-1-start 13 → deep-n1 6／night-4-start 3・deep-n4 4（自動進行 auto-start 3）／first-tap 5（fail-count 1・fail-hide 1・ret-d1 2）。新計測 c-open 2・c-start 3・c-count 1・c-hush 2。一番抜けているのは開いてから最初のタップまで（first-tap 5/34＝29人がタップせず）：notap-5s 13・left-notap-3 2・left-notap-10 5・left-notap-30 3・left-notap-long 4。新タイトル画面 title-v2 は 11・auto-title 4。流入は src-yt 12・src-th 4・src-tt 1。
+- rl: open 10 → first-tap 1。一番抜けているのは最初のタップ前（9人、left-notap 5・left-notap-auto 4・left-notap-s3 2・left-notap-s10 5・left-notap-s30 1）。title-v2 7・title-auto 5・title-nudge 3・title-seen 4・title-play-view 2・title-play-early-view 3（いずれもタップせず）。land-f 3（cupcake 2・boot 1）。流入は src-th 7・src-ig 4。
+- pp: new 20・run-normal 8・story-start 15 → run-story 13（ストーリー開始後に走る前で 2人抜け）・tap1 3 → b1-tap3 2・b1-half 1・idle-b1 1・left-b1 2。一番抜けているのは走った後に一度もタップせず去る所（left-notap 7・left-notap-v3 2・left-notap-v10 1・left-notap-v30 1・notap-7s 6）、次が b1 の途中（left-b1 2）。auto-demo 5・auto-demo5 4・demo-tap1 2・demo-tap5 2・input-new 2・paint-btn 4・tap-any 1・tap-any2 1・ret-d1 1・ret-w1 1・seen-new 7・ua-bot 2。流入 src-sv 7・src-th 2・src-ig 1・src-itch 1・src-bs 1。
 - w05: open-profile 3・open-direct 1 → 開始 1 → finish 0（完走 0%）。一番抜けているのは最初の画面（開いて始めなかった 3人）、開始後は最初の段階 edge（1人）。開始 10 未満なので変更なし。
 - w04: open-bs 5・開始 0（Bluesky から開かれたが始めていない＝最初の画面）。w06: open-yt 3・open-bs 5・開始 0（最初の画面）。w01〜w03: データなし。いずれも開始 10 未満なので変更なし。
