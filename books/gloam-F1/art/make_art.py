@@ -5,8 +5,9 @@ Every page is designed here (header, title, framed film stills, Rook's notes, fa
 art/p/pNN.png (1400x2000). build_book.py then builds the PDF + fixed-layout EPUB ("picture" kind, box "none",
 page "alt" = all text on the page for EPUB alt + readability report).
 Stills = frames of the rendered Gloamrun 3D films (ranta-videos/gloamrun/films, ffmpeg, no Blender, no redraw),
-cropped clear of the burned-in hook (top) and subtitle bar. Sketch pages (the Long Back, the first morning, the rule
+cropped clear of the burned-in hook (top) and subtitle bar. Sketch pages (the Long Back, the rule
 diagram, the ticket) are simple drawings: no film shows those yet (BOOK STILL REQUEST in TheHush RUNBOOK_3D.md).
+3D book stills rendered on the PC for this book live in art/stills/ (kesmoor p6, morning p8; v1.3.0).
 Canon: TheHush/film_kit/CANON.md (2026-12-24). Text: simple English, ASCII. Overflow = error (never ships broken).
 
   python3 books/gloam-F1/art/make_art.py [--videos /path/to/ranta-videos]
@@ -34,7 +35,22 @@ class Overflow(Exception):
     pass
 
 
+def grade_morning(im):
+    """Warm dawn grade for the flat-lit 'morning' render: soft-light a rose-to-gold sky gradient over it (our own render, no redraw)."""
+    from PIL import ImageChops
+    w, h = im.size; g = Image.new("RGB", (1, h))
+    top, mid, low = (236, 150, 120), (255, 196, 110), (200, 170, 110)
+    for y in range(h):
+        t = y / (h - 1)
+        a, b, u = (top, mid, t / .62) if t < .62 else (mid, low, (t - .62) / .38)
+        g.putpixel((0, y), tuple(int(a[i] + (b[i] - a[i]) * u) for i in range(3)))
+    g = g.resize((w, h)); return Image.blend(im, ImageChops.soft_light(im, g), .7)
+
+
 def frame(film, t):
+    if isinstance(film, str):   # 3D book still rendered on the PC (BOOK STILL REQUEST) -> art/stills/<name>.png, committed
+        im = Image.open(os.path.join(HERE, "stills", f"{film}.png")).convert("RGB")
+        return grade_morning(im) if film == "morning" else im
     p = os.path.join(FR, f"f{film}_{t}.png")
     if not os.path.exists(p):
         src = os.path.join(VID, "gloamrun", "films", f"gloamrun_film{film}_9x16.mp4")
@@ -324,6 +340,8 @@ ROOK_TURN = (50, 19, 0, 420, 1080, 1380, .5, .15)
 ROOK_HUSH = (44, 22, 0, 420, 1080, 1375, .5, .85)
 TOWN_HUSH = (42, 20, 0, 430, 1080, 1380, .5, .5)
 TOWN = (42, 4, 0, 430, 1080, 1380, .5, .5)
+KESMOOR = ("kesmoor", 0, 0, 0, 1080, 1440, .5, .5)      # 3D book still (PC, 2027-01-01)
+MORNING = ("morning", 0, 0, 210, 1080, 1130, .5, .5)    # 3D book still (PC, 2027-01-01): Rook in flight + the train
 CAR = (46, 2, 0, 420, 1080, 1375, .5, .5)
 HILL_TRAIN = (30, 4, 0, 420, 1080, 1920, .5, .55)
 HUSH_FACE = (34, 0, 0, 420, 1080, 1920, .5, .25)
@@ -377,7 +395,7 @@ def build_pages(grows=None):
              "Dark. Quiet. \"...Don't move.\"", "We get out. Full steam!", "Rook says one last thing. And we ride on."], size=38)
 
     p = page("Part 1 - The Land", "Towns of Light")
-    p.photo(TOWN, 640)
+    p.photos2(KESMOOR, TOWN, 700, ("Kesmoor, before the first night", "The first night"))
     p.text("Some towns still have their lights on. The train stops there, and people get on and off.\n"
            "Kesmoor was a town of steep roofs, with a station and a bell tower. On the first night, the Hush came to Kesmoor. "
            "Its lights went out, and the town was gone.")
@@ -389,8 +407,8 @@ def build_pages(grows=None):
            "This is the Long Back. It is Rook's old friend.")
     p.note("Old friend! Down here!")
 
-    p = page("Field Sketch", "The First Morning")
-    p.sketch(sk_morning, 700, "A sketch: the sun comes up over the hills. The last train runs in the warm light.")
+    p = page("Part 1 - The Land", "The First Morning")
+    p.photo(MORNING, 960)
     p.text("Once, the night broke. For the first time in nine years, the sun came up over Gloamrun.\n"
            "In the sun, the Hush sank down and was gone. And in that light, Rook flew for the first time. He can only fly in the light. "
            "At night, he walks.\nNow it is night again.")
@@ -530,7 +548,7 @@ if __name__ == "__main__":
     pages = [{"image": f"art/p/p{i:02d}.png", "box": "none", "alt": a} for i, a in enumerate(alts, 1)]
     book = {"id": "gloam-F1", "kind": "picture", "title": "The Last Train Field Guide",
             "subtitle": "Rook, the Hush, and how to get home",
-            "author": "Lanternfold Studio", "lang": "en", "version": "1.2.0",
+            "author": "Lanternfold Studio", "lang": "en", "version": "1.3.0",
             "description": "A field guide to Gloamrun, the land of very long nights: Rook the brass conductor, the Hush, "
                            "its one rule, the last train, and the clues nobody has solved yet.",
             "page": {"w": W, "h": H}, "spreads": False,

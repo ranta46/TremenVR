@@ -5,7 +5,7 @@
  "subtitle": "Rook, the Hush, and how to get home",
  "author": "Lanternfold Studio",
  "lang": "en",
- "version": "1.2.0",
+ "version": "1.3.0",
  "description": "A field guide to Gloamrun, the land of very long nights: Rook the brass conductor, the Hush, its one rule, the last train, and the clues nobody has solved yet.",
  "page": {
   "w": 1400,
@@ -58,7 +58,7 @@
   {
    "image": "art/p/p06.png",
    "box": "none",
-   "alt": "Towns of Light Some towns still have their lights on. The train stops there, and people get on and off. Kesmoor was a town of steep roofs, with a station and a bell tower. On the first night, the Hush came to Kesmoor. Its lights went out, and the town was gone. Every town is lit tonight. Let's keep it that way."
+   "alt": "Towns of Light Kesmoor, before the first night The first night Some towns still have their lights on. The train stops there, and people get on and off. Kesmoor was a town of steep roofs, with a station and a bell tower. On the first night, the Hush came to Kesmoor. Its lights went out, and the town was gone. Every town is lit tonight. Let's keep it that way."
   },
   {
    "image": "art/p/p07.png",
@@ -68,7 +68,7 @@
   {
    "image": "art/p/p08.png",
    "box": "none",
-   "alt": "The First Morning A sketch: the sun comes up over the hills. The last train runs in the warm light. Once, the night broke. For the first time in nine years, the sun came up over Gloamrun. In the sun, the Hush sank down and was gone. And in that light, Rook flew for the first time. He can only fly in the light. At night, he walks. Now it is night again."
+   "alt": "The First Morning Once, the night broke. For the first time in nine years, the sun came up over Gloamrun. In the sun, the Hush sank down and was gone. And in that light, Rook flew for the first time. He can only fly in the light. At night, he walks. Now it is night again."
   },
   {
    "image": "art/p/p09.png",
