@@ -60,13 +60,16 @@ def font(key, size): return ImageFont.truetype(F.get(key, key), int(size))
 
 # ------------------------------------------------------------------ text layout
 def split_long(draw, w, fnt, width):
-    """A word wider than the box (e.g. a URL) is cut after / ? = & or by characters."""
+    """A word wider than the box (e.g. a URL) is cut after a '/' or '&', or just BEFORE the '?',
+    so a '?s=book-...' query always starts a line whole (never 'TheHush/?' + 's=book-...'); else by characters."""
     if draw.textlength(w, font=fnt) <= width: return [w]
     out, cur = [], ""
     for ch in w:
         if cur and draw.textlength(cur + ch, font=fnt) > width:
-            cut = max(cur.rfind("/"), cur.rfind("?"), cur.rfind("&"))
-            if cut > len(cur) // 3: out.append(cur[:cut + 1]); cur = cur[cut + 1:]
+            q = cur.find("?")
+            cuts = [cur.rfind("/", 0, q if q >= 0 else len(cur)) + 1, q if q > 0 else -1, cur.rfind("&") + 1]
+            cut = max(cuts)
+            if cut > len(cur) // 3: out.append(cur[:cut]); cur = cur[cut:]
             else: out.append(cur); cur = ""
         cur += ch
     return out + [cur]
@@ -263,10 +266,31 @@ def compose_cover(ctx, W, H, itch=False):
 
 
 def back_page(ctx, W, H):
+    """Thank-you page. Title + paras are fitted as one block; links get their own (smaller) size so that
+    every URL stays on ONE line (a reader can type it); then both blocks are centred together."""
     b = ctx.book.get("back")
     if not b: return None
-    txt = "\n".join([b.get("title", "")] + b.get("paras", []) + [""] + b.get("links", []))
-    return compose_page(ctx, {"box": "text", "text": txt.strip(), "bg": b.get("bg", "#18162a"), "size": H * 0.04, "min": H * 0.018}, W, H, "back")
+    main = "\n".join([b.get("title", "")] + b.get("paras", [])).strip()
+    links = [check_text(l, "back") for l in b.get("links", []) if l.strip()]
+    check_text(main, "back")
+    bg = hexc(b.get("bg", "#18162a"), (24, 22, 40)); color = (250, 246, 236)
+    img = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(img)
+    m = int(W * 0.12); lm = int(W * 0.06); area = H * 0.7; gap = H * 0.035
+    size, mins = H * 0.04, H * 0.018
+    urls = [w for l in links for w in l.split() if "/" in w or "?" in w]
+    ls = size * 0.85  # link size: largest that keeps every URL whole, never above the body size
+    lfloor = max(mins, size * 0.6)  # below this a URL is too small on a phone: then it breaks once, just before '?'
+    while ls > lfloor and any(d.textlength(u, font=font("body", ls)) > W - 2 * lm for u in urls): ls -= 1
+    ls = max(ls, lfloor)
+    fl = font("body", ls); llines = [x for l in links for x in wrap(d, l, fl, W - 2 * lm)]
+    lh_links = len(llines) * ls * 1.35
+    f, lines, s = fit_text(d, main, "body", W - 2 * m, area - lh_links - gap, size, mins) if main else (None, [], 0)
+    if s and ls > s: ls = s; fl = font("body", ls); llines = [x for l in links for x in wrap(d, l, fl, W - 2 * lm)]; lh_links = len(llines) * ls * 1.35
+    th = len(lines) * s * 1.35 + (gap if lines and llines else 0) + lh_links
+    y0 = H * 0.15 + (area - th) / 2
+    if lines: draw_lines(img, lines, f, s, m, y0, W - 2 * m, len(lines) * s * 1.35, color, valign="top")
+    if llines: draw_lines(img, llines, fl, ls, lm, y0 + len(lines) * s * 1.35 + (gap if lines else 0), W - 2 * lm, lh_links, color, valign="top")
+    return img
 
 
 # ------------------------------------------------------------------ EPUB writer

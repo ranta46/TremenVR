@@ -1,9 +1,9 @@
 {
  "id": "ranta-A1",
  "kind": "picture book (format A)",
- "version": "1.3.0",
+ "version": "1.3.1",
  "preset": "standard",
- "date": "2027-01-01",
+ "date": "2027-01-03",
  "source": [
   "book.json",
   "art/make_art.py",
