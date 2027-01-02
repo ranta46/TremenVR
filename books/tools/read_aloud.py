@@ -94,9 +94,99 @@ def say(text, nar):
     return np.concatenate(out) if out else np.zeros(1)
 
 
+# ---------------------------------------------------------------- character voices (canon, FIXED in each IP's CANON)
+PLINK_MODEL_URL = "https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-en-us-amy-low.tar.gz"
+
+
+def plink_say(text):
+    """Plink's FIXED canon voice (paintparade/ip/PLINK.md 'Voice', same as marketing/plink.py say_wav):
+    piper en-us-amy-low --length-scale 0.85, then +4 semitones, 5 % faster, highpass 120, compressor. Never change."""
+    onnx = os.environ.get("PLINK_VOICE", "/home/claude/voices/voice-en-us-amy-low/en-us-amy-low.onnx")
+    if not os.path.exists(onnx):
+        import urllib.request, tarfile
+        d = os.path.dirname(onnx); os.makedirs(d, exist_ok=True); tgz = os.path.join(d, "v.tgz")
+        urllib.request.urlretrieve(PLINK_MODEL_URL, tgz)
+        with tarfile.open(tgz) as t: t.extractall(d)
+    voice()   # makes sure piper-tts is installed
+    tmp = tempfile.mkdtemp(); raw, out = os.path.join(tmp, "r.wav"), os.path.join(tmp, "o.wav")
+    subprocess.run([sys.executable, "-m", "piper", "-m", onnx, "-f", raw, "--length-scale", "0.85"], input=text.encode(),
+                   check=True, capture_output=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+                    f"asetrate=16000*1.26,aresample={SR},atempo={1.05 / 1.26:.4f},highpass=f=120,acompressor=threshold=-18dB:ratio=3",
+                    "-ac", "1", "-ar", str(SR), out], check=True)
+    return trim(read_wav(out))
+
+
+VOICES = {"plink": plink_say}
+
+
+# ---------------------------------------------------------------- canon sounds (Plink kit: paintparade game + clips)
+def _env_sine(f0, d, decay, f_decay=0.0, gain=1.0):
+    n = int(d * SR); t = np.arange(n) / SR; f = f0 * np.exp(-t * f_decay)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * decay) * gain
+
+
+def _tone(f, d, v, kind="triangle"):
+    """Same shape as the game's tone(): oscillator + exponential fade to 0.0001 over d."""
+    n = int((d + 0.03) * SR); t = np.arange(n) / SR
+    ph = (t * f) % 1.0
+    w = (4 * np.abs(ph - 0.5) - 1) if kind == "triangle" else np.sin(2 * np.pi * f * t)
+    env = v * np.exp(np.log(0.0001 / v) * np.minimum(t / d, 1.0))
+    return w * env
+
+
+def _place(buf, x, t):
+    i = int(t * SR); n = min(len(x), len(buf) - i)
+    if n > 0: buf[i:i + n] += x[:n]
+
+
+SONG = [(784, .16, 0), (784, .16, .22), (659, .12, .5), (784, .12, .64), (1047, .42, .8)]   # paintparade index.html SONG
+
+
+def plink_sfx(name):
+    rng = np.random.default_rng(3); b = np.zeros(int(4.5 * SR))
+    if name == "boom":      # Plink's BIG drum (clip 'drop' boom, shorter): 70 Hz falling sine + noise burst
+        n = int(.9 * SR); t = np.arange(n) / SR
+        x = _env_sine(70, .9, 3.5, 1.2, .9) + rng.standard_normal(n) * .12 * np.exp(-t * 9); _place(b, x, 0); g = 0.7
+    elif name in ("tum", "tum_far"):   # the Grey's small slow sad drum (plinktalk.py grey thump, 92 Hz)
+        far = name == "tum_far"
+        for k, off in enumerate((0, .85, 1.7) if far else (0,)):
+            _place(b, _env_sine(92 if k % 2 == 0 else 84, .7, 5, .8, .8), off)
+        if far: b = np.convolve(b, np.ones(40) / 40, mode="same")      # softer edge = far away
+        g = 0.32 if far else 0.5
+    elif name == "duet":     # grey tum + Plink's light tap together, twice
+        for off in (0, .9):
+            _place(b, _env_sine(92, .7, 5, .8, .8), off); _place(b, _env_sine(140, .25, 14, 1.5, .35), off + .02)
+        g = 0.5
+    elif name == "pop":      # the clips' frame-0 pop blip + a game triangle 'plink'
+        n = int(.07 * SR); t = np.arange(n) / SR
+        _place(b, np.sin(2 * np.pi * (900 - 3000 * t) * t) * np.exp(-t * 40) * .8, 0); _place(b, _tone(1568, .15, .4), .03); g = 0.45
+    elif name == "march":    # a tiny parade: boom-tap-tap-tap + the game's win arpeggio
+        for i in range(4):
+            _place(b, _env_sine(70, .5, 6, 1.2, .8) if i % 2 == 0 else _env_sine(160, .2, 18, 1.0, .35), i * .3)
+        for j, f in enumerate([784, 988, 1175, 1568]): _place(b, _tone(f, .15, .35), 1.2 + j * .1)
+        g = 0.45
+    elif name == "drain":    # colour drains away: soft falling triangle notes C6-A5-F5-D5
+        for j, f in enumerate([1047, 880, 698, 587]): _place(b, _tone(f, .5, .25), j * .28)
+        g = 0.35
+    elif name == "star":     # one grey star turns gold: rising sparkle
+        for j, f in enumerate([1568, 2093, 2637, 3136]): _place(b, _tone(f, .35, .25), j * .12)
+        g = 0.35
+    elif name == "chime":    # page turn: the name-song's first two notes (G5 G5), very soft
+        _place(b, _tone(784, .16, .3), 0); _place(b, _tone(784, .16, .3), .22); g = 0.22
+    elif name == "ending":   # plinkSong(): 'Plink! Plink! Paint Parade!' jingle + soft bass + closing chord
+        for f, d, w in SONG: _place(b, _tone(f, d + .08, .75), w); _place(b, _tone(f / 2, d, .3, "sine"), w)
+        for j, f in enumerate([392, 523]): _place(b, _tone(f, .5, .3), .8 + j * .02)
+        g = 0.5
+    else:
+        raise SystemExit(f"unknown plink sfx {name}")
+    return trim(b, 0.002, fade_in=0.0, fade_out=0.15), g
+
+
 # ---------------------------------------------------------------- canon sounds (Ranta kit)
 def sfx(name, ip="ranta"):
     """Return (mono float array, gain). Ranta sounds come from TremenVR/ranta/ranta_sound.py (canon instruments)."""
+    if ip == "plink": return plink_sfx(name)
     sys.path.insert(0, os.path.join(REPO, "ranta")); import ranta_sound as rs
     s = rs.Score(4.0, seed=7)
     if name == "share_ting":            # CANON signature: B6 then E7 music-box ting when the spark jumps
@@ -122,22 +212,27 @@ def sfx(name, ip="ranta"):
     return trim(a, 0.002, fade_in=0.0, fade_out=0.25), g
 
 
-def render_segments(segs, nar, spoken, chime_after=False):
+def render_segments(segs, nar, spoken, chime_after=False, ip="ranta"):
     buf = [np.zeros(int(0.5 * SR))]
     for sg in segs:
         if isinstance(sg, str):
             t = sg
             for k, v in spoken.items(): t = re.sub(rf"\b{k}\b", v, t)
             buf.append(say(t, nar)); buf.append(np.zeros(int(0.25 * SR)))
+        elif "voice" in sg:      # a character speaks in their canon voice; level relative to the narrator peak
+            t = sg["text"]
+            for k, v in spoken.items(): t = re.sub(rf"\b{k}\b", v, t)
+            a = VOICES[sg["voice"]](t); a = a / max(1e-6, np.abs(a).max()) * sg.get("gain", 0.85)
+            buf.append(a); buf.append(np.zeros(int(0.35 * SR)))
         elif "pause" in sg:
             buf.append(np.zeros(int(sg["pause"] * SR)))
         elif "sfx" in sg:
-            a, g = sfx(sg["sfx"]); a = a / max(1e-6, np.abs(a).max()) * g
+            a, g = sfx(sg["sfx"], ip); a = a / max(1e-6, np.abs(a).max()) * g
             buf.append(a if sg["sfx"] == "ending" else trim(a[: int(0.9 * SR)], 0.0, 0.0, 0.1) if sg["sfx"] in ("boing", "pop", "bloop", "thump") else a)
             buf.append(np.zeros(int(0.15 * SR)))
     buf.append(np.zeros(int(0.6 * SR)))
     if chime_after:
-        a, g = sfx("chime"); buf.append(a / max(1e-6, np.abs(a).max()) * g); buf.append(np.zeros(int(0.3 * SR)))
+        a, g = sfx("chime", ip); buf.append(a / max(1e-6, np.abs(a).max()) * g); buf.append(np.zeros(int(0.3 * SR)))
     return np.concatenate(buf)
 
 
@@ -178,13 +273,14 @@ def build(root):
     labels = ["Title"] + [f"Page {i}" for i in range(1, n + 1)] + ["The end"]
     clips, man = [], {"book": book["id"], "version": book.get("version"), "narrator": nar, "files": []}
     for k, nm in enumerate(names):
-        a = master(render_segments(segments_for(book, S, k), nar, spoken, chime_after=bool(S.get("turn_chime")) and k <= n))
+        a = master(render_segments(segments_for(book, S, k), nar, spoken, chime_after=bool(S.get("turn_chime")) and k <= n, ip=S.get("sfx_kit", "ranta")))
         w = os.path.join(tmp, nm + ".wav"); write_wav(w, a); clips.append(a)
         out = os.path.join(adir, nm + ".mp3")
         mp3(w, out, {"title": f"{book['title']} - {labels[k]}", "artist": book.get("author", "Lanternfold Studio"),
                      "album": book["title"] + " (read aloud)", "track": f"{k + 1}/{len(names)}"})
         man["files"].append({"name": nm, "label": labels[k], "file": f"audio/{nm}.mp3", "seconds": round(duration(out), 3),
-                             "text": " ".join(x for x in segments_for(book, S, k) if isinstance(x, str))})
+                             "text": " ".join(x if isinstance(x, str) else x["text"] for x in segments_for(book, S, k)
+                                                  if isinstance(x, str) or "voice" in x)})
         print(nm, man["files"][-1]["seconds"], "s")
     # one long track with ID3 chapters
     full = np.concatenate(clips); wfull = os.path.join(tmp, "full.wav"); write_wav(wfull, full)
@@ -200,7 +296,7 @@ def build(root):
         for k, nm in enumerate(names):
             z.write(os.path.join(adir, nm + ".mp3"), f"{k:02d} {labels[k]}.mp3")
         z.writestr("README.txt", f"{book['title']} - read aloud\n\nOne track per page. Open the book (PDF or EPUB) and play the track for the page you see.\n"
-                   "A soft music-box 'ding' means: turn the page.\nTrack 00 = title, last track = the end.\n\n"
+                   "A soft 'ding' means: turn the page.\nTrack 00 = title, last track = the end.\n\n"
                    "ページごとの音声です。本（PDF/EPUB）をひらいて、そのページの番号のトラックを再生してください。\n"
                    "やさしい『チリン』の音がしたら、ページをめくる合図です。\n\n(c) Lanternfold Studio\n")
     man["full_seconds"] = round(duration(fmp3), 2)

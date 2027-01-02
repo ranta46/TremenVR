@@ -1,9 +1,9 @@
 {
  "id": "plink-A1",
  "kind": "picture book (format A)",
- "version": "1.2.1",
+ "version": "1.3.0",
  "preset": "standard",
- "date": "2026-12-31",
+ "date": "2027-01-02",
  "source": [
   "../tools/plink_covers.py (series cover + itch image)",
   "script.md",
@@ -13,9 +13,12 @@
   "../../goods/line/plink/make_stickers.py (canon Plink geometry)",
   "../tools/build_book.py",
   "ja_guide.json",
-  "../tools/ja_guide.py"
+  "../tools/ja_guide.py",
+  "read_aloud.json",
+  "../tools/read_aloud.py (narrator + Plink canon voice + Plink sound kit)",
+  "/home/claude/paintparade/ip/PLINK.md (Voice, FIXED)"
  ],
- "build": "python3 books/plink-A1/art/make_art.py --preset standard && python3 books/tools/build_book.py build books/plink-A1 && python3 books/tools/ja_guide.py books/plink-A1",
+ "build": "python3 books/plink-A1/art/make_art.py --preset standard && python3 books/tools/read_aloud.py books/plink-A1 && python3 books/tools/build_book.py build books/plink-A1 && python3 books/tools/ja_guide.py books/plink-A1",
  "samples": "dist/samples = dist/pages p02, p08, p13 as JPEG q88",
  "presets": {
   "draft": "1024x584 art",
@@ -27,6 +30,9 @@
   "booth": "not uploaded"
  },
  "bonus": {
-  "dist/plink-A1_ja_guide.pdf": "Japanese read-aloud sheet (A4, 3 pages): every page thumbnail + English line + Japanese translation, back-page clues + game link, 12-word list"
+  "dist/plink-A1_ja_guide.pdf": "Japanese read-aloud sheet (A4, 3 pages): every page thumbnail + English line + Japanese translation, back-page clues + game link, 12-word list",
+  "dist/plink-A1_read_aloud.mp3": "Read-aloud audio (2 min 53 s, one track with page chapters): Lanternfold narrator (libritts 172) + Plink's lines in his FIXED canon voice + Plink sound kit (big drum, the Grey's small drum, star, name-song)",
+  "dist/plink-A1_read_aloud_pages.zip": "Same narration, one mp3 per page (00 Title .. 17 The end) for reading along with the PDF",
+  "dist/plink-A1.epub": "EPUB has Read to Me narration (EPUB3 Media Overlays); dist/plink-A1_no_audio.epub = same pages without audio (Kindle)"
  }
 }

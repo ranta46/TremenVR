@@ -1,0 +1,140 @@
+{
+ "book": "plink-A1",
+ "version": "1.2.1",
+ "narrator": {
+  "speaker": 172,
+  "length_scale": 1.12,
+  "noise_scale": 0.55,
+  "noise_w_scale": 0.75,
+  "why": "same narrator as ranta-A1 (one Lanternfold read-aloud voice across the picture books)"
+ },
+ "files": [
+  {
+   "name": "p00",
+   "label": "Title",
+   "file": "audio/p00.mp3",
+   "seconds": 7.706,
+   "text": "Plink and the Quiet Drum. A Paint Parade picture book, by Lanternfold Studio."
+  },
+  {
+   "name": "p01",
+   "label": "Page 1",
+   "file": "audio/p01.mp3",
+   "seconds": 9.744,
+   "text": "This is Plink. He leads the Paint Parade in Hue Town. Plink is loud. Plink is proud. Pop it!"
+  },
+  {
+   "name": "p02",
+   "label": "Page 2",
+   "file": "audio/p02.mp3",
+   "seconds": 12.957,
+   "text": "His friends march with him: Bun, Petal, Scoop and Finn. Every colour gets its turn! says Plink. But I go first."
+  },
+  {
+   "name": "p03",
+   "label": "Page 3",
+   "file": "audio/p03.mp3",
+   "seconds": 8.568,
+   "text": "Then one day, the Grey came. Hue Town went grey. Every colour was gone."
+  },
+  {
+   "name": "p04",
+   "label": "Page 4",
+   "file": "audio/p04.mp3",
+   "seconds": 6.452,
+   "text": "I will bring the colour back! said Plink. With the loudest parade ever!"
+  },
+  {
+   "name": "p05",
+   "label": "Page 5",
+   "file": "audio/p05.mp3",
+   "seconds": 13.113,
+   "text": "Boom! Boom! Boom! His friends shut their eyes tight. But not one colour came back. Not even a little bit."
+  },
+  {
+   "name": "p06",
+   "label": "Page 6",
+   "file": "audio/p06.mp3",
+   "seconds": 12.8,
+   "text": "That night, Plink could not sleep. Then he heard it. Tum... tum... tum... A small, slow drum, far away."
+  },
+  {
+   "name": "p07",
+   "label": "Page 7",
+   "file": "audio/p07.mp3",
+   "seconds": 8.098,
+   "text": "Plink followed the sound. On the road were little grey footprints. They looked just like his."
+  },
+  {
+   "name": "p08",
+   "label": "Page 8",
+   "file": "audio/p08.mp3",
+   "seconds": 8.516,
+   "text": "The footprints went to the old drum stage. Someone was sitting there, all alone. Someone grey."
+  },
+  {
+   "name": "p09",
+   "label": "Page 9",
+   "file": "audio/p09.mp3",
+   "seconds": 10.031,
+   "text": "Hey! That is my song! shouted Plink. He hit his big drum. Boom! Boom!"
+  },
+  {
+   "name": "p10",
+   "label": "Page 10",
+   "file": "audio/p10.mp3",
+   "seconds": 6.975,
+   "text": "The small drum stopped. The grey one curled up, very, very small."
+  },
+  {
+   "name": "p11",
+   "label": "Page 11",
+   "file": "audio/p11.mp3",
+   "seconds": 8.908,
+   "text": "Plink looked at his big drum. He looked at the grey one. Oh. said Plink, very quietly."
+  },
+  {
+   "name": "p12",
+   "label": "Page 12",
+   "file": "audio/p12.mp3",
+   "seconds": 9.247,
+   "text": "Plink put his baton down. He sat on the step. He did not say a thing. That was very hard for Plink."
+  },
+  {
+   "name": "p13",
+   "label": "Page 13",
+   "file": "audio/p13.mp3",
+   "seconds": 14.211,
+   "text": "Then... tum. Tum. The grey drum began again, slow and soft. Plink tapped his drum with it. Tum... tum..."
+  },
+  {
+   "name": "p14",
+   "label": "Page 14",
+   "file": "audio/p14.mp3",
+   "seconds": 8.647,
+   "text": "They played together until the moon was high. And up in the sky, one grey star turned gold."
+  },
+  {
+   "name": "p15",
+   "label": "Page 15",
+   "file": "audio/p15.mp3",
+   "seconds": 11.389,
+   "text": "In the morning, the stage was empty. Someone had drawn a tiny star in the dust. Plink looked at his baton. It had the very same star."
+  },
+  {
+   "name": "p16",
+   "label": "Page 16",
+   "file": "audio/p16.mp3",
+   "seconds": 10.24,
+   "text": "Every colour gets its turn, said Plink. Even grey. That night, he left the stage light on. Just in case."
+  },
+  {
+   "name": "back",
+   "label": "The end",
+   "file": "audio/back.mp3",
+   "seconds": 6.217,
+   "text": "The end. Pop it... softly."
+  }
+ ],
+ "full_seconds": 173.19
+}

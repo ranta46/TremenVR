@@ -9,7 +9,7 @@ Re-run after any book or STORE change. FAIL = fix before the owner uploads.
 | gloam-F1 | 0 | 0 | 5 |
 | gloam-H1 | 0 | 0 | 5 |
 | gloam-bundle1 | 0 | 0 | 1 |
-| plink-A1 | 0 | 0 | 5 |
+| plink-A1 | 0 | 0 | 7 |
 | plink-B1 | 0 | 0 | 5 |
 | plink-G1 | 0 | 0 | 4 |
 | ranta-A1 | 0 | 0 | 7 |
@@ -52,6 +52,8 @@ Total FAIL: 0
 ## plink-A1
 - ok [files] plink-A1.pdf: 18 pages, 2.8 MB
 - ok [files] plink-A1_ja_guide.pdf: 3 pages, 2.4 MB
+- ok [a11y] plink-A1_no_audio.epub 18 images, all alt text real
+- ok [epub] plink-A1_no_audio.epub epubcheck VALID
 - ok [a11y] plink-A1.epub 18 images, all alt text real
 - ok [epub] plink-A1.epub epubcheck VALID
 - ok [reading] 5.5 words/sentence (limit 9), 0 sentences over 15 words

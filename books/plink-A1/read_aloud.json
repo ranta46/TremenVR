@@ -1,0 +1,24 @@
+{
+ "_doc": "Read-aloud audio script for books/tools/read_aloud.py (see ranta-A1). A page without an entry is read from book.json text. A string = narrator; {\"voice\": \"plink\", \"text\": ...} = Plink in his FIXED canon voice (paintparade/ip/PLINK.md); {\"sfx\": name} = Plink sound kit (sfx_kit plink: boom = Plink's big drum, tum/tum_far = the Grey's small slow drum (same thump as the clips), duet, pop, march, drain, star, ending = the Plink name song); {\"pause\": s} waits. The Grey never speaks in this book: only its drum.",
+ "narrator": {"speaker": 172, "length_scale": 1.12, "noise_scale": 0.55, "noise_w_scale": 0.75, "why": "same narrator as ranta-A1 (one Lanternfold read-aloud voice across the picture books)"},
+ "sfx_kit": "plink",
+ "spoken": {"BOOM": "Boom", "LOUDEST": "loudest", "EVER": "ever", "MY": "my", "IS": "is"},
+ "title": ["Plink and the Quiet Drum.", {"pause": 0.5}, "A Paint Parade picture book, by Lanternfold Studio."],
+ "turn_chime": true,
+ "pages": {
+  "1": ["This is Plink. He leads the Paint Parade in Hue Town. Plink is loud. Plink is proud.", {"sfx": "pop"}, {"voice": "plink", "text": "Pop it!"}],
+  "2": ["His friends march with him: Bun, Petal, Scoop and Finn.", {"sfx": "march"}, {"voice": "plink", "text": "Every colour gets its turn!"}, "says Plink.", {"voice": "plink", "text": "But I go first."}],
+  "3": ["Then one day, the Grey came.", {"sfx": "drain"}, "Hue Town went grey. Every colour was gone."],
+  "4": [{"voice": "plink", "text": "I will bring the colour back!"}, "said Plink.", {"voice": "plink", "text": "With the loudest parade ever!"}],
+  "5": [{"sfx": "boom"}, "Boom!", {"sfx": "boom"}, "Boom!", {"sfx": "boom"}, "Boom!", {"pause": 0.3}, "His friends shut their eyes tight. But not one colour came back.", {"pause": 0.3}, "Not even a little bit."],
+  "6": ["That night, Plink could not sleep. Then he heard it.", {"sfx": "tum_far"}, "Tum... tum... tum... A small, slow drum, far away."],
+  "9": [{"voice": "plink", "text": "Hey! That is my song!"}, "shouted Plink. He hit his big drum.", {"sfx": "boom"}, "Boom!", {"sfx": "boom"}, "Boom!"],
+  "10": ["The small drum stopped.", {"pause": 0.8}, "The grey one curled up, very, very small."],
+  "11": ["Plink looked at his big drum. He looked at the grey one.", {"pause": 0.7}, {"voice": "plink", "text": "Oh.", "gain": 0.55}, "said Plink, very quietly."],
+  "12": ["Plink put his baton down. He sat on the step. He did not say a thing.", {"pause": 0.9}, "That was very hard for Plink."],
+  "13": ["Then...", {"sfx": "tum"}, "tum.", {"sfx": "tum"}, "Tum. The grey drum began again, slow and soft. Plink tapped his drum with it.", {"sfx": "duet"}, "Tum... tum..."],
+  "14": ["They played together until the moon was high. And up in the sky,", {"sfx": "star"}, "one grey star turned gold."],
+  "16": [{"voice": "plink", "text": "Every colour gets its turn,", "gain": 0.7}, "said Plink.", {"voice": "plink", "text": "Even grey.", "gain": 0.6}, {"pause": 0.4}, "That night, he left the stage light on.", {"pause": 0.5}, "Just in case."]
+ },
+ "end": [{"pause": 0.6}, "The end.", {"pause": 0.5}, {"voice": "plink", "text": "Pop it... softly.", "gain": 0.55}, {"pause": 0.3}, {"sfx": "ending"}]
+}
