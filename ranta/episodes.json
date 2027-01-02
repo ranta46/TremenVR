@@ -1347,5 +1347,43 @@
    "publish_jst": "2027-01-01 18:43 (YouTube 19:13)",
    "big_change": "RUNBOOK R4 first use: the payoff lights the WORLD, not only Ranta (cold blue city -> warm amber city with lit windows and string lights, held >= 4 s before 'Who is next?'); judge on IG views of ep65-68 vs ep61-64 median 143 and IG skip vs 48%"
   }
+ },
+ {
+  "ep_no": 66,
+  "title": "Ranta Is in a Jar!",
+  "synopsis": "A frozen jam jar falls over Ranta, and he is stuck inside. Ranta shares a spark, and the jar fills with warm light. It glows like a lantern, and the whole city lights up!",
+  "duration": 16.0,
+  "video": "ranta_ep66_16x9.mp4",
+  "poster": "ranta_ep66_poster.jpg",
+  "date": "2027-01-02",
+  "slot": "pm",
+  "posted": {
+   "tiktok": "scheduled",
+   "instagram": "scheduled",
+   "facebook": "scheduled (page token failed ep57-65)",
+   "threads": "scheduled",
+   "pinterest": "scheduled",
+   "youtube": "scheduled 19:13 (full short)",
+   "bluesky": "not_connected",
+   "twitter": "not_connected"
+  },
+  "video_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/024a2e01a28c96d866f06205c138f9451dc7fe13/ranta/ranta_ep66_9x16.mp4",
+  "moment_url": "https://raw.githubusercontent.com/ranta46/ranta-videos/024a2e01a28c96d866f06205c138f9451dc7fe13/ranta/ranta_ep66_moment.mp4",
+  "features": {
+   "hook_at_0s": "big frosty empty jam jar already coming down OVER Ranta, THUD at 0.10 s (-8.6 dB peak in 0.3 s), ice ring freezes the rim; Ranta inside (RUNBOOK R5 first use); no text",
+   "hook_title": "Wait... how did he get in the jar?",
+   "partner_category": "cozy object (game friend Jam Jar; pays off ep65's teaser)",
+   "peak": "the warm jar glows like a big lantern: 3 pulses, rings light string lights + city windows, roof/sky amber (R4), warm spark back to Ranta 1.35",
+   "joke": "surprise hop bonks Ranta's flame on the glass ceiling (flat flame, deadpan blink); loop joke: happy jar hops back and claps down over him again (jar hug), deadpan blink",
+   "refs": [
+    1,
+    6,
+    2,
+    3
+   ],
+   "story_sec": 15.0,
+   "publish_jst": "2027-01-02 18:43 (YouTube 19:13)",
+   "big_change": "RUNBOOK R5 first test: Ranta trapped INSIDE the partner at frame 0 (cold thing ON Ranta, never beside); the loop ending is the partner hugging him back into the same frame-0 picture (warm version)"
+  }
  }
 ]
