@@ -1,5 +1,34 @@
 # Deep analysis log (newest on top)
 
+## 2027-01-02 11:40 JST - deep analysis 5 (Metricool 3 brands x TT/IG/YT + YouTube Studio Hush (Film 54) + public YT pages of Hush/Plink + live game counters (abacus, read in the browser) + cloud frame/audio sheets of Plink TALK day1 vs nye, Ranta ep64 vs ep65, Plink EPISODE audio + Gloamrun night 1 played headless)
+Method: built-in browser (pane hidden -> game timers throttled there, so play was judged headless with Playwright on the same files, then the deployed file was checked in the pane), one tab, no canvases left. Own videos: 18-frame sheets + 100 ms RMS with ffmpeg in the cloud from ranta-videos (zero PC GPU load). Metricool: rows still end 01-01 (no 01-02 post synced yet; YouTube rows end 12-29), so YouTube numbers came from Studio / public pages. Part C not repeated (run 4 did 3 top Shorts 18 h ago; no new comparable needed by this run's findings). Books / stickers / goods: still not live (launch_kit STATUS: owner upload pending) - nothing to view as a buyer, no dashboards.
+
+### Scorecard (numbers / monthly revenue signals / liking)
+| IP | Numbers | Revenue signals | Liking |
+|---|---|---|---|
+| Gloamrun | YT Film 54 926 views in 18.5 h (engaged 352, Shorts feed 97.6 %, stayed 35.1 %, avg 0:17 / 0:24); re-cuts Night 3/4 still 0; TT 65-97 (Five Steps N2 250 / 12 likes); IG Night 6 (Film 55) 178 / skip 30.5 % | game (cumulative): open 34, first-tap 5, night-1-start 13, n1-ask 0, night-1-done 0, src-yt 12; no store live | YT 5 likes on Film 54; IG 0-1, TT 1-12 |
+| Ranta | IG ep64 410 / ep65 197 (~17 h); TT ep63 419, ep64 332 (26 likes each), ep65 88; YT channel 0-2 | rl open 10, first-tap 1, left-notap-s3 2 | TT 26 likes on ep63/64 = best of 3 IPs |
+| Plink | YT "day 1 of 2027" 864 (channel best), other 12-29..01-01 Shorts 46-84; IG day1 110 / skip 70.7 % / avg 4.0 s (best since 12-24), "message for YOU" 10 / 90 %, "NOT a blob" 30; TT 23-152 | pp new 20, tap1 3, tap-any2 1 (the 01-01 fix fired once), left-b1 2 | IG likes 0-1, TT 0-5 |
+
+### Findings
+1. Gloamrun YouTube - CAUSE CONFIRMED: Film 54 (first new film since 12-25) = 926 views in 18.5 h vs 0-2 for every re-cut 12-26..01-01 -> the reach collapse was the missing new footage (GPU outage), not a channel throttle (DATA RULE 3 (c) threshold >= 300 / 48 h passed in 18 h). New weak point is the first second: 64.9 % swiped away, but those who stay watch 70 %.
+2. Gloamrun game - NOBODY HAS EVER REACHED THE FIRST QUESTION: night-1-start 13, n1-ask 0, night-1-done 0; no-tap leavers 2 (<3 s) / 5 (3-10 s) / 3 (10-30 s). Headless fresh-eyes sheet: night 1 was 8.4 s of watching (title 1.4 s + intro 1.2 s + COUNT card 1.6 s + 3 slow steps, Hush small and far) before "How many steps?", and the ask then waited forever; HIDE / LIGHTS OUT cards never auto-started for watchers. With Film 54 now sending YouTube traffic (src-yt 12 of 34 opens) this is the biggest live leak. FIXED (see Shipped).
+3. Plink - same TALK template, 13x apart on YouTube: day1 (15.5 s, one job line + board filling at 5 s) YT 864 / IG skip 70.7 % vs nye (26.9 s, 3 setup lines, grey board until 8 s) YT 66 / IG 90 %. Length + time-to-job is the visible difference. The chord bed (run 3) works in the 01-02 EPISODE renders (never below -38 dB in 0-6 s); the 12-31 TALK files still had -120 dB gaps (rendered before the fix).
+4. Ranta - ep63/ep64 (problem ON Ranta at frame 0: steam on his glass, hat on his flame) are the only TikToks above 180 since 12-19 (419 / 332, 26 likes each); ep65 (boot BESIDE him, R4 warm ending applied) TT 88 / 6 likes. Early read -> test rule R5.
+5. Games: Plink tap-any2 fired once (the 01-01 dead-tap fix reached one real player); Ranta 3 new opens, 0 new taps - left for the Ranta game run (traffic ~1/day).
+
+### Shipped to live works
+- Gloamrun game (TheHush index.html, commit d4683f1 + GAME_DEVLOG): fresh night 1 only (`n===1 && !SAVE.done.length`) - intro 0.5 s, COUNT card 0.6 s, first step 0.3-0.5 s, watcher gaps 0.6-0.75 s, Hush starts at scale 0.5 -> ask at ~6 s (was ~8.4 s); after 4.5 s without an answer ROOK HELPS answers and the night goes on; every night-1 beat card auto-starts after 2.4 s for non-tappers. New events n1-auto-ans / n1-watch-win (tools/vr_collect.py). Saves, replays and later nights unchanged. Tested headless 390x844 (watcher reaches ROOK HELPS -> HIDE with HOLD! hint -> assist -> LIGHTS OUT; tapper path; reload keeps the save; 0 page errors) and the deployed file confirmed live in the browser (new code served, loads, no page errors; the hidden pane throttles play timers).
+
+### Rules added (future production)
+- TheHush RUNBOOK_3D DATA RULE 5: new footage confirmed as the YouTube fix -> one NEW film every YouTube day, re-cuts never; face-first opener test raised to 2 of the next 4 films, judged by Studio stayed-to-watch vs 35.1 % and 24 h views vs 926.
+- paintparade GOALS.md DATA RULE 01-02: TALK clips <= 16 s, the one job + board filling by 5.0 s (aim 1.0 s), max one setup line.
+- TremenVR ranta/RUNBOOK.md R5: the cold/stuck thing sits ON Ranta at frame 0 (test 4 episodes vs TT 180).
+- No character look/personality change (no data for one).
+
+### Next run checks
+Gloamrun n1-ask / n1-auto-ans / night-1-done / first-tap after Films 55-57 on YouTube; Film 55 (YT 01-02 17:01) and Film 57 Studio stayed-to-watch vs 35.1 %; Plink next TALK/EPISODE Shorts vs 300 YT / 72 % IG skip; Ranta ep66+ TikTok vs 180 (R5); whether 55/56 stay off consecutive YouTube days (DATA RULE 4).
+
 ## 2027-01-01 17:40 JST - deep analysis 4 (Metricool 3 brands x TT/IG/YT + public YT pages + 3 top Shorts FRAME + AUDIO in the browser + own films/episodes from ranta-videos in the cloud + games in the browser and headless)
 Method: built-in browser (pane hidden -> game timers throttled; games judged by JS state + headless Playwright of the same files), one tab, canvases removed after each sheet. Own videos: 18-frame sheets + 100 ms RMS with ffmpeg in the cloud (Films 45/54/55/56, Ranta ep63/64) and a new pairwise template check (audio envelope + 2 fps picture corr, Films 43-56). Metricool has not synced any 01-01 post yet (rows end 12-31), so the numbers are those of run 3; this run spent its budget on Part C + content-level checks. YouTube Studio not reopened (read 6 h ago). Note: at the start of this run a localStorage.clear() ran on the ranta46.github.io origin in the browser pane (meant to give a fresh-player view) - it reset any game saves kept in that pane for Gloamrun / Plink / Ranta; later tests only removed the Plink test save.
 
