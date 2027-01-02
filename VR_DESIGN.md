@@ -69,3 +69,28 @@ Write the answers into works.json as "vr_hook". If any answer is weak, change th
 - Never reference earlier episodes/works as something the player should know. Callbacks are bonus only.
 - Test question before publishing: "Would a stranger from a TikTok ad enjoy this with no explanation?"
   If not, change it.
+
+## No dependence on any one person (owner's rule since 2027-01-02)
+Goal: VR works rented to real venues, improved from venue data, with no step that only one specialist can do.
+Design the need for a specialist away first; automate second; hire only if data proves the gap costs money.
+
+1. Animation: choose behaviour that needs no hand-acted performance.
+   - Hush: never seen moving (canon: moves only in the dark). Show a new pose each time the light returns; the steps are sound.
+   - Rook: clockwork, so motion is made by rules (gears, ticks, stops, winding down).
+   - Ranta: no speech or limbs to act with. Emotion = flame size, colour, flicker, tilt.
+   - Plink: soft-body squash, stretch and bounce from physics.
+   - All: gaze tracking, distance keeping and reaction delay come from code and are tunable numbers.
+   - Human body motion, if ever needed: camera motion capture with the performer's permission, cleaned by script.
+2. Sound: the engine places sound in space (direction, distance, walls). Use own or commercially licensed sounds only,
+   and log the licence of each file. Check loudness, silence gaps and direction by script.
+3. Quality gate (automatic, before any venue gets a build): full auto-play to the end, frame rate, no crash in a long loop,
+   no camera movement the player did not cause, readable stills of start / whoa / climax / ending.
+4. Learning: every tunable number is remote config. Venues run two variants; keep the better one.
+   Log stage reached, quit point, head turns, replay and staff-pressed stop. No names, faces or voices.
+   Small samples are noise: decide the minimum number of plays before the test starts.
+5. Updates: staged (one venue first), outside opening hours, automatic rollback to the last good build, works offline.
+6. Operations: staff need one button. Setup, cleaning, faults and safety are a one-page card.
+7. Knowledge: every decision and its reason goes in this repo, so another person or AI can continue.
+
+Still needs a human (keep it a role, not a person; any adult with the checklist can do it):
+contracts and payments, a first headset check for sickness, physical safety in the venue.
