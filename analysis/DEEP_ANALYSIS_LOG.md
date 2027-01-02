@@ -1,5 +1,33 @@
 # Deep analysis log (newest on top)
 
+## 2027-01-02 17:50 JST - deep analysis 6 (short delta run, 6 h after #5: Metricool 3 brands TT/IG + public YT Shorts pages of all 3 channels + live game counters (abacus, in the browser) + cloud frame sheet Plink "NOT a blob" vs "day 1" + all 3 games played headless on the current main)
+Method: built-in browser (pane hidden) for YouTube pages and counters only, one tab, no canvases; games headless in the cloud on the same files as the deploy (GitHub Pages host is blocked from the cloud shell). Metricool rows still end 01-01 (no new post synced since run 5) -> no new TT/IG numbers. YouTube Studio for Plink: 403 on this Google account (second account not signed in) -> public pages only. Part C not repeated (run 4 did it 24 h ago, nothing in this run's data asks for a new comparison). Books / stickers / goods: still not live (LINKS.md empty) - nothing to view as a buyer.
+
+### Scorecard (numbers / monthly revenue signals / liking)
+| IP | Numbers | Revenue signals | Liking |
+|---|---|---|---|
+| Gloamrun | YT Film 54 927 (926 at 18.5 h -> +1 in 6 h = burst over); Film 55 3 views at 40 min; re-cuts 0-2; TT/IG unchanged from run 5 | game: open 35 (+1), first-tap 5, night-1-start 13, n1-ask 0, night-1-done 0; notap-5s 14 vs auto-title 5 / auto-intro 4 / auto-start 3 (all since 12-31); no store live | unchanged |
+| Ranta | YT all Shorts 0-5 (ep65 "No views"); IG/TT unchanged (ep63 TT 419, ep64 332) | rl open 10, first-tap 1 (no change) | TT 26 likes ep63/64 |
+| Plink | YT "day 1" 865 (+1 in 6 h), "NOT a blob" No views at ~20 h; IG blob 30 / skip 78.6 %; TT blob 23 | pp new 21 (+1), tap1 4 (+1), tap-any2 2 (+1), left-b1 3; board-1 1 | unchanged |
+
+### Findings
+1. YouTube life of a Short is ~18-24 h for both Gloamrun and Plink: Film 54 926 -> 927 and Plink day1 864 -> 865 over the last 6 h; older Shorts flat for weeks. A day without a new film = ~0 new views. -> RUNBOOK_3D DATA RULE 6, Plink GOALS update (judge at 24 h).
+2. Plink "NOT a blob" (pp_blob, 24 s): frame sheet shows 3 setup lines over a still board until ~8 s and the viewer's job only at 16 s - breaks all three parts of the 01-02 TALK rule, and got YouTube 0 views (~20 h), IG skip 78.6 %, TT 23 = worst of the week. Confirms the rule (clip was rendered before it).
+3. Gloamrun game funnel: since 12-31, 14 page loads sat 5 s visible with no tap, but only 5 reached auto-title, which fires at 1.4 s of GAME time. Game time is dt capped at 0.05 s/frame, so on phones under 20 fps the title waits longer (5 fps = 5.6 s); frameless preview bots would also inflate notap-5s. Not provable from counts alone -> shipped a wall-clock fallback + a frame-rate diagnostic.
+4. Ranta YouTube: still 0-5 on every Short (RUNBOOK zero-view rule already active; needs the owner's second Google account in Studio, as logged 01-01). No new Ranta numbers this run.
+5. Fresh-eyes play (headless, no taps, 390x844) of the current main: Gloamrun title -> night 1 at 1.5 s, "How many steps?" at ~7 s, Rook answers, HIDE auto-starts; Plink demo paints, TAP TO PAINT moves below the board after the demo (today's 16:46 change works); Ranta zero-tap start reaches puzzle 1 at ~16 s. 0 page errors in all three.
+
+### Shipped to live works
+- Gloamrun game (TheHush index.html, commit b524f7f + GAME_DEVLOG): 2.2 s wall-clock fallback starts night 1 from a fresh-save title when no tap (same path as auto-title; new event auto-title-wall); notap-5s now also sends notap-5s-f0 / -flo / -fok (frames in the first 5 s) so the next run can tell slow phones from bots. Tested headless: normal fps unchanged (no double start, reaches n1-ask), simulated 5 fps starts night 1 at 2.2 s (was ~5.6 s), 0 errors, save key unchanged. Events added to tools/vr_collect.py (also auto-title, missing before).
+
+### Rules added (future production)
+- TheHush RUNBOOK_3D DATA RULE 6: YouTube life ~18-24 h; keep every 17:01 slot filled with a finished new film, never hold one back; judge films at 24 h vs 926.
+- paintparade GOALS.md: 01-02 TALK rule kept, evidence added (NOT a blob 0 YT views), judge Plink Shorts at 24 h.
+- Ranta: nothing new (no new data). No character look/personality change.
+
+### Next run checks
+gl notap-5s-f0/flo/fok and auto-title-wall (slow phones or bots?) - if flo is a real share, raise the dt cap for night 1; Film 55 at 24 h vs 926 and Studio stayed-to-watch vs 35.1 %; Plink next TALK/EPISODE at 24 h vs 300 YT; Ranta ep66+ TikTok vs 180 (R5).
+
 ## 2027-01-02 11:40 JST - deep analysis 5 (Metricool 3 brands x TT/IG/YT + YouTube Studio Hush (Film 54) + public YT pages of Hush/Plink + live game counters (abacus, read in the browser) + cloud frame/audio sheets of Plink TALK day1 vs nye, Ranta ep64 vs ep65, Plink EPISODE audio + Gloamrun night 1 played headless)
 Method: built-in browser (pane hidden -> game timers throttled there, so play was judged headless with Playwright on the same files, then the deployed file was checked in the pane), one tab, no canvases left. Own videos: 18-frame sheets + 100 ms RMS with ffmpeg in the cloud from ranta-videos (zero PC GPU load). Metricool: rows still end 01-01 (no 01-02 post synced yet; YouTube rows end 12-29), so YouTube numbers came from Studio / public pages. Part C not repeated (run 4 did 3 top Shorts 18 h ago; no new comparable needed by this run's findings). Books / stickers / goods: still not live (launch_kit STATUS: owner upload pending) - nothing to view as a buyer, no dashboards.
 
